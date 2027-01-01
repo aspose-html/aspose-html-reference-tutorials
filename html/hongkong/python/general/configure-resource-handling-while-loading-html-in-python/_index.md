@@ -172,6 +172,6 @@ print("HTML processing complete. Output saved to output.html")
 
 以下教學與本指南所示技術緊密相關，提供完整的程式碼範例與逐步說明，協助您掌握更多 API 功能並探索其他實作方式。
 
-- [如何在 Aspose.HTML for Python 中使用資源選項](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
-- [如何以資源限制儲存 HTML 文件 – 完整 Python 指南](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
-- [如何在 Aspose.HTML Python 中設定 max_handling_depth – 完整指南](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [如何在 Aspose.HTML for Python 中使用資源選項](/html/zh-hant/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
+- [如何以資源限制儲存 HTML 文件 – 完整 Python 指南](/html/zh-hant/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
+- [如何在 Aspose.HTML Python 中設定 max_handling_depth – 完整指南](/html/zh-hant/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)

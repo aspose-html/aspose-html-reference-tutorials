@@ -261,6 +261,6 @@ if __name__ == "__main__":
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Custom PDF Page Size - Specifying PDF Save Options for EPUB to PDF](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [How to Embed Fonts When Converting EPUB to PDF in Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Custom PDF Page Size - Specifying PDF Save Options for EPUB to PDF](/html/th/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [How to Embed Fonts When Converting EPUB to PDF in Java](/html/th/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/th/java/conversion-epub-to-image-and-pdf/)

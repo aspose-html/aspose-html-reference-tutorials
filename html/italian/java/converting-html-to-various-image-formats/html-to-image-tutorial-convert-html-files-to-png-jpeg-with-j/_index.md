@@ -232,6 +232,6 @@ I numeri varieranno in base al contenuto HTML, ma dovresti notare che il PNG ad 
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti HTML in PNG con Aspose.HTML per Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Come convertire HTML in JPEG usando Aspose.HTML per Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML to Image Java – Converti HTML in TIFF con Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Converti HTML in PNG con Aspose.HTML per Java](/html/it/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Come convertire HTML in JPEG usando Aspose.HTML per Java](/html/it/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML to Image Java – Converti HTML in TIFF con Aspose.HTML](/html/it/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)

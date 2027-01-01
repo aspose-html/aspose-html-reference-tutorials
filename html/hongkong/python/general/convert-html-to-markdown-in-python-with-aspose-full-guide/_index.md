@@ -240,6 +240,6 @@ python convert_html_to_markdown.py
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並探索在不同平台的實作方式。
 
-- [在 Aspose.HTML for Java 中轉換 HTML 為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [在 .NET 使用 Aspose.HTML 轉換 HTML 為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown 轉 HTML（Java）— 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [在 Aspose.HTML for Java 中轉換 HTML 為 Markdown](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [在 .NET 使用 Aspose.HTML 轉換 HTML 為 Markdown](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown 轉 HTML（Java）— 使用 Aspose.HTML](/html/zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-html/)

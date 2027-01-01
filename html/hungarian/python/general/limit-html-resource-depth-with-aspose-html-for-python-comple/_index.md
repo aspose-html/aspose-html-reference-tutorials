@@ -245,5 +245,5 @@ Boldog kódolást, és nyugodtan hagyj kommentet, ha elakadsz!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Üzenetkezelés és hálózatkezelés Aspose.HTML for Java-ban](/html/english/java/message-handling-networking/)
-- [Adatkezelés és adatfolyam-kezelés Aspose.HTML for Java-ban](/html/english/java/data-handling-stream-management/)
+- [Üzenetkezelés és hálózatkezelés Aspose.HTML for Java-ban](/html/hu/java/message-handling-networking/)
+- [Adatkezelés és adatfolyam-kezelés Aspose.HTML for Java-ban](/html/hu/java/data-handling-stream-management/)

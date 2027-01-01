@@ -233,6 +233,6 @@ Converter.convert(doc, pdf_options, "report_a2b.pdf")
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本教程演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/english/)
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose.HTML 配置字体以实现 HTML‑to‑PDF（Java）](/html/english/java/configuring-environment/configure-fonts/)
+- [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/zh/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML 配置字体以实现 HTML‑to‑PDF（Java）](/html/zh/java/configuring-environment/configure-fonts/)

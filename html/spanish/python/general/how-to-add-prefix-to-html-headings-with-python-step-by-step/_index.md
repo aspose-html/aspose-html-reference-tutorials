@@ -262,6 +262,6 @@ Hemos cubierto **how to add prefix** a los encabezados HTML usando Python, demos
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo editar HTML usando Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cómo consultar HTML en Java – Tutorial completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Cómo editar HTML usando Aspose.HTML para Java](/html/es/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cómo consultar HTML en Java – Tutorial completo](/html/es/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

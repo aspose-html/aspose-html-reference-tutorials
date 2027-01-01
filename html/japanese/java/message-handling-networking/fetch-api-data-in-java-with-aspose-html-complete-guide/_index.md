@@ -264,6 +264,6 @@ Aspose.HTML は独自の JavaScript エンジンを同梱しているため、Na
 
 ## Related Tutorials
 
-- [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
+- [How to Run JavaScript in Java – Complete Guide](/html/ja/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/ja/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/ja/java/message-handling-networking/network-timeout/)

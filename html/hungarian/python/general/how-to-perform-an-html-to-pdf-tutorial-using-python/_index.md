@@ -242,6 +242,6 @@ Boldog kódolást, és élvezd, ahogy HTML tartalmadat kifinomult PDF-ekké alak
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML PDF-re konvertálása Aspose.HTML‑el – Teljes lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [HTML PDF-re konvertálása Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
-- [HTML PDF-re konvertálása Java‑ban – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML PDF-re konvertálása Aspose.HTML‑el – Teljes lépésről‑lépésre útmutató](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [HTML PDF-re konvertálása Aspose.HTML‑el – Teljes manipulációs útmutató](/html/hu/)
+- [HTML PDF-re konvertálása Java‑ban – Aspose.HTML for Java használata](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)

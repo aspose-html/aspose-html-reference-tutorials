@@ -298,6 +298,6 @@ Computed color: rgb(34, 34, 34)
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/hi/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/hi/java/editing-html-documents/edit-html-document-tree/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/hi/java/editing-html-documents/add-inline-css-html-documents/)

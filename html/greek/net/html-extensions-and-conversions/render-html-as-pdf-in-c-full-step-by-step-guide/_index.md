@@ -295,6 +295,6 @@ namespace HtmlToPdfDemo
 
 ## Σχετικά Tutorials
 
-- [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Δημιουργία Εγγράφου HTML με Στυλιζαρισμένο Κείμενο και Εξαγωγή σε PDF – Πλήρης Οδηγός](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/english/)
+- [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/el/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Δημιουργία Εγγράφου HTML με Στυλιζαρισμένο Κείμενο και Εξαγωγή σε PDF – Πλήρης Οδηγός](/html/el/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/el/)

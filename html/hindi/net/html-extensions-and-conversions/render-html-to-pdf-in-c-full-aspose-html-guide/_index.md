@@ -268,6 +268,6 @@ namespace HtmlToPdfDemo
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
-- [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML के साथ .NET में PdfDevice द्वारा एन्क्रिप्टेड PDF जनरेट करें](/html/english/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
-- [Aspose.HTML के साथ .NET में EPUB को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML के साथ .NET में PdfDevice द्वारा एन्क्रिप्टेड PDF जनरेट करें](/html/hi/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
+- [Aspose.HTML के साथ .NET में EPUB को PDF में बदलें](/html/hi/net/html-extensions-and-conversions/convert-epub-to-pdf/)

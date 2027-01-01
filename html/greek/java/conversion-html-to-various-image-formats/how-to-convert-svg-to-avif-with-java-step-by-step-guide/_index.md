@@ -217,6 +217,6 @@ public class BatchSvgToAvif {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση σας.
 
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/el/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

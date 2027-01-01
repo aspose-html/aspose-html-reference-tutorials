@@ -197,5 +197,5 @@ Si vous rencontrez des problèmes, revenez à la section **activation de la lice
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Appliquer une licence à consommation dans .NET avec Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Appliquer une licence à consommation dans .NET avec Aspose.HTML](/html/fr/net/licensing-and-initialization/apply-metered-license/)
+- [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/fr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

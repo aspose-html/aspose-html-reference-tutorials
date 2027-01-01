@@ -305,6 +305,6 @@ class MemoryDocumentHandler : ResourceHandler
 
 บทเรียนต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/th/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/th/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Create PNG from HTML – Full C# Rendering Guide](/html/th/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

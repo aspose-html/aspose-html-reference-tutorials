@@ -280,6 +280,6 @@ Heb je meer vragen of een cool use‑case? Laat een reactie achter, en happy cod
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Convert HTML to JPEG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
+- [convert docx to png – create zip archive c# tutorial](/html/nl/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/nl/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Convert HTML to JPEG in .NET with Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-html-to-jpeg/)

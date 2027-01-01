@@ -212,6 +212,6 @@ Poniżej znajduje się samodzielny skrypt demonstrujący każdy omawiany krok. Z
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz dokument HTML do pliku w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Ładuj dokumenty HTML z pliku w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Utwórz dokument HTML przy użyciu Aspose.HTML – przewodnik krok po kroku](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Zapisz dokument HTML do pliku w Aspose.HTML dla Java](/html/pl/java/saving-html-documents/save-html-to-file/)
+- [Ładuj dokumenty HTML z pliku w Aspose.HTML dla Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Utwórz dokument HTML przy użyciu Aspose.HTML – przewodnik krok po kroku](/html/pl/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

@@ -148,6 +148,6 @@ save_opts.resource_handling_options = resource_opts
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document in Aspose.HTML for Java](/html/ja/java/saving-html-documents/save-html-document/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/ja/java/saving-html-documents/save-html-to-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/ja/java/editing-html-documents/edit-html-document-tree/)

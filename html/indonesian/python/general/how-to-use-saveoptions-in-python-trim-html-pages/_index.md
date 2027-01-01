@@ -225,6 +225,6 @@ Cobalah, bereksperimen dengan nilai `max_handling_depth` yang berbeda, dan biark
 
 ## Tutorial Terkait
 
-- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Cara Merender HTML menjadi PNG – Panduan Lengkap C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Cara Mengompres HTML ke ZIP di C# – Simpan HTML ke Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cara Merender HTML menjadi PNG – Panduan Lengkap C#](/html/id/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Cara Mengompres HTML ke ZIP di C# – Simpan HTML ke Zip](/html/id/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

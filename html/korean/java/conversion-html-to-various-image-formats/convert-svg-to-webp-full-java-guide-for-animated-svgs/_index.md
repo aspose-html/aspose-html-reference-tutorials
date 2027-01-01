@@ -235,6 +235,6 @@ A: 변환 로직을 루프에 감싸서 `.svg` 파일이 들어 있는 디렉터
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Convert html to webp – Complete Java Guide with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Convert html to webp – Complete Java Guide with Aspose.HTML](/html/ko/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/ko/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/ko/java/conversion-html-to-other-formats/convert-svg-to-xps/)

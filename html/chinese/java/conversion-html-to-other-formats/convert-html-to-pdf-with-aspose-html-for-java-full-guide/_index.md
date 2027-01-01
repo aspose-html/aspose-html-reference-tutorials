@@ -248,6 +248,6 @@ public class ConvertWithOptions {
 
 以下教程与本指南紧密相关，帮助你在已有技术基础上进一步扩展。每篇资源都包含完整可运行的代码示例和逐步解释，助你掌握更多 API 功能并在项目中尝试不同实现方式。
 
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/zh/java/configuring-environment/)
+- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/zh/java/configuring-environment/set-user-style-sheet/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)

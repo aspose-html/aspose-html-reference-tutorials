@@ -234,6 +234,6 @@ Jangan ragu meninggalkan komentar jika Anda menemukan kendala atau menemukan tri
 
 ## Tutorial Terkait
 
-- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Buat HTML dari String di C# – Panduan Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Cara Merender HTML menjadi PNG – Panduan Lengkap C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Buat HTML dari String di C# – Panduan Custom Resource Handler](/html/id/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Cara Merender HTML menjadi PNG – Panduan Lengkap C#](/html/id/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

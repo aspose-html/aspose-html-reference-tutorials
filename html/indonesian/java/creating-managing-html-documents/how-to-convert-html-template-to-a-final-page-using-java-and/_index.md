@@ -267,6 +267,6 @@ Anda sekarang tahu cara **convert HTML template** di Java menggunakan Aspose.HTM
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi HTML ke PDF dengan Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cara Mengonversi HTML ke MHTML dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Cara Menggunakan Aspose – Batch Convert HTML ke PDF dalam Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Cara Mengonversi HTML ke PDF dengan Java – Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cara Mengonversi HTML ke MHTML dengan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Cara Menggunakan Aspose – Batch Convert HTML ke PDF dalam Java](/html/id/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

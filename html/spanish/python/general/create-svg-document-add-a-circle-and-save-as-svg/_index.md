@@ -197,6 +197,6 @@ Ahora sabes cómo **crear un documento SVG**, **añadir un círculo a SVG** y **
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Save SVG Document in Aspose.HTML for Java](/html/es/java/saving-html-documents/save-svg-document/)
+- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/es/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/es/java/conversion-html-to-other-formats/convert-svg-to-image/)

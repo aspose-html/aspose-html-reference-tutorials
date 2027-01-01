@@ -274,6 +274,6 @@ V tomto **HTML to PDF tutoriálu** jsme:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Javu](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Jak použít Aspose.HTML k nastavení fontů pro HTML‑to‑PDF v Javě](/html/english/java/configuring-environment/configure-fonts/)
-- [Jak převést HTML do PDF v Javě – Nastavení okrajů stránky pomocí Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Javu](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak použít Aspose.HTML k nastavení fontů pro HTML‑to‑PDF v Javě](/html/cs/java/configuring-environment/configure-fonts/)
+- [Jak převést HTML do PDF v Javě – Nastavení okrajů stránky pomocí Aspose.HTML](/html/cs/java/advanced-usage/css-extensions-adding-title-page-number/)

@@ -226,6 +226,6 @@ Next, explore related topics like **how to edit html** using XPath expressions, 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document in Aspose.HTML for Java](/html/java/saving-html-documents/save-html-document/)

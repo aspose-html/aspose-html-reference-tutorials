@@ -185,6 +185,6 @@ Boldog kódolást!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
-- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/hu/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/hu/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/hu/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

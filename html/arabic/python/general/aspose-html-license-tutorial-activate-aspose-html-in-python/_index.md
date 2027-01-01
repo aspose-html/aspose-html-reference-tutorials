@@ -247,6 +247,6 @@ License loaded successfully – Aspose.HTML is ready.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تطبيق ترخيص مقاس في .NET باستخدام Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [كيفية ضبط مهلة في Aspose.HTML لخدمة تشغيل Java](/html/english/java/configuring-environment/configure-runtime-service/)
-- [إنشاء ملف HTML في Java وإعداد خدمة الشبكة (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [تطبيق ترخيص مقاس في .NET باستخدام Aspose.HTML](/html/ar/net/licensing-and-initialization/apply-metered-license/)
+- [كيفية ضبط مهلة في Aspose.HTML لخدمة تشغيل Java](/html/ar/java/configuring-environment/configure-runtime-service/)
+- [إنشاء ملف HTML في Java وإعداد خدمة الشبكة (Aspose.HTML)](/html/ar/java/configuring-environment/setup-network-service/)

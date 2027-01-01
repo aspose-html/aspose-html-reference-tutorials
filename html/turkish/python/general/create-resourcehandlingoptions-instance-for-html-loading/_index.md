@@ -164,6 +164,6 @@ Bu rehberi faydalı bulduysanız, paylaşmaktan, depoya yıldız vermekten veya 
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [C#'ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Kılavuzu](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [C#'ta HTML Kaydetme – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [.NET'te Aspose.HTML ile Stream Provider Oluşturma](/html/english/net/advanced-features/create-stream-provider/)
+- [C#'ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Kılavuzu](/html/tr/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [C#'ta HTML Kaydetme – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [.NET'te Aspose.HTML ile Stream Provider Oluşturma](/html/tr/net/advanced-features/create-stream-provider/)

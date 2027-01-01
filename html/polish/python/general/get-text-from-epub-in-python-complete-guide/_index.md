@@ -252,6 +252,6 @@ Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz trudności!
 
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny, działający kod oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak konwertować EPUB na PDF w Javie – przy użyciu Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [Konwertowanie EPUB na obrazy przy użyciu Aspose HTML dla Javy](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Konwertowanie EPUB na PDF i obrazy przy użyciu Aspose.HTML dla Javy](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Jak konwertować EPUB na PDF w Javie – przy użyciu Aspose.HTML](/html/pl/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [Konwertowanie EPUB na obrazy przy użyciu Aspose HTML dla Javy](/html/pl/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Konwertowanie EPUB na PDF i obrazy przy użyciu Aspose.HTML dla Javy](/html/pl/java/conversion-epub-to-image-and-pdf/)

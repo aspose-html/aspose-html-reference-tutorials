@@ -214,6 +214,6 @@ Seçeneklerle deney yapmaktan çekinmeyin ve Aspose.HTML'in esnekliği sizin iç
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak eksiksiz çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML to Image Tutorial – Render HTML to PNG in C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Create PNG from HTML with Aspose.Html – Step‑by‑Step Guide](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML to Image Tutorial – Render HTML to PNG in C#](/html/tr/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Create PNG from HTML with Aspose.Html – Step‑by‑Step Guide](/html/tr/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)

@@ -221,6 +221,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحديد خيارات حفظ Aspose HTML لتحويل EPUB إلى XPS](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
+- [تحديد خيارات حفظ Aspose HTML لتحويل EPUB إلى XPS](/html/ar/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [تحويل HTML إلى Markdown باستخدام Aspose.HTML للـ Java](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown باستخدام Aspose.HTML مع .NET](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)

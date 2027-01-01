@@ -232,5 +232,5 @@ Door deze tutorial te volgen, heb je geleerd hoe je **HTML opslaat als PDF in Py
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML naar PDF in Python – grote HTML naar PDF converteren](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
-- [Hoe de converter te gebruiken – HTML naar PDF/A converteren in Python](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
+- [HTML naar PDF in Python – grote HTML naar PDF converteren](/html/nl/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
+- [Hoe de converter te gebruiken – HTML naar PDF/A converteren in Python](/html/nl/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)

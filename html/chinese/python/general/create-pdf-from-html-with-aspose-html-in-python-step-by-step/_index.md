@@ -255,6 +255,6 @@ verify_pdf(output_pdf)
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Create PDF from HTML in Java – Complete Step‑by‑Step Guide](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [Create PDF from HTML in C# – Complete Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Create PDF from HTML in Java – Complete Step‑by‑Step Guide](/html/zh/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [Create PDF from HTML in C# – Complete Step‑by‑Step Guide](/html/zh/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/zh/java/configuring-environment/configure-fonts/)

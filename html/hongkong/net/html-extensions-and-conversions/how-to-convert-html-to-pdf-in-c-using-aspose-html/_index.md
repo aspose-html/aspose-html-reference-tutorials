@@ -236,6 +236,6 @@ Conversion complete: C:\Projects\YourApp\YOUR_DIRECTORY\sample.pdf
 
 以下教學與本指南所示技術密切相關，能協助您進一步精通 API 功能，並在專案中探索其他實作方式。
 
-- [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML 完整操作指南 – 轉換 HTML 為 PDF](/html/english/)
-- [convert html to pdf – Comprehensive Aspose.HTML Tutorials](/html/english/java/)
+- [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML 完整操作指南 – 轉換 HTML 為 PDF](/html/zh-hant/)
+- [convert html to pdf – Comprehensive Aspose.HTML Tutorials](/html/zh-hant/java/)

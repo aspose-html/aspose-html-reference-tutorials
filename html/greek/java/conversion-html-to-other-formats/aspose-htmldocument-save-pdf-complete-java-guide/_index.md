@@ -254,6 +254,6 @@ document.save("C:/output/custom.pdf", pdfOptions);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Αποθήκευση HTML Document στο Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Πώς να Χρησιμοποιήσετε Aspose.HTML για Διαμόρφωση Γραμματοσειρών για HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML for Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Αποθήκευση HTML Document στο Aspose.HTML for Java](/html/el/java/saving-html-documents/save-html-document/)
+- [Πώς να Χρησιμοποιήσετε Aspose.HTML για Διαμόρφωση Γραμματοσειρών για HTML‑to‑PDF Java](/html/el/java/configuring-environment/configure-fonts/)

@@ -215,6 +215,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/ar/net/licensing-and-initialization/apply-metered-license/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Save HTML with Aspose.Html – Complete C# Guide](/html/ar/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)

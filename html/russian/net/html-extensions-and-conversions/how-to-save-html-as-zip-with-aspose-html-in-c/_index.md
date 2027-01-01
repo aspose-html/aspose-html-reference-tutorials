@@ -203,6 +203,6 @@ class Program
 
 Теперь, когда вы можете **сохранить HTML в ZIP**, рассмотрите связанные темы:
 
-- [Как сохранить HTML в C# – Пользовательские обработчики ресурсов и ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [Сохранить HTML в ZIP в C# – Полный пример в памяти](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [Как заархивировать HTML в C# – Полное пошаговое руководство](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)
+- [Как сохранить HTML в C# – Пользовательские обработчики ресурсов и ZIP](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [Сохранить HTML в ZIP в C# – Полный пример в памяти](/html/ru/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Как заархивировать HTML в C# – Полное пошаговое руководство](/html/ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)

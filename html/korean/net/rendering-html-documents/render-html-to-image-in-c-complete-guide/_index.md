@@ -211,6 +211,6 @@ C#에서 **HTML을 이미지로 렌더링**하면서 **텍스트 선명도 향�
 
 아래 튜토리얼들은 이 가이드에서 다룬 기술을 확장하여 추가 API 기능을 마스터하고, 프로젝트에 적용할 수 있는 대체 구현 방법을 탐구하도록 도와줍니다. 각각 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
 
-- [Aspose를 사용하여 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML을 PNG로 렌더링하는 방법 – 완전 C# 가이드](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Aspose.HTML을 사용하여 .NET에서 HTML을 PNG로 렌더링](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Aspose를 사용하여 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML을 PNG로 렌더링하는 방법 – 완전 C# 가이드](/html/ko/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Aspose.HTML을 사용하여 .NET에서 HTML을 PNG로 렌더링](/html/ko/net/rendering-html-documents/render-html-as-png/)

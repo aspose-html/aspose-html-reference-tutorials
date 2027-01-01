@@ -276,6 +276,6 @@ if (data && data.title) {
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并探索替代实现方式。
 
-- [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [How to Run JavaScript in Java – Complete Guide](/html/zh/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [How to Query HTML in Java – Complete Tutorial](/html/zh/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Load HTML Documents from URL in Aspose.HTML for Java](/html/zh/java/creating-managing-html-documents/load-html-documents-from-url/)

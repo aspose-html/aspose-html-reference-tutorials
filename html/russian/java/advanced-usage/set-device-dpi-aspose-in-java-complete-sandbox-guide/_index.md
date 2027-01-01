@@ -198,6 +198,6 @@ public class SandboxExample {
 
 В следующих учебниках рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
+- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/ru/java/configuring-environment/implement-sandboxing/)
+- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/ru/java/configuring-environment/set-user-style-sheet/)
+- [How to Set Charset in Aspose.HTML for Java](/html/ru/java/configuring-environment/set-character-set/)

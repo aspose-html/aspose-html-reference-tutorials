@@ -267,6 +267,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/ru/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/ru/java/configuring-environment/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-pdf/)

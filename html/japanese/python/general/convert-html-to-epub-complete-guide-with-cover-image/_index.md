@@ -219,6 +219,6 @@ HTML を EPUB に変換するのは面倒な作業ではなくなりました。
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)  
-- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)  
-- [Aspose HTML Java – Convert EPUB to XPS Tutorial](/html/english/java/conversion-epub-to-xps/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/ja/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)  
+- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/ja/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)  
+- [Aspose HTML Java – Convert EPUB to XPS Tutorial](/html/ja/java/conversion-epub-to-xps/)

@@ -181,6 +181,6 @@ Nauczyłeś się, jak **ograniczyć głębokość zasobów** i **zastosować obs
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, pomagając opanować dodatkowe funkcje API i eksplorować alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić max_handling_depth w Aspose.HTML Python – Kompletny przewodnik](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-- [Utwórz opcje obsługi zasobów i załaduj dokument HTML w Pythonie](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
-- [Jak zapisać HTML z kontrolowaną głębokością – Przewodnik krok po kroku w Pythonie](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
+- [Jak ustawić max_handling_depth w Aspose.HTML Python – Kompletny przewodnik](/html/pl/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Utwórz opcje obsługi zasobów i załaduj dokument HTML w Pythonie](/html/pl/python/general/create-resource-handling-options-and-load-an-html-document-i/)
+- [Jak zapisać HTML z kontrolowaną głębokością – Przewodnik krok po kroku w Pythonie](/html/pl/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)

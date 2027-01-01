@@ -216,6 +216,6 @@ Happy coding!
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/th/java/configuring-environment/implement-sandboxing/)
+- [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/th/java/message-handling-networking/web-request-execution/)
 - [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/swedish/java/html5-canvas-rendering/)

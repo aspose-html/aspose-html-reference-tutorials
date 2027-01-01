@@ -211,6 +211,6 @@ Performans ayarlamaları veya filigran ekleme hakkında sorularınız mı var? A
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [HTML'yi PDF'ye Dönüştür Java – Aspose.HTML'de Ortamı Yapılandırma](/html/english/java/configuring-environment/)
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Sabit iş parçacığı havuzu java – ExecutorService ile Paralel HTML Temizleme](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [HTML'yi PDF'ye Dönüştür Java – Aspose.HTML'de Ortamı Yapılandırma](/html/tr/java/configuring-environment/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/tr/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Sabit iş parçacığı havuzu java – ExecutorService ile Paralel HTML Temizleme](/html/tr/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

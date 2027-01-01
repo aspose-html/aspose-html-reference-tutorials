@@ -239,6 +239,6 @@ Az oktatóanyag elvégzése után már tudod, hogyan **konvertálj HTML-t PDF-re
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [HTML konvertálása PDF-re .NET-ben az Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML konvertálása PDF-re az Aspose.HTML segítségével – Teljes manipulációs útmutató](/html/english/)
-- [HTML konvertálása PDF-re – Átfogó Aspose.HTML oktatóanyagok](/html/english/java/)
+- [HTML konvertálása PDF-re .NET-ben az Aspose.HTML használatával](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML konvertálása PDF-re az Aspose.HTML segítségével – Teljes manipulációs útmutató](/html/hu/)
+- [HTML konvertálása PDF-re – Átfogó Aspose.HTML oktatóanyagok](/html/hu/java/)

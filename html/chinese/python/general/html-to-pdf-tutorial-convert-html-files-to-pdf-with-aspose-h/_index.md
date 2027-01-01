@@ -274,6 +274,6 @@ else:
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本教程演示的技巧之上。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/zh/java/configuring-environment/implement-sandboxing/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/zh/)

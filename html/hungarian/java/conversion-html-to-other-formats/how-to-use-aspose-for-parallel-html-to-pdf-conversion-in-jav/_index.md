@@ -244,6 +244,6 @@ Boldog kódolást, és legyenek a PDF‑jeid mindig pontosan úgy megjelenítve,
 
 ## Kapcsolódó útmutatók
 
-- [Hogyan használjuk az Aspose.HTML-t a betűtípusok konfigurálásához HTML‑ről PDF‑re Java‑ban](/html/english/java/configuring-environment/configure-fonts/)
-- [Hogyan állítsunk be időkorlátot – Hálózati időkorlát kezelése az Aspose.HTML-ben Java‑hoz](/html/english/java/message-handling-networking/network-timeout/)
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Az Aspose.HTML használata Java‑hoz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hogyan használjuk az Aspose.HTML-t a betűtípusok konfigurálásához HTML‑ről PDF‑re Java‑ban](/html/hu/java/configuring-environment/configure-fonts/)
+- [Hogyan állítsunk be időkorlátot – Hálózati időkorlát kezelése az Aspose.HTML-ben Java‑hoz](/html/hu/java/message-handling-networking/network-timeout/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Az Aspose.HTML használata Java‑hoz](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)

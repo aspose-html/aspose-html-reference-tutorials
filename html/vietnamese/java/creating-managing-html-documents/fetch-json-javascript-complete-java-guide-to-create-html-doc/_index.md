@@ -306,6 +306,6 @@ Có câu hỏi nào về xử lý lỗi hoặc định dạng không?
 
 ## Các hướng dẫn liên quan
 
-- [Tạo tài liệu HTML bất đồng bộ trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Tạo tài liệu HTML từ chuỗi trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Tạo tệp HTML Java & Cài đặt dịch vụ mạng (Aspose.HTML)]( /html/english/java/configuring-environment/setup-network-service/)
+- [Tạo tài liệu HTML bất đồng bộ trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/create-html-documents-async/)
+- [Tạo tài liệu HTML từ chuỗi trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Tạo tệp HTML Java & Cài đặt dịch vụ mạng (Aspose.HTML)](/html/vi/java/configuring-environment/setup-network-service/)

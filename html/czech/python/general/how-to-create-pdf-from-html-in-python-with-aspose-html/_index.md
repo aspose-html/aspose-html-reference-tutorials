@@ -286,5 +286,5 @@ Dále můžete zkoumat:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit PDF z HTML s Aspose.HTML – Průvodce krok za krokem](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/)
-- [Převést HTML na PDF s Aspose.HTML – Kompletní průvodce krok za krokem](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Vytvořit PDF z HTML s Aspose.HTML – Průvodce krok za krokem](/html/cs/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/)
+- [Převést HTML na PDF s Aspose.HTML – Kompletní průvodce krok za krokem](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)

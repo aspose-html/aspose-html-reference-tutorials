@@ -236,6 +236,6 @@ Heb je een eigen draai die je wilt delen, of liep je tegen een probleem aan? Laa
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Converteer SVG naar afbeelding in .NET met Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Converteer SVG naar PDF in .NET met Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Converteer SVG naar XPS in .NET met Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
+- [Converteer SVG naar afbeelding in .NET met Aspose.HTML](/html/nl/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Converteer SVG naar PDF in .NET met Aspose.HTML](/html/nl/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Converteer SVG naar XPS in .NET met Aspose.HTML](/html/nl/net/canvas-and-image-manipulation/convert-svg-to-xps/)

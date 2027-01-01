@@ -202,6 +202,6 @@ Neváhejte experimentovat s různými XPath výrazy a strukturami dokumentů �
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [How to Parse HTML Java – Load, Query & Count Elements](/html/cs/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/cs/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/cs/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)

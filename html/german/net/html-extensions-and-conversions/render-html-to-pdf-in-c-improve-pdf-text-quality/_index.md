@@ -240,6 +240,6 @@ A: Bei mehrseitigem HTML paginiert die Bibliothek automatisch. Sie können jedoc
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/de/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/de/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -219,6 +219,6 @@ Ezután érdemes elolvasni a **Aspose.HTML Python PDF konvertálás**, **képren
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Metered licenc alkalmazása .NET-ben az Aspose.HTML segítségével](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [Metered licenc alkalmazása .NET-ben az Aspose.HTML segítségével](/html/hu/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Metered licenc használata .NET-ben az Aspose.HTML segítségével](/html/swedish/net/licensing-and-initialization/apply-metered-license/)

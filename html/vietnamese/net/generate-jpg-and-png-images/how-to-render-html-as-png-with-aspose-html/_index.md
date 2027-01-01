@@ -254,6 +254,6 @@ Có câu hỏi nào thêm về render, giấy phép, hoặc tối ưu hiệu nă
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/vi/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

@@ -216,6 +216,6 @@ merged.save("final_output.pdf")
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하거나 프로젝트에 적용할 수 있는 대체 구현 방식을 소개합니다.
 
-- [Aspose.HTML을 사용한 HTML to PDF 변환 – 전체 조작 가이드](/html/english/)
-- [Aspose.HTML for Java를 이용한 HTML to PDF 변환 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML을 사용한 .NET에서 HTML to PDF 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML을 사용한 HTML to PDF 변환 – 전체 조작 가이드](/html/ko/)
+- [Aspose.HTML for Java를 이용한 HTML to PDF 변환 방법](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML을 사용한 .NET에서 HTML to PDF 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf/)

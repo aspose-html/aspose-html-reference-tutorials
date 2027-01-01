@@ -333,5 +333,5 @@ python convert_demo.py
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Конвертация HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/english/)
-- [Конвертация EPUB в PDF в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Конвертация HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/ru/)
+- [Конвертация EPUB в PDF в .NET с Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-epub-to-pdf/)

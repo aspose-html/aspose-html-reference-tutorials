@@ -268,6 +268,6 @@ Nếu có câu hỏi, hãy để lại bình luận bên dưới hoặc fork scr
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/vi/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/vi/java/configuring-environment/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-html-to-pdf/)

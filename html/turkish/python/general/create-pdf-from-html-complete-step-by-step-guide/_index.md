@@ -198,6 +198,6 @@ Kendi HTML sayfalarınızla deneyin, seçenekleri ayarlayın ve PDF'lerinizin so
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/tr/java/configuring-environment/implement-sandboxing/)
+- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/tr/java/configuring-environment/set-user-style-sheet/)

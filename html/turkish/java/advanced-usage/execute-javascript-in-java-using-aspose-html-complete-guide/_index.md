@@ -255,6 +255,6 @@ Zor bir senaryonuz ya da lisans sorununuz mu var? Aşağıya yorum bırakın, bi
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri sunar; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Java’da HTML Sorgulama – Tam Eğitim](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Aspose.HTML for Java ile HTML Belge Ağacını Düzenleme](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java ile HTML Düzenleme](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Java’da HTML Sorgulama – Tam Eğitim](/html/tr/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Aspose.HTML for Java ile HTML Belge Ağacını Düzenleme](/html/tr/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java ile HTML Düzenleme](/html/tr/java/editing-html-documents/advanced-html-document-tree-editing/)

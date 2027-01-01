@@ -369,6 +369,6 @@ Feel free to experiment with different JSON shapes, add conditional columns, or 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create HTML Document with Java – Fetch JSON and Generate Content](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-- [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Create HTML Document with Java – Fetch JSON and Generate Content](/html/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/java/data-handling-stream-management/)
+- [How to Load HTML in Java – Step‑by‑Step Guide](/html/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)

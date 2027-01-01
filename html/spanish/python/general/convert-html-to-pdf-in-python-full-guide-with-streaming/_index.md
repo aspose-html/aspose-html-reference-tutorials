@@ -191,6 +191,6 @@ Acabamos de mostrar cómo **convertir HTML a PDF** en Python usando la robusta A
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos de implementación en tus propios proyectos.
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/es/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/es/java/configuring-environment/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)

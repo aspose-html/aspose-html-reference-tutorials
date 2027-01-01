@@ -236,6 +236,6 @@ Aspose.HTML veya .NET'te HTML manipülasyonu hakkında daha fazla sorunuz mu var
 
 Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/tr/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/tr/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/tr/java/editing-html-documents/advanced-html-document-tree-editing/)

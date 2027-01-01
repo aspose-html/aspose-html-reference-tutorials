@@ -225,6 +225,6 @@ Heb je meer vragen over Aspose.HTML, PDF/A‑compliance, of performance‑tuning
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML naar PDF converteren in Java - Paginamarges instellen met Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Hoe Aspose.HTML te gebruiken om fonts te configureren voor HTML‑naar‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [PDF maken vanuit HTML – Gebruikers‑stijlblad instellen in Aspose.HTML voor Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Hoe HTML naar PDF converteren in Java - Paginamarges instellen met Aspose.HTML](/html/nl/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Hoe Aspose.HTML te gebruiken om fonts te configureren voor HTML‑naar‑PDF Java](/html/nl/java/configuring-environment/configure-fonts/)
+- [PDF maken vanuit HTML – Gebruikers‑stijlblad instellen in Aspose.HTML voor Java](/html/nl/java/configuring-environment/set-user-style-sheet/)

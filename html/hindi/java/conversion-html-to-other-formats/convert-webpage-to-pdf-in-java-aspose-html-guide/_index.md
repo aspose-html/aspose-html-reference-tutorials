@@ -252,6 +252,6 @@ public class ConvertWithOptions {
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [HTML को PDF में बदलें जावा - Aspose.HTML के साथ पेज मार्जिन सेट करें](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [जावा में HTML को PDF में बदलें – पेज साइज सेटिंग्स के साथ चरण‑दर‑चरण गाइड](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [HTML को PDF में बदलें जावा – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/english/java/configuring-environment/)
+- [HTML को PDF में बदलें जावा - Aspose.HTML के साथ पेज मार्जिन सेट करें](/html/hi/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [जावा में HTML को PDF में बदलें – पेज साइज सेटिंग्स के साथ चरण‑दर‑चरण गाइड](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [HTML को PDF में बदलें जावा – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/hi/java/configuring-environment/)

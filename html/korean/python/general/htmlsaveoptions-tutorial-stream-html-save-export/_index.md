@@ -236,6 +236,6 @@ python stream_save_example.py
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 완전한 작업 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [HTML을 ZIP으로 저장 – 완전한 C# 튜토리얼](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [C#에서 HTML을 ZIP으로 압축하는 방법 – HTML을 ZIP으로 저장](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [C#에서 HTML 저장하기 – 맞춤형 리소스 핸들러 사용 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML을 ZIP으로 저장 – 완전한 C# 튜토리얼](/html/ko/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [C#에서 HTML을 ZIP으로 압축하는 방법 – HTML을 ZIP으로 저장](/html/ko/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [C#에서 HTML 저장하기 – 맞춤형 리소스 핸들러 사용 완전 가이드](/html/ko/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

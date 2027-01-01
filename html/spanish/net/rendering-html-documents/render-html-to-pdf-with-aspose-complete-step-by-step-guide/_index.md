@@ -224,6 +224,6 @@ Acabamos de cubrir todo lo que necesitas para **renderizar HTML a PDF** con Aspo
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Convertir HTML a PDF en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Convertir SVG a PDF en .NET con Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Cómo usar Aspose.HTML para configurar fuentes para HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Convertir HTML a PDF en .NET con Aspose.HTML](/html/es/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convertir SVG a PDF en .NET con Aspose.HTML](/html/es/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Cómo usar Aspose.HTML para configurar fuentes para HTML‑to‑PDF Java](/html/es/java/configuring-environment/configure-fonts/)

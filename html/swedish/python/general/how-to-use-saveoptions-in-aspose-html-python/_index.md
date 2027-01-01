@@ -218,6 +218,6 @@ Du har nu en solid förståelse för **how to use SaveOptions** i Aspose.HTML
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man konverterar HTML till PDF Java – med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hur man konverterar HTML till MHTML med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Hur man använder Aspose för att rendera HTML till PNG – steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hur man konverterar HTML till PDF Java – med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hur man konverterar HTML till MHTML med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Hur man använder Aspose för att rendera HTML till PNG – steg‑för‑steg‑guide](/html/sv/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

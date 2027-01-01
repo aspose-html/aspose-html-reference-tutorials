@@ -266,6 +266,6 @@ public class SvgToAvif {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [svg to png java – Μετατροπή SVG σε Εικόνα με Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Πώς να Μετατρέψετε SVG σε XPS με Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Convert html to webp – Πλήρης Οδηγός Java με Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
+- [svg to png java – Μετατροπή SVG σε Εικόνα με Aspose.HTML for Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Πώς να Μετατρέψετε SVG σε XPS με Aspose.HTML for Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Convert html to webp – Πλήρης Οδηγός Java με Aspose.HTML](/html/el/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)

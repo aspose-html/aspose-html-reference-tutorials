@@ -220,6 +220,6 @@ test_conversion()
 
 以下教學與本指南的技術緊密相關，能進一步擴展您對 API 功能的掌握，並提供替代實作方式的範例：
 
-- [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [在 Aspose.HTML for Java 中轉換 HTML 為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown 轉 HTML（Java）— 使用 Aspose.HTML 轉換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 Markdown](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [在 Aspose.HTML for Java 中轉換 HTML 為 Markdown](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown 轉 HTML（Java）— 使用 Aspose.HTML 轉換](/html/zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-html/)

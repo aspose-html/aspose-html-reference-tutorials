@@ -270,6 +270,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีบีบอัด HTML ใน C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [บันทึก HTML เป็น ZIP – คำแนะนำ C# ฉบับสมบูรณ์](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [บันทึก HTML เป็น ZIP ใน C# – ตัวอย่าง In‑Memory ฉบับสมบูรณ์](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [วิธีบีบอัด HTML ใน C# – Save HTML to Zip](/html/th/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [บันทึก HTML เป็น ZIP – คำแนะนำ C# ฉบับสมบูรณ์](/html/th/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [บันทึก HTML เป็น ZIP ใน C# – ตัวอย่าง In‑Memory ฉบับสมบูรณ์](/html/th/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

@@ -305,6 +305,6 @@ Ese es el flujo completo para **convertir HTML a PDF** con Aspose.HTML, con capa
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/es/java/configuring-environment/configure-fonts/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/es/java/advanced-usage/css-extensions-adding-title-page-number/)

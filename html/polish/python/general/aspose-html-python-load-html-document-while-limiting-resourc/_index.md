@@ -169,6 +169,6 @@ Masz teraz wzorzec, który możesz ponownie wykorzystać w dowolnym scenariuszu 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Ładowanie dokumentów HTML z URL w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Ładowanie dokumentów HTML ze strumienia w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Ładowanie dokumentów HTML z URL w Aspose.HTML dla Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Ładowanie dokumentów HTML ze strumienia w Aspose.HTML dla Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-stream/)

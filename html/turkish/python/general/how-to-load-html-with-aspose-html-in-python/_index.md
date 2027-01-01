@@ -266,6 +266,6 @@ Bu öğreticide **Python için Aspose.HTML** kullanarak **HTML nasıl yüklenir*
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [HTML Java Nasıl Ayrıştırılır – Yükleme, Sorgulama ve Eleman Sayma](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Aspose.HTML for Java’da HTML Belge Ağacını Düzenleme](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java’da Belge Yükleme Olaylarını Ele Alma](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [HTML Java Nasıl Ayrıştırılır – Yükleme, Sorgulama ve Eleman Sayma](/html/tr/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Aspose.HTML for Java’da HTML Belge Ağacını Düzenleme](/html/tr/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java’da Belge Yükleme Olaylarını Ele Alma](/html/tr/java/creating-managing-html-documents/handle-document-load-events/)

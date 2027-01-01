@@ -230,6 +230,6 @@ Background color changed to 'lightblue' and saved to YOUR_DIRECTORY/js_modified.
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Get Computed Style Java – HTML에서 배경색 추출](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-- [HTML 로드, 디바이스 DPI 설정 및 배경색 읽기](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Java에서 JavaScript로 HTML 생성 – 완전한 단계별 가이드](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
+- [Get Computed Style Java – HTML에서 배경색 추출](/html/ko/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [HTML 로드, 디바이스 DPI 설정 및 배경색 읽기](/html/ko/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Java에서 JavaScript로 HTML 생성 – 완전한 단계별 가이드](/html/ko/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)

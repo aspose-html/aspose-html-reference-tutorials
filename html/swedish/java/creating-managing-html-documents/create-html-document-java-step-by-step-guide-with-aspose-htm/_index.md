@@ -243,6 +243,6 @@ Har du ett eget twist du vill dela? Kanske du behöver generera tabeller eller b
 
 ## Relaterade handledningar
 
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/sv/java/saving-html-documents/save-html-to-file/)
+- [Save HTML Document in Aspose.HTML for Java](/html/sv/java/saving-html-documents/save-html-document/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/sv/java/editing-html-documents/edit-html-document-tree/)

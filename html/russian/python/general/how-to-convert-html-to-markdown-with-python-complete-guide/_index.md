@@ -268,6 +268,6 @@ python convert_html_to_md.py
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/ru/java/saving-html-documents/convert-html-to-markdown/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Convert markdown to html – Java guide with PDF output](/html/ru/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

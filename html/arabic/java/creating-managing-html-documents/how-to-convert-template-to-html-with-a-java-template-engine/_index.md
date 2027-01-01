@@ -356,6 +356,6 @@ class Template {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/ar/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Convert HTML to String using Aspose.HTML for Java](/html/ar/java/editing-html-documents/manage-inner-outer-html-properties/)

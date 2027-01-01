@@ -249,6 +249,6 @@ Viel Spaß beim Coden und fühlen Sie sich frei, mit verschiedenen Selektoren un
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man CSS in Java erhält – Berechneten Stil mit Aspose.HTML abrufen](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
-- [wie man CSS in Java liest – Vollständiger Leitfaden mit Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
-- [Berechneten Stil in Java erhalten – Hintergrundfarbe aus HTML extrahieren](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [Wie man CSS in Java erhält – Berechneten Stil mit Aspose.HTML abrufen](/html/de/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
+- [wie man CSS in Java liest – Vollständiger Leitfaden mit Aspose.HTML](/html/de/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
+- [Berechneten Stil in Java erhalten – Hintergrundfarbe aus HTML extrahieren](/html/de/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)

@@ -245,5 +245,5 @@ class Program
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [วิธีการรวมฟอนต์โดยโปรแกรมใน C# – คู่มือขั้นตอนโดยละเอียด](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [สร้างเอกสาร HTML พร้อมข้อความสไตล์และส่งออกเป็น PDF – คู่มือเต็ม](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [แปลง docx เป็น png – สร้างไฟล์ zip c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [สร้างเอกสาร HTML พร้อมข้อความสไตล์และส่งออกเป็น PDF – คู่มือเต็ม](/html/th/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [แปลง docx เป็น png – สร้างไฟล์ zip c# tutorial](/html/th/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

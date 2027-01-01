@@ -177,6 +177,6 @@ else:
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/ja/java/configuring-environment/configure-fonts/)
+- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

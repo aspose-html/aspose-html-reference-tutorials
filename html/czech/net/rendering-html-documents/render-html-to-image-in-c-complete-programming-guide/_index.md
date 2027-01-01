@@ -216,6 +216,6 @@ Máte otázky ohledně výkonu, licencování nebo pokročilého stylování? Za
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/cs/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Render HTML as PNG in .NET with Aspose.HTML](/html/cs/net/rendering-html-documents/render-html-as-png/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

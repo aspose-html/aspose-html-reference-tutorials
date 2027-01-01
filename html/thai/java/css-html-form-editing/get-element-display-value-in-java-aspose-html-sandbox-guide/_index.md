@@ -224,6 +224,6 @@ public class CustomSandboxDemo {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโครงการของคุณ
 
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [How to Query HTML in Java – Complete Tutorial](/html/th/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [select element by class in Java – Complete How‑To Guide](/html/th/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/th/java/editing-html-documents/edit-html-document-tree/)

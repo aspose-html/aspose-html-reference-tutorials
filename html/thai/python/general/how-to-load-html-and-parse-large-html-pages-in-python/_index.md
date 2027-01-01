@@ -237,6 +237,6 @@ H2: Installation
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Load HTML File Python – Set Max Depth & Parse Large Files](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [How to Limit Resources in Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [How to configure HTML resource handling in Python and load an HTML document](/html/th/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Load HTML File Python – Set Max Depth & Parse Large Files](/html/th/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [How to Limit Resources in Aspose.HTML Python](/html/th/python/general/how-to-limit-resources-in-aspose-html-python/)

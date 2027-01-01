@@ -237,6 +237,6 @@ Kodlamanın tadını çıkarın, PNG'leriniz her zaman piksel‑kusursuz olsun!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/tr/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Render HTML as PNG in .NET with Aspose.HTML](/html/tr/net/rendering-html-documents/render-html-as-png/)

@@ -264,6 +264,6 @@ CSS에서 `rgba`나 다른 단위를 사용하면 출력도 그에 맞게 조정
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하여 더 깊이 있는 API 활용법과 다양한 구현 방식을 소개합니다. 각각 완전한 실행 코드와 단계별 설명을 포함하고 있어 프로젝트에 바로 적용할 수 있습니다.
 
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/ko/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/ko/java/editing-html-documents/advanced-external-css-editing/)
+- [Create html document java with internal CSS using Aspose.HTML](/html/ko/java/editing-html-documents/implement-internal-css-html-documents/)

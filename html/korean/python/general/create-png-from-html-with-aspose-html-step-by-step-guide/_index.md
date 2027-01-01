@@ -285,6 +285,6 @@ if __name__ == "__main__":
 
 ## Related Tutorials
 
-- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose.HTML for Java를 사용해 HTML을 JPEG로 변환하는 방법](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Aspose.HTML for Java를 사용해 HTML을 PDF로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.HTML for Java를 사용해 HTML을 JPEG로 변환하는 방법](/html/ko/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Aspose.HTML for Java를 사용해 HTML을 PDF로 변환하는 방법](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -235,6 +235,6 @@ Készen állsz, hogy ezt egy nagyobb crawler‑be integráld? Adj hozzá egy sz�
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak ehhez a leíráshoz, és a bemutatott technikákra építenek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, vagy alternatív megvalósítási módokat saját projektjeidben.
 
-- [HTML dokumentumok betöltése URL‑ről az Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Dokumentum betöltési események kezelése az Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Sandbox létrehozása HTML‑hez Java‑ban – Lépés‑ről‑lépés útmutató](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [HTML dokumentumok betöltése URL‑ről az Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Dokumentum betöltési események kezelése az Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/handle-document-load-events/)
+- [Sandbox létrehozása HTML‑hez Java‑ban – Lépés‑ről‑lépés útmutató](/html/hu/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

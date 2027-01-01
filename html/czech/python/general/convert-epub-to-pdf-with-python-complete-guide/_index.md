@@ -264,6 +264,6 @@ Pokud narazíte na problémy nebo máte nápady na rozšíření, zanechte komen
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést EPUB do PDF pomocí Java – s použitím Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Převod EPUB do PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Jak převést EPUB do PNG pomocí Aspose.HTML pro Java](/html/english/java/converting-epub-to-pdf/convert-epub-to-png/)
+- [Jak převést EPUB do PDF pomocí Java – s použitím Aspose.HTML](/html/cs/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Převod EPUB do PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Jak převést EPUB do PNG pomocí Aspose.HTML pro Java](/html/cs/java/converting-epub-to-pdf/convert-epub-to-png/)

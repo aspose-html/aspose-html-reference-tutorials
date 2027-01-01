@@ -301,6 +301,6 @@ Teraz możesz dostosować ten sam wzorzec do innych rozmiarów stron, dodać zna
 
 ## Powiązane tutoriale
 
-- [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Adjust PDF Page Size with Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Adjust PDF Page Size with Aspose.HTML for Java](/html/pl/java/advanced-usage/adjust-pdf-page-size/)
+- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/pl/java/configuring-environment/set-user-style-sheet/)

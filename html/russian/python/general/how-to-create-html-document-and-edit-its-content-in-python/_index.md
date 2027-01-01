@@ -225,6 +225,6 @@ output_path = "/home/user/updated.html"  # Linux/macOS
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать HTML‑документ с Aspose.HTML – пошаговое руководство](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Сохранить HTML‑документ в Aspose.HTML для Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Создать HTML‑документ с Aspose.HTML – пошаговое руководство](/html/ru/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/ru/java/editing-html-documents/edit-html-document-tree/)
+- [Сохранить HTML‑документ в Aspose.HTML для Java](/html/ru/java/saving-html-documents/save-html-document/)

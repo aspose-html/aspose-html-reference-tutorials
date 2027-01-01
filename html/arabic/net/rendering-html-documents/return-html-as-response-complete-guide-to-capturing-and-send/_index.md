@@ -235,6 +235,6 @@ namespace HtmlStreamingDemo.Controllers
 
 ## دروس ذات صلة
 
-- [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [كيفية تصوير HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [معالجة البيانات وإدارة التدفق في Aspose.HTML للـ Java](/html/english/java/data-handling-stream-management/)
+- [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [كيفية تصوير HTML إلى PNG باستخدام Aspose – دليل كامل](/html/ar/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [معالجة البيانات وإدارة التدفق في Aspose.HTML للـ Java](/html/ar/java/data-handling-stream-management/)

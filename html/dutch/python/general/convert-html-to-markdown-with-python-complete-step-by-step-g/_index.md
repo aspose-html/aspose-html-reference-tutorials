@@ -246,6 +246,6 @@ Vragen of een slimme tweak ontdekt? Laat een reactie achter, en laten we het ges
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/nl/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/nl/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)

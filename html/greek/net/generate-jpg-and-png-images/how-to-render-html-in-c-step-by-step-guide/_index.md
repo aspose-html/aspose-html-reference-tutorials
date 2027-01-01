@@ -271,6 +271,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποθηκεύσετε HTML σε C# – Πλήρης οδηγός με χρήση προσαρμοσμένου Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Πώς να αποδώσετε HTML ως PNG – Πλήρης οδηγός C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Πώς να αποδώσετε HTML σε PNG με Aspose – Πλήρης οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Πώς να αποθηκεύσετε HTML σε C# – Πλήρης οδηγός με χρήση προσαρμοσμένου Resource Handler](/html/el/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Πώς να αποδώσετε HTML ως PNG – Πλήρης οδηγός C#](/html/el/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Πώς να αποδώσετε HTML σε PNG με Aspose – Πλήρης οδηγός](/html/el/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

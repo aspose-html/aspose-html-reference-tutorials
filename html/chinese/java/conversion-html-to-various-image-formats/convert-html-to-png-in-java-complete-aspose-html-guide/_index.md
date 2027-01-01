@@ -239,6 +239,6 @@ java -cp ".:path/to/aspose-html.jar" HtmlToPngDemo
 
 以下教程与本指南的技术紧密相关，帮助你进一步掌握 API 功能并探索替代实现方式：
 
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 JPEG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML to Image Java – 使用 Aspose.HTML 将 HTML 转换为 TIFF](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 JPEG](/html/zh/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML to Image Java – 使用 Aspose.HTML 将 HTML 转换为 TIFF](/html/zh/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)

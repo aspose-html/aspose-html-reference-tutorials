@@ -232,6 +232,6 @@ Sentiti libero di sperimentare altre opzioni di rendering, come colore di sfondo
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-- [How to Set DPI When Converting HTML to PNG – Complete Guide](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/it/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/it/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [How to Set DPI When Converting HTML to PNG – Complete Guide](/html/it/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)

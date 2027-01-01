@@ -234,6 +234,6 @@ V: Nem. A beágyazott erőforrások az eredeti HTML részei, és mindig feldolgo
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan mentsünk HTML-t C#‑ban – Teljes útmutató egy egyedi erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Hogyan adjunk hozzá kezelőt az Aspose.HTML for Java‑val](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Adatkezelés és adatfolyam-kezelés az Aspose.HTML for Java‑ban](/html/english/java/data-handling-stream-management/)
+- [Hogyan mentsünk HTML-t C#‑ban – Teljes útmutató egy egyedi erőforráskezelő használatával](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Hogyan adjunk hozzá kezelőt az Aspose.HTML for Java‑val](/html/hu/java/message-handling-networking/custom-message-handler/)
+- [Adatkezelés és adatfolyam-kezelés az Aspose.HTML for Java‑ban](/html/hu/java/data-handling-stream-management/)

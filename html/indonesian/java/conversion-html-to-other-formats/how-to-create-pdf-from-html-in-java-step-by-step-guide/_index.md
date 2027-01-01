@@ -290,6 +290,6 @@ Selamat coding, dan nikmati alur kerja mulus mengubah HTML menjadi PDF berkualit
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Buat PDF dari HTML di Java – Panduan Lengkap Langkah demi Langkah](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [tutorial html ke pdf: Konversi HTML ke PDF di Java dalam Satu Baris](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Buat PDF dari HTML di Java – Panduan Lengkap Langkah demi Langkah](/html/id/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [tutorial html ke pdf: Konversi HTML ke PDF di Java dalam Satu Baris](/html/id/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)

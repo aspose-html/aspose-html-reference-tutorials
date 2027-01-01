@@ -224,6 +224,6 @@ Miłego kodowania i ciesz się zyskami wydajnościowymi płynącymi z precyzyjne
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Niestandardowy obsługujący zasoby w Aspose HTML – Przewodnik zapisu do strumienia](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Jak spakować HTML w C# – Ładowanie HTML i użycie niestandardowego obsługującego](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
-- [Ładowanie HTML przy użyciu URL w .NET z Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
+- [Niestandardowy obsługujący zasoby w Aspose HTML – Przewodnik zapisu do strumienia](/html/pl/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Jak spakować HTML w C# – Ładowanie HTML i użycie niestandardowego obsługującego](/html/pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
+- [Ładowanie HTML przy użyciu URL w .NET z Aspose.HTML](/html/pl/net/html-document-manipulation/load-html-using-url/)

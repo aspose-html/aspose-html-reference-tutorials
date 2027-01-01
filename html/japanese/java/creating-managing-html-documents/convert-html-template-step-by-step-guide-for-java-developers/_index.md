@@ -273,6 +273,6 @@ Experiment with different templates, larger data sets, and alternative output fo
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Convert HTML to String using Aspose.HTML for Java](/html/ja/java/editing-html-documents/manage-inner-outer-html-properties/)

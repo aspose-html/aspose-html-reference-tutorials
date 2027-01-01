@@ -264,6 +264,6 @@ Ada pertanyaan tentang kasus tepi, lisensi, atau kinerja? Tinggalkan komentar di
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Buat PDF dari HTML menggunakan Aspose.HTML untuk Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Buat PDF dari HTML – Atur Lembar Gaya Pengguna di Aspose.HTML untuk Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Buat PDF dari HTML menggunakan Aspose.HTML untuk Java – Sandbox](/html/id/java/configuring-environment/implement-sandboxing/)
+- [Buat PDF dari HTML – Atur Lembar Gaya Pengguna di Aspose.HTML untuk Java](/html/id/java/configuring-environment/set-user-style-sheet/)

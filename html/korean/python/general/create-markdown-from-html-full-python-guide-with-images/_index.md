@@ -281,6 +281,6 @@ if __name__ == "__main__":
 
 ## 다음에 배울 내용은?
 
-- [Java용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Java에서 Markdown을 HTML로 변환 - Aspose.HTML 사용](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Java용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/ko/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Java에서 Markdown을 HTML로 변환 - Aspose.HTML 사용](/html/ko/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -189,6 +189,6 @@ Boldog kódolást, és legyenek a PDF-jeid vízjel‑mentesek!
 
 ## Kapcsolódó útmutatók
 
-- [Mérő licenc alkalmazása .NET-ben az Aspose.HTML használatával](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Hogyan használjuk az Aspose-t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Hogyan állítsuk be a timeout-ot az Aspose.HTML Java futtatási szolgáltatásban](/html/english/java/configuring-environment/configure-runtime-service/)
+- [Mérő licenc alkalmazása .NET-ben az Aspose.HTML használatával](/html/hu/net/licensing-and-initialization/apply-metered-license/)
+- [Hogyan használjuk az Aspose-t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hogyan állítsuk be a timeout-ot az Aspose.HTML Java futtatási szolgáltatásban](/html/hu/java/configuring-environment/configure-runtime-service/)

@@ -231,6 +231,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/ar/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/ar/java/saving-html-documents/convert-html-to-markdown/)
+- [How to Set Offset When Converting HTML to Markdown in Java](/html/ar/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)

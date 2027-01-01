@@ -181,6 +181,6 @@ Je hebt geleerd hoe je **limit resource depth** en **apply resource handling** k
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe max_handling_depth in Aspose.HTML Python in te stellen – Complete gids](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-- [Resource handling opties maken en een HTML‑document laden in Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
-- [HTML opslaan met gecontroleerde diepte – Stap‑voor‑stap Python‑gids](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
+- [Hoe max_handling_depth in Aspose.HTML Python in te stellen – Complete gids](/html/nl/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Resource handling opties maken en een HTML‑document laden in Python](/html/nl/python/general/create-resource-handling-options-and-load-an-html-document-i/)
+- [HTML opslaan met gecontroleerde diepte – Stap‑voor‑stap Python‑gids](/html/nl/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)

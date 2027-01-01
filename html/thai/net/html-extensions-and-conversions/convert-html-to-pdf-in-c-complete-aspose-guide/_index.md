@@ -285,6 +285,6 @@ class Program
 
 บทแนะนำต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดกับเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/th/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/th/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Convert SVG to PDF in .NET with Aspose.HTML](/html/th/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

@@ -234,6 +234,6 @@ Happy coding, and may your PNGs always look pixel‑perfect!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/ja/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Render HTML as PNG in .NET with Aspose.HTML](/html/ja/net/rendering-html-documents/render-html-as-png/)

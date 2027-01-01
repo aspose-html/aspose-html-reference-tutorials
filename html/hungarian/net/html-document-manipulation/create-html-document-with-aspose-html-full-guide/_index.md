@@ -235,6 +235,6 @@ Boldog kódolást! 🚀
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [HTML dokumentum létrehozása Java-ban belső CSS-sel az Aspose.HTML használatával](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [Elem hozzáadása a body-hoz Aspose.HTML‑el Java-ban DOM Mutation Observer használatával](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [HTML dokumentum létrehozása stílusos szöveggel és exportálás PDF‑be – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [HTML dokumentum létrehozása Java-ban belső CSS-sel az Aspose.HTML használatával](/html/hu/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Elem hozzáadása a body-hoz Aspose.HTML‑el Java-ban DOM Mutation Observer használatával](/html/hu/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [HTML dokumentum létrehozása stílusos szöveggel és exportálás PDF‑be – Teljes útmutató](/html/hu/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

@@ -240,6 +240,6 @@ Vous avez d’autres questions ou un layout HTML récalcitrant ? Laissez un co
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/fr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/fr/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Convert SVG to PDF in .NET with Aspose.HTML](/html/fr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

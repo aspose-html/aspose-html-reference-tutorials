@@ -255,6 +255,6 @@ spanElement.InnerHtml = "Line 1<br/>Line 2";
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/el/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/el/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/el/java/editing-html-documents/advanced-html-document-tree-editing/)

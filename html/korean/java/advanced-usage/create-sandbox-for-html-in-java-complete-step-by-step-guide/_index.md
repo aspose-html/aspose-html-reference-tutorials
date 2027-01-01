@@ -257,6 +257,6 @@ CDN을 바꾸거나 디렉티브를 더 강화하거나 JavaScript 를 완전히
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하거나 변형하는 데 도움이 되는 관련 주제들을 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 유용합니다.
 
-- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Create Empty HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/ko/java/configuring-environment/implement-sandboxing/)
+- [Create Empty HTML Documents in Aspose.HTML for Java](/html/ko/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Create HTML Documents from String in Aspose.HTML for Java](/html/ko/java/creating-managing-html-documents/create-html-documents-from-string/)

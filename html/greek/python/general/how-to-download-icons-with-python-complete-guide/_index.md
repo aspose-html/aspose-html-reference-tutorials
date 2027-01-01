@@ -237,6 +237,6 @@ for index, href in enumerate(icon_hrefs):
 
 ## Τι Θα Πρέπει Να Μάθετε Στη Σύντομη Μελλοντική;
 
-- [Πώς να Επεξεργαστείτε το Δέντρο Εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Πώς να Μετατρέψετε HTML σε JPEG Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Πώς να Επεξεργαστείτε το Δέντρο Εγγράφου HTML στο Aspose.HTML για Java](/html/el/java/editing-html-documents/edit-html-document-tree/)
+- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Πώς να Μετατρέψετε HTML σε JPEG Χρησιμοποιώντας Aspose.HTML για Java](/html/el/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

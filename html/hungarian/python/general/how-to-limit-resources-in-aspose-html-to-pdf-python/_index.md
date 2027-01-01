@@ -247,6 +247,6 @@ Van kérdésed vagy egy makacs oldal, amely nem működik? Írj egy megjegyzést
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása PDF‑be az Aspose.HTML‑del – Teljes manipulációs útmutató](/html/english/)
-- [PDF létrehozása HTML‑ből az Aspose.HTML for Java használatával – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Hogyan konvertáljunk HTML‑t PDF‑be Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML konvertálása PDF‑be az Aspose.HTML‑del – Teljes manipulációs útmutató](/html/hu/)
+- [PDF létrehozása HTML‑ből az Aspose.HTML for Java használatával – Sandbox](/html/hu/java/configuring-environment/implement-sandboxing/)
+- [Hogyan konvertáljunk HTML‑t PDF‑be Java‑ban – Az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)

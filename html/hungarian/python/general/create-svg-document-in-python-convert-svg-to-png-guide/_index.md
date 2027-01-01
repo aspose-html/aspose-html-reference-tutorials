@@ -201,6 +201,6 @@ Van egy makacs SVG‑d, amivel gondod van? Írj egy megjegyzést, és együtt me
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra építenek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [SVG dokumentum mentése Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – SVG kép konvertálása Aspose.HTML for Java-val](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [SVG dokumentum renderelése PNG‑ként .NET‑ben az Aspose.HTML segítségével](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [SVG dokumentum mentése Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/save-svg-document/)
+- [svg to png java – SVG kép konvertálása Aspose.HTML for Java-val](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [SVG dokumentum renderelése PNG‑ként .NET‑ben az Aspose.HTML segítségével](/html/hu/net/rendering-html-documents/render-svg-doc-as-png/)

@@ -280,6 +280,6 @@ namespace TextClarityDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [إنشاء مستند HTML بنص منسق وتصديره إلى PDF – دليل شامل](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [كيفية تحويل HTML إلى PNG باستخدام Aspose – دليل كامل](/html/ar/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [إنشاء مستند HTML بنص منسق وتصديره إلى PDF – دليل شامل](/html/ar/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

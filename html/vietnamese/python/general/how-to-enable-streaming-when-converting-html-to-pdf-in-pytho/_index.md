@@ -212,6 +212,6 @@ Hãy tự do thử nghiệm với các nguồn HTML khác nhau, kích thước t
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Create Fixed Thread Pool for Parallel HTML to PDF Conversion](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Create Fixed Thread Pool for Parallel HTML to PDF Conversion](/html/vi/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
+- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/vi/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

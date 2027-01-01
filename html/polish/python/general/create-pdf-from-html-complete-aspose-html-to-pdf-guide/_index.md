@@ -264,6 +264,6 @@ Masz pytania o przypadki brzegowe, licencjonowanie lub wydajność? zostaw komen
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkryć alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Tworzenie PDF z HTML przy użyciu Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Tworzenie PDF z HTML – ustawianie własnego arkusza stylów w Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML for Java](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Tworzenie PDF z HTML przy użyciu Aspose.HTML for Java – Sandbox](/html/pl/java/configuring-environment/implement-sandboxing/)
+- [Tworzenie PDF z HTML – ustawianie własnego arkusza stylów w Aspose.HTML for Java](/html/pl/java/configuring-environment/set-user-style-sheet/)

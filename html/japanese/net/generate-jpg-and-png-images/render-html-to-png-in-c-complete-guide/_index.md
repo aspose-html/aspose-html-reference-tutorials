@@ -320,6 +320,6 @@ HTMLDocument document = new HTMLDocument("file:///C:/path/to/page.html");
 
 以下のチュートリアルは、本ガイドで学んだ技術を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれています。
 
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/ja/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Convert HTML to PNG in .NET with Aspose.HTML](/html/ja/net/html-extensions-and-conversions/convert-html-to-png/)

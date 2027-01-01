@@ -188,6 +188,6 @@ These extensions showcase the flexibility of **java dom manipulation** and **eva
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Create html document java with internal CSS using Aspose.HTML](/html/ja/java/editing-html-documents/implement-internal-css-html-documents/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/ja/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document in Aspose.HTML for Java](/html/ja/java/saving-html-documents/save-html-document/)

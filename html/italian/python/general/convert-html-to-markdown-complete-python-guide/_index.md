@@ -233,6 +233,6 @@ Buon coding! 🚀
 
 ## Tutorial Correlati
 
-- [Markdown a HTML Java - Converti con Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Converti HTML in Markdown in Aspose.HTML per Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Converti HTML in Markdown in .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown a HTML Java - Converti con Aspose.HTML](/html/it/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Converti HTML in Markdown in Aspose.HTML per Java](/html/it/java/saving-html-documents/convert-html-to-markdown/)
+- [Converti HTML in Markdown in .NET con Aspose.HTML](/html/it/net/html-extensions-and-conversions/convert-html-to-markdown/)

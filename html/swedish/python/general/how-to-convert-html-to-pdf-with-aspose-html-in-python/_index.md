@@ -192,6 +192,6 @@ Att utforska dessa områden utökar din behärskning av **html to pdf python**�
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera HTML till PDF med Aspose.HTML – Fullständig steg‑för‑steg‑guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Konvertera HTML till PDF med Aspose.HTML – Fullständig manipuleringsguide](/html/english/)
-- [Konvertera HTML till PDF i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Konvertera HTML till PDF med Aspose.HTML – Fullständig steg‑för‑steg‑guide](/html/sv/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Konvertera HTML till PDF med Aspose.HTML – Fullständig manipuleringsguide](/html/sv/)
+- [Konvertera HTML till PDF i .NET med Aspose.HTML](/html/sv/net/html-extensions-and-conversions/convert-html-to-pdf/)

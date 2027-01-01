@@ -247,6 +247,6 @@ Masz trudny fragment HTML, którego nie możesz sparsować? zostaw komentarz pon
 
 ## Powiązane samouczki
 
-- [Dodaj element do ciała przy użyciu Aspose.HTML dla Javy z obserwatorem mutacji DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Jak konwertować HTML do JPEG przy użyciu Aspose.HTML dla Javy](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Dodaj element do ciała przy użyciu Aspose.HTML dla Javy z obserwatorem mutacji DOM](/html/pl/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak konwertować HTML do JPEG przy użyciu Aspose.HTML dla Javy](/html/pl/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

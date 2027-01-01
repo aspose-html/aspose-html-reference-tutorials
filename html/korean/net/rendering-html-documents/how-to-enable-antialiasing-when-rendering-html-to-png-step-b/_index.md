@@ -276,6 +276,6 @@ A: PNG는 기본적으로 투명도를 지원합니다. HTML에 배경색이 설
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose로 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML to PNG Java - Aspose.HTML로 HTML을 PNG로 변환](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose로 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/ko/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML to PNG Java - Aspose.HTML로 HTML을 PNG로 변환](/html/ko/java/converting-html-to-various-image-formats/convert-html-to-png/)

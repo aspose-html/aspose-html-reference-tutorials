@@ -256,6 +256,6 @@ Boldog kódolást, és élvezze a megbízható PDF-kimenetet, amelyet a Python s
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [HTML konvertálása PDF-re Aspose.HTML‑el – Teljes lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [HTML konvertálása PDF-re Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
-- [HTML konvertálása PDF-re .NET‑ben Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML konvertálása PDF-re Aspose.HTML‑el – Teljes lépésről‑lépésre útmutató](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [HTML konvertálása PDF-re Aspose.HTML‑el – Teljes manipulációs útmutató](/html/hu/)
+- [HTML konvertálása PDF-re .NET‑ben Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)

@@ -235,6 +235,6 @@ using (ZipArchive archive = new ZipArchive(zipToOpen, ZipArchiveMode.Update))
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/ar/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Zip HTML in C# – Save HTML to Zip](/html/ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Save HTML as ZIP – Complete C# Tutorial](/html/ar/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

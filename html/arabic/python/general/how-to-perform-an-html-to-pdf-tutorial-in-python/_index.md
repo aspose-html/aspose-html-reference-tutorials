@@ -219,6 +219,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى PDF في Java – تعيين حجم صفحة PDF، الدقة، وحفظ HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [دليل HTML إلى PDF: تحويل صفحات الويب إلى PDF باستخدام Java](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
-- [دليل html إلى pdf: تحويل HTML إلى PDF في Java بسطر واحد](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+- [تحويل HTML إلى PDF في Java – تعيين حجم صفحة PDF، الدقة، وحفظ HTML](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [دليل HTML إلى PDF: تحويل صفحات الويب إلى PDF باستخدام Java](/html/ar/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
+- [دليل html إلى pdf: تحويل HTML إلى PDF في Java بسطر واحد](/html/ar/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)

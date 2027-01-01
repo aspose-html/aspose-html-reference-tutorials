@@ -261,6 +261,6 @@ Wenn Sie Fragen haben, hinterlassen Sie einen Kommentar unten oder forken Sie da
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML mit Aspose.HTML in PDF konvertieren – Vollständiger Manipulations‑Guide](/html/english/)
-- [HTML mit Aspose.HTML in PDF konvertieren – Java – Umgebung konfigurieren](/html/english/java/configuring-environment/)
-- [HTML mit Aspose.HTML in PDF konvertieren – .NET](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML mit Aspose.HTML in PDF konvertieren – Vollständiger Manipulations‑Guide](/html/de/)
+- [HTML mit Aspose.HTML in PDF konvertieren – Java – Umgebung konfigurieren](/html/de/java/configuring-environment/)
+- [HTML mit Aspose.HTML in PDF konvertieren – .NET](/html/de/net/html-extensions-and-conversions/convert-html-to-pdf/)

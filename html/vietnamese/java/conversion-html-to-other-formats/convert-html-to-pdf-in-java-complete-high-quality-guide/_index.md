@@ -226,6 +226,6 @@ Có thêm câu hỏi nào về Aspose.HTML, tuân thủ PDF/A, hoặc tối ưu 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chuyển đổi HTML sang PDF Java - Đặt lề trang với Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Cách sử dụng Aspose.HTML để cấu hình phông chữ cho HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Tạo PDF từ HTML – Đặt bảng kiểu người dùng trong Aspose.HTML cho Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Cách chuyển đổi HTML sang PDF Java - Đặt lề trang với Aspose.HTML](/html/vi/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Cách sử dụng Aspose.HTML để cấu hình phông chữ cho HTML‑to‑PDF Java](/html/vi/java/configuring-environment/configure-fonts/)
+- [Tạo PDF từ HTML – Đặt bảng kiểu người dùng trong Aspose.HTML cho Java](/html/vi/java/configuring-environment/set-user-style-sheet/)

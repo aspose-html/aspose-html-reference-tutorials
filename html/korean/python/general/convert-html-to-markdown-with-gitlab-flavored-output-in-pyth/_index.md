@@ -230,6 +230,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/ko/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/ko/java/saving-html-documents/convert-html-to-markdown/)
+- [How to Set Offset When Converting HTML to Markdown in Java](/html/ko/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)

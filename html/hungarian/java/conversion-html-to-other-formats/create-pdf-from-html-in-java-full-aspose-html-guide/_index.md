@@ -266,6 +266,6 @@ Van kérdésed a **save HTML as PDF**‑ról, vagy mélyebben szeretnél belemer
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML konvertálása PDF‑re Java‑ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑to‑PDF Java‑ban](/html/english/java/configuring-environment/configure-fonts/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML konvertálása PDF‑re Java‑ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑to‑PDF Java‑ban](/html/hu/java/configuring-environment/configure-fonts/)

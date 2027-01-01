@@ -219,6 +219,6 @@ Happy coding! 問題があったり、面白いユースケースを共有した
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [ファイルから HTML ドキュメントを読み込む – Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Java で HTML をクエリする方法 – 完全チュートリアル](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Java 用 Aspose.HTML で HTML を編集する方法](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [ファイルから HTML ドキュメントを読み込む – Aspose.HTML for Java](/html/ja/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Java で HTML をクエリする方法 – 完全チュートリアル](/html/ja/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Java 用 Aspose.HTML で HTML を編集する方法](/html/ja/java/editing-html-documents/advanced-html-document-tree-editing/)

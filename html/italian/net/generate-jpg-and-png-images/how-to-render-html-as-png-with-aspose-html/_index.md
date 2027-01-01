@@ -236,6 +236,6 @@ Hai altre domande su rendering, licenze o ottimizzazioni delle prestazioni? Lasc
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/it/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/it/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/it/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

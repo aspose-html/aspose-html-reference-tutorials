@@ -234,6 +234,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Konversi HTML ke PDF di Java – Panduan Langkah‑per‑Langkah dengan Pengaturan Ukuran Halaman](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Konversi HTML ke Markdown di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/id/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Konversi HTML ke PDF di Java – Panduan Langkah‑per‑Langkah dengan Pengaturan Ukuran Halaman](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Konversi HTML ke Markdown di Aspose.HTML untuk Java](/html/id/java/saving-html-documents/convert-html-to-markdown/)

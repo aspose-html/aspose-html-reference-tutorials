@@ -211,6 +211,6 @@ foreach (var htmlFile in Directory.GetFiles(inputFolder, "*.html"))
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจคของคุณ.
 
-- [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนโดยละเอียด](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML to Image Tutorial – เรนเดอร์ HTML เป็น PNG ใน C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [สร้าง PNG จาก HTML ด้วย Aspose.Html – คู่มือขั้นตอนโดยละเอียด](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
+- [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนโดยละเอียด](/html/th/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML to Image Tutorial – เรนเดอร์ HTML เป็น PNG ใน C#](/html/th/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [สร้าง PNG จาก HTML ด้วย Aspose.Html – คู่มือขั้นตอนโดยละเอียด](/html/th/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)

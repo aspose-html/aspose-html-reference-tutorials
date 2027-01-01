@@ -202,6 +202,6 @@ PNG này không mất dữ liệu, hỗ trợ độ trong suốt, và có thể 
 
 ## Các hướng dẫn liên quan
 
-- [Cách sử dụng Aspose để Render HTML thành PNG – Hướng dẫn từng bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Cách Render HTML thành PNG với Aspose – Hướng dẫn đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Render HTML thành PNG trong .NET với Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Cách sử dụng Aspose để Render HTML thành PNG – Hướng dẫn từng bước](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cách Render HTML thành PNG với Aspose – Hướng dẫn đầy đủ](/html/vi/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Render HTML thành PNG trong .NET với Aspose.HTML](/html/vi/net/rendering-html-documents/render-html-as-png/)

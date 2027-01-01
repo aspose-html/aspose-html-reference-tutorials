@@ -189,5 +189,5 @@ renderingOptions.FullPage = true;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/el/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/el/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)

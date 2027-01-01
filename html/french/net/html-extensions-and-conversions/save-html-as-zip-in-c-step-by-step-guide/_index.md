@@ -308,6 +308,6 @@ Expérimentez avec différentes sources de ressources et paramètres de compress
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Enregistrer du HTML en ZIP – Tutoriel complet C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Créer du HTML à partir d'une chaîne en C# – Guide du gestionnaire de ressources personnalisé](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Enregistrer du HTML en ZIP – Tutoriel complet C#](/html/fr/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/fr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Créer du HTML à partir d'une chaîne en C# – Guide du gestionnaire de ressources personnalisé](/html/fr/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

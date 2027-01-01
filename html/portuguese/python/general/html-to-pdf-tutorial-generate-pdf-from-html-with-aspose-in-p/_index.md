@@ -225,6 +225,6 @@ Feliz codificação, e que seus PDFs sempre renderizem perfeitamente!
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Converter HTML para PDF com Aspose.HTML – Guia Completo de Manipulação](/html/english/)
-- [Como Converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Criar PDF a partir de HTML – Guia passo a passo em C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Converter HTML para PDF com Aspose.HTML – Guia Completo de Manipulação](/html/pt/)
+- [Como Converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/pt/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Criar PDF a partir de HTML – Guia passo a passo em C#](/html/pt/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

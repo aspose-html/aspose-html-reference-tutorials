@@ -201,6 +201,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
-- [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [從 HTML 建立 PDF – C# 步驟教學指南](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/zh-hant/)
+- [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [從 HTML 建立 PDF – C# 步驟教學指南](/html/zh-hant/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

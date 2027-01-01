@@ -252,6 +252,6 @@ DOM manipulation completed. Check afterScript.html.
 
 以下教學與本指南的技術緊密相關，提供完整的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-- [How to Enable JavaScript in Java – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/zh-hant/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [How to Enable JavaScript in Java – Complete Aspose.HTML Guide](/html/zh-hant/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/zh-hant/java/editing-html-documents/advanced-html-document-tree-editing/)

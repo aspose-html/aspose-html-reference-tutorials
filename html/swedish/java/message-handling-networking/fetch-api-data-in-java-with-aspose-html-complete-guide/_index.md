@@ -265,6 +265,6 @@ Var och en av dessa bygger på samma grundidéer: **execute async javascript**, 
 
 ## Relaterade handledningar
 
-- [Hur man kör JavaScript i Java – Komplett guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Lägg till element i body med Aspose.HTML för Java med en DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Hur man sätter timeout – Hantera nätverkstimeout i Aspose.HTML för Java](/html/english/java/message-handling-networking/network-timeout/)
+- [Hur man kör JavaScript i Java – Komplett guide](/html/sv/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Lägg till element i body med Aspose.HTML för Java med en DOM Mutation Observer](/html/sv/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Hur man sätter timeout – Hantera nätverkstimeout i Aspose.HTML för Java](/html/sv/java/message-handling-networking/network-timeout/)

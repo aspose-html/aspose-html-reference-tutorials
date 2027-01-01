@@ -220,6 +220,6 @@ Miłego kodowania i ciesz się generowaniem dokumentów bez znaków wodnych!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/pl/net/licensing-and-initialization/apply-metered-license/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/pl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Save HTML with Aspose.Html – Complete C# Guide](/html/pl/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)

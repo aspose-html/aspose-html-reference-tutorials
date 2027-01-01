@@ -279,6 +279,6 @@ Java에서 **fixed thread pool**을 이용해 **convert HTML to PDF** 를 수행
 
 ## 다음에 배워야 할 내용은?
 
-- [HTML을 PDF로 변환하는 Java 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML을 PDF로 변환하는 Java – Aspose.HTML 환경 설정](/html/english/java/configuring-environment/)
-- [Java에서 HTML을 PDF로 변환 – 페이지 크기 설정 단계별 가이드](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [HTML을 PDF로 변환하는 Java 방법 – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML을 PDF로 변환하는 Java – Aspose.HTML 환경 설정](/html/ko/java/configuring-environment/)
+- [Java에서 HTML을 PDF로 변환 – 페이지 크기 설정 단계별 가이드](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

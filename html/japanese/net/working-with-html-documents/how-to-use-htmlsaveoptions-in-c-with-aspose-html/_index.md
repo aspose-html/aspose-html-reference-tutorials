@@ -294,6 +294,6 @@ HTML saved successfully to 'YOUR_DIRECTORY/output.html'.
 
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、別の実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.Html で HTML を保存する方法 – 完全 C# ガイド](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Aspose を使用して HTML を PNG にレンダリングする方法（C#）](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Aspose を使用して HTML を PNG にレンダリングする – ステップバイステップ ガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.Html で HTML を保存する方法 – 完全 C# ガイド](/html/ja/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Aspose を使用して HTML を PNG にレンダリングする方法（C#）](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Aspose を使用して HTML を PNG にレンダリングする – ステップバイステップ ガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

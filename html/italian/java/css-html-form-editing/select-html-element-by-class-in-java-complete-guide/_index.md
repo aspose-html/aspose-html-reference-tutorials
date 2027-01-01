@@ -299,6 +299,6 @@ Computed color: rgb(34, 34, 34)
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Caricare documenti HTML da file in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Come modificare l’albero di un documento HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Come aggiungere CSS – CSS inline a documenti HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Caricare documenti HTML da file in Aspose.HTML per Java](/html/it/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Come modificare l’albero di un documento HTML in Aspose.HTML per Java](/html/it/java/editing-html-documents/edit-html-document-tree/)
+- [Come aggiungere CSS – CSS inline a documenti HTML in Aspose.HTML per Java](/html/it/java/editing-html-documents/add-inline-css-html-documents/)

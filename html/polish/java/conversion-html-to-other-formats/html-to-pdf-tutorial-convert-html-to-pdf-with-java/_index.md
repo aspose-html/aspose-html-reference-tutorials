@@ -275,6 +275,6 @@ W tym **samouczku HTML do PDF** zrobiliśmy:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/pl/java/configuring-environment/configure-fonts/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/pl/java/advanced-usage/css-extensions-adding-title-page-number/)

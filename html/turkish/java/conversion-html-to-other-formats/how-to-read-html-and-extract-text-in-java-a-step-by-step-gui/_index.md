@@ -300,6 +300,6 @@ Konsol, hem basit çıkarımı hem de detaylı ...
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Java’da XPath Kullanımı – HTML Okuma ve Metin Çıkarma](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-- [Java’da HTML Ayrıştırma – HTML Makalelerinden Metin Çıkarma](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Java ile HTML’den Metin Çıkarma – Tam Adım Adım Kılavuz](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
+- [Java’da XPath Kullanımı – HTML Okuma ve Metin Çıkarma](/html/tr/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [Java’da HTML Ayrıştırma – HTML Makalelerinden Metin Çıkarma](/html/tr/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Java ile HTML’den Metin Çıkarma – Tam Adım Adım Kılavuz](/html/tr/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)

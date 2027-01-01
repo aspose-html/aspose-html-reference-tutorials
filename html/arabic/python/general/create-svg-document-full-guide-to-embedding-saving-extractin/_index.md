@@ -275,6 +275,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Save SVG Document in Aspose.HTML for Java](/html/ar/java/saving-html-documents/save-svg-document/)
+- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/ar/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-svg-to-xps/)

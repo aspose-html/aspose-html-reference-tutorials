@@ -212,6 +212,6 @@ Kísérletezzen különböző HTML bemenetekkel, állítsa be a konverziós opci
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [HTML PDF-re konvertálása Java – Környezet beállítása az Aspose.HTML-ben](/html/english/java/configuring-environment/)
-- [Hogyan konvertáljunk HTML-t PDF-re Java - Oldalmargók beállítása az Aspose.HTML segítségével](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [HTML PDF-re konvertálása Java-ban – PDF oldalméret, felbontás beállítása, és HTML mentése](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [HTML PDF-re konvertálása Java – Környezet beállítása az Aspose.HTML-ben](/html/hu/java/configuring-environment/)
+- [Hogyan konvertáljunk HTML-t PDF-re Java - Oldalmargók beállítása az Aspose.HTML segítségével](/html/hu/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [HTML PDF-re konvertálása Java-ban – PDF oldalméret, felbontás beállítása, és HTML mentése](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)

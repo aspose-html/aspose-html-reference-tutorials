@@ -277,6 +277,6 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Create HTML Document with Java – Fetch JSON and Generate Content](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Create HTML Document with Java – Fetch JSON and Generate Content](/html/th/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to String using Aspose.HTML for Java](/html/th/java/editing-html-documents/manage-inner-outer-html-properties/)

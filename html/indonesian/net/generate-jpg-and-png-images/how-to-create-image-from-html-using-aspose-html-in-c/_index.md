@@ -213,6 +213,6 @@ Silakan bereksperimen dengan opsi-opsi tersebut, dan biarkan fleksibilitas Aspos
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Tutorial HTML ke Gambar – Render HTML ke PNG di C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Buat PNG dari HTML dengan Aspose.Html – Panduan Langkah‑per‑Langkah](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
+- [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/id/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Tutorial HTML ke Gambar – Render HTML ke PNG di C#](/html/id/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Buat PNG dari HTML dengan Aspose.Html – Panduan Langkah‑per‑Langkah](/html/id/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)

@@ -258,6 +258,6 @@ Gotowy, aby zautomatyzować raporty, faktury lub e‑booki? Dodaj kod do projekt
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/pl/java/configuring-environment/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/pl/java/configuring-environment/configure-fonts/)
+- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/pl/java/configuring-environment/set-user-style-sheet/)

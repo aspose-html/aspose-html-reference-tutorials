@@ -213,6 +213,6 @@ Seçeneklerle denemeler yapmaktan çekinmeyin ve dönüşüm mantığının kod 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikleri temel alan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Convert HTML to PDF in Java – Complete Guide with Font Embedding](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/tr/java/configuring-environment/)
+- [Convert HTML to PDF in Java – Complete Guide with Font Embedding](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/tr/java/advanced-usage/css-extensions-adding-title-page-number/)

@@ -258,6 +258,6 @@ Haben Sie Fragen zum Umgang mit komplexem CSS, zum Einbetten von Schriften oder 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/de/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/de/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Convert SVG to PDF in .NET with Aspose.HTML](/html/de/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

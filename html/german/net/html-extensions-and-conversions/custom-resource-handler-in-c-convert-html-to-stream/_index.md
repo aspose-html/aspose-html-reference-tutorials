@@ -248,6 +248,6 @@ Die Datei `output.html` enthält das ursprüngliche Markup; das externe CSS und 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man HTML in C# speichert – Vollständiger Leitfaden mit einem Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML aus String in C# erstellen – Anleitung zum Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [HTML mit Aspose.HTML in PDF konvertieren – Vollständiger Manipulationsleitfaden](/html/english/)
+- [Wie man HTML in C# speichert – Vollständiger Leitfaden mit einem Custom Resource Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML aus String in C# erstellen – Anleitung zum Custom Resource Handler](/html/de/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [HTML mit Aspose.HTML in PDF konvertieren – Vollständiger Manipulationsleitfaden](/html/de/)

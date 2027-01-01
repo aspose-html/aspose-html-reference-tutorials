@@ -222,6 +222,6 @@ Desde aquí podrías explorar añadir encabezados/pies de página, combinar vari
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Convertir HTML a PDF en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convertir HTML a PDF con Aspose.HTML – Guía completa de manipulación](/html/english/)
+- [Convertir HTML a PDF en .NET con Aspose.HTML](/html/es/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convertir HTML a PDF con Aspose.HTML – Guía completa de manipulación](/html/es/)

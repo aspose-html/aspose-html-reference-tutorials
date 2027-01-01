@@ -231,6 +231,6 @@ Markdown generated: YOUR_DIRECTORY/large_page.md
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/ar/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/ar/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/ar/java/saving-html-documents/convert-html-to-markdown/)

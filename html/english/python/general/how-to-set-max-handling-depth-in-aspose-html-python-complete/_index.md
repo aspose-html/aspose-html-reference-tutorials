@@ -259,6 +259,6 @@ Happy coding, and may your HTML processing stay fast and safe!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-- [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
+- [Message Handling and Networking in Aspose.HTML for Java](/html/java/message-handling-networking/)
+- [How to Add Handler with Aspose.HTML for Java](/html/java/message-handling-networking/custom-message-handler/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/java/data-handling-stream-management/)

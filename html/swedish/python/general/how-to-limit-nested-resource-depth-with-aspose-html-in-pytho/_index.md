@@ -199,6 +199,6 @@ Redo att utforska mer? Prova att kombinera djupbegränsningen med `max_resource_
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Anpassad resurs‑hanterare i Aspose HTML – Spara till ström‑guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Meddelandehantering och nätverk i Aspose.HTML för Java](/html/english/java/message-handling-networking/)
+- [Anpassad resurs‑hanterare i Aspose HTML – Spara till ström‑guide](/html/sv/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hanterare](/html/sv/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Meddelandehantering och nätverk i Aspose.HTML för Java](/html/sv/java/message-handling-networking/)

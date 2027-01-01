@@ -259,6 +259,6 @@ Depth limit applied: 3
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات التي تم عرضها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-- [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
+- [Message Handling and Networking in Aspose.HTML for Java](/html/ar/java/message-handling-networking/)
+- [How to Add Handler with Aspose.HTML for Java](/html/ar/java/message-handling-networking/custom-message-handler/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/ar/java/data-handling-stream-management/)

@@ -212,6 +212,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [Java에서 Aspose.HTML을 사용하여 HTML을 PDF로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [병렬 HTML to PDF 변환을 위한 고정 스레드 풀 생성](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-- [Aspose HTML에서 JavaScript 활성화 – HTML 로드 및 텍스트 가져오기](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Java에서 Aspose.HTML을 사용하여 HTML을 PDF로 변환하는 방법](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [병렬 HTML to PDF 변환을 위한 고정 스레드 풀 생성](/html/ko/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
+- [Aspose HTML에서 JavaScript 활성화 – HTML 로드 및 텍스트 가져오기](/html/ko/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

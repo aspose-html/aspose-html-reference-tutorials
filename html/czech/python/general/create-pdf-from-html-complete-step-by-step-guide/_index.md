@@ -194,6 +194,6 @@ Vyzkoušejte to na svých vlastních HTML stránkách, upravte možnosti a sledu
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/cs/java/configuring-environment/implement-sandboxing/)
+- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/cs/java/configuring-environment/set-user-style-sheet/)

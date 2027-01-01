@@ -218,6 +218,6 @@ print(f"Processed HTML saved to {output_path}")
 
 以下教學涵蓋與本指南緊密相關的主題，建立在所示技術之上。每個資源皆包含完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/zh-hant/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/zh-hant/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/zh-hant/net/html-document-manipulation/load-html-using-url/)

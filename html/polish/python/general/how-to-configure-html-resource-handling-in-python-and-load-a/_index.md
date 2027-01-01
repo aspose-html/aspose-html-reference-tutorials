@@ -184,6 +184,6 @@ Miłego kodowania!
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak renderować HTML – Kompletny przewodnik z własnym obsługiwaczem zasobów](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Tworzenie dokumentu HTML przy użyciu Aspose.HTML – Przewodnik krok po kroku](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [Tworzenie HTML ze stringa w C# – Przewodnik po własnym obsługiwaczu zasobów](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Jak renderować HTML – Kompletny przewodnik z własnym obsługiwaczem zasobów](/html/pl/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Tworzenie dokumentu HTML przy użyciu Aspose.HTML – Przewodnik krok po kroku](/html/pl/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Tworzenie HTML ze stringa w C# – Przewodnik po własnym obsługiwaczu zasobów](/html/pl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

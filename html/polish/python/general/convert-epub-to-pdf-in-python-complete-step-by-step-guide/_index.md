@@ -259,6 +259,6 @@ Jeśli napotkasz problemy, zostaw komentarz poniżej — szczęśliwego kodowani
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Niestandardowy rozmiar strony PDF — określanie opcji zapisu PDF dla EPUB do PDF](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [Jak osadzić czcionki przy konwertowaniu EPUB do PDF w Javie](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [Konwertuj EPUB do PDF i obrazów przy użyciu Aspose.HTML dla Javy](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Niestandardowy rozmiar strony PDF — określanie opcji zapisu PDF dla EPUB do PDF](/html/pl/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [Jak osadzić czcionki przy konwertowaniu EPUB do PDF w Javie](/html/pl/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Konwertuj EPUB do PDF i obrazów przy użyciu Aspose.HTML dla Javy](/html/pl/java/conversion-epub-to-image-and-pdf/)

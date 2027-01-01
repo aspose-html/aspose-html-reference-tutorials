@@ -261,6 +261,6 @@ Nếu gặp khó khăn, hãy để lại bình luận bên dưới—chúc bạn
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Custom PDF Page Size - Specifying PDF Save Options for EPUB to PDF](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [How to Embed Fonts When Converting EPUB to PDF in Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Custom PDF Page Size - Specifying PDF Save Options for EPUB to PDF](/html/vi/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [How to Embed Fonts When Converting EPUB to PDF in Java](/html/vi/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/vi/java/conversion-epub-to-image-and-pdf/)

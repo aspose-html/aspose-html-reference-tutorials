@@ -265,6 +265,6 @@ Có câu hỏi về **save HTML as PDF**, hoặc muốn khám phá sâu hơn cá
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/vi/java/configuring-environment/configure-fonts/)

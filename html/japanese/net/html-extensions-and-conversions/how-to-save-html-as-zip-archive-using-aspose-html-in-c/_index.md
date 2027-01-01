@@ -310,6 +310,6 @@ A: Aspose.HTML 23.12 以降は .NET 6、.NET 7、そして .NET Framework�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを取り上げています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [C# のカスタムリソースハンドラ – HTML を ZIP に変換するチュートリアル](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [C# で HTML を保存する方法 – カスタムリソースハンドラと ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [C# で HTML を ZIP にする方法 – HTML を Zip に保存](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [C# のカスタムリソースハンドラ – HTML を ZIP に変換するチュートリアル](/html/ja/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [C# で HTML を保存する方法 – カスタムリソースハンドラと ZIP](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [C# で HTML を ZIP にする方法 – HTML を Zip に保存](/html/ja/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

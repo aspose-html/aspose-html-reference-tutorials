@@ -275,6 +275,6 @@ A: หลังจากขั้นตอน **convert html template**, ส่�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบทางเลือกในโครงการของคุณ
 
-- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [วิธีแปลง HTML เป็น MHTML ด้วย Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [แปลง HTML เป็น String ด้วย Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [วิธีแปลง HTML เป็น MHTML ด้วย Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [แปลง HTML เป็น String ด้วย Aspose.HTML for Java](/html/th/java/editing-html-documents/manage-inner-outer-html-properties/)

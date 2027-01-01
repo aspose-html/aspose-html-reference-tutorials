@@ -198,6 +198,6 @@ public class CssInspector {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณเอง
 
-- [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [select element by class in Java – Complete How‑To Guide](/html/th/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/th/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/th/java/editing-html-documents/advanced-external-css-editing/)

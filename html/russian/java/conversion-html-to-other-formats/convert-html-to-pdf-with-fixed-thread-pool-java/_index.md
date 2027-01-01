@@ -266,6 +266,6 @@ public class ParallelHtmlToPdf {
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/ru/java/configuring-environment/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/ru/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

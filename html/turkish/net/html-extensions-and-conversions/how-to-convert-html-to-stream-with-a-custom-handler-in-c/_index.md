@@ -284,6 +284,6 @@ Artık C#'ta **HTML'yi akışa dönüştürmek** için tam, üretim‑hazır bir
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları ayrıntılı olarak ele alan tam çalışan kod örnekleri içerir. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar sunar.
 
-- [Aspose HTML'de Özel Kaynak İşleyicisi – Akışa Kaydetme Kılavuzu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Aspose HTML Kaydetme Seçenekleri: C#'ta HTML'yi Akışa Kaydetme](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
-- [C#'ta Özel Kaynak İşleyicisi ile HTML Kaydetme](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
+- [Aspose HTML'de Özel Kaynak İşleyicisi – Akışa Kaydetme Kılavuzu](/html/tr/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Aspose HTML Kaydetme Seçenekleri: C#'ta HTML'yi Akışa Kaydetme](/html/tr/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
+- [C#'ta Özel Kaynak İşleyicisi ile HTML Kaydetme](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)

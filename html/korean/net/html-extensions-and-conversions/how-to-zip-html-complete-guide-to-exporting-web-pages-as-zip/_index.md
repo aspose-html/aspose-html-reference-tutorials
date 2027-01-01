@@ -265,6 +265,6 @@ using var zipStream = new FileStream("temp.zip", FileMode.Create, FileAccess.Rea
 
 ## 관련 튜토리얼
 
-- [C#에서 HTML을 ZIP으로 압축하는 방법 – HTML을 ZIP으로 저장](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML을 ZIP으로 저장 – 완전한 C# 튜토리얼](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [C#에서 HTML을 ZIP으로 저장 – 완전한 인‑메모리 예제](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [C#에서 HTML을 ZIP으로 압축하는 방법 – HTML을 ZIP으로 저장](/html/ko/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML을 ZIP으로 저장 – 완전한 C# 튜토리얼](/html/ko/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [C#에서 HTML을 ZIP으로 저장 – 완전한 인‑메모리 예제](/html/ko/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

@@ -216,6 +216,6 @@ Tem dúvidas sobre um caso específico ou precisa de ajuda para ajustar o pipeli
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Usar Aspose para Renderizar HTML para PNG – Guia Passo a Passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Como Renderizar HTML para PNG com Aspose – Guia Completo](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Como Renderizar HTML como PNG – Guia Completo em C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Como Usar Aspose para Renderizar HTML para PNG – Guia Passo a Passo](/html/pt/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Como Renderizar HTML para PNG com Aspose – Guia Completo](/html/pt/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Como Renderizar HTML como PNG – Guia Completo em C#](/html/pt/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

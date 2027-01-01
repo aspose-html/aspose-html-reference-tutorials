@@ -304,6 +304,6 @@ PDF generated – license applied successfully!
 
 ## 相关教程
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/zh/net/licensing-and-initialization/apply-metered-license/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/zh/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/zh/java/creating-managing-html-documents/load-html-documents-from-file/)

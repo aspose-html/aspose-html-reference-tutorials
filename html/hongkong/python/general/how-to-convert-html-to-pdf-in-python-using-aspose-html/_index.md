@@ -210,6 +210,6 @@ for html_file in html_files:
 
 以下教學與本指南緊密相關，能幫助您進一步掌握 API 功能並探索其他實作方式：
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/zh-hant/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf/)

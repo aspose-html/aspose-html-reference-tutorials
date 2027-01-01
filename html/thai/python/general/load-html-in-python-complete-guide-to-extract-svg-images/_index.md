@@ -234,6 +234,6 @@ Saved inline SVG #3 to inline_svg_3.svg
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convert SVG to Image in .NET with Aspose.HTML](/html/th/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-svg-to-xps/)

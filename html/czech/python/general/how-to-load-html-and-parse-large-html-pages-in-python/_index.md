@@ -238,6 +238,6 @@ Experimentujte s těmito variantami, abyste přizpůsobili řešení svému konk
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Load HTML File Python – Set Max Depth & Parse Large Files](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [How to Limit Resources in Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [How to configure HTML resource handling in Python and load an HTML document](/html/cs/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Load HTML File Python – Set Max Depth & Parse Large Files](/html/cs/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [How to Limit Resources in Aspose.HTML Python](/html/cs/python/general/how-to-limit-resources-in-aspose-html-python/)

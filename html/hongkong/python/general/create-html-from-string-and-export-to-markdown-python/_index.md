@@ -259,6 +259,6 @@ test_markdown_file(output_path)
 
 以下教學涵蓋與本指南技術緊密相關的主題，並以完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [在 C# 中從字串建立 HTML – 自訂資源處理器指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [在 .NET 使用 Aspose.HTML 將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [在 C# 中從字串建立 HTML – 自訂資源處理器指南](/html/zh-hant/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [在 .NET 使用 Aspose.HTML 將 HTML 轉換為 Markdown](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-markdown/)

@@ -250,6 +250,6 @@ md_options.features = MarkdownFeatures.LINKS | MarkdownFeatures.PARAGRAPHS | Mar
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करेंगे।
 
-- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Java में HTML को Markdown में बदलते समय ऑफ़सेट कैसे सेट करें](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/hi/java/saving-html-documents/convert-html-to-markdown/)
+- [Java में HTML को Markdown में बदलते समय ऑफ़सेट कैसे सेट करें](/html/hi/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)

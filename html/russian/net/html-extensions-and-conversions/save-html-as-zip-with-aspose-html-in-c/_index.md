@@ -265,6 +265,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Пользовательский обработчик ресурсов в C# – Руководство по конвертации HTML в ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [Как упаковать HTML в ZIP в C# – Сохранить HTML в ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Сохранить HTML в ZIP – Полное руководство по C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Пользовательский обработчик ресурсов в C# – Руководство по конвертации HTML в ZIP](/html/ru/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [Как упаковать HTML в ZIP в C# – Сохранить HTML в ZIP](/html/ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Сохранить HTML в ZIP – Полное руководство по C#](/html/ru/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

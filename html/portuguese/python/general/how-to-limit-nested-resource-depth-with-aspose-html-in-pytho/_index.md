@@ -201,6 +201,6 @@ Pronto para explorar mais? Experimente combinar o limite de profundidade com `ma
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Manipulador de Recursos Personalizado no Aspose HTML – Guia de Salvamento em Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Como Salvar HTML em C# – Guia Completo Usando um Manipulador de Recursos Personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Manipulação de Mensagens e Rede no Aspose.HTML para Java](/html/english/java/message-handling-networking/)
+- [Manipulador de Recursos Personalizado no Aspose HTML – Guia de Salvamento em Stream](/html/pt/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Como Salvar HTML em C# – Guia Completo Usando um Manipulador de Recursos Personalizado](/html/pt/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Manipulação de Mensagens e Rede no Aspose.HTML para Java](/html/pt/java/message-handling-networking/)

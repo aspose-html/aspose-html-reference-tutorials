@@ -236,6 +236,6 @@ Conversion complete: C:\Projects\YourApp\YOUR_DIRECTORY\sample.pdf
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能をマスターしたり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [convert html to pdf – Comprehensive Aspose.HTML Tutorials](/html/english/java/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/ja/)
+- [convert html to pdf – Comprehensive Aspose.HTML Tutorials](/html/ja/java/)

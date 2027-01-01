@@ -233,6 +233,6 @@ Boldog kódolást!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Get Computed Style Java – Extract Background Color from HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-- [How to Load HTML, Set Device DPI & Read Background Color](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Generate HTML from JavaScript in Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
+- [Get Computed Style Java – Extract Background Color from HTML](/html/hu/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [How to Load HTML, Set Device DPI & Read Background Color](/html/hu/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Generate HTML from JavaScript in Java – Complete Step‑by‑Step Guide](/html/hu/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)

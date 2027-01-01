@@ -273,6 +273,6 @@ Essayez, ajustez les options, et laissez vos applications commencer à fournir d
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Convertir HTML en PDF avec Aspose.HTML – Guide complet de manipulation](/html/english/)
-- [Convertir HTML en PDF en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Comment convertir HTML en PDF Java – Utilisation d'Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convertir HTML en PDF avec Aspose.HTML – Guide complet de manipulation](/html/fr/)
+- [Convertir HTML en PDF en .NET avec Aspose.HTML](/html/fr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Comment convertir HTML en PDF Java – Utilisation d'Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

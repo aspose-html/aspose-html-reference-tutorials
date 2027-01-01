@@ -257,6 +257,6 @@ Se ti servono numeri di pagina o un titolo su ogni pagina, inserisci un po' di C
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Markdown a HTML Java - Converti con Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Come Convertire HTML in PDF Java – Usando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Converti HTML in PDF Java – Configurazione dell'Ambiente in Aspose.HTML](/html/english/java/configuring-environment/)
+- [Markdown a HTML Java - Converti con Aspose.HTML](/html/it/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Come Convertire HTML in PDF Java – Usando Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Converti HTML in PDF Java – Configurazione dell'Ambiente in Aspose.HTML](/html/it/java/configuring-environment/)

@@ -260,6 +260,6 @@ Lycka till med kodandet, och må din HTML‑behandling förbli snabb och säker!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Meddelandehantering och nätverk i Aspose.HTML för Java](/html/english/java/message-handling-networking/)
-- [Hur man lägger till en hanterare med Aspose.HTML för Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Datahantering och strömhantering i Aspose.HTML för Java](/html/english/java/data-handling-stream-management/)
+- [Meddelandehantering och nätverk i Aspose.HTML för Java](/html/sv/java/message-handling-networking/)
+- [Hur man lägger till en hanterare med Aspose.HTML för Java](/html/sv/java/message-handling-networking/custom-message-handler/)
+- [Datahantering och strömhantering i Aspose.HTML för Java](/html/sv/java/data-handling-stream-management/)

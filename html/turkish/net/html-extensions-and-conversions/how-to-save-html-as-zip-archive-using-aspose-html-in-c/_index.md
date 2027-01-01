@@ -312,6 +312,6 @@ Kodlamaktan keyif alın ve tüm HTML deneyiminizi taşıyan tek bir ZIP'in rahat
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta Özel Kaynak İşleyicisi – HTML'yi ZIP'e Dönüştürme Öğreticisi](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [C#'ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyicileri ve ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [C#'ta HTML Nasıl ZIP'lenir – HTML'yi ZIP'e Kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [C#'ta Özel Kaynak İşleyicisi – HTML'yi ZIP'e Dönüştürme Öğreticisi](/html/tr/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [C#'ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyicileri ve ZIP](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [C#'ta HTML Nasıl ZIP'lenir – HTML'yi ZIP'e Kaydet](/html/tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

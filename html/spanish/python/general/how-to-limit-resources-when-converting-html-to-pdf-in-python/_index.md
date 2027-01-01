@@ -192,6 +192,6 @@ Siéntete libre de experimentar con diferentes valores de profundidad, combinar 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo guardar HTML en C# – Guía completa usando un manejador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Crear documento HTML con texto con estilo y exportar a PDF – Guía completa](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Convertir HTML a PDF con Aspose.HTML – Guía completa de manipulación](/html/english/)
+- [Cómo guardar HTML en C# – Guía completa usando un manejador de recursos personalizado](/html/es/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Crear documento HTML con texto con estilo y exportar a PDF – Guía completa](/html/es/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Convertir HTML a PDF con Aspose.HTML – Guía completa de manipulación](/html/es/)

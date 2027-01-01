@@ -275,6 +275,6 @@ var document = new Document("protected.docx", loadOptions);
 
 ## What Should You Learn Next?
 
-- [docx を png に変換 – zip アーカイブ作成 C# チュートリアル](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [DOCX を PNG/JPG に変換する際のアンチエイリアシング有効化方法](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Aspose.HTML を使用した .NET での HTML から JPEG への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
+- [docx を png に変換 – zip アーカイブ作成 C# チュートリアル](/html/ja/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [DOCX を PNG/JPG に変換する際のアンチエイリアシング有効化方法](/html/ja/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Aspose.HTML を使用した .NET での HTML から JPEG への変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-jpeg/)

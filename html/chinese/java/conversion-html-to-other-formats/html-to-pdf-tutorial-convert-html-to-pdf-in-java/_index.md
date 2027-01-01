@@ -256,6 +256,6 @@ Call it like:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [在 Aspose.HTML 中配置环境以将 HTML 转换为 PDF（Java）](/html/english/java/configuring-environment/)
-- [Java 中将 HTML 转换为 PDF – 带页面尺寸设置的逐步指南](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [在 Aspose.HTML 中配置环境以将 HTML 转换为 PDF（Java）](/html/zh/java/configuring-environment/)
+- [Java 中将 HTML 转换为 PDF – 带页面尺寸设置的逐步指南](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

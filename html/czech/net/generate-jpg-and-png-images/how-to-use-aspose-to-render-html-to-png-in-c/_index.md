@@ -189,5 +189,5 @@ Tyto rozšíření staví na stejných konceptech předvedených zde a umožní 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/cs/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/cs/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)

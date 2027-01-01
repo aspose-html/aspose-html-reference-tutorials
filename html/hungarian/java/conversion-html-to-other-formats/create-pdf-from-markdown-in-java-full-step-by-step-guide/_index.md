@@ -227,6 +227,6 @@ Az automatizált tesztek nagyszerű módja annak, hogy biztosítsd a **markdown 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Markdown HTML‑re Java - Konvertálás Aspose.HTML‑vel](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [HTML PDF‑re konvertálása Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑PDF konvertáláshoz Java‑ban](/html/english/java/configuring-environment/configure-fonts/)
+- [Markdown HTML‑re Java - Konvertálás Aspose.HTML‑vel](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML PDF‑re konvertálása Java‑ban – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑PDF konvertáláshoz Java‑ban](/html/hu/java/configuring-environment/configure-fonts/)

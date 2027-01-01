@@ -197,6 +197,6 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da Aspo
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.HTML for Java – Sandbox kullanarak HTML'den PDF Oluştur](/html/english/java/configuring-environment/implement-sandboxing/)
-- [HTML'den PDF Oluştur – Aspose.HTML for Java'da Kullanıcı Stil Sayfası Ayarla](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Aspose.HTML for Java'da Karakter Seti Nasıl Ayarlanır](/html/english/java/configuring-environment/set-character-set/)
+- [Aspose.HTML for Java – Sandbox kullanarak HTML'den PDF Oluştur](/html/tr/java/configuring-environment/implement-sandboxing/)
+- [HTML'den PDF Oluştur – Aspose.HTML for Java'da Kullanıcı Stil Sayfası Ayarla](/html/tr/java/configuring-environment/set-user-style-sheet/)
+- [Aspose.HTML for Java'da Karakter Seti Nasıl Ayarlanır](/html/tr/java/configuring-environment/set-character-set/)

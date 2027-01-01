@@ -211,5 +211,5 @@ Bonne programmation, et profitez des fichiers Markdown propres et riches en lien
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Markdown vers HTML Java - Convertir avec Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Convertir Markdown en PDF en Java – Guide complet](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
+- [Markdown vers HTML Java - Convertir avec Aspose.HTML](/html/fr/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convertir Markdown en PDF en Java – Guide complet](/html/fr/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)

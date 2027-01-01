@@ -298,6 +298,6 @@ A: 使用 `conversionOptions.getFontSettings().setEmbedFonts(true);`。这样可
 
 ## 相关教程
 
-- [在 Java 中将 HTML 转换为 PDF – 带页面尺寸设置的分步指南](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [使用 Aspose.HTML for Java 调整 PDF 页面尺寸](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-- [从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [在 Java 中将 HTML 转换为 PDF – 带页面尺寸设置的分步指南](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [使用 Aspose.HTML for Java 调整 PDF 页面尺寸](/html/zh/java/advanced-usage/adjust-pdf-page-size/)
+- [从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表](/html/zh/java/configuring-environment/set-user-style-sheet/)

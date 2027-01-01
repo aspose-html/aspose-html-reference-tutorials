@@ -238,6 +238,6 @@ Durch das Befolgen dieses Tutorials wissen Sie jetzt, wie Sie **HTML in PDF konv
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML in PDF in .NET mit Aspose.HTML konvertieren](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML in PDF mit Aspose.HTML – Vollständiger Manipulationsleitfaden](/html/english/)
-- [HTML in PDF konvertieren – Umfassende Aspose.HTML‑Tutorials](/html/english/java/)
+- [HTML in PDF in .NET mit Aspose.HTML konvertieren](/html/de/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML in PDF mit Aspose.HTML – Vollständiger Manipulationsleitfaden](/html/de/)
+- [HTML in PDF konvertieren – Umfassende Aspose.HTML‑Tutorials](/html/de/java/)

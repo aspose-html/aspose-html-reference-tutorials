@@ -232,6 +232,6 @@ Hâlâ sorun çıkaran karmaşık bir HTML sayfanız mı var? Aşağıya yorum b
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Yazı Tiplerini Nasıl Yapılandırılır](/html/english/java/configuring-environment/configure-fonts/)
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Java'da HTML'yi PDF'ye Dönüştürme – Sayfa Boyutu Ayarlarıyla Adım Adım Kılavuz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Yazı Tiplerini Nasıl Yapılandırılır](/html/tr/java/configuring-environment/configure-fonts/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Java'da HTML'yi PDF'ye Dönüştürme – Sayfa Boyutu Ayarlarıyla Adım Adım Kılavuz](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

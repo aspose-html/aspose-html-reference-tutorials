@@ -232,6 +232,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose.HTML でハンドラを使用する方法 – HTML をロードし ZIP として保存](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-- [Aspose HTML で JavaScript を有効にする方法 – HTML をロードしてテキスト取得](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.HTML でハンドラを使用する方法 – HTML をロードし ZIP として保存](/html/ja/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [Aspose HTML で JavaScript を有効にする方法 – HTML をロードしてテキスト取得](/html/ja/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

@@ -264,6 +264,6 @@ python full_example.py
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโครงการของคุณ
 
-- [วิธีแปลง HTML เป็น PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [สร้าง PDF จาก HTML ด้วย Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [สร้าง PDF จาก HTML – ตั้งค่า User Style Sheet ใน Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [วิธีแปลง HTML เป็น PDF Java – Using Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [สร้าง PDF จาก HTML ด้วย Aspose.HTML for Java – Sandbox](/html/th/java/configuring-environment/implement-sandboxing/)
+- [สร้าง PDF จาก HTML – ตั้งค่า User Style Sheet ใน Aspose.HTML for Java](/html/th/java/configuring-environment/set-user-style-sheet/)

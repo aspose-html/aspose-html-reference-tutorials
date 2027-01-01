@@ -256,6 +256,6 @@ with FileStream(document_path, FileStream.READ) as stream:
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Создание HTML из строки в C# – Руководство по пользовательскому обработчику ресурсов](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Создание HTML‑документа с Aspose.HTML – Пошаговое руководство](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Создание HTML из строки в C# – Руководство по пользовательскому обработчику ресурсов](/html/ru/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Создание HTML‑документа с Aspose.HTML – Пошаговое руководство](/html/ru/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

@@ -258,6 +258,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Προσαρμοσμένο Μέγεθος PDF Σελίδας - Καθορισμός PDF Save Options για EPUB σε PDF](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [Πώς να Ενσωματώσετε Γραμματοσειρές Κατά τη Μετατροπή EPUB σε PDF σε Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [Μετατροπή EPUB σε PDF και Εικόνες με Aspose.HTML για Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Προσαρμοσμένο Μέγεθος PDF Σελίδας - Καθορισμός PDF Save Options για EPUB σε PDF](/html/el/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [Πώς να Ενσωματώσετε Γραμματοσειρές Κατά τη Μετατροπή EPUB σε PDF σε Java](/html/el/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Μετατροπή EPUB σε PDF και Εικόνες με Aspose.HTML για Java](/html/el/java/conversion-epub-to-image-and-pdf/)

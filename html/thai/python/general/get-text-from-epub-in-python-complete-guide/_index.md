@@ -251,6 +251,6 @@ if __name__ == "__main__":
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [Convert EPUB to Images Using Aspose HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/th/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [Convert EPUB to Images Using Aspose HTML for Java](/html/th/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/th/java/conversion-epub-to-image-and-pdf/)

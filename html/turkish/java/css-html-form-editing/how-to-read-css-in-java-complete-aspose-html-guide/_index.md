@@ -223,6 +223,6 @@ Bu uzantıların her biri, ele aldığımız aynı temel kavramlar üzerine inş
 
 ## İlgili Eğitimler
 
-- [Nasıl CSS Ekleilir – Aspose.HTML for Java’da HTML Belgelerine Satır İçi CSS Ekleme](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [CSS Nasıl Düzenlenir - Aspose.HTML for Java ile Gelişmiş Harici CSS Düzenleme](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Java’da HTML Nasıl Sorgulanır – Tam Kılavuz](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Nasıl CSS Ekleilir – Aspose.HTML for Java’da HTML Belgelerine Satır İçi CSS Ekleme](/html/tr/java/editing-html-documents/add-inline-css-html-documents/)
+- [CSS Nasıl Düzenlenir - Aspose.HTML for Java ile Gelişmiş Harici CSS Düzenleme](/html/tr/java/editing-html-documents/advanced-external-css-editing/)
+- [Java’da HTML Nasıl Sorgulanır – Tam Kılavuz](/html/tr/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

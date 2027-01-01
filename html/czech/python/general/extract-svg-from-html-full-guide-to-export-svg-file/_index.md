@@ -171,6 +171,6 @@ Níže je celý skript, připravený k vložení do okna ExtendScript Toolkit a 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další API funkce a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Uložit SVG dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Jak převést SVG na XPS pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Uložit SVG dokument v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-svg-document/)
+- [Jak převést SVG na XPS pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Vytvořit PDF ze SVG pomocí Aspose.HTML pro Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

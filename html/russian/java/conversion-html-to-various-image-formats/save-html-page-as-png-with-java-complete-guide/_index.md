@@ -235,6 +235,6 @@ document.save("output/full-page.png", opts);
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом гиде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/ru/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/ru/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

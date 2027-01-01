@@ -186,6 +186,6 @@ public class PdfConversionExample {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как использовать Aspose.HTML для настройки шрифтов при конвертации HTML‑в‑PDF на Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Как конвертировать HTML в PDF на Java — используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Настройка размера страницы PDF с помощью Aspose.HTML для Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
+- [Как использовать Aspose.HTML для настройки шрифтов при конвертации HTML‑в‑PDF на Java](/html/ru/java/configuring-environment/configure-fonts/)
+- [Как конвертировать HTML в PDF на Java — используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Настройка размера страницы PDF с помощью Aspose.HTML для Java](/html/ru/java/advanced-usage/adjust-pdf-page-size/)

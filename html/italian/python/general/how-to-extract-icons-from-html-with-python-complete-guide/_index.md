@@ -243,6 +243,6 @@ Sperimenta pure, e se incontri difficoltà lascia un commento qui sotto. Buon pa
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci alternativi nei tuoi progetti.
 
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [How to Query HTML in Java – Complete Tutorial](/html/it/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/it/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/it/java/saving-html-documents/save-html-to-file/)

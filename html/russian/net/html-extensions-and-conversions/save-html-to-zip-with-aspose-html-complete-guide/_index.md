@@ -251,6 +251,6 @@ using (ZipArchive archive = new ZipArchive(zipToOpen, ZipArchiveMode.Update))
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как сохранить HTML в C# – полное руководство с пользовательским обработчиком ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Как упаковать HTML в ZIP в C# – сохранить HTML в ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Сохранить HTML как ZIP – полное руководство на C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Как сохранить HTML в C# – полное руководство с пользовательским обработчиком ресурсов](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Как упаковать HTML в ZIP в C# – сохранить HTML в ZIP](/html/ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Сохранить HTML как ZIP – полное руководство на C#](/html/ru/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

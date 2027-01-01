@@ -243,6 +243,6 @@ Voel je vrij om te experimenteren, en als je tegen eigenaardigheden aanloopt, la
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML te queryen in Java – Complete tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Hoe de HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [HTML‑document opslaan naar bestand in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Hoe HTML te queryen in Java – Complete tutorial](/html/nl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Hoe de HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/nl/java/editing-html-documents/edit-html-document-tree/)
+- [HTML‑document opslaan naar bestand in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/save-html-to-file/)

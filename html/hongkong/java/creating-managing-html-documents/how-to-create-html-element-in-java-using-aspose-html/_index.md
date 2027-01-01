@@ -169,6 +169,6 @@ public class DomManipulation {
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Java 建立新 HTML 元素 – 完整 Aspose.HTML 指南](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-- [在 Java 中將子節點附加至 body – 完整 Aspose.HTML 教程](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
-- [使用 DOM Mutation Observer 於 Aspose.HTML for Java 將元素附加至 Body](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [使用 Java 建立新 HTML 元素 – 完整 Aspose.HTML 指南](/html/zh-hant/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [在 Java 中將子節點附加至 body – 完整 Aspose.HTML 教程](/html/zh-hant/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
+- [使用 DOM Mutation Observer 於 Aspose.HTML for Java 將元素附加至 Body](/html/zh-hant/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

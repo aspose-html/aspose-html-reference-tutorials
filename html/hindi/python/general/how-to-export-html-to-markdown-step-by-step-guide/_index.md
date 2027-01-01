@@ -253,6 +253,6 @@ A: नहीं। Inline स्टाइल्स हटाए जाते ह
 
 ## आगे आप क्या सीखें?
 
-- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Java में HTML को PDF में कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/hi/java/saving-html-documents/convert-html-to-markdown/)
+- [Java में HTML को PDF में कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)

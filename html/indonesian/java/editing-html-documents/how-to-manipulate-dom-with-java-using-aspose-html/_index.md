@@ -254,6 +254,6 @@ Silakan bereksperimen dengan berbagai API DOM, memuat skrip eksternal, atau meng
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-- [How to Enable JavaScript in Java – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/id/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [How to Enable JavaScript in Java – Complete Aspose.HTML Guide](/html/id/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/id/java/editing-html-documents/advanced-html-document-tree-editing/)

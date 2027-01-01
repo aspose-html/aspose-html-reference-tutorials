@@ -220,6 +220,6 @@ Ceci constitue le flux complet **convert HTML to PDF**, encapsulé dans une appl
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convertir HTML en PDF Java – Configurer l'environnement dans Aspose.HTML](/html/english/java/configuring-environment/)
-- [Comment convertir HTML en PDF Java – Utiliser Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Fixed thread pool java – Nettoyage parallèle de HTML avec ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Convertir HTML en PDF Java – Configurer l'environnement dans Aspose.HTML](/html/fr/java/configuring-environment/)
+- [Comment convertir HTML en PDF Java – Utiliser Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Fixed thread pool java – Nettoyage parallèle de HTML avec ExecutorService](/html/fr/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

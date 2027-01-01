@@ -263,6 +263,6 @@ public class HtmlToMdExample {
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Markdown в HTML Java — Конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Конвертация HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown в HTML Java — Конвертация с Aspose.HTML](/html/ru/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Конвертация HTML в Markdown в .NET с Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)

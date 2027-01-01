@@ -244,6 +244,6 @@ Python에서 **convert html to markdown** 을 완전하고 프로덕션 수준�
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하거나 대체 구현 방식을 탐색할 수 있도록 구성되었습니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함합니다.
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/ko/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/ko/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)

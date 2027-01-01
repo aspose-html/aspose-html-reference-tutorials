@@ -198,6 +198,6 @@ Ab hier können Sie fortgeschrittene Themen wie benutzerdefinierte Seitengröße
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man EPUB mit Java in PDF konvertiert – Verwendung von Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [EPUB in PDF konvertieren in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [EPUB in PDF und Bilder konvertieren mit Aspose.HTML für Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Wie man EPUB mit Java in PDF konvertiert – Verwendung von Aspose.HTML](/html/de/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [EPUB in PDF konvertieren in .NET mit Aspose.HTML](/html/de/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [EPUB in PDF und Bilder konvertieren mit Aspose.HTML für Java](/html/de/java/conversion-epub-to-image-and-pdf/)

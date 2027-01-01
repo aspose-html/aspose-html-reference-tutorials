@@ -208,6 +208,6 @@ Bir sonraki adıma hazır mısınız? Bu dönüştürücüyü MkDocs gibi bir st
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Java için Aspose.HTML'de HTML'yi Markdown'a Dönüştür](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET'te Aspose.HTML ile HTML'yi Markdown'a Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown'tan HTML'ye Java - Aspose.HTML ile Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Java için Aspose.HTML'de HTML'yi Markdown'a Dönüştür](/html/tr/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET'te Aspose.HTML ile HTML'yi Markdown'a Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown'tan HTML'ye Java - Aspose.HTML ile Dönüştür](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -286,6 +286,6 @@ try (InputStream is = Files.newInputStream(Paths.get("template.html"))) {
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [使用 DOM 变异观察器在 Aspose.HTML for Java 中向 Body 追加元素](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/zh/java/editing-html-documents/edit-html-document-tree/)
+- [使用 DOM 变异观察器在 Aspose.HTML for Java 中向 Body 追加元素](/html/zh/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/zh/java/creating-managing-html-documents/load-html-documents-from-file/)

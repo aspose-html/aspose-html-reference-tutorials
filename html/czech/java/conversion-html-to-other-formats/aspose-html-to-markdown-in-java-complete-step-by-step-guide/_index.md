@@ -201,6 +201,6 @@ Máte otázky nebo chcete sdílet, jak jste tento příklad rozšířili? Zanech
 
 ## Co byste se měli naučit dál?
 
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/cs/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/cs/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown a HTML Java - Convertir con Aspose.HTML](/html/spanish/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -268,6 +268,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [如何在 C# 中压缩 HTML – 保存 HTML 为 Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [将 HTML 保存为 ZIP – 完整 C# 教程](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [在 C# 中将 HTML 保存为 ZIP – 完整内存示例](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [如何在 C# 中压缩 HTML – 保存 HTML 为 Zip](/html/zh/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [将 HTML 保存为 ZIP – 完整 C# 教程](/html/zh/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [在 C# 中将 HTML 保存为 ZIP – 完整内存示例](/html/zh/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

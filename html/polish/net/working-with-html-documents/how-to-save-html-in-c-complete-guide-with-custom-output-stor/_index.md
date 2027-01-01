@@ -236,6 +236,6 @@ Zamień `MemoryStream` na `FileStream`, który zapisuje bezpośrednio na dysk, l
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem niestandardowego Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Jak spakować HTML w C# – Zapisz HTML do Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Jak używać Aspose do renderowania HTML do PNG – Przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem niestandardowego Resource Handler](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Jak spakować HTML w C# – Zapisz HTML do Zip](/html/pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Jak używać Aspose do renderowania HTML do PNG – Przewodnik krok po kroku](/html/pl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

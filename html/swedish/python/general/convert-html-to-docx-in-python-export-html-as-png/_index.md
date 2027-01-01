@@ -190,6 +190,6 @@ Du kan kombinera någon av dessa alternativ i ett enda anrop:
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera HTML till PNG i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [Hur du använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Hur du konverterar HTML till PDF i Java – med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Konvertera HTML till PNG i .NET med Aspose.HTML](/html/sv/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Hur du använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/sv/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hur du konverterar HTML till PDF i Java – med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)

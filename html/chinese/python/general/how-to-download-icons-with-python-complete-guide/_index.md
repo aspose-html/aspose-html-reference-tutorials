@@ -233,6 +233,6 @@ for index, href in enumerate(icon_hrefs):
 
 ## 接下来你应该学习什么？
 
-- [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 JPEG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/zh/java/editing-html-documents/edit-html-document-tree/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 JPEG](/html/zh/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

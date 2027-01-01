@@ -267,6 +267,6 @@ public class TemplateRunner {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Save HTML Document in Aspose.HTML for Java](/html/ar/java/saving-html-documents/save-html-document/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/ar/java/data-handling-stream-management/)

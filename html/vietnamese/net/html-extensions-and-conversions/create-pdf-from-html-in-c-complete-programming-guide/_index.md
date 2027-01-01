@@ -235,6 +235,6 @@ Sau khi chạy mẫu, mở `output.pdf` bằng bất kỳ trình xem PDF nào. B
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Create PDF from HTML – C# Step‑by‑Step Guide](/html/vi/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/vi/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

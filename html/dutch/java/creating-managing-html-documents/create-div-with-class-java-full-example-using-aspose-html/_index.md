@@ -280,6 +280,6 @@ We hebben de volledige levenscyclus van **create div with class java** doorlopen
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak lege HTML‑documenten in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Hoe CSS toe te voegen – Inline CSS aan HTML‑documenten in Aspose.HTML voor Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Element toevoegen aan body met Aspose.HTML voor Java met een DOM‑mutatie‑observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Maak lege HTML‑documenten in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Hoe CSS toe te voegen – Inline CSS aan HTML‑documenten in Aspose.HTML voor Java](/html/nl/java/editing-html-documents/add-inline-css-html-documents/)
+- [Element toevoegen aan body met Aspose.HTML voor Java met een DOM‑mutatie‑observer](/html/nl/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

@@ -271,6 +271,6 @@ XPath found 3 nodes.
 
 ## Next Steps & Related Topics
 
-- [스트림으로 HTML 문서 로드하기 (Aspose.HTML for Java)](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [파일에서 HTML 문서 로드하기 (Aspose.HTML for Java)](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for Java에서 문서 로드 이벤트 처리하기](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [스트림으로 HTML 문서 로드하기 (Aspose.HTML for Java)](/html/ko/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [파일에서 HTML 문서 로드하기 (Aspose.HTML for Java)](/html/ko/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for Java에서 문서 로드 이벤트 처리하기](/html/ko/java/creating-managing-html-documents/handle-document-load-events/)

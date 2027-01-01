@@ -214,6 +214,6 @@ Below is the complete, self‑contained Java program you can copy‑paste into a
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Markdown을 HTML로 변환 Java - Aspose.HTML 사용](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [HTML을 PDF로 변환 Java – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML을 MHTML로 변환 Java – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Markdown을 HTML로 변환 Java - Aspose.HTML 사용](/html/ko/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML을 PDF로 변환 Java – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML을 MHTML로 변환 Java – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

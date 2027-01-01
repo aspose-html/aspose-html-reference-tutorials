@@ -269,6 +269,6 @@ def main():
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML-document opslaan naar bestand in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [HTML-documenten laden vanaf bestand in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [HTML-document maken met Aspose.HTML – Stapsgewijze handleiding](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [HTML-document opslaan naar bestand in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/save-html-to-file/)
+- [HTML-documenten laden vanaf bestand in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [HTML-document maken met Aspose.HTML – Stapsgewijze handleiding](/html/nl/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

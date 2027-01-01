@@ -235,6 +235,6 @@ Resized PNG saved.
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Convert SVG to XPS in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
+- [Convert SVG to Image in .NET with Aspose.HTML](/html/ru/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Convert SVG to PDF in .NET with Aspose.HTML](/html/ru/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Convert SVG to XPS in .NET with Aspose.HTML](/html/ru/net/canvas-and-image-manipulation/convert-svg-to-xps/)

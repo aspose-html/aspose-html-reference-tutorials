@@ -263,6 +263,6 @@ Selamat coding, dan silakan bereksperimen dengan selector serta properti gaya ya
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mendapatkan CSS di Java – Mengambil Computed Style dengan Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
-- [cara membaca css di Java – Panduan Lengkap dengan Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
-- [Dapatkan Computed Style Java – Ekstrak Warna Latar Belakang dari HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [Cara Mendapatkan CSS di Java – Mengambil Computed Style dengan Aspose.HTML](/html/id/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
+- [cara membaca css di Java – Panduan Lengkap dengan Aspose.HTML](/html/id/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
+- [Dapatkan Computed Style Java – Ekstrak Warna Latar Belakang dari HTML](/html/id/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)

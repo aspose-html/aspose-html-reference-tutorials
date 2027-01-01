@@ -221,6 +221,6 @@ Javaで **CSS を読む方法** が分かったので、次のことをしたく
 
 ## 関連チュートリアル
 
-- [Aspose.HTML for Java で HTML ドキュメントに CSS を追加する方法 – インライン CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Aspose.HTML for Java で CSS を編集する方法 – 高度な外部 CSS 編集](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Java で HTML をクエリする方法 – 完全チュートリアル](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Aspose.HTML for Java で HTML ドキュメントに CSS を追加する方法 – インライン CSS](/html/ja/java/editing-html-documents/add-inline-css-html-documents/)
+- [Aspose.HTML for Java で CSS を編集する方法 – 高度な外部 CSS 編集](/html/ja/java/editing-html-documents/advanced-external-css-editing/)
+- [Java で HTML をクエリする方法 – 完全チュートリアル](/html/ja/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

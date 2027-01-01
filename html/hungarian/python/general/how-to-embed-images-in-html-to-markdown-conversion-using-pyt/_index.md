@@ -232,6 +232,6 @@ Nyugodtan adaptáld a kódot az Aspose.HTML által támogatott egyéb nyelvekre 
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan mentsük el a HTML‑t GIF‑ként az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
-- [Hogyan konvertáljuk a HTML‑t JPEG‑re az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Hogyan konvertáljuk a HTML‑t PDF‑re Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hogyan mentsük el a HTML‑t GIF‑ként az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
+- [Hogyan konvertáljuk a HTML‑t JPEG‑re az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Hogyan konvertáljuk a HTML‑t PDF‑re Java‑ban – Az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)

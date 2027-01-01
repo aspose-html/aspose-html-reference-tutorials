@@ -190,6 +190,6 @@ Bon codage, et que vos PDFs se rendent toujours parfaitement !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/fr/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/fr/java/configuring-environment/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

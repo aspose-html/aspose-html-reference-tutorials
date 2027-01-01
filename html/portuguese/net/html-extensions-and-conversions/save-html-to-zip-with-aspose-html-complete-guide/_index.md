@@ -251,6 +251,6 @@ Abaixo está um programa de console de arquivo único que você pode copiar, col
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como salvar HTML em C# – Guia completo usando um Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Como compactar HTML em C# – Salvar HTML em Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Salvar HTML como ZIP – Tutorial completo em C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Como salvar HTML em C# – Guia completo usando um Custom Resource Handler](/html/pt/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Como compactar HTML em C# – Salvar HTML em Zip](/html/pt/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Salvar HTML como ZIP – Tutorial completo em C#](/html/pt/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

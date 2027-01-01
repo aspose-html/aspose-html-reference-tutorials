@@ -273,6 +273,6 @@ Markdown डिफ़ॉल्ट रूप से UTF‑8 है, लेकि�
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करेंगे।
 
-- [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown से HTML Java - Aspose.HTML के साथ बदलें](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [docx को png में बदलें – zip आर्काइव बनाएं C# ट्यूटोरियल](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/hi/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown से HTML Java - Aspose.HTML के साथ बदलें](/html/hi/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [docx को png में बदलें – zip आर्काइव बनाएं C# ट्यूटोरियल](/html/hi/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

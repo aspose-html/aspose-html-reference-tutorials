@@ -236,6 +236,6 @@ Máte další otázky ohledně renderování, licencování nebo optimalizací v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak renderovat HTML do PNG s Aspose – Kompletní průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Jak použít Aspose k renderování HTML do PNG – Krok za krokem](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Jak uložit HTML v C# – Kompletní průvodce s vlastním Resource Handlerem](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Jak renderovat HTML do PNG s Aspose – Kompletní průvodce](/html/cs/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Jak použít Aspose k renderování HTML do PNG – Krok za krokem](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Jak uložit HTML v C# – Kompletní průvodce s vlastním Resource Handlerem](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

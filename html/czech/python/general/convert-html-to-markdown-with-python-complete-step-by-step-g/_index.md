@@ -241,6 +241,6 @@ Máte otázky nebo jste objevili chytrý tip? Zanechte komentář níže a pojď
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown na HTML Java – Převod pomocí Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Jak převést HTML na PDF v Java – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Převod HTML na Markdown v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown na HTML Java – Převod pomocí Aspose.HTML](/html/cs/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Jak převést HTML na PDF v Java – Použití Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)

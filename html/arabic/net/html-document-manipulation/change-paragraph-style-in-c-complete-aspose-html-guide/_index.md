@@ -261,6 +261,6 @@ paragraph.ClassName = "highlight";
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروح خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحميل HTML باستخدام URL في .NET مع Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [تحميل HTML باستخدام خادم بعيد في .NET مع Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [تحميل مستندات HTML بشكل غير متزامن في .NET مع Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
+- [تحميل HTML باستخدام URL في .NET مع Aspose.HTML](/html/ar/net/html-document-manipulation/load-html-using-url/)
+- [تحميل HTML باستخدام خادم بعيد في .NET مع Aspose.HTML](/html/ar/net/html-document-manipulation/load-html-using-remote-server/)
+- [تحميل مستندات HTML بشكل غير متزامن في .NET مع Aspose.HTML](/html/ar/net/html-document-manipulation/load-html-doc-asynchronously/)

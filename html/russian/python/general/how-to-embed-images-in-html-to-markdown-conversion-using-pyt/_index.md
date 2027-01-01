@@ -229,6 +229,6 @@ python embed_html_to_markdown.py
 
 ## Что стоит изучить дальше?
 
-- [Как сохранить HTML как GIF с помощью Aspose.HTML для Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
-- [Как конвертировать HTML в JPEG с помощью Aspose.HTML для Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Как конвертировать HTML в PDF на Java — используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Как сохранить HTML как GIF с помощью Aspose.HTML для Java](/html/ru/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
+- [Как конвертировать HTML в JPEG с помощью Aspose.HTML для Java](/html/ru/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Как конвертировать HTML в PDF на Java — используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -294,6 +294,6 @@ doc = HTMLDocument(raw_html, is_raw_html=True)
 
 以下教程涵盖了与本指南密切相关的主题，帮助你在项目中进一步发挥 API 的潜力并探索替代实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [使用 Aspose.HTML 将 HTML 转换为 Markdown（.NET）](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [使用 Aspose.HTML 将 HTML 转换为 Markdown（Java）](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown 转 HTML（Java） - 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [使用 Aspose.HTML 将 HTML 转换为 Markdown（.NET）](/html/zh/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [使用 Aspose.HTML 将 HTML 转换为 Markdown（Java）](/html/zh/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown 转 HTML（Java） - 使用 Aspose.HTML](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html/)

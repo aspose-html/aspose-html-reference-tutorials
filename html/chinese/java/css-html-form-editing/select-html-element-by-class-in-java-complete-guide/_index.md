@@ -295,6 +295,6 @@ Computed color: rgb(34, 34, 34)
 
 以下教程与本指南紧密相关，能够帮助你在已有技术之上进一步扩展。每篇资源都提供完整可运行的代码示例，并配有逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/zh/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/zh/java/editing-html-documents/edit-html-document-tree/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/zh/java/editing-html-documents/add-inline-css-html-documents/)

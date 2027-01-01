@@ -262,6 +262,6 @@ Probeer het, pas de naamgevingslogica aan op jouw asset‑pipeline, en zie hoe j
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Save SVG Document in Aspose.HTML for Java](/html/nl/java/saving-html-documents/save-svg-document/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convert SVG to PDF in .NET with Aspose.HTML](/html/nl/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

@@ -219,6 +219,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 제공하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Java에서 HTML을 PDF로 변환 – PDF 페이지 크기, 해상도 설정 및 HTML 저장](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [HTML to PDF 튜토리얼: Java로 웹 페이지를 PDF로 변환](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
-- [html to pdf 튜토리얼: Java에서 한 줄로 HTML을 PDF로 변환](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+- [Java에서 HTML을 PDF로 변환 – PDF 페이지 크기, 해상도 설정 및 HTML 저장](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [HTML to PDF 튜토리얼: Java로 웹 페이지를 PDF로 변환](/html/ko/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
+- [html to pdf 튜토리얼: Java에서 한 줄로 HTML을 PDF로 변환](/html/ko/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)

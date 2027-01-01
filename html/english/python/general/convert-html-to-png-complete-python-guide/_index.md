@@ -191,6 +191,6 @@ If you’re curious about other image formats, check out the **save html as png*
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Convert HTML to PNG in .NET with Aspose.HTML](/html/net/html-extensions-and-conversions/convert-html-to-png/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

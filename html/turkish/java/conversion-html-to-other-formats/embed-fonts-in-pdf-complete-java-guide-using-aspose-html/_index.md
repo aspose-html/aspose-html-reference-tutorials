@@ -215,6 +215,6 @@ Aynı **aspose convert html to pdf** mantığı geçerlidir; `PdfSaveOptions` ne
 
 ## İlgili Öğreticiler
 
-- [Aspose.HTML'yi HTML‑to‑PDF Java için Yazı Tiplerini Yapılandırma](/html/english/java/configuring-environment/configure-fonts/)
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [EPUB'yi PDF'ye Dönüştürürken Yazı Tipi Gömme Java'da](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Aspose.HTML'yi HTML‑to‑PDF Java için Yazı Tiplerini Yapılandırma](/html/tr/java/configuring-environment/configure-fonts/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [EPUB'yi PDF'ye Dönüştürürken Yazı Tipi Gömme Java'da](/html/tr/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

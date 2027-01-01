@@ -209,6 +209,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करती हैं।
 
-- [Python में HTML रिसोर्स हैंडलिंग कैसे कॉन्फ़िगर करें और HTML दस्तावेज़ लोड करें](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Python में HTML कैसे पार्स करें – पूर्ण गाइड](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [Python में HTML कैसे लोड करें – चरण‑दर‑चरण गाइड](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [Python में HTML रिसोर्स हैंडलिंग कैसे कॉन्फ़िगर करें और HTML दस्तावेज़ लोड करें](/html/hi/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Python में HTML कैसे पार्स करें – पूर्ण गाइड](/html/hi/python/general/how-to-parse-html-in-python-complete-guide/)
+- [Python में HTML कैसे लोड करें – चरण‑दर‑चरण गाइड](/html/hi/python/general/how-to-load-html-in-python-step-by-step-guide/)

@@ -314,6 +314,6 @@ Miłego kodowania i ciesz się wygodą jednego pliku ZIP, który przenosi całe 
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Custom Resource Handler w C# – Samouczek konwersji HTML do ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [Jak zapisać HTML w C# – Własne handlery zasobów i ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [Jak spakować HTML w C# – Zapisz HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Custom Resource Handler w C# – Samouczek konwersji HTML do ZIP](/html/pl/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [Jak zapisać HTML w C# – Własne handlery zasobów i ZIP](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [Jak spakować HTML w C# – Zapisz HTML do ZIP](/html/pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

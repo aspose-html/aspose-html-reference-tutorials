@@ -259,6 +259,6 @@ public class MarkdownMhtmlConverter {
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Markdown को HTML Java - Aspose.HTML के साथ बदलें](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [HTML को PDF Java में कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java के साथ HTML को MHTML में कैसे बदलें](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Markdown को HTML Java - Aspose.HTML के साथ बदलें](/html/hi/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML को PDF Java में कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java के साथ HTML को MHTML में कैसे बदलें](/html/hi/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

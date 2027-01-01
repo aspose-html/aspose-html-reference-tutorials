@@ -273,6 +273,6 @@ Maintenant que vous avez maîtrisé les bases, envisagez les étapes suivantes�
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Comment modifier du HTML avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Comment interroger du HTML en Java – Tutoriel complet](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Comment convertir du HTML en PDF Java – En utilisant Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Comment modifier du HTML avec Aspose.HTML pour Java](/html/fr/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Comment interroger du HTML en Java – Tutoriel complet](/html/fr/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Comment convertir du HTML en PDF Java – En utilisant Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

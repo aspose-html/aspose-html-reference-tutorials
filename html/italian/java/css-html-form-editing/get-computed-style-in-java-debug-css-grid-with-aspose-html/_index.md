@@ -267,6 +267,6 @@ Buon debugging, e che le tue griglie siano sempre allineate!
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Aggiungere CSS – CSS Inline ai Documenti HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Come Modificare l'Albero del Documento HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Come Modificare CSS - Modifica Avanzata di CSS Esterno con Aspose.HTML per Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Come Aggiungere CSS – CSS Inline ai Documenti HTML in Aspose.HTML per Java](/html/it/java/editing-html-documents/add-inline-css-html-documents/)
+- [Come Modificare l'Albero del Documento HTML in Aspose.HTML per Java](/html/it/java/editing-html-documents/edit-html-document-tree/)
+- [Come Modificare CSS - Modifica Avanzata di CSS Esterno con Aspose.HTML per Java](/html/it/java/editing-html-documents/advanced-external-css-editing/)

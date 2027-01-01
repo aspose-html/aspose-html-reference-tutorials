@@ -244,6 +244,6 @@ python change_title.py
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 Aspose.Html 保存 HTML – 完整 C# 指南](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [如何在 C# 中保存 HTML – 使用自定义资源处理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [如何将 HTML 渲染为 PNG – 完整分步指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [如何使用 Aspose.Html 保存 HTML – 完整 C# 指南](/html/zh/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [如何在 C# 中保存 HTML – 使用自定义资源处理器的完整指南](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [如何将 HTML 渲染为 PNG – 完整分步指南](/html/zh/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)

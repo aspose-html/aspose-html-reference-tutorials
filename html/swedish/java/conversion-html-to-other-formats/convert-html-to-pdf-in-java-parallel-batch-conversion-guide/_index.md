@@ -212,6 +212,6 @@ Har du frågor om prestandaoptimering eller att lägga till vattenstämplar? Lä
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera HTML till PDF Java – Konfigurera miljö i Aspose.HTML](/html/english/java/configuring-environment/)
-- [Hur man konverterar HTML till PDF Java – Ställ in sidmarginaler med Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Fixed thread pool java – Parallell HTML‑rengöring med ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Konvertera HTML till PDF Java – Konfigurera miljö i Aspose.HTML](/html/sv/java/configuring-environment/)
+- [Hur man konverterar HTML till PDF Java – Ställ in sidmarginaler med Aspose.HTML](/html/sv/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Fixed thread pool java – Parallell HTML‑rengöring med ExecutorService](/html/sv/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

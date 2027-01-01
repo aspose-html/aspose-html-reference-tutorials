@@ -195,6 +195,6 @@ A continuación, explora temas relacionados como **read html file java** con Jso
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cargar documento HTML Java – Guía completa con XPath y CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Iterar NodeList Java – Leer HTML y obtener src de imagen](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Cómo usar XPath en Java – Leer HTML y extraer texto](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [Cargar documento HTML Java – Guía completa con XPath y CSS](/html/es/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Iterar NodeList Java – Leer HTML y obtener src de imagen](/html/es/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Cómo usar XPath en Java – Leer HTML y extraer texto](/html/es/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

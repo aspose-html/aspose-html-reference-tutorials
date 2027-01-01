@@ -175,6 +175,6 @@ public class SandboxDemo {
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを扱っています。各リソースには、完全な動作コード例と段階的な解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java における高 DPI レンダリング – カスタムユーザーエージェントでウェブページのスクリーンショットを取得](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [HTML の読み込み、デバイス DPI の設定、背景色の取得方法](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Java で HTML ファイルを作成し、ネットワークサービスを設定する (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Java における高 DPI レンダリング – カスタムユーザーエージェントでウェブページのスクリーンショットを取得](/html/ja/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [HTML の読み込み、デバイス DPI の設定、背景色の取得方法](/html/ja/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Java で HTML ファイルを作成し、ネットワークサービスを設定する (Aspose.HTML)](/html/ja/java/configuring-environment/setup-network-service/)

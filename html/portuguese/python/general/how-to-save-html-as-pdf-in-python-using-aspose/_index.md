@@ -256,6 +256,6 @@ Feliz codificação, e aproveite a saída de PDF confiável que seus scripts Pyt
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Converter HTML para PDF com Aspose.HTML – Guia completo passo a passo](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Converter HTML para PDF com Aspose.HTML – Guia completo de manipulação](/html/english/)
-- [Converter HTML para PDF em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Converter HTML para PDF com Aspose.HTML – Guia completo passo a passo](/html/pt/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Converter HTML para PDF com Aspose.HTML – Guia completo de manipulação](/html/pt/)
+- [Converter HTML para PDF em .NET com Aspose.HTML](/html/pt/net/html-extensions-and-conversions/convert-html-to-pdf/)

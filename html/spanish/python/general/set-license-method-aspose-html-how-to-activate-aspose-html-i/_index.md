@@ -245,6 +245,6 @@ Experimenta con diferentes entradas HTML, incrusta CSS o integra la conversión 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Aplicar licencia medida en .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [Aplicar licencia medida en .NET con Aspose.HTML](/html/es/net/licensing-and-initialization/apply-metered-license/)
 - [Tutorial y ejemplo completo de Aspose.HTML para .NET](/html/indonesian/net/)
 - [Tutorial completo y ejemplos de Aspose.HTML para .NET](/html/italian/net/)

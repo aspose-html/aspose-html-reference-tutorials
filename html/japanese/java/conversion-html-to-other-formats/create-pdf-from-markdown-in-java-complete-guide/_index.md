@@ -224,6 +224,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Markdown to HTML Java - Aspose.HTMLで変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [HTMLをPDFに変換する方法 Java – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML を使用して HTML‑to‑PDF Java のフォントを設定する方法](/html/english/java/configuring-environment/configure-fonts/)
+- [Markdown to HTML Java - Aspose.HTMLで変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTMLをPDFに変換する方法 Java – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML を使用して HTML‑to‑PDF Java のフォントを設定する方法](/html/ja/java/configuring-environment/configure-fonts/)

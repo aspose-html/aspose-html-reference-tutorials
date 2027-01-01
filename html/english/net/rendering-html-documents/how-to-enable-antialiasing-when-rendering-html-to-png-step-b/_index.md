@@ -279,6 +279,6 @@ If you hit any snags or have ideas for extensions, feel free to drop a comment b
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/java/converting-html-to-various-image-formats/convert-html-to-png/)

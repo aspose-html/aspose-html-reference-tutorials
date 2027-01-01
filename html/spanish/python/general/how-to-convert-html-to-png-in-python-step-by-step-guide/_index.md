@@ -290,6 +290,6 @@ Siéntete libre de experimentar con opciones adicionales de `imgkit` —como `zo
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir HTML a PNG – Guía completa de Python](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [Convertir HTML a PNG en Python – Guía completa de guardado en streaming](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [Convertir SVG a PNG en Python usando Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [Convertir HTML a PNG – Guía completa de Python](/html/es/python/general/convert-html-to-png-complete-python-guide/)
+- [Convertir HTML a PNG en Python – Guía completa de guardado en streaming](/html/es/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [Convertir SVG a PNG en Python usando Aspose.HTML](/html/es/python/general/convert-svg-to-png-in-python-using-aspose-html/)

@@ -198,6 +198,6 @@ Converter.convert(html_path, pdf_path, options)
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML를 사용해 HTML을 PDF로 변환 – 전체 단계별 가이드](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Java에서 HTML을 PDF로 변환 – Aspose.HTML로 페이지 여백 설정](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML를 사용해 HTML을 PDF로 변환 – 전체 단계별 가이드](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Java에서 HTML을 PDF로 변환 – Aspose.HTML로 페이지 여백 설정](/html/ko/java/advanced-usage/css-extensions-adding-title-page-number/)

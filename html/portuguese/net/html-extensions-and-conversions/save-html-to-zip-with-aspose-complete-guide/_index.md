@@ -220,6 +220,6 @@ Juntando tudo, aqui está um programa autônomo que você pode copiar para `Prog
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Salvar HTML como ZIP – Tutorial Completo em C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Salvar HTML em ZIP em C# – Exemplo Completo em Memória](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [Como Compactar HTML em C# – Salvar HTML em ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Salvar HTML como ZIP – Tutorial Completo em C#](/html/pt/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Salvar HTML em ZIP em C# – Exemplo Completo em Memória](/html/pt/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Como Compactar HTML em C# – Salvar HTML em ZIP](/html/pt/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

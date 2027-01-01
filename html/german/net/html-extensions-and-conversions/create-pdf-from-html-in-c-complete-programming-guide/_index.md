@@ -233,6 +233,6 @@ Nach dem Ausführen des Beispiels öffnen Sie `output.pdf` mit einem beliebigen 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [PDF aus HTML erstellen – C# Schritt‑für‑Schritt‑Anleitung](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [HTML zu PDF konvertieren in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML‑Dokument mit formatiertem Text erstellen und als PDF exportieren – Vollständige Anleitung](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [PDF aus HTML erstellen – C# Schritt‑für‑Schritt‑Anleitung](/html/de/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [HTML zu PDF konvertieren in .NET mit Aspose.HTML](/html/de/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML‑Dokument mit formatiertem Text erstellen und als PDF exportieren – Vollständige Anleitung](/html/de/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

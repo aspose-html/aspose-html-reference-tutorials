@@ -358,6 +358,6 @@ class Template {
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Come modificare HTML usando Aspose.HTML per Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Convertire HTML in Stringa usando Aspose.HTML per Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Come convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Come modificare HTML usando Aspose.HTML per Java](/html/it/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Convertire HTML in Stringa usando Aspose.HTML per Java](/html/it/java/editing-html-documents/manage-inner-outer-html-properties/)

@@ -224,6 +224,6 @@ options.resource_handling_event_handler = lambda sender, args: \
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれ、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose HTMLのカスタムリソースハンドラ – ストリーム保存ガイド](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [JavaScriptをサンドボックス化する方法 – 完全なAspose.HTMLガイド](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [Aspose.HTMLでHTMLをPDFにレンダリング – ステップバイステップガイド](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Aspose HTMLのカスタムリソースハンドラ – ストリーム保存ガイド](/html/ja/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [JavaScriptをサンドボックス化する方法 – 完全なAspose.HTMLガイド](/html/ja/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [Aspose.HTMLでHTMLをPDFにレンダリング – ステップバイステップガイド](/html/ja/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

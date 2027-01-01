@@ -231,6 +231,6 @@ Buon coding, e che i tuoi PDF siano sempre lucidi quanto il tuo HTML!
 
 Le seguenti guide trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convertire HTML in PDF Java – Configurare l'Ambiente in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Convertire HTML in PDF – Esecuzione di Richieste Web in Aspose.HTML per Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [Come Convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convertire HTML in PDF Java – Configurare l'Ambiente in Aspose.HTML](/html/it/java/configuring-environment/)
+- [Convertire HTML in PDF – Esecuzione di Richieste Web in Aspose.HTML per Java](/html/it/java/message-handling-networking/web-request-execution/)

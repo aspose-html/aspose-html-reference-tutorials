@@ -243,6 +243,6 @@ Vous pouvez voir que seuls les deux paragraphes et le lien hypertexte sont prés
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment définir le décalage lors de la conversion de HTML en Markdown en Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-- [Markdown vers HTML Java - Convertir avec Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Convertir HTML en Markdown – Guide complet C#](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- [Comment définir le décalage lors de la conversion de HTML en Markdown en Java](/html/fr/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Markdown vers HTML Java - Convertir avec Aspose.HTML](/html/fr/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convertir HTML en Markdown – Guide complet C#](/html/fr/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)

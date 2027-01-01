@@ -225,6 +225,6 @@ Aspose.HTML, PDF/A uyumluluğu veya performans ayarlamaları hakkında daha fazl
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Fontları Yapılandırma](/html/english/java/configuring-environment/configure-fonts/)
-- [HTML'den PDF Oluşturma – Aspose.HTML for Java'da Kullanıcı Stil Sayfası Ayarlama](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/tr/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Fontları Yapılandırma](/html/tr/java/configuring-environment/configure-fonts/)
+- [HTML'den PDF Oluşturma – Aspose.HTML for Java'da Kullanıcı Stil Sayfası Ayarlama](/html/tr/java/configuring-environment/set-user-style-sheet/)

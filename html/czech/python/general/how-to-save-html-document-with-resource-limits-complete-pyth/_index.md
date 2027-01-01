@@ -258,6 +258,6 @@ Máte otázky nebo případ, ve kterém jste uvízli? Zanechte komentář níže
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Uložit HTML dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Uložit HTML dokument v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-html-document/)

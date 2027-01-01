@@ -269,6 +269,6 @@ A: Пагинация — отдельная задача. Отрисовыва�
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
-- [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Merge HTML with Json in .NET with Aspose.HTML](/html/ru/net/html-document-manipulation/merge-html-with-json/)
+- [Merge HTML with XML in .NET with Aspose.HTML](/html/ru/net/html-document-manipulation/merge-html-with-xml/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/ru/java/editing-html-documents/edit-html-document-tree/)

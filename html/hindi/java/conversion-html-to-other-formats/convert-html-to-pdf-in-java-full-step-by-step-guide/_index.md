@@ -223,6 +223,6 @@ Aspose.HTML स्वचालित रूप से `pageNumber` और `total
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करती हैं।
 
-- [Java में HTML को PDF में बदलें – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/english/java/configuring-environment/)
-- [Java में HTML को PDF में कैसे बदलें - Aspose.HTML के साथ पेज मार्जिन सेट करें](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Java में HTML को PDF में बदलें – पेज साइज सेटिंग्स के साथ चरण‑दर‑चरण गाइड](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Java में HTML को PDF में बदलें – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/hi/java/configuring-environment/)
+- [Java में HTML को PDF में कैसे बदलें - Aspose.HTML के साथ पेज मार्जिन सेट करें](/html/hi/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Java में HTML को PDF में बदलें – पेज साइज सेटिंग्स के साथ चरण‑दर‑चरण गाइड](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

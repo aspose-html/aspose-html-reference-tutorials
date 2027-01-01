@@ -273,6 +273,6 @@ class Program
 
 ## 相关教程
 
-- [如何将 HTML 渲染为 PNG – 完整 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [从 HTML 创建 PNG – 完整 C# 渲染指南](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [如何将 HTML 渲染为 PNG – 完整 C# 指南](/html/zh/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/zh/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [从 HTML 创建 PNG – 完整 C# 渲染指南](/html/zh/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

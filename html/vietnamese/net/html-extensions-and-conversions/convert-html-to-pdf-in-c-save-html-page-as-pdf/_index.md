@@ -264,6 +264,6 @@ Có câu hỏi hoặc tình huống khó khăn? Để lại bình luận, và ch
 
 ## Hướng dẫn liên quan
 
-- [Chuyển đổi HTML sang PDF trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Chuyển đổi EPUB sang PDF trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn đầy đủ](/html/english/)
+- [Chuyển đổi HTML sang PDF trong .NET với Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Chuyển đổi EPUB sang PDF trong .NET với Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn đầy đủ](/html/vi/)

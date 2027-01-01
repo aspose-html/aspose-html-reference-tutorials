@@ -188,6 +188,6 @@ Happy coding, and may your PDFs stay watermark‑free!
 
 ## Related Tutorials
 
-- [Aspose.HTML の .NET でメータード ライセンスを適用](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップ ガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose.HTML の Java Runtime Service でタイムアウトを設定する方法](/html/english/java/configuring-environment/configure-runtime-service/)
+- [Aspose.HTML の .NET でメータード ライセンスを適用](/html/ja/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップ ガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.HTML の Java Runtime Service でタイムアウトを設定する方法](/html/ja/java/configuring-environment/configure-runtime-service/)

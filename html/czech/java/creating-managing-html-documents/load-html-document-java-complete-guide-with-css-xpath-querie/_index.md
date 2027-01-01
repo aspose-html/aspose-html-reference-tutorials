@@ -250,6 +250,6 @@ Pokud narazíte na nějaké potíže nebo máte nápady, jak tento vzor rozší�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Načtení HTML dokumentů z URL v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Načtení HTML dokumentů ze streamu s Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Načtení HTML dokumentů z URL v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Načtení HTML dokumentů ze streamu s Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-file/)

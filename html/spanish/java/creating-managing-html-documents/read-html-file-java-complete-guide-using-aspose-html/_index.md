@@ -278,6 +278,6 @@ Ahora puedes adaptar este patrón para raspar menús, extraer metaetiquetas o in
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funcionalidades adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/es/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Query HTML in Java – Complete Tutorial](/html/es/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/es/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

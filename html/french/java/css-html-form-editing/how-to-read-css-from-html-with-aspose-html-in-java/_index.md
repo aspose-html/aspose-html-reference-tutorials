@@ -263,6 +263,6 @@ Bon codage, et n'hésitez pas à expérimenter avec différents sélecteurs et p
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment obtenir le CSS en Java – Récupérer le style calculé avec Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
-- [comment lire le css en Java – Guide complet avec Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
-- [Obtenir le style calculé Java – Extraire la couleur d'arrière-plan depuis HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [Comment obtenir le CSS en Java – Récupérer le style calculé avec Aspose.HTML](/html/fr/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
+- [comment lire le css en Java – Guide complet avec Aspose.HTML](/html/fr/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
+- [Obtenir le style calculé Java – Extraire la couleur d'arrière-plan depuis HTML](/html/fr/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)

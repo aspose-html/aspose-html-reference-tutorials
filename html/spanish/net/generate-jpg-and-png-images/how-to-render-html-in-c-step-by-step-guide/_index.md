@@ -274,6 +274,6 @@ Después de ejecutar el programa, abre `render.png`. Deberías ver la página or
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/es/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/es/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/es/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

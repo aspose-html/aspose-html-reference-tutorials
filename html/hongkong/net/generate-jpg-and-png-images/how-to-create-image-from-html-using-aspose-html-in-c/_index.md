@@ -210,6 +210,6 @@ foreach (var htmlFile in Directory.GetFiles(inputFolder, "*.html"))
 
 以下教學涵蓋與本指南技術密切相關的主題，並以完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML to Image Tutorial – Render HTML to PNG in C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Create PNG from HTML with Aspose.Html – Step‑by‑Step Guide](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML to Image Tutorial – Render HTML to PNG in C#](/html/zh-hant/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Create PNG from HTML with Aspose.Html – Step‑by‑Step Guide](/html/zh-hant/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)

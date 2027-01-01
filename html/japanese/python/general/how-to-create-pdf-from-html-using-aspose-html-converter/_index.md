@@ -204,6 +204,6 @@ for filename in os.listdir(folder):
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [JavaでHTMLをPDFに変換する方法 – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose の使用方法 – JavaでHTMLをPDFにバッチ変換](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-- [Aspose.HTMLでHTMLをPDFに変換 – 完全操作ガイド](/html/english/)
+- [JavaでHTMLをPDFに変換する方法 – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose の使用方法 – JavaでHTMLをPDFにバッチ変換](/html/ja/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Aspose.HTMLでHTMLをPDFに変換 – 完全操作ガイド](/html/ja/)

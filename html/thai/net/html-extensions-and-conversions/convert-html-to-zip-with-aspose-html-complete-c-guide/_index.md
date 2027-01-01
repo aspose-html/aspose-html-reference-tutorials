@@ -332,6 +332,6 @@ Aspose.HTML จะพยายามดาวน์โหลดทรัพย�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ.
 
-- [วิธีบันทึก HTML ใน C# – คู่มือฉบับสมบูรณ์โดยใช้ Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [สร้าง HTML จากสตริงใน C# – คู่มือ Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [อ่านไฟล์ ZIP ใน Java – บทแนะนำ Aspose.HTML Message Handler](/html/english/java/handling-zip-files/zip-archive-message-handler/)
+- [วิธีบันทึก HTML ใน C# – คู่มือฉบับสมบูรณ์โดยใช้ Custom Resource Handler](/html/th/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [สร้าง HTML จากสตริงใน C# – คู่มือ Custom Resource Handler](/html/th/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [อ่านไฟล์ ZIP ใน Java – บทแนะนำ Aspose.HTML Message Handler](/html/th/java/handling-zip-files/zip-archive-message-handler/)

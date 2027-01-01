@@ -297,6 +297,6 @@ Most már mindent megtanultál, amire szükséged van ahhoz, hogy **egyedi erőf
 
 A következő oktatóanyagok szorosan kapcsolódó témákat dolgoznak fel, amelyek tovább építenek a jelen útmutatóban bemutatott technikákra. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/hu/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [How to Zip HTML in C# – Save HTML to Zip](/html/hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

@@ -242,6 +242,6 @@ Anda dapat melihat bahwa hanya dua paragraf dan hyperlink yang ada—tepat apa y
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Convert HTML to Markdown – Complete C# Guide](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- [How to Set Offset When Converting HTML to Markdown in Java](/html/id/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/id/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert HTML to Markdown – Complete C# Guide](/html/id/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)

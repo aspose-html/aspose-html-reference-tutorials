@@ -218,6 +218,6 @@ public class LinkUpdater {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικό θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να χρησιμοποιήσετε CSS σε Java – Φόρτωση HTML, Καταμέτρηση Συνδέσμων & Αξιολόγηση XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
-- [Πώς να Αναλύσετε HTML σε Java – Εξαγωγή Κειμένου από Άρθρα HTML](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Δημιουργία νέου στοιχείου html με Java – Πλήρης Οδηγός Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Πώς να χρησιμοποιήσετε CSS σε Java – Φόρτωση HTML, Καταμέτρηση Συνδέσμων & Αξιολόγηση XPath](/html/el/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
+- [Πώς να Αναλύσετε HTML σε Java – Εξαγωγή Κειμένου από Άρθρα HTML](/html/el/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Δημιουργία νέου στοιχείου html με Java – Πλήρης Οδηγός Aspose.HTML](/html/el/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

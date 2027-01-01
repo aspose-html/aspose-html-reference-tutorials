@@ -307,6 +307,6 @@ Experimentera med olika resurskällor och komprimeringsinställningar för att a
 
 Följande tutorials täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara HTML som ZIP – Komplett C#‑tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Skapa HTML från sträng i C# – Guide för anpassad resurs‑hanterare](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Spara HTML som ZIP – Komplett C#‑tutorial](/html/sv/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hanterare](/html/sv/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Skapa HTML från sträng i C# – Guide för anpassad resurs‑hanterare](/html/sv/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

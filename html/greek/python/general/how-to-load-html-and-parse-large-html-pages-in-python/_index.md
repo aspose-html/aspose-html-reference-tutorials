@@ -236,6 +236,6 @@ H2: Installation
 
 Οι παρακάτω οδηγοί καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να διαμορφώσετε τη διαχείριση πόρων HTML σε Python και να φορτώσετε ένα έγγραφο HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Φόρτωση αρχείου HTML με Python – Ορισμός μέγιστου βάθους & Ανάλυση μεγάλων αρχείων](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [Πώς να περιορίσετε τους πόρους σε Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [Πώς να διαμορφώσετε τη διαχείριση πόρων HTML σε Python και να φορτώσετε ένα έγγραφο HTML](/html/el/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Φόρτωση αρχείου HTML με Python – Ορισμός μέγιστου βάθους & Ανάλυση μεγάλων αρχείων](/html/el/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [Πώς να περιορίσετε τους πόρους σε Aspose.HTML Python](/html/el/python/general/how-to-limit-resources-in-aspose-html-python/)

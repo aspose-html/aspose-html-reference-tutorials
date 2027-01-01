@@ -283,6 +283,6 @@ R : Fournissez une URI de base lors de l’appel à `Open`, par ex., `doc.Open
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer du HTML en C# – Guide complet utilisant un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Convertir du HTML en PDF avec .NET et Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Convertir du SVG en PDF avec .NET et Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Comment enregistrer du HTML en C# – Guide complet utilisant un gestionnaire de ressources personnalisé](/html/fr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Convertir du HTML en PDF avec .NET et Aspose.HTML](/html/fr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convertir du SVG en PDF avec .NET et Aspose.HTML](/html/fr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

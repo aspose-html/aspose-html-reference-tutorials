@@ -253,6 +253,6 @@ print(f"Conversion complete: '{OUTPUT_PATH}' has been created.")
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並探索其他實作方式：
 
-- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整步驟指南](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
-- [.NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整步驟指南](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/zh-hant/)
+- [.NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf/)

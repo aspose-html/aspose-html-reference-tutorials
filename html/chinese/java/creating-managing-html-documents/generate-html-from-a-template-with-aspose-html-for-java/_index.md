@@ -253,6 +253,6 @@ HTML generation complete. Check populated.html.
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose.HTML for Java 生成新 HTML 文档](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 JPEG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [使用 Aspose.HTML for Java 生成新 HTML 文档](/html/zh/java/creating-managing-html-documents/generate-new-html-documents/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 JPEG](/html/zh/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

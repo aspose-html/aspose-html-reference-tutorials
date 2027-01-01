@@ -240,6 +240,6 @@ Visit [our site](https://example.com) for more info.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Convert HTML to Markdown – Complete C# Guide](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- [How to Set Offset When Converting HTML to Markdown in Java](/html/ar/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/ar/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert HTML to Markdown – Complete C# Guide](/html/ar/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)

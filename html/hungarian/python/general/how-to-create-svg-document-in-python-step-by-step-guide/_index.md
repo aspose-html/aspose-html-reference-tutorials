@@ -228,6 +228,6 @@ Nyugodtan kísérletezz különböző alakzatokkal, színekkel és méretekkel. 
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
-- [SVG dokumentumok létrehozása és kezelése az Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [SVG dokumentum mentése az Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-svg-document/)
-- [Hogyan konvertáljunk SVG-t – Teljes útmutató az Aspose HTML Converter használatával](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
+- [SVG dokumentumok létrehozása és kezelése az Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [SVG dokumentum mentése az Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/save-svg-document/)
+- [Hogyan konvertáljunk SVG-t – Teljes útmutató az Aspose HTML Converter használatával](/html/hu/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)

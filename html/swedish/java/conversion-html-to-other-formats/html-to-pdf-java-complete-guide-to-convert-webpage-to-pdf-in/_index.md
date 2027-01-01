@@ -263,6 +263,6 @@ Prova, justera stilen, och låt biblioteket hantera det tunga.
 
 ## Relaterade handledningar
 
-- [Konvertera HTML till PDF Java – Konfigurera miljö i Aspose.HTML](/html/english/java/configuring-environment/)
-- [Hur man konverterar HTML till PDF Java – Ställ in sidmarginaler med Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Konvertera HTML till PDF i Java – Steg‑för‑steg‑guide med sidstorleksinställningar](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Konvertera HTML till PDF Java – Konfigurera miljö i Aspose.HTML](/html/sv/java/configuring-environment/)
+- [Hur man konverterar HTML till PDF Java – Ställ in sidmarginaler med Aspose.HTML](/html/sv/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Konvertera HTML till PDF i Java – Steg‑för‑steg‑guide med sidstorleksinställningar](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

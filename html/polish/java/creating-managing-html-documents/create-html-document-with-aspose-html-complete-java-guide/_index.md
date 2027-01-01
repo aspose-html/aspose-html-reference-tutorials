@@ -209,6 +209,6 @@ Masz pytania lub ciekawy przypadek użycia, którym chciałbyś się podzielić?
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz krok po kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Tworzenie dokumentu HTML w Javie z wewnętrznym CSS przy użyciu Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Zapisz dokument HTML w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Tworzenie dokumentu HTML w Javie z wewnętrznym CSS przy użyciu Aspose.HTML](/html/pl/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Java](/html/pl/java/editing-html-documents/edit-html-document-tree/)
+- [Zapisz dokument HTML w Aspose.HTML dla Java](/html/pl/java/saving-html-documents/save-html-document/)

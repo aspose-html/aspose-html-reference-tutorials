@@ -256,6 +256,6 @@ class Program
 
 以下教程与本指南紧密相关，帮助你在实际项目中进一步掌握 API 功能并探索替代实现方式，每篇都附有完整代码示例和逐步解释。
 
-- [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Save HTML as ZIP – Complete C# Tutorial](/html/zh/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/zh/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [How to Zip HTML in C# – Save HTML to Zip](/html/zh/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

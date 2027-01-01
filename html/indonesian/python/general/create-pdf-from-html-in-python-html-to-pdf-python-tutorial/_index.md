@@ -219,6 +219,6 @@ Selamat coding, dan nikmati mengubah halaman web menjadi PDF yang elegan!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Manipulasi Lengkap](/html/english/)
-- [Konversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Buat PDF dari HTML – Panduan Langkah‑per‑Langkah C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Manipulasi Lengkap](/html/id/)
+- [Konversi HTML ke PDF di .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Buat PDF dari HTML – Panduan Langkah‑per‑Langkah C#](/html/id/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

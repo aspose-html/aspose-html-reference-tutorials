@@ -290,6 +290,6 @@ Passen Sie die Pfade gerne an, probieren Sie verschiedene Elemente aus, oder sog
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man den HTML-Dokumentbaum in Aspose.HTML für Java bearbeitet](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Element zum Body hinzufügen mit Aspose.HTML für Java unter Verwendung eines DOM-Mutationsbeobachters](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [HTML-Dokumente aus Datei in Aspose.HTML für Java laden](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Wie man den HTML-Dokumentbaum in Aspose.HTML für Java bearbeitet](/html/de/java/editing-html-documents/edit-html-document-tree/)
+- [Element zum Body hinzufügen mit Aspose.HTML für Java unter Verwendung eines DOM-Mutationsbeobachters](/html/de/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [HTML-Dokumente aus Datei in Aspose.HTML für Java laden](/html/de/java/creating-managing-html-documents/load-html-documents-from-file/)

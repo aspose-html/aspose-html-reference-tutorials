@@ -238,6 +238,6 @@ Acabas de aprender **how to download icons** de un documento HTML usando Python 
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cómo convertir HTML a JPEG usando Aspose.HTML para Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/edit-html-document-tree/)
+- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cómo convertir HTML a JPEG usando Aspose.HTML para Java](/html/es/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

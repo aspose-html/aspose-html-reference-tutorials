@@ -273,6 +273,6 @@ Nous avons couvert **how to edit SVG** avec Python depuis le départ : charger
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités d’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment convertir SVG en XPS avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Comment convertir SVG en XPS avec Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Convertir SVG en PDF avec Aspose.HTML pour .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Rendre le document SVG en PNG avec Aspose.HTML pour .NET](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)

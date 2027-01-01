@@ -239,6 +239,6 @@ Van kérdésed vagy szeretnél egy izgalmas felhasználási esetet megosztani? �
 
 ## Mi legyen a következő tanulnivalód?
 
-- [Hogyan szerkesszük a HTML dokumentum fát az Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hogyan konvertáljunk HTML‑t JPEG‑re az Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Hogyan szerkesszük a HTML dokumentum fát az Aspose.HTML for Java‑ban](/html/hu/java/editing-html-documents/edit-html-document-tree/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hogyan konvertáljunk HTML‑t JPEG‑re az Aspose.HTML for Java segítségével](/html/hu/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

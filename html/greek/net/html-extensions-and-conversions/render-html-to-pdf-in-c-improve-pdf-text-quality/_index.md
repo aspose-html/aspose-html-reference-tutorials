@@ -240,6 +240,6 @@ namespace HtmlToPdfDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Εγγράφου HTML με Στυλιζαρισμένο Κείμενο και Εξαγωγή σε PDF – Πλήρης Οδηγός](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Διαχείρισης](/html/english/)
-- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Δημιουργία Εγγράφου HTML με Στυλιζαρισμένο Κείμενο και Εξαγωγή σε PDF – Πλήρης Οδηγός](/html/el/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Διαχείρισης](/html/el/)
+- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)

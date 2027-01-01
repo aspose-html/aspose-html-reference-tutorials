@@ -259,6 +259,6 @@ En este tutorial cubrimos **cómo establecer max_handling_depth** en Aspose.HTML
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Manejo de mensajes y redes en Aspose.HTML para Java](/html/english/java/message-handling-networking/)
-- [Cómo agregar un manejador con Aspose.HTML para Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Manejo de datos y gestión de flujos en Aspose.HTML para Java](/html/english/java/data-handling-stream-management/)
+- [Manejo de mensajes y redes en Aspose.HTML para Java](/html/es/java/message-handling-networking/)
+- [Cómo agregar un manejador con Aspose.HTML para Java](/html/es/java/message-handling-networking/custom-message-handler/)
+- [Manejo de datos y gestión de flujos en Aspose.HTML para Java](/html/es/java/data-handling-stream-management/)

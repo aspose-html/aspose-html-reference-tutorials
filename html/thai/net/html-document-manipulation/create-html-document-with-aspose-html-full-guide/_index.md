@@ -233,6 +233,6 @@ class Program
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [สร้างเอกสาร HTML ด้วย Java พร้อม CSS ภายในโดยใช้ Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [เพิ่มองค์ประกอบลงใน Body ด้วย Aspose.HTML สำหรับ Java โดยใช้ DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [สร้างเอกสาร HTML พร้อมข้อความจัดรูปแบบและส่งออกเป็น PDF – คู่มือเต็ม](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [สร้างเอกสาร HTML ด้วย Java พร้อม CSS ภายในโดยใช้ Aspose.HTML](/html/th/java/editing-html-documents/implement-internal-css-html-documents/)
+- [เพิ่มองค์ประกอบลงใน Body ด้วย Aspose.HTML สำหรับ Java โดยใช้ DOM Mutation Observer](/html/th/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [สร้างเอกสาร HTML พร้อมข้อความจัดรูปแบบและส่งออกเป็น PDF – คู่มือเต็ม](/html/th/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

@@ -274,5 +274,5 @@ Ahora tienes una solución completa de extremo a extremo para **convertir HTML a
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convert HTML to PDF in Python – complete guide with Markdown export](/html/english/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
-- [Convert HTML to PDF in Python using Aspose HTML Converter](/html/english/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)
+- [Convert HTML to PDF in Python – complete guide with Markdown export](/html/es/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
+- [Convert HTML to PDF in Python using Aspose HTML Converter](/html/es/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)

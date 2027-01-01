@@ -235,6 +235,6 @@ String description = doc.querySelector("meta[name='description']").getAttribute(
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूरी कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लानेशन शामिल है, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Load HTML Documents from URL in Aspose.HTML for Java](/html/hi/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/hi/java/creating-managing-html-documents/handle-document-load-events/)
+- [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/hi/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

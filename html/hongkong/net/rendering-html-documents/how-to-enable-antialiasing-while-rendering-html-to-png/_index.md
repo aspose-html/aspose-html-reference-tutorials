@@ -228,6 +228,6 @@ ConvertHtmlToPng("sample.html", "output.png");
 
 以下教學與本指南緊密相關，能進一步深化您對相關技術的掌握。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您在專案中探索更多 API 功能與替代實作方式。
 
-- [如何使用 Aspose 渲染 HTML 為 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [如何渲染 HTML 為 PNG – 完整步驟指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-- [如何在將 HTML 轉換為 PNG 時設定 DPI – 完整指南](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
+- [如何使用 Aspose 渲染 HTML 為 PNG – 完整指南](/html/zh-hant/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [如何渲染 HTML 為 PNG – 完整步驟指南](/html/zh-hant/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [如何在將 HTML 轉換為 PNG 時設定 DPI – 完整指南](/html/zh-hant/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)

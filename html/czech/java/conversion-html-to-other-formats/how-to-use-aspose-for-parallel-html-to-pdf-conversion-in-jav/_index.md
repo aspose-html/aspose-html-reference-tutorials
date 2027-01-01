@@ -243,6 +243,6 @@ Jste připraveni na další krok? Zkuste přidat vlastní CSS, vložit fonty neb
 
 ## Související tutoriály
 
-- [Jak používat Aspose.HTML k nastavení fontů pro HTML‑to‑PDF v Javě](/html/english/java/configuring-environment/configure-fonts/)
-- [Jak nastavit časový limit – Správa síťového timeoutu v Aspose.HTML pro Java](/html/english/java/message-handling-networking/network-timeout/)
-- [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak používat Aspose.HTML k nastavení fontů pro HTML‑to‑PDF v Javě](/html/cs/java/configuring-environment/configure-fonts/)
+- [Jak nastavit časový limit – Správa síťového timeoutu v Aspose.HTML pro Java](/html/cs/java/message-handling-networking/network-timeout/)
+- [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)

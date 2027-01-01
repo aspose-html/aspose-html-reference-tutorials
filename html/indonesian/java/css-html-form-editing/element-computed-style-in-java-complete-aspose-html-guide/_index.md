@@ -182,6 +182,6 @@ Selamat coding, dan silakan tinggalkan pertanyaan atau variasi Anda di komentar 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [memilih elemen berdasarkan kelas di Java – Panduan Lengkap](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/id/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [memilih elemen berdasarkan kelas di Java – Panduan Lengkap](/html/id/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/editing-html-documents/add-inline-css-html-documents/)

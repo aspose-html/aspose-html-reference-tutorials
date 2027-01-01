@@ -243,6 +243,6 @@ O que vem a seguir? Experimente adicionar:
 
 ## Tutoriais relacionados
 
-- [Converter HTML para PDF no .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Converter EPUB para PDF no .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Converter SVG para PDF no .NET com Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Converter HTML para PDF no .NET com Aspose.HTML](/html/pt/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Converter EPUB para PDF no .NET com Aspose.HTML](/html/pt/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Converter SVG para PDF no .NET com Aspose.HTML](/html/pt/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

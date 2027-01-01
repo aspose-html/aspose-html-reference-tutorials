@@ -225,6 +225,6 @@ Tyto tři kroky vám poskytují robustní vzor pro zpracování **velkých HTML 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/cs/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/cs/net/html-document-manipulation/load-html-using-url/)
+- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/cs/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

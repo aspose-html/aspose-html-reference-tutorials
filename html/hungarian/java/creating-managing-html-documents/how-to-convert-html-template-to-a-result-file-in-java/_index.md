@@ -278,6 +278,6 @@ Most már szilárd alapod van a **HTML sablon konvertálás** feladatokhoz Java�
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [HTML dokumentum létrehozása Java‑val – JSON lekérése és tartalom generálása](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [HTML konvertálása PDF‑re Java‑val – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML konvertálása String‑gé Aspose.HTML for Java‑val](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [HTML dokumentum létrehozása Java‑val – JSON lekérése és tartalom generálása](/html/hu/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [HTML konvertálása PDF‑re Java‑val – Aspose.HTML for Java használata](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML konvertálása String‑gé Aspose.HTML for Java‑val](/html/hu/java/editing-html-documents/manage-inner-outer-html-properties/)

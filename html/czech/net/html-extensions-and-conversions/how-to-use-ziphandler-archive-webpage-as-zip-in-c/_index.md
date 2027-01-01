@@ -234,6 +234,6 @@ Chcete jít dál? Zkuste přidat konverzi do PDF, kompresi obrázků před archi
 
 ## Co byste se měli naučit dál?
 
-- [Jak zipovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního Resource Handleru](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Jak renderovat HTML jako PNG – Kompletní C# průvodce](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Jak zipovat HTML v C# – Uložit HTML do ZIP](/html/cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního Resource Handleru](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Jak renderovat HTML jako PNG – Kompletní C# průvodce](/html/cs/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

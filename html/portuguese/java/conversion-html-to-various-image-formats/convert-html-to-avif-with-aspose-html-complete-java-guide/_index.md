@@ -209,6 +209,6 @@ Bom código, e sinta‑se à vontade para deixar um comentário se encontrar alg
 
 ## O que você deve aprender a seguir?
 
-- [Convert HTML to WebP – Complete Java Guide with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Convert HTML to WebP – Complete Java Guide with Aspose.HTML](/html/pt/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/pt/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/pt/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)

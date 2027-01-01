@@ -180,6 +180,6 @@ Processed HTML saved to processed.html
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [Memory Stream Provider ใน .NET กับ Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนต่อขั้นตอน](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [แปลง HTML เป็น PDF ด้วย Aspose.HTML – คู่มือเต็มขั้นตอนต่อขั้นตอน](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Memory Stream Provider ใน .NET กับ Aspose.HTML](/html/th/net/advanced-features/memory-stream-provider/)
+- [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนต่อขั้นตอน](/html/th/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [แปลง HTML เป็น PDF ด้วย Aspose.HTML – คู่มือเต็มขั้นตอนต่อขั้นตอน](/html/th/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)

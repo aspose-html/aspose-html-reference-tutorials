@@ -313,6 +313,6 @@ Teste, ajuste a nomeação das entradas ou adicione criptografia—sua próxima 
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Salvar HTML como ZIP – Tutorial Completo em C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Salvar HTML para ZIP em C# – Exemplo Completo em Memória](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [Como Salvar HTML em C# – Guia Completo Usando um Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Salvar HTML como ZIP – Tutorial Completo em C#](/html/pt/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Salvar HTML para ZIP em C# – Exemplo Completo em Memória](/html/pt/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Como Salvar HTML em C# – Guia Completo Usando um Custom Resource Handler](/html/pt/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

@@ -179,6 +179,6 @@ Boldog kódolást!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeiben is könnyedén alkalmazhasson.
 
-- [Nagy DPI renderelés Java-ban – Weboldalak képernyőképeinek rögzítése egyedi felhasználói ügynökkel](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [Hogyan töltsünk be HTML-t, állítsunk be eszköz DPI-t és olvassuk ki a háttérszínt](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [HTML fájl létrehozása Java-ban és hálózati szolgáltatás beállítása (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Nagy DPI renderelés Java-ban – Weboldalak képernyőképeinek rögzítése egyedi felhasználói ügynökkel](/html/hu/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [Hogyan töltsünk be HTML-t, állítsunk be eszköz DPI-t és olvassuk ki a háttérszínt](/html/hu/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [HTML fájl létrehozása Java-ban és hálózati szolgáltatás beállítása (Aspose.HTML)](/html/hu/java/configuring-environment/setup-network-service/)

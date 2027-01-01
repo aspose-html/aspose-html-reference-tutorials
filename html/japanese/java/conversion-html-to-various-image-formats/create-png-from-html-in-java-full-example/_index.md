@@ -233,6 +233,6 @@ public class SandboxExample {
 
 以下のチュートリアルは、本ガイドで扱ったテクニックを踏まえてさらに深掘りできる内容です。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API の追加機能や代替実装アプローチを自分のプロジェクトに取り入れる際に役立ちます。
 
-- [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convert HTML to PNG with Aspose.HTML for Java](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/ja/java/configuring-environment/use-message-handlers/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-svg-to-image/)

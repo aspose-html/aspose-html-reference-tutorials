@@ -220,6 +220,6 @@ Feel free to experiment with different depth values, custom download handlers, o
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
+- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-using-remote-server/)

@@ -272,6 +272,6 @@ Van kérdésed vagy egy nehéz HTML elrendezés, ami nem renderelődött megfele
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML konvertálása PDF-re .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML konvertálása PDF-re az Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
+- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML konvertálása PDF-re .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML konvertálása PDF-re az Aspose.HTML‑el – Teljes manipulációs útmutató](/html/hu/)

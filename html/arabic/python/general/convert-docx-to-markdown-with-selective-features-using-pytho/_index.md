@@ -213,5 +213,5 @@ options.features = [
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Convert Markdown to PDF in Java – Complete Guide](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/ar/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert Markdown to PDF in Java – Complete Guide](/html/ar/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)

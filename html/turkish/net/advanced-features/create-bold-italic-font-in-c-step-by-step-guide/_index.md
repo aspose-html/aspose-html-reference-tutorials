@@ -244,5 +244,5 @@ Farklı aileler, boyutlar ve stil kombinasyonlarıyla denemeler yapmaktan çekin
 ## Sonra Ne Öğrenmelisiniz?
 
 - [C#'ta Programatik Olarak Fontları Birleştirme – Adım Adım Kılavuz](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [Stilize Metinli HTML Belgesi Oluşturma ve PDF'ye Dışa Aktarma – Tam Kılavuz](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [docx'i png'ye dönüştür – zip arşivi oluşturma c# öğreticisi](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Stilize Metinli HTML Belgesi Oluşturma ve PDF'ye Dışa Aktarma – Tam Kılavuz](/html/tr/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [docx'i png'ye dönüştür – zip arşivi oluşturma c# öğreticisi](/html/tr/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

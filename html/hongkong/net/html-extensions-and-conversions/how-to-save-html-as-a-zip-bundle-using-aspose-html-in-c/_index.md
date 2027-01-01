@@ -223,6 +223,6 @@ public IActionResult DownloadZip()
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並提供其他實作方式的範例：
 
-- [如何在 C# 中壓縮 HTML – 將 HTML 儲存為 Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Save HTML as ZIP – 完整 C# 教程](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Save HTML to ZIP in C# – 完整記憶體範例](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [如何在 C# 中壓縮 HTML – 將 HTML 儲存為 Zip](/html/zh-hant/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Save HTML as ZIP – 完整 C# 教程](/html/zh-hant/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Save HTML to ZIP in C# – 完整記憶體範例](/html/zh-hant/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

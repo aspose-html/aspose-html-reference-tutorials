@@ -213,6 +213,6 @@ Próbáld ki, módosítsd a szkriptet, és hagyd, hogy a Java‑oldali renderel�
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/hu/java/creating-managing-html-documents/create-html-documents-async/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/hu/java/creating-managing-html-documents/handle-document-load-events/)
+- [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/hu/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

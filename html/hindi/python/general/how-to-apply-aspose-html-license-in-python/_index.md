@@ -248,6 +248,6 @@ Aspose HTML license applied – ready for use.
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दर्शाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.HTML Python में लाइसेंस लोड कैसे करें – पूर्ण चरण‑दर‑चरण गाइड](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [Aspose लाइसेंस सेट कैसे करें – पूर्ण Python गाइड](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [Python में Aspose HTML लाइसेंसिंग को कॉन्फ़िगर करें – पूर्ण गाइड](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [Aspose.HTML Python में लाइसेंस लोड कैसे करें – पूर्ण चरण‑दर‑चरण गाइड](/html/hi/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Aspose लाइसेंस सेट कैसे करें – पूर्ण Python गाइड](/html/hi/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [Python में Aspose HTML लाइसेंसिंग को कॉन्फ़िगर करें – पूर्ण गाइड](/html/hi/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

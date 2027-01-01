@@ -194,6 +194,6 @@ Pruébalo en tu próximo proyecto Java—sin Selenium, sin Chrome, solo Java pur
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Cómo ejecutar JavaScript en Java – Guía completa](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Cargar documentos HTML desde archivo en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Cómo ejecutar JavaScript en Java – Guía completa](/html/es/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Cargar documentos HTML desde archivo en Aspose.HTML para Java](/html/es/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/edit-html-document-tree/)

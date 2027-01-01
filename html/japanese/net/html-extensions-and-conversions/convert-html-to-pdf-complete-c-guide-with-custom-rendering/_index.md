@@ -288,6 +288,6 @@ using var converter = new HtmlConverter();
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全動作サンプルが含まれているので、API の追加機能や別実装アプローチを自分のプロジェクトでマスターできます。
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/ja/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/ja/net/html-extensions-and-conversions/convert-epub-to-pdf/)

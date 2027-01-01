@@ -255,6 +255,6 @@ Aspose.HTML を使用して C# で **HTMLをPNGにレンダリング** するた
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.HTML を使用した .NET での HTML を PNG にレンダリング](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [HTML を PNG にレンダリングする方法 – 完全 C# ガイド](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Aspose.HTML を使用した .NET での HTML を PNG に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Aspose.HTML を使用した .NET での HTML を PNG にレンダリング](/html/ja/net/rendering-html-documents/render-html-as-png/)
+- [HTML を PNG にレンダリングする方法 – 完全 C# ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Aspose.HTML を使用した .NET での HTML を PNG に変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-png/)

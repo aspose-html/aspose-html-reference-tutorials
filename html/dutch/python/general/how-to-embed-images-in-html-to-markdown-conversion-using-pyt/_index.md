@@ -231,6 +231,6 @@ Voel je vrij om de code aan te passen voor andere talen die door Aspose.HTML wor
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML op te slaan als GIF met Aspose.HTML voor Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
-- [Hoe HTML naar JPEG te converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Hoe HTML naar PDF te converteren met Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hoe HTML op te slaan als GIF met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
+- [Hoe HTML naar JPEG te converteren met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Hoe HTML naar PDF te converteren met Java – Met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)

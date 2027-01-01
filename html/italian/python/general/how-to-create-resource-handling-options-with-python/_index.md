@@ -178,6 +178,6 @@ Sentiti libero di adattare i frammenti di codice al tuo flusso di lavoro e condi
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come salvare HTML in C# – Guida completa con un gestore di risorse personalizzato](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Come comprimere HTML in C# – Tutorial sul gestore di risorse personalizzato](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
-- [Come creare un gestore di schema personalizzato con Aspose.HTML per Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
+- [Come salvare HTML in C# – Guida completa con un gestore di risorse personalizzato](/html/it/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Come comprimere HTML in C# – Tutorial sul gestore di risorse personalizzato](/html/it/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
+- [Come creare un gestore di schema personalizzato con Aspose.HTML per Java](/html/it/java/custom-schema-message-handling/custom-schema-message-handler/)

@@ -194,6 +194,6 @@ E lépések követésével megszabadulsz az értékelési korlátozásoktól, é
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Using HTML Templates in .NET with Aspose.HTML](/html/english/net/advanced-features/using-html-templates/)
-- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/hu/net/licensing-and-initialization/apply-metered-license/)
+- [Using HTML Templates in .NET with Aspose.HTML](/html/hu/net/advanced-features/using-html-templates/)
+- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/hu/net/html-document-manipulation/load-html-using-remote-server/)

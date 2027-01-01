@@ -255,6 +255,6 @@ Feliz codificação, e que suas threads permaneçam sempre vivas (até que você
 
 ## Tutoriais Relacionados
 
-- [Fixed thread pool java – Limpeza Paralela de HTML com ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [Como Consultar HTML em Java – Tutorial Completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Como Usar Aspose.HTML para Java - Dominando a Renderização de Canvas HTML5](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Fixed thread pool java – Limpeza Paralela de HTML com ExecutorService](/html/pt/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Como Consultar HTML em Java – Tutorial Completo](/html/pt/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Como Usar Aspose.HTML para Java - Dominando a Renderização de Canvas HTML5](/html/pt/java/html5-canvas-rendering/html5-canvas/)

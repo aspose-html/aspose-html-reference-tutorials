@@ -230,6 +230,6 @@ Background color changed to 'lightblue' and saved to YOUR_DIRECTORY/js_modified.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Get Computed Style Java – HTML から背景色を抽出](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-- [HTML のロード方法、デバイス DPI の設定、背景色の取得](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Java で JavaScript から HTML を生成 – 完全ステップバイステップガイド](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
+- [Get Computed Style Java – HTML から背景色を抽出](/html/ja/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [HTML のロード方法、デバイス DPI の設定、背景色の取得](/html/ja/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Java で JavaScript から HTML を生成 – 完全ステップバイステップガイド](/html/ja/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)

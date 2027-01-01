@@ -229,6 +229,6 @@ class Program
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to render html to an image with C# – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
-- [HTML to Image Tutorial – Render HTML to PNG in C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to render html to an image with C# – Complete Guide](/html/nl/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
+- [HTML to Image Tutorial – Render HTML to PNG in C#](/html/nl/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/nl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

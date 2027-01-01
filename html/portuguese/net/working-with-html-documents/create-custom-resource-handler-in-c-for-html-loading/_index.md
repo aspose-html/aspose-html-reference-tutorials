@@ -287,6 +287,6 @@ Em seguida, explore tópicos relacionados como **carregamento de HTMLDocument** 
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar HTML a partir de String em C# – Guia de Manipulador de Recurso Personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Manipulador de Recurso Personalizado em C# – Tutorial de Conversão de HTML para ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [Como Salvar HTML em C# – Guia Completo Usando um Manipulador de Recurso Personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Criar HTML a partir de String em C# – Guia de Manipulador de Recurso Personalizado](/html/pt/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Manipulador de Recurso Personalizado em C# – Tutorial de Conversão de HTML para ZIP](/html/pt/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [Como Salvar HTML em C# – Guia Completo Usando um Manipulador de Recurso Personalizado](/html/pt/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

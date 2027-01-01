@@ -318,6 +318,6 @@ Sinta-se à vontade para experimentar diferentes CSS, telas maiores ou formatos 
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como usar Aspose para renderizar HTML para PNG – Guia passo a passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Como renderizar HTML para PNG com Aspose – Guia completo](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Converter HTML para PNG em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Como usar Aspose para renderizar HTML para PNG – Guia passo a passo](/html/pt/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Como renderizar HTML para PNG com Aspose – Guia completo](/html/pt/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Converter HTML para PNG em .NET com Aspose.HTML](/html/pt/net/html-extensions-and-conversions/convert-html-to-png/)

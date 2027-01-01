@@ -311,6 +311,6 @@ python convert_html_to_markdown.py
 
 ## अब आपको क्या सीखना चाहिए?
 
-- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Java में Markdown से HTML - Aspose.HTML के साथ बदलें](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Java में Markdown से HTML - Aspose.HTML के साथ बदलें](/html/hi/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hi/java/saving-html-documents/convert-html-to-markdown/)

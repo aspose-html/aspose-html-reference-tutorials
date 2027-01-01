@@ -182,6 +182,6 @@ Lycka till med kodandet, och tveka inte att lämna dina frågor eller varianter 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man frågar HTML i Java – Komplett handledning](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Välj element efter klass i Java – Komplett guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Hur man lägger till CSS – Inline‑CSS till HTML‑dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hur man frågar HTML i Java – Komplett handledning](/html/sv/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Välj element efter klass i Java – Komplett guide](/html/sv/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Hur man lägger till CSS – Inline‑CSS till HTML‑dokument i Aspose.HTML för Java](/html/sv/java/editing-html-documents/add-inline-css-html-documents/)

@@ -234,6 +234,6 @@ namespace WordToPdfClearText
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [使用 Aspose.HTML 将 HTML 转换为 PDF (.NET)](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [使用 Aspose.HTML 将 EPUB 转换为 PDF (.NET)](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [使用 Aspose.HTML 将 SVG 转换为 PDF (.NET)](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [使用 Aspose.HTML 将 HTML 转换为 PDF (.NET)](/html/zh/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [使用 Aspose.HTML 将 EPUB 转换为 PDF (.NET)](/html/zh/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [使用 Aspose.HTML 将 SVG 转换为 PDF (.NET)](/html/zh/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

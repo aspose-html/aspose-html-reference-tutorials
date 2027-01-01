@@ -294,6 +294,6 @@ Artık Python kullanarak **HTML'yi PNG'ye dönüştürme** için eksiksiz, üret
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Convert HTML to PNG – Complete Python Guide](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [Convert HTML to PNG in Python – Complete Streaming Save Guide](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [Convert SVG to PNG in Python using Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [Convert HTML to PNG – Complete Python Guide](/html/tr/python/general/convert-html-to-png-complete-python-guide/)
+- [Convert HTML to PNG in Python – Complete Streaming Save Guide](/html/tr/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [Convert SVG to PNG in Python using Aspose.HTML](/html/tr/python/general/convert-svg-to-png-in-python-using-aspose-html/)

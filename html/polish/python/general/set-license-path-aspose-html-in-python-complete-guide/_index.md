@@ -183,6 +183,6 @@ Teraz wiesz, jak **ustawić ścieżkę licencji aspose.html** w aplikacji Python
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zastosuj licencję metrową w .NET z Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [Zastosuj licencję metrową w .NET z Aspose.HTML](/html/pl/net/licensing-and-initialization/apply-metered-license/)
 - [Zastosowanie licencji metrowej w .NET przy użyciu Aspose.HTML](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Użyj licencji metrowej w .NET z Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)

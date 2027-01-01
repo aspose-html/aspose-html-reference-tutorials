@@ -257,6 +257,6 @@ Použijte ji takto:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Převod HTML na PDF v Javě – Konfigurace prostředí v Aspose.HTML](/html/english/java/configuring-environment/)
-- [Převod HTML na PDF v Javě – Průvodce krok za krokem s nastavením velikosti stránky](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Převod HTML na PDF v Javě – Konfigurace prostředí v Aspose.HTML](/html/cs/java/configuring-environment/)
+- [Převod HTML na PDF v Javě – Průvodce krok za krokem s nastavením velikosti stránky](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

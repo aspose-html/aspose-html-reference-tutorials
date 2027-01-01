@@ -199,6 +199,6 @@ Sie wissen jetzt, wie man **HTML aus Datei in Python lädt** mit der `HTMLDocume
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML‑Dokumente von URL laden in Aspose.HTML für Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [HTML‑Dokumente aus Stream laden mit Aspose.HTML für Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [HTML‑Dokument in Datei speichern in Aspose.HTML für Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [HTML‑Dokumente von URL laden in Aspose.HTML für Java](/html/de/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [HTML‑Dokumente aus Stream laden mit Aspose.HTML für Java](/html/de/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [HTML‑Dokument in Datei speichern in Aspose.HTML für Java](/html/de/java/saving-html-documents/save-html-to-file/)

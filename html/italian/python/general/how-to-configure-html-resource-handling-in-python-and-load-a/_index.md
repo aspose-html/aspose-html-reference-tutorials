@@ -185,6 +185,6 @@ Happy coding!
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/it/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/it/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/it/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

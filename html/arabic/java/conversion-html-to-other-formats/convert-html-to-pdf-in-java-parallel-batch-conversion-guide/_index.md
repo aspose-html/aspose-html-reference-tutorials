@@ -212,6 +212,6 @@ All conversions completed successfully.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى PDF في Java – إعداد البيئة في Aspose.HTML](/html/english/java/configuring-environment/)
-- [كيفية تحويل HTML إلى PDF في Java - ضبط هوامش الصفحة باستخدام Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [fixed thread pool java – تنظيف HTML متوازي باستخدام ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [تحويل HTML إلى PDF في Java – إعداد البيئة في Aspose.HTML](/html/ar/java/configuring-environment/)
+- [كيفية تحويل HTML إلى PDF في Java - ضبط هوامش الصفحة باستخدام Aspose.HTML](/html/ar/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [fixed thread pool java – تنظيف HTML متوازي باستخدام ExecutorService](/html/ar/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

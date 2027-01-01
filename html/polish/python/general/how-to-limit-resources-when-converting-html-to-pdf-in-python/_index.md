@@ -192,6 +192,6 @@ Następnie zgłęb tematy takie jak **how to convert HTML** z własnym CSS, osad
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/pl/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/pl/)

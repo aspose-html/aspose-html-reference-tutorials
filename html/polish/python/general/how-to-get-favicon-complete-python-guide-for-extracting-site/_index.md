@@ -273,6 +273,6 @@ Przeszliśmy krok po kroku przez **how to get favicon**: wczytywanie HTML z URL,
 
 Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego obsługiwacza zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Jak edytować HTML przy użyciu Aspose.HTML dla Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Jak konwertować HTML do PDF w Java – przy użyciu Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego obsługiwacza zasobów](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Jak edytować HTML przy użyciu Aspose.HTML dla Java](/html/pl/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Jak konwertować HTML do PDF w Java – przy użyciu Aspose.HTML dla Java](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -242,6 +242,6 @@ Experimentieren Sie gern mit verschiedenen `HtmlSaveOptions`‑Einstellungen, et
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man Handler in Aspose.HTML verwendet – HTML laden, als ZIP speichern](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-- [Wie man HTML in C# zippt – Webseite mit Aspose.HTML als ZIP exportieren](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
-- [Wie man HTML in C# speichert – Benutzerdefinierte Resource Handler & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [Wie man Handler in Aspose.HTML verwendet – HTML laden, als ZIP speichern](/html/de/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [Wie man HTML in C# zippt – Webseite mit Aspose.HTML als ZIP exportieren](/html/de/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
+- [Wie man HTML in C# speichert – Benutzerdefinierte Resource Handler & ZIP](/html/de/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)

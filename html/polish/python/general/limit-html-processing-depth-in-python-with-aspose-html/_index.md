@@ -184,6 +184,6 @@ Miłego kodowania i utrzymuj swoje pipeline’y HTML w szczupłej formie!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Memory Stream Provider w .NET z Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Konwertuj HTML do PDF przy użyciu Aspose.HTML – pełny przewodnik krok po kroku](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Memory Stream Provider w .NET z Aspose.HTML](/html/pl/net/advanced-features/memory-stream-provider/)
+- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/pl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Konwertuj HTML do PDF przy użyciu Aspose.HTML – pełny przewodnik krok po kroku](/html/pl/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)

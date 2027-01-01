@@ -250,6 +250,6 @@ Heb je meer vragen over Aspose.HTML of HTML‑manipulatie in .NET? Laat een reac
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Element aan body toevoegen met Aspose.HTML voor Java met een DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Hoe CSS toevoegen – Inline CSS aan HTML‑documenten in Aspose.HTML voor Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Hoe HTML bewerken met Aspose.HTML voor Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Element aan body toevoegen met Aspose.HTML voor Java met een DOM Mutation Observer](/html/nl/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Hoe CSS toevoegen – Inline CSS aan HTML‑documenten in Aspose.HTML voor Java](/html/nl/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hoe HTML bewerken met Aspose.HTML voor Java](/html/nl/java/editing-html-documents/advanced-html-document-tree-editing/)

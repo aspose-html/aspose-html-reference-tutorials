@@ -267,6 +267,6 @@ Aspose.Words でHTMLを読み込み、`MarkdownSaveOptions` を設定して `LIN
 
 このガイドで示した手法を基にした、密接に関連するトピックを扱うチュートリアルを以下に紹介します。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.HTML for JavaでHTMLをMarkdownに変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTMLを使用した.NETでHTMLをMarkdownに変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [MarkdownをHTMLに変換（Java） - Aspose.HTMLで変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for JavaでHTMLをMarkdownに変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTMLを使用した.NETでHTMLをMarkdownに変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [MarkdownをHTMLに変換（Java） - Aspose.HTMLで変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)

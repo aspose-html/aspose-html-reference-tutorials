@@ -151,6 +151,6 @@ Máte otázky? Zanechte komentář a šťastné streamování!
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Uložit HTML dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Uložit HTML dokument do souboru v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Uložit HTML dokument v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-html-document/)
+- [Uložit HTML dokument do souboru v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-html-to-file/)
+- [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/cs/java/editing-html-documents/edit-html-document-tree/)

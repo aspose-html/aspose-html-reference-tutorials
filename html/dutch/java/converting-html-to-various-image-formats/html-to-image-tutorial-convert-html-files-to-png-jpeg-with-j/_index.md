@@ -235,6 +235,6 @@ De cijfers zullen verschillen afhankelijk van je HTML‑inhoud, maar je zou de h
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML naar PNG converteren met Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Hoe HTML naar JPEG converteren met Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML naar Afbeelding Java – HTML naar TIFF converteren met Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [HTML naar PNG converteren met Aspose.HTML for Java](/html/nl/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Hoe HTML naar JPEG converteren met Aspose.HTML for Java](/html/nl/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML naar Afbeelding Java – HTML naar TIFF converteren met Aspose.HTML](/html/nl/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)

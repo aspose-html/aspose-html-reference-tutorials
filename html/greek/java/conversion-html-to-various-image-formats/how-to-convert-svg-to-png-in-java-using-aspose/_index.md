@@ -186,6 +186,6 @@ public class SvgToPngHighRes {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [svg to png java – Μετατροπή SVG σε εικόνα με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Convert SVG to PNG in Java – Οδηγός μαζικής μετατροπής](/html/english/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-batch-conversion-guide/)
-- [Convert SVG to PNG in Python using Aspose.HTML – Μετατροπή SVG σε PNG σε Python χρησιμοποιώντας Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [svg to png java – Μετατροπή SVG σε εικόνα με Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convert SVG to PNG in Java – Οδηγός μαζικής μετατροπής](/html/el/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-batch-conversion-guide/)
+- [Convert SVG to PNG in Python using Aspose.HTML – Μετατροπή SVG σε PNG σε Python χρησιμοποιώντας Aspose.HTML](/html/el/python/general/convert-svg-to-png-in-python-using-aspose-html/)

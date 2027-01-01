@@ -213,6 +213,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [Aspose.HTML for Java का उपयोग करके EPUB को इमेज में बदलें – कस्टम पेज साइज सेट करें](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-- [Java के साथ EPUB को PDF में कैसे बदलें – Aspose.HTML का उपयोग करके](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Aspose.HTML for Java का उपयोग करके EPUB को XPS में कैसे बदलें](/html/english/java/converting-epub-to-xps/)
+- [Aspose.HTML for Java का उपयोग करके EPUB को इमेज में बदलें – कस्टम पेज साइज सेट करें](/html/hi/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [Java के साथ EPUB को PDF में कैसे बदलें – Aspose.HTML का उपयोग करके](/html/hi/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Aspose.HTML for Java का उपयोग करके EPUB को XPS में कैसे बदलें](/html/hi/java/converting-epub-to-xps/)

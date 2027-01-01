@@ -164,6 +164,6 @@ Ha hasznosnak találtad ezt az útmutatót, oszd meg, csillagozd a repót, vagy 
 
 ## Mi következik?
 
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/hu/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create Stream Provider in .NET with Aspose.HTML](/html/hu/net/advanced-features/create-stream-provider/)

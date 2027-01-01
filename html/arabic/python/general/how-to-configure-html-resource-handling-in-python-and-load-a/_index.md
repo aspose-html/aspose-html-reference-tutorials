@@ -184,6 +184,6 @@ Happy coding!
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/ar/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/ar/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/ar/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

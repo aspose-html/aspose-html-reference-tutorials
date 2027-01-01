@@ -231,6 +231,6 @@ class Program
 
 ## 接下來該學什麼？
 
-- [使用 Aspose.HTML 於 Java 建立內部 CSS 的 HTML 文件](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [使用 DOM Mutation Observer 的 Aspose.HTML for Java 之 Append Element to Body](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [使用樣式文字建立 HTML 文件並匯出為 PDF – 完整指南](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [使用 Aspose.HTML 於 Java 建立內部 CSS 的 HTML 文件](/html/zh-hant/java/editing-html-documents/implement-internal-css-html-documents/)
+- [使用 DOM Mutation Observer 的 Aspose.HTML for Java 之 Append Element to Body](/html/zh-hant/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [使用樣式文字建立 HTML 文件並匯出為 PDF – 完整指南](/html/zh-hant/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

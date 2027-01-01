@@ -248,6 +248,6 @@ Máte otázky ohledně **save SVG as PNG** nebo narazili na podivné SVG? Zanech
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [svg to png java – Převod SVG na obrázek s Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Render SVG Doc as PNG v .NET s Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – Převod SVG na obrázek s Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Render SVG Doc as PNG v .NET s Aspose.HTML](/html/cs/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Použití Aspose.HTML v .NET k renderování SVG dokumentu jako PNG](/html/chinese/net/rendering-html-documents/render-svg-doc-as-png/)

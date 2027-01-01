@@ -215,6 +215,6 @@ class SharpImageDemo
 
 ## دروس ذات صلة
 
-- [كيفية تحويل HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML5 وعرض Canvas باستخدام Aspose.HTML للـ Java](/html/english/java/html5-canvas-rendering/)
-- [كيفية استخدام Aspose.HTML للـ Java - إتقان عرض HTML5 Canvas](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [كيفية تحويل HTML إلى PNG باستخدام Aspose – دليل كامل](/html/ar/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML5 وعرض Canvas باستخدام Aspose.HTML للـ Java](/html/ar/java/html5-canvas-rendering/)
+- [كيفية استخدام Aspose.HTML للـ Java - إتقان عرض HTML5 Canvas](/html/ar/java/html5-canvas-rendering/html5-canvas/)

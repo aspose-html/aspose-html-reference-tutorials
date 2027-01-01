@@ -278,6 +278,6 @@ Spróbuj, dostosuj ustawienia i pozwól, aby renderowane obrazy mówiły za sieb
 
 ## Powiązane samouczki
 
-- [Jak renderować HTML jako PNG – kompletny przewodnik C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Tworzenie PNG z HTML – pełny przewodnik renderowania C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Jak renderować HTML jako PNG – kompletny przewodnik C#](/html/pl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/pl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Tworzenie PNG z HTML – pełny przewodnik renderowania C#](/html/pl/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

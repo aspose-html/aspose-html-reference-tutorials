@@ -228,6 +228,6 @@ Saved html to 'YOUR_DIRECTORY/big_page_processed.html'. Size reduced by 42.57%.
 
 以下教學與本指南緊密相關，會在此基礎上延伸更多 API 功能與替代實作方式，每篇皆提供完整可執行的程式碼範例與逐步說明，協助你在自己的專案中更進一步。
 
-- [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose.HTML for Java 轉換 HTML 為 MHTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [如何使用 Aspose 渲染 HTML 為 PNG – 步驟說明](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML for Java 轉換 HTML 為 MHTML](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [如何使用 Aspose 渲染 HTML 為 PNG – 步驟說明](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

@@ -257,6 +257,6 @@ Document loaded with CSP enforcement.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [إنشاء PDF من HTML باستخدام Aspose.HTML لجافا – صندوق رمل](/html/english/java/configuring-environment/implement-sandboxing/)
-- [إنشاء مستندات HTML فارغة في Aspose.HTML لجافا](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [إنشاء مستندات HTML من سلسلة نصية في Aspose.HTML لجافا](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [إنشاء PDF من HTML باستخدام Aspose.HTML لجافا – صندوق رمل](/html/ar/java/configuring-environment/implement-sandboxing/)
+- [إنشاء مستندات HTML فارغة في Aspose.HTML لجافا](/html/ar/java/creating-managing-html-documents/create-empty-html-documents/)
+- [إنشاء مستندات HTML من سلسلة نصية في Aspose.HTML لجافا](/html/ar/java/creating-managing-html-documents/create-html-documents-from-string/)

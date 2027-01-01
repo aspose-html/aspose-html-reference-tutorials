@@ -226,6 +226,6 @@ Ada pertanyaan tentang kasus tepi, atau ingin melihat cara mengekspor seluruh le
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menquery HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Pilih elemen berdasarkan kelas di Java – Panduan Lengkap](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Cara Menquery HTML di Java – Tutorial Lengkap](/html/id/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Pilih elemen berdasarkan kelas di Java – Panduan Lengkap](/html/id/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/editing-html-documents/edit-html-document-tree/)

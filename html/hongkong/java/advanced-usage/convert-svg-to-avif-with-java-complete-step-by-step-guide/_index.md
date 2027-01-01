@@ -262,6 +262,6 @@ Aspose.HTML 會嘗試根據 SVG 的位置解析相對 URL。如果出現缺少�
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [svg to png java – 使用 Aspose.HTML for Java 將 SVG 轉換為圖像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [如何使用 Aspose.HTML for Java 將 SVG 轉換為 XPS](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [將 html 轉換為 webp – 完整 Java 指南與 Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
+- [svg to png java – 使用 Aspose.HTML for Java 將 SVG 轉換為圖像](/html/zh-hant/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [如何使用 Aspose.HTML for Java 將 SVG 轉換為 XPS](/html/zh-hant/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [將 html 轉換為 webp – 完整 Java 指南與 Aspose.HTML](/html/zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)

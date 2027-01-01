@@ -209,6 +209,6 @@ Silakan bereksperimen dengan berbagai sumber HTML, opsi encoding, dan fitur lanj
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [cara menggunakan handler di Aspose.HTML – Muat HTML, Simpan sebagai ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-- [Cara Mengaktifkan JavaScript di Aspose HTML – Muat HTML & Dapatkan Teks](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/id/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [cara menggunakan handler di Aspose.HTML – Muat HTML, Simpan sebagai ZIP](/html/id/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [Cara Mengaktifkan JavaScript di Aspose HTML – Muat HTML & Dapatkan Teks](/html/id/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

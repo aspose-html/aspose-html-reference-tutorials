@@ -277,6 +277,6 @@ class Program
 
 ## Σχετικά Μαθήματα
 
-- [Πώς να Αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Πώς να Χρησιμοποιήσετε Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑Βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Δημιουργία PNG από HTML – Πλήρης Οδηγός Απόδοσης C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Πώς να Αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/el/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Πώς να Χρησιμοποιήσετε Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑Βήμα](/html/el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Δημιουργία PNG από HTML – Πλήρης Οδηγός Απόδοσης C#](/html/el/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

@@ -258,6 +258,6 @@ Converter.convert(url, pdfPath);
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [HTML을 PDF로 변환 Java – Aspose.HTML 환경 구성](/html/english/java/configuring-environment/)
-- [Aspose.HTML를 사용하여 HTML‑to‑PDF Java용 폰트 구성 방법](/html/english/java/configuring-environment/configure-fonts/)
-- [HTML에서 PDF 생성 – Aspose.HTML for Java에서 사용자 스타일 시트 설정](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [HTML을 PDF로 변환 Java – Aspose.HTML 환경 구성](/html/ko/java/configuring-environment/)
+- [Aspose.HTML를 사용하여 HTML‑to‑PDF Java용 폰트 구성 방법](/html/ko/java/configuring-environment/configure-fonts/)
+- [HTML에서 PDF 생성 – Aspose.HTML for Java에서 사용자 스타일 시트 설정](/html/ko/java/configuring-environment/set-user-style-sheet/)

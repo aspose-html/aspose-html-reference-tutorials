@@ -206,7 +206,7 @@ Nếu việc kích hoạt giấy phép thất bại, script sẽ in ra thông b�
 
 ## Các bước tiếp theo và chủ đề liên quan
 
-- [Áp dụng Metered License trong .NET với Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [Áp dụng Metered License trong .NET với Aspose.HTML](/html/vi/net/licensing-and-initialization/apply-metered-license/)
 - [Áp dụng Metered License trong .NET bằng Aspose.HTML](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Sử dụng Metered License trong .NET với Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
 

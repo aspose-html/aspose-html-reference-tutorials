@@ -258,6 +258,6 @@ Có câu hỏi hoặc trường hợp sử dụng nào bạn gặp khó khăn? �
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Lưu HTML trong C# – Hướng Dẫn Đầy Đủ Sử Dụng Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Cách Nén HTML trong C# – Lưu HTML vào Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Lưu Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Cách Lưu HTML trong C# – Hướng Dẫn Đầy Đủ Sử Dụng Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cách Nén HTML trong C# – Lưu HTML vào Zip](/html/vi/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Lưu Tài Liệu HTML trong Aspose.HTML cho Java](/html/vi/java/saving-html-documents/save-html-document/)

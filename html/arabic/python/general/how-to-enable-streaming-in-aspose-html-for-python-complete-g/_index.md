@@ -150,6 +150,6 @@ save_opts.resource_handling_options = resource_opts
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ مستند HTML في Aspose.HTML للجاڤا](/html/english/java/saving-html-documents/save-html-document/)
-- [حفظ مستند HTML إلى ملف في Aspose.HTML للجاڤا](/html/english/java/saving-html-documents/save-html-to-file/)
-- [كيفية تعديل شجرة مستند HTML في Aspose.HTML للجاڤا](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [حفظ مستند HTML في Aspose.HTML للجاڤا](/html/ar/java/saving-html-documents/save-html-document/)
+- [حفظ مستند HTML إلى ملف في Aspose.HTML للجاڤا](/html/ar/java/saving-html-documents/save-html-to-file/)
+- [كيفية تعديل شجرة مستند HTML في Aspose.HTML للجاڤا](/html/ar/java/editing-html-documents/edit-html-document-tree/)

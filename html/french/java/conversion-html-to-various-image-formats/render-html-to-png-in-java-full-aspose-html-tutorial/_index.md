@@ -260,6 +260,6 @@ R : Absolument. Le sandbox s’exécute entièrement en mémoire ; aucune interf
 
 ## Tutoriels associés
 
-- [HTML en PNG Java - Convertir HTML en PNG avec Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Convertir HTML en PNG avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Convertir HTML en PNG avec les gestionnaires de messages Aspose.HTML en Java](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML en PNG Java - Convertir HTML en PNG avec Aspose.HTML](/html/fr/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Convertir HTML en PNG avec Aspose.HTML pour Java](/html/fr/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Convertir HTML en PNG avec les gestionnaires de messages Aspose.HTML en Java](/html/fr/java/configuring-environment/use-message-handlers/)

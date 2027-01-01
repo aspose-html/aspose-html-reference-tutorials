@@ -243,6 +243,6 @@ C# で **HTML を PDF に変換** するために必要なすべての手順を�
 
 ## 関連チュートリアル
 
-- [Aspose.HTML を使用した .NET での HTML から PDF への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML を使用した .NET での EPUB から PDF への変換](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Aspose.HTML を使用した .NET での SVG から PDF への変換](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML を使用した .NET での HTML から PDF への変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML を使用した .NET での EPUB から PDF への変換](/html/ja/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Aspose.HTML を使用した .NET での SVG から PDF への変換](/html/ja/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

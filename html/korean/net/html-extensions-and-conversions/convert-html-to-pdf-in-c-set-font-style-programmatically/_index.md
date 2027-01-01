@@ -224,6 +224,6 @@ Conversion succeeded. PDF saved to: C:\Path\To\Your\App\output.pdf
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.HTML을 사용한 .NET에서 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [스타일이 적용된 텍스트로 HTML 문서 만들고 PDF로 내보내기 – 전체 가이드](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Aspose.HTML을 사용한 .NET에서 SVG를 PDF로 변환](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML을 사용한 .NET에서 HTML을 PDF로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [스타일이 적용된 텍스트로 HTML 문서 만들고 PDF로 내보내기 – 전체 가이드](/html/ko/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Aspose.HTML을 사용한 .NET에서 SVG를 PDF로 변환](/html/ko/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

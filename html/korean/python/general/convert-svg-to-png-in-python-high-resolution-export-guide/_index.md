@@ -239,6 +239,6 @@ $ python convert_svg_to_png.py ./assets/vector_image.svg ./output/vector_image.p
 
 ## 관련 튜토리얼
 
-- [Aspose.HTML을 사용한 .NET에서 SVG 문서를 PNG로 렌더링](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Aspose.HTML을 사용한 .NET에서 SVG 문서를 PNG로 렌더링](/html/ko/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Aspose.HTML을 사용한 .NET에서 SVG 문서를 PNG로 렌더링 (독일어)](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Aspose.HTML을 사용한 .NET에서 SVG 문서를 PNG 형식으로 변환](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)

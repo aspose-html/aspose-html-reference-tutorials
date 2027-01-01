@@ -299,6 +299,6 @@ HTML saved successfully to 'YOUR_DIRECTORY/output.html'.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποθηκεύσετε HTML με το Aspose.Html – Πλήρης οδηγός C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG σε C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG – Οδηγός βήμα‑βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Πώς να αποθηκεύσετε HTML με το Aspose.Html – Πλήρης οδηγός C#](/html/el/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG σε C#](/html/el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG – Οδηγός βήμα‑βήμα](/html/el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

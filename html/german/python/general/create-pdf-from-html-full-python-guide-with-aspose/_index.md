@@ -222,6 +222,6 @@ Haben Sie ein spezielles Szenario, das hier nicht abgedeckt ist? Hinterlassen Si
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/de/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/de/)

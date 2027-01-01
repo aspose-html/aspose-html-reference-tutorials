@@ -234,6 +234,6 @@ Loaded 'YOUR_DIRECTORY/preview_page.html' with max depth 1.
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать HTML из строки в C# – Руководство по пользовательскому обработчику ресурсов](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Создание песочницы для HTML в Java – Пошаговое руководство](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Создать HTML из строки в C# – Руководство по пользовательскому обработчику ресурсов](/html/ru/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Создание песочницы для HTML в Java – Пошаговое руководство](/html/ru/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

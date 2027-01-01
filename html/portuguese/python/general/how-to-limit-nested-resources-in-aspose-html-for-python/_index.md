@@ -227,6 +227,6 @@ Sinta-se à vontade para experimentar diferentes valores de profundidade e compa
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Manipulador de Recursos Personalizado no Aspose HTML – Guia de Salvamento em Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Como Isolar JavaScript – Guia Completo do Aspose.HTML](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [Renderizar HTML para PDF com Aspose.HTML – Guia Passo a Passo](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Manipulador de Recursos Personalizado no Aspose HTML – Guia de Salvamento em Stream](/html/pt/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Como Isolar JavaScript – Guia Completo do Aspose.HTML](/html/pt/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [Renderizar HTML para PDF com Aspose.HTML – Guia Passo a Passo](/html/pt/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

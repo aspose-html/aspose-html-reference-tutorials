@@ -248,6 +248,6 @@ A: `convert_html_to_markdown` を `os.listdir` や `pathlib.Path.rglob("*.html")
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.HTML を使用した .NET での HTML から Markdown への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Aspose.HTML for Java での HTML から Markdown への変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Java で HTML を Markdown に変換する際のオフセット設定方法](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Aspose.HTML を使用した .NET での HTML から Markdown への変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Aspose.HTML for Java での HTML から Markdown への変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [Java で HTML を Markdown に変換する際のオフセット設定方法](/html/ja/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)

@@ -235,6 +235,6 @@ Pruébalos, y rápidamente te darás cuenta de lo flexible que es Aspose.HTML pa
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Crear documento html java con CSS interno usando Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [Agregar elemento al cuerpo con Aspose.HTML para Java usando un observador de mutación DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Crear documento HTML con texto con estilo y exportar a PDF – Guía completa](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Crear documento html java con CSS interno usando Aspose.HTML](/html/es/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Agregar elemento al cuerpo con Aspose.HTML para Java usando un observador de mutación DOM](/html/es/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Crear documento HTML con texto con estilo y exportar a PDF – Guía completa](/html/es/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

@@ -213,6 +213,6 @@ class SharpImageDemo
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีเรนเดอร์ HTML เป็น PNG ด้วย Aspose – คู่มือฉบับสมบูรณ์](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML5 และการเรนเดอร์ Canvas ด้วย Aspose.HTML สำหรับ Java](/html/english/java/html5-canvas-rendering/)
-- [วิธีใช้ Aspose.HTML สำหรับ Java - เชี่ยวชาญการเรนเดอร์ HTML5 Canvas](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [วิธีเรนเดอร์ HTML เป็น PNG ด้วย Aspose – คู่มือฉบับสมบูรณ์](/html/th/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML5 และการเรนเดอร์ Canvas ด้วย Aspose.HTML สำหรับ Java](/html/th/java/html5-canvas-rendering/)
+- [วิธีใช้ Aspose.HTML สำหรับ Java - เชี่ยวชาญการเรนเดอร์ HTML5 Canvas](/html/th/java/html5-canvas-rendering/html5-canvas/)

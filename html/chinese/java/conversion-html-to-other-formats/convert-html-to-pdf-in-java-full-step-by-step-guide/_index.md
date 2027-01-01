@@ -219,6 +219,6 @@ Aspose.HTML 会自动识别 `pageNumber` 和 `totalPages` 占位符。
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在本教程展示的技术之上进一步提升。每篇资源都提供完整可运行的代码示例以及逐步解释，帮助你掌握更多 API 功能并探索在项目中实现的替代方案。
 
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/zh/java/configuring-environment/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/zh/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

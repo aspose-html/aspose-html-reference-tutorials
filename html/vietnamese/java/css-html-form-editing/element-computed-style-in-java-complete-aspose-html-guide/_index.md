@@ -182,6 +182,6 @@ Chúc lập trình vui vẻ, và đừng ngại để lại câu hỏi hoặc c�
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Truy Vấn HTML trong Java – Hướng Dẫn Đầy Đủ](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [chọn phần tử theo lớp trong Java – Hướng Dẫn Toàn Diện](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cách Truy Vấn HTML trong Java – Hướng Dẫn Đầy Đủ](/html/vi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [chọn phần tử theo lớp trong Java – Hướng Dẫn Toàn Diện](/html/vi/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/add-inline-css-html-documents/)

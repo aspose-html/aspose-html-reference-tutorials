@@ -259,6 +259,6 @@ Chacun de ces sujets touche nos mots‑clés secondaires — **read HTML documen
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Enregistrer un document SVG avec Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Comment convertir un SVG en XPS avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Enregistrer un document SVG avec Aspose.HTML pour Java](/html/fr/java/saving-html-documents/save-svg-document/)
+- [Comment convertir un SVG en XPS avec Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Rendre un document SVG au format PNG dans .NET avec Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)

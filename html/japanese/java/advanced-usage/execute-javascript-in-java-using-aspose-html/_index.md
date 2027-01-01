@@ -207,6 +207,6 @@ public class JsExecutionExample {
 
 ## What Should You Learn Next?
 
-- [JavaでJavaScriptを実行する方法 – 完全ガイド](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Aspose.HTML for JavaでファイルからHTMLドキュメントをロードする](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [JavaでJavaScriptを実行する方法 – 完全ガイド](/html/ja/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Aspose.HTML for JavaでファイルからHTMLドキュメントをロードする](/html/ja/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/ja/java/editing-html-documents/edit-html-document-tree/)

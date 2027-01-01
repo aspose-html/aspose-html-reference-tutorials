@@ -277,6 +277,6 @@ Nyní máte pevný základ pro úlohy **převodu HTML šablony** v Javě. Experi
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Vytvořit HTML dokument v Javě – Načíst JSON a generovat obsah](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Převést HTML na řetězec pomocí Aspose.HTML pro Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Vytvořit HTML dokument v Javě – Načíst JSON a generovat obsah](/html/cs/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Převést HTML na řetězec pomocí Aspose.HTML pro Java](/html/cs/java/editing-html-documents/manage-inner-outer-html-properties/)

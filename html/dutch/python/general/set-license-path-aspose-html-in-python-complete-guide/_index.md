@@ -182,6 +182,6 @@ Voel je vrij om te experimenteren met verschillende licentielocaties en de snipp
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Metered‑licentie toepassen in .NET met Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [Metered‑licentie toepassen in .NET met Aspose.HTML](/html/nl/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Metered‑licentie gebruiken in .NET met Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)

@@ -212,6 +212,6 @@ Níže je samostatný skript, který demonstruje každý krok. Uložte jej jako 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/cs/java/saving-html-documents/save-html-to-file/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/cs/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

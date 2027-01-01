@@ -278,6 +278,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς τομείς που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε HTML σε MHTML με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Πώς να Μετατρέψετε EPUB σε PDF με Java – Χρησιμοποιώντας Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [Πώς να Μετατρέψετε EPUB σε Εικόνες με Aspose.HTML για Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Πώς να Μετατρέψετε HTML σε MHTML με Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Πώς να Μετατρέψετε EPUB σε PDF με Java – Χρησιμοποιώντας Aspose.HTML](/html/el/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [Πώς να Μετατρέψετε EPUB σε Εικόνες με Aspose.HTML για Java](/html/el/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

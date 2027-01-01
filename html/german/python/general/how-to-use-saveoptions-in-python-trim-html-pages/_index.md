@@ -225,6 +225,6 @@ Probieren Sie es aus, experimentieren Sie mit verschiedenen `max_handling_depth`
 
 ## Verwandte Tutorials
 
-- [Wie man HTML in C# speichert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Wie man HTML als PNG rendert – Vollständiger C#‑Leitfaden](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Wie man HTML in C# zippt – HTML in Zip speichern](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Wie man HTML in C# speichert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Wie man HTML als PNG rendert – Vollständiger C#‑Leitfaden](/html/de/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Wie man HTML in C# zippt – HTML in Zip speichern](/html/de/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

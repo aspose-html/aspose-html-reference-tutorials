@@ -217,6 +217,6 @@ Boa codificação, e aproveite a geração de documentos sem marca d'água!
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Aplicar Licença Medida em .NET com Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Como usar Aspose para renderizar HTML em PNG – Guia passo a passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Como salvar HTML com Aspose.Html – Guia completo em C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Aplicar Licença Medida em .NET com Aspose.HTML](/html/pt/net/licensing-and-initialization/apply-metered-license/)
+- [Como usar Aspose para renderizar HTML em PNG – Guia passo a passo](/html/pt/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Como salvar HTML com Aspose.Html – Guia completo em C#](/html/pt/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)

@@ -234,6 +234,6 @@ Känn dig fri att lämna en kommentar om du stöter på problem eller upptäcker
 
 ## Relaterade handledningar
 
-- [Hur man sparar HTML i C# – Komplett guide med en Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Skapa HTML från sträng i C# – Guide för Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Hur man renderar HTML som PNG – Komplett C#‑guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hur man sparar HTML i C# – Komplett guide med en Custom Resource Handler](/html/sv/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Skapa HTML från sträng i C# – Guide för Custom Resource Handler](/html/sv/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Hur man renderar HTML som PNG – Komplett C#‑guide](/html/sv/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

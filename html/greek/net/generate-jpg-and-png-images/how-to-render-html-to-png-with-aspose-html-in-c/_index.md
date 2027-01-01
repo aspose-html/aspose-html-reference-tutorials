@@ -262,6 +262,6 @@ imageOptions.Resolution = 300; // DPI
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποδώσετε HTML σε PNG με Aspose – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Απόδοση HTML ως PNG σε .NET με Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [HTML to Image Tutorial – Render HTML to PNG in C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Πώς να αποδώσετε HTML σε PNG με Aspose – Πλήρης Οδηγός](/html/el/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Απόδοση HTML ως PNG σε .NET με Aspose.HTML](/html/el/net/rendering-html-documents/render-html-as-png/)
+- [HTML to Image Tutorial – Render HTML to PNG in C#](/html/el/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)

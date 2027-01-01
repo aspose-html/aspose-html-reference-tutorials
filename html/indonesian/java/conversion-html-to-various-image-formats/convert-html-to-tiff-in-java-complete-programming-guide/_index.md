@@ -171,6 +171,6 @@ Selamat coding, dan semoga TIFF Anda selalu tetap tajam seperti pisau!
 
 Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [svg ke png java – Mengonversi SVG ke Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Konversi EPUB ke Gambar Menggunakan Aspose.HTML untuk Java – Atur Ukuran Halaman Kustom](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-- [Konversi EPUB ke TIFF Berkualitas Tinggi dengan Aspose.HTML untuk Java](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
+- [svg ke png java – Mengonversi SVG ke Gambar dengan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Konversi EPUB ke Gambar Menggunakan Aspose.HTML untuk Java – Atur Ukuran Halaman Kustom](/html/id/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [Konversi EPUB ke TIFF Berkualitas Tinggi dengan Aspose.HTML untuk Java](/html/id/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)

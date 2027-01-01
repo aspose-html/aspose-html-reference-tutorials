@@ -268,6 +268,6 @@ Farklı klasör yapıları, ortam değişkenleri ya da lisans içeriğini doğru
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.HTML ile .NET’te Ölçülen Lisans Uygulama](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose ile HTML’yi PNG’ye Render Etme – Adım‑Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose ile HTML’yi PNG’ye Render Etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose.HTML ile .NET’te Ölçülen Lisans Uygulama](/html/tr/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose ile HTML’yi PNG’ye Render Etme – Adım‑Adım Kılavuz](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose ile HTML’yi PNG’ye Render Etme – Tam Kılavuz](/html/tr/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

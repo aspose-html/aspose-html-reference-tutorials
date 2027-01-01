@@ -257,6 +257,6 @@ Sonraki adımlar? `extractBodyText` uygulamasını daha gelişmiş bir kazıyıc
 
 ## İlgili Öğreticiler
 
-- [Fixed thread pool java – ExecutorService ile Paralel HTML Temizleme](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [Java'da HTML Sorgulama – Tam Öğretici](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Java için Aspose.HTML Kullanımı – HTML5 Canvas Rendering'i Ustalaştırma](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Fixed thread pool java – ExecutorService ile Paralel HTML Temizleme](/html/tr/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Java'da HTML Sorgulama – Tam Öğretici](/html/tr/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Java için Aspose.HTML Kullanımı – HTML5 Canvas Rendering'i Ustalaştırma](/html/tr/java/html5-canvas-rendering/html5-canvas/)

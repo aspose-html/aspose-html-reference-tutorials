@@ -207,6 +207,6 @@ Aspose.HTML for Java を使用して **HTML を AVIF に変換** する、完全
 
 ## 次に学ぶべきこと
 
-- [HTML を WebP に変換 – Aspose.HTML を使用した完全な Java ガイド](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [Aspose.HTML for Java を使用して HTML を JPEG に変換する方法](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML to Image Java – Aspose.HTML で HTML を TIFF に変換](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [HTML を WebP に変換 – Aspose.HTML を使用した完全な Java ガイド](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
+- [Aspose.HTML for Java を使用して HTML を JPEG に変換する方法](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML to Image Java – Aspose.HTML で HTML を TIFF に変換](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)

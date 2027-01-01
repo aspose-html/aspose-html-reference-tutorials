@@ -210,6 +210,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [JavaでHTMLをPDFに変換する方法 – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTMLからPDFへの並列変換のための固定スレッドプール作成](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-- [Aspose HTMLでJavaScriptを有効にする方法 – HTMLをロードしてテキスト取得](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [JavaでHTMLをPDFに変換する方法 – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTMLからPDFへの並列変換のための固定スレッドプール作成](/html/ja/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
+- [Aspose HTMLでJavaScriptを有効にする方法 – HTMLをロードしてテキスト取得](/html/ja/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

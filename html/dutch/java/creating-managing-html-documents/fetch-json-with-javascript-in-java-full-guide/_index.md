@@ -212,6 +212,6 @@ Probeer het, pas het script aan, en laat de Java‑kant de zware klus doen. Veel
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML‑documenten asynchroon maken in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Document‑laad‑events afhandelen in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Sandbox voor HTML maken in Java – Stapsgewijze gids](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [HTML‑documenten asynchroon maken in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/create-html-documents-async/)
+- [Document‑laad‑events afhandelen in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/handle-document-load-events/)
+- [Sandbox voor HTML maken in Java – Stapsgewijze gids](/html/nl/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

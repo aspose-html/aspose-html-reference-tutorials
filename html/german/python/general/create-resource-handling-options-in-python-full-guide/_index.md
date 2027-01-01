@@ -235,6 +235,6 @@ Hast du Fragen oder eine knifflige Seite, die dich noch immer blockiert? Hinterl
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit du weitere API‑Funktionen meistern und alternative Implementierungsansätze in deinen eigenen Projekten erkunden kannst.
 
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/de/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/de/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

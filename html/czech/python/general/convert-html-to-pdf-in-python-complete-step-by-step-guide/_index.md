@@ -265,6 +265,6 @@ Pokud máte otázky, napište je do komentářů níže nebo si forkujte skript 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/cs/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/cs/java/configuring-environment/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf/)

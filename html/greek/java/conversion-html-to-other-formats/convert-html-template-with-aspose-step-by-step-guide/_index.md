@@ -270,6 +270,6 @@ public class PopulateTemplateFromXml {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Πώς να Μετατρέψετε HTML σε MHTML με Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Πώς να Μετατρέψετε HTML σε JPEG Χρησιμοποιώντας Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML for Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Πώς να Μετατρέψετε HTML σε MHTML με Aspose.HTML for Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Πώς να Μετατρέψετε HTML σε JPEG Χρησιμοποιώντας Aspose.HTML for Java](/html/el/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

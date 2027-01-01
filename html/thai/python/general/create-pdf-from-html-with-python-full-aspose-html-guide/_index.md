@@ -275,6 +275,6 @@ Converter.convert(input_path, output_path, SaveOptions(pdf_options), load_opts)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าฟอนต์สำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [สร้าง PDF จาก HTML – ตั้งค่า User Style Sheet ใน Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/th/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าฟอนต์สำหรับ HTML‑to‑PDF Java](/html/th/java/configuring-environment/configure-fonts/)
+- [สร้าง PDF จาก HTML – ตั้งค่า User Style Sheet ใน Aspose.HTML for Java](/html/th/java/configuring-environment/set-user-style-sheet/)

@@ -278,6 +278,6 @@ In this **HTML to PDF tutorial** we:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าแบบอักษรสำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [วิธีแปลง HTML เป็น PDF Java - ตั้งค่าขอบหน้าด้วย Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าแบบอักษรสำหรับ HTML‑to‑PDF Java](/html/th/java/configuring-environment/configure-fonts/)
+- [วิธีแปลง HTML เป็น PDF Java - ตั้งค่าขอบหน้าด้วย Aspose.HTML](/html/th/java/advanced-usage/css-extensions-adding-title-page-number/)

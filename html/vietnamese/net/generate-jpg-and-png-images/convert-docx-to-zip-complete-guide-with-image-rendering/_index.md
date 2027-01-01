@@ -283,6 +283,6 @@ Có thêm kịch bản nào trong đầu? Hãy để lại bình luận, và ch�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng Aspose để render HTML thành PNG – Hướng dẫn chi tiết](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Cách render HTML thành PNG – Hướng dẫn C# đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Cách render HTML thành PNG với Aspose – Hướng dẫn toàn diện](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Cách sử dụng Aspose để render HTML thành PNG – Hướng dẫn chi tiết](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cách render HTML thành PNG – Hướng dẫn C# đầy đủ](/html/vi/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Cách render HTML thành PNG với Aspose – Hướng dẫn toàn diện](/html/vi/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

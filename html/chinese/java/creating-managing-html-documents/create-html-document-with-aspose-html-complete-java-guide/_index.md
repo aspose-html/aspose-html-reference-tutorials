@@ -208,6 +208,6 @@ java -cp "path/to/aspose-html.jar;." JsExecutionExample
 
 以下教程涵盖与本指南演示技术密切相关的主题。每个资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.HTML 在 Java 中创建带内部 CSS 的 HTML 文档](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [在 Aspose.HTML for Java 中保存 HTML 文档](/html/english/java/saving-html-documents/save-html-document/)
+- [使用 Aspose.HTML 在 Java 中创建带内部 CSS 的 HTML 文档](/html/zh/java/editing-html-documents/implement-internal-css-html-documents/)
+- [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/zh/java/editing-html-documents/edit-html-document-tree/)
+- [在 Aspose.HTML for Java 中保存 HTML 文档](/html/zh/java/saving-html-documents/save-html-document/)

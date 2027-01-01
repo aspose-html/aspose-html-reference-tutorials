@@ -179,6 +179,6 @@ Selanjutnya, pertimbangkan untuk mengeksplorasi teknik **parsing dokumen HTML** 
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Merender HTML – Panduan Lengkap dengan Penangan Sumber Daya Kustom](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Penangan Sumber Daya Kustom di Aspose HTML – Panduan Simpan ke Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Cara Merender HTML – Panduan Lengkap dengan Penangan Sumber Daya Kustom](/html/id/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Penangan Sumber Daya Kustom di Aspose HTML – Panduan Simpan ke Stream](/html/id/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

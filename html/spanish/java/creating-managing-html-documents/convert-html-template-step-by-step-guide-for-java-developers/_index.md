@@ -277,6 +277,6 @@ Experimenta con diferentes plantillas, conjuntos de datos más grandes y formato
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cómo convertir HTML a MHTML con Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Convertir HTML a String usando Aspose.HTML para Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cómo convertir HTML a MHTML con Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Convertir HTML a String usando Aspose.HTML para Java](/html/es/java/editing-html-documents/manage-inner-outer-html-properties/)

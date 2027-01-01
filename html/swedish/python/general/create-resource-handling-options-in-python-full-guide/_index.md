@@ -234,6 +234,6 @@ Har du frågor eller en knepig sida som fortfarande får dig att snubbla? Lägg 
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa HTML från sträng i C# – Guide för anpassad resurs‑hanterare](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Hur man sparar HTML i C# – Komplett guide med anpassad resurs‑hanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Skapa sandbox för HTML i Java – Steg‑för‑steg‑guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Skapa HTML från sträng i C# – Guide för anpassad resurs‑hanterare](/html/sv/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Hur man sparar HTML i C# – Komplett guide med anpassad resurs‑hanterare](/html/sv/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Skapa sandbox för HTML i Java – Steg‑för‑steg‑guide](/html/sv/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

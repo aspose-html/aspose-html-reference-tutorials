@@ -220,6 +220,6 @@ Fetched 8 external resources (max depth = 3).
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποδώσετε HTML – Πλήρης οδηγός με προσαρμοσμένο χειριστή πόρων](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Φόρτωση HTML χρησιμοποιώντας URL σε .NET με Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Φόρτωση HTML χρησιμοποιώντας απομακρυσμένο διακομιστή σε .NET με Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Πώς να αποδώσετε HTML – Πλήρης οδηγός με προσαρμοσμένο χειριστή πόρων](/html/el/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Φόρτωση HTML χρησιμοποιώντας URL σε .NET με Aspose.HTML](/html/el/net/html-document-manipulation/load-html-using-url/)
+- [Φόρτωση HTML χρησιμοποιώντας απομακρυσμένο διακομιστή σε .NET με Aspose.HTML](/html/el/net/html-document-manipulation/load-html-using-remote-server/)

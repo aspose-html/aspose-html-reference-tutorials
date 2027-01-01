@@ -182,6 +182,6 @@ python configure_html_resource_handling_example.py
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [HTMLのレンダリング方法 – カスタムリソースハンドラ付き完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Aspose.HTMLでHTMLドキュメントを作成 – ステップバイステップガイド](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [HTMLのレンダリング方法 – カスタムリソースハンドラ付き完全ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Aspose.HTMLでHTMLドキュメントを作成 – ステップバイステップガイド](/html/ja/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/ja/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

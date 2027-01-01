@@ -252,6 +252,6 @@ YOUR_DIRECTORY/d.html → 1120 chars
 
 ## 相關教學
 
-- [固定執行緒池 Java – 使用 ExecutorService 進行平行 HTML 清理](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [如何在 Java 中查詢 HTML – 完整教學](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [如何在 Java 中使用 Aspose.HTML - 精通 HTML5 Canvas 渲染](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [固定執行緒池 Java – 使用 ExecutorService 進行平行 HTML 清理](/html/zh-hant/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [如何在 Java 中查詢 HTML – 完整教學](/html/zh-hant/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [如何在 Java 中使用 Aspose.HTML - 精通 HTML5 Canvas 渲染](/html/zh-hant/java/html5-canvas-rendering/html5-canvas/)

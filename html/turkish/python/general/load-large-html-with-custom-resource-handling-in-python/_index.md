@@ -223,6 +223,6 @@ Kodlamanın tadını çıkarın ve kesin **özel kaynak işleme** sayesinde elde
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose HTML'de Özel Kaynak İşleyici – Akışa Kaydetme Kılavuzu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [C#'ta HTML'yi Zipleme – HTML Yükle & Özel İşleyici Kullan](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
-- [.NET'te URL Kullanarak HTML Yükleme – Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
+- [Aspose HTML'de Özel Kaynak İşleyici – Akışa Kaydetme Kılavuzu](/html/tr/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [C#'ta HTML'yi Zipleme – HTML Yükle & Özel İşleyici Kullan](/html/tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
+- [.NET'te URL Kullanarak HTML Yükleme – Aspose.HTML](/html/tr/net/html-document-manipulation/load-html-using-url/)

@@ -247,6 +247,6 @@ Har du frågor eller ett knepigt SVG‑fall du vill dela? Lämna en kommentar ne
 
 ## Vad du bör lära dig härnäst?
 
-- [Välj element efter klass i Java – Komplett guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Lägg till element i body med Aspose.HTML för Java med en DOM‑mutationsobservatör](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Hur man konverterar SVG till XPS med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Välj element efter klass i Java – Komplett guide](/html/sv/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Lägg till element i body med Aspose.HTML för Java med en DOM‑mutationsobservatör](/html/sv/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Hur man konverterar SVG till XPS med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-svg-to-xps/)

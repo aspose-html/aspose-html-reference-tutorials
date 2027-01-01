@@ -235,6 +235,6 @@ with open("YOUR_DIRECTORY/partial.md", "r", encoding="utf-8") as f:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام Aspose – تحويل HTML إلى Markdown واستخراج الروابط](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
-- [كيفية تصدير الروابط: تحويل HTML إلى Markdown باستخدام Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
-- [تحويل HTML إلى Markdown باستخدام Aspose – دليل بايثون الكامل](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
+- [كيفية استخدام Aspose – تحويل HTML إلى Markdown واستخراج الروابط](/html/ar/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
+- [كيفية تصدير الروابط: تحويل HTML إلى Markdown باستخدام Aspose.Words](/html/ar/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
+- [تحويل HTML إلى Markdown باستخدام Aspose – دليل بايثون الكامل](/html/ar/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)

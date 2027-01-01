@@ -294,6 +294,6 @@ Neváhejte skript upravit, experimentovat se styly nebo jej integrovat do větš
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Vytvořit PDF z HTML pomocí Aspose.HTML pro Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
+- [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Vytvořit PDF z HTML pomocí Aspose.HTML pro Java – Sandbox](/html/cs/java/configuring-environment/implement-sandboxing/)
+- [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/cs/)

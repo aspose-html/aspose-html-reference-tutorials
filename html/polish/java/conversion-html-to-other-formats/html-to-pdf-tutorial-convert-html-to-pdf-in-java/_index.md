@@ -262,6 +262,6 @@ convertUrl("https://example.com/report.html", "target/web-report.pdf
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Konwertuj HTML do PDF w Javie – Konfiguracja środowiska w Aspose.HTML](/html/english/java/configuring-environment/)
-- [Konwertuj HTML do PDF w Javie – Przewodnik krok po kroku z ustawieniami rozmiaru strony](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Konwertuj HTML do PDF w Javie – Konfiguracja środowiska w Aspose.HTML](/html/pl/java/configuring-environment/)
+- [Konwertuj HTML do PDF w Javie – Przewodnik krok po kroku z ustawieniami rozmiaru strony](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

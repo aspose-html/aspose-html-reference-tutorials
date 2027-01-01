@@ -174,6 +174,6 @@ print("HTML processing complete. Output saved to output.html")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام خيارات الموارد مع Aspose.HTML للبايثون](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
-- [كيفية حفظ مستند HTML بحدود الموارد – دليل بايثون كامل](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
-- [كيفية ضبط max_handling_depth في Aspose.HTML بايثون – دليل كامل](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [كيفية استخدام خيارات الموارد مع Aspose.HTML للبايثون](/html/ar/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
+- [كيفية حفظ مستند HTML بحدود الموارد – دليل بايثون كامل](/html/ar/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
+- [كيفية ضبط max_handling_depth في Aspose.HTML بايثون – دليل كامل](/html/ar/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)

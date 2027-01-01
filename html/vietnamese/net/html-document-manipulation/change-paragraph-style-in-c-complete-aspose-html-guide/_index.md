@@ -262,6 +262,6 @@ Chúc lập trình vui! 🚀
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tải HTML bằng URL trong .NET với Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Tải HTML từ Máy Chủ Từ Xa trong .NET với Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Tải Tài Liệu HTML Bất Đồng Bộ trong .NET với Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
+- [Tải HTML bằng URL trong .NET với Aspose.HTML](/html/vi/net/html-document-manipulation/load-html-using-url/)
+- [Tải HTML từ Máy Chủ Từ Xa trong .NET với Aspose.HTML](/html/vi/net/html-document-manipulation/load-html-using-remote-server/)
+- [Tải Tài Liệu HTML Bất Đồng Bộ trong .NET với Aspose.HTML](/html/vi/net/html-document-manipulation/load-html-doc-asynchronously/)

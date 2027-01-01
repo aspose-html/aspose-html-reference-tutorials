@@ -248,5 +248,5 @@ Voel je vrij om te experimenteren met verschillende families, groottes en stijlc
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe je lettertypen programmatically combineert in C# – stapsgewijze gids](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [HTML‑document maken met opgemaakte tekst en exporteren naar PDF – volledige gids](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [docx naar png converteren – zip‑archief maken c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [HTML‑document maken met opgemaakte tekst en exporteren naar PDF – volledige gids](/html/nl/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [docx naar png converteren – zip‑archief maken c# tutorial](/html/nl/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

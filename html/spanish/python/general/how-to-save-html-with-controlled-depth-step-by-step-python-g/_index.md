@@ -235,6 +235,6 @@ Siéntete libre de ajustar el script, añadir registros o envolverlo en una herr
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar documento HTML en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Guardar documento HTML a archivo en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Guardar documento HTML en Aspose.HTML para Java](/html/es/java/saving-html-documents/save-html-document/)
+- [Guardar documento HTML a archivo en Aspose.HTML para Java](/html/es/java/saving-html-documents/save-html-to-file/)
+- [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/edit-html-document-tree/)

@@ -266,6 +266,6 @@ Paylaşmak istediğiniz bir yaklaşım var mı? Aşağıya yorum bırakın, mutl
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsayan içeriklerdir. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/tr/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/tr/java/saving-html-documents/save-html-to-file/)
+- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/tr/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

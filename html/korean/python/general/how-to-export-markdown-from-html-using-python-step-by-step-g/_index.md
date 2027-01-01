@@ -233,6 +233,6 @@ batch_convert("YOUR_DIRECTORY")
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Java용 Aspose.HTML에서 HTML을 마크다운으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET에서 Aspose.HTML를 사용해 HTML을 마크다운으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [마크다운을 HTML로 변환 – PDF 출력이 포함된 Java 가이드](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Java용 Aspose.HTML에서 HTML을 마크다운으로 변환](/html/ko/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET에서 Aspose.HTML를 사용해 HTML을 마크다운으로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [마크다운을 HTML로 변환 – PDF 출력이 포함된 Java 가이드](/html/ko/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

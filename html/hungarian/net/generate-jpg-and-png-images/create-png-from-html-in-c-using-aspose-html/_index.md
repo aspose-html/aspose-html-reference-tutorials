@@ -278,6 +278,6 @@ Kísérletezzen a DPI‑val, háttérszínekkel és többoldalas rendereléssel,
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási módokat saját projektjeiben.
 
-- [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Render HTML as PNG in .NET with Aspose.HTML](/html/hu/net/rendering-html-documents/render-html-as-png/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/hu/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Create PNG from HTML – Full C# Rendering Guide](/html/hu/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

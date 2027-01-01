@@ -241,6 +241,6 @@ Készen állsz automatizálni a grafikai pipeline‑odat? Próbáld meg egy egé
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [svg to png java – SVG kép konvertálása Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [PNG készítése SVG‑ből Java‑ban – Teljes lépésről‑lépésre útmutató](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
-- [SVG dokumentum renderelése PNG‑ként .NET‑ben az Aspose.HTML segítségével](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – SVG kép konvertálása Aspose.HTML for Java segítségével](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [PNG készítése SVG‑ből Java‑ban – Teljes lépésről‑lépésre útmutató](/html/hu/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
+- [SVG dokumentum renderelése PNG‑ként .NET‑ben az Aspose.HTML segítségével](/html/hu/net/rendering-html-documents/render-svg-doc-as-png/)

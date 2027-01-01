@@ -257,6 +257,6 @@ Call it like:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ.
 
-- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [แปลง HTML เป็น PDF ด้วย Java – การกำหนดสภาพแวดล้อมใน Aspose.HTML](/html/english/java/configuring-environment/)
-- [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนโดยละเอียดพร้อมการตั้งค่าขนาดหน้า](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [แปลง HTML เป็น PDF ด้วย Java – การกำหนดสภาพแวดล้อมใน Aspose.HTML](/html/th/java/configuring-environment/)
+- [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนโดยละเอียดพร้อมการตั้งค่าขนาดหน้า](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

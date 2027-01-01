@@ -229,6 +229,6 @@ python embed_html_to_markdown.py
 
 以下教程与本指南紧密相关，进一步深化您在本章节展示的技术。每篇资源均提供完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能并探索在项目中的替代实现方案。
 
-- [How to Save HTML as GIF with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Save HTML as GIF with Aspose.HTML for Java](/html/zh/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/zh/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)

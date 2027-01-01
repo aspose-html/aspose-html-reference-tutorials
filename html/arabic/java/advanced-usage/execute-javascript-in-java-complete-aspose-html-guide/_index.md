@@ -202,6 +202,6 @@ java -cp "out:libs/*" JsEngineDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
+- [How to Run JavaScript in Java – Complete Guide](/html/ar/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/ar/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Add Handler with Aspose.HTML for Java](/html/ar/java/message-handling-networking/custom-message-handler/)

@@ -219,6 +219,6 @@ Welcome to My Site
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [วิธี Query HTML ใน Java – บทเรียนเต็ม](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [วิธีแก้ไข HTML ด้วย Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [วิธี Query HTML ใน Java – บทเรียนเต็ม](/html/th/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [วิธีแก้ไข HTML ด้วย Aspose.HTML สำหรับ Java](/html/th/java/editing-html-documents/advanced-html-document-tree-editing/)

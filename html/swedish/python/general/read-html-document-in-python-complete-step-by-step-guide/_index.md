@@ -260,6 +260,6 @@ Du vet nu **hur man läser HTML-dokument i Python** med en kompakt `HTMLDocument
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ladda HTML-dokument från fil i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Hur man redigerar HTML-dokumentträd i Aspose.HTML för Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Spara HTML-dokument till fil i Aspose.HTML för Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Ladda HTML-dokument från fil i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Hur man redigerar HTML-dokumentträd i Aspose.HTML för Java](/html/sv/java/editing-html-documents/edit-html-document-tree/)
+- [Spara HTML-dokument till fil i Aspose.HTML för Java](/html/sv/java/saving-html-documents/save-html-to-file/)

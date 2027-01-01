@@ -252,6 +252,6 @@ document.save("C:/output/custom.pdf", pdfOptions);
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.HTML for Java を使用した HTML から PDF への変換方法](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java で HTML ドキュメントを保存](/html/english/java/saving-html-documents/save-html-document/)
-- [Aspose.HTML を使用した HTML‑to‑PDF のフォント設定方法（Java）](/html/english/java/configuring-environment/configure-fonts/)
+- [Aspose.HTML for Java を使用した HTML から PDF への変換方法](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java で HTML ドキュメントを保存](/html/ja/java/saving-html-documents/save-html-document/)
+- [Aspose.HTML を使用した HTML‑to‑PDF のフォント設定方法（Java）](/html/ja/java/configuring-environment/configure-fonts/)

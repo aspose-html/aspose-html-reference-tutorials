@@ -321,6 +321,6 @@ Sorularınız varsa, hata yönetimi ya da stil konularında bize ulaşın!
 
 ## İlgili Eğitimler
 
-- [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/tr/java/creating-managing-html-documents/create-html-documents-async/)
+- [Create HTML Documents from String in Aspose.HTML for Java](/html/tr/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/tr/java/configuring-environment/setup-network-service/)

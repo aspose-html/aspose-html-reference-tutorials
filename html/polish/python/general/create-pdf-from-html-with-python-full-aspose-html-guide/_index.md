@@ -275,6 +275,6 @@ Wypróbuj go, złam, a potem udoskonal — nie ma lepszego sposobu na utrwalenie
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertuj HTML do PDF w .NET przy użyciu Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Utwórz PDF z HTML – Ustaw arkusz stylów użytkownika w Aspose.HTML dla Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Konwertuj HTML do PDF w .NET przy użyciu Aspose.HTML](/html/pl/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Java](/html/pl/java/configuring-environment/configure-fonts/)
+- [Utwórz PDF z HTML – Ustaw arkusz stylów użytkownika w Aspose.HTML dla Java](/html/pl/java/configuring-environment/set-user-style-sheet/)

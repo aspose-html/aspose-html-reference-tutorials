@@ -214,6 +214,6 @@ Ha hasznosnak találtad ezt az útmutatót, nyomj egy lájkot, oszd meg egy koll
 
 ## Kapcsolódó útmutatók
 
-- [Hogyan renderelj HTML-t PNG-be Aspose‑szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML5 és Canvas renderelés Aspose.HTML for Java‑val](/html/english/java/html5-canvas-rendering/)
-- [Hogyan használjuk az Aspose.HTML for Java‑t – HTML5 Canvas renderelés mestersége](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Hogyan renderelj HTML-t PNG-be Aspose‑szal – Teljes útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML5 és Canvas renderelés Aspose.HTML for Java‑val](/html/hu/java/html5-canvas-rendering/)
+- [Hogyan használjuk az Aspose.HTML for Java‑t – HTML5 Canvas renderelés mestersége](/html/hu/java/html5-canvas-rendering/html5-canvas/)

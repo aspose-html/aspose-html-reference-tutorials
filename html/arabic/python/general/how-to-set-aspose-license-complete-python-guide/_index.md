@@ -190,6 +190,6 @@ print("PDF generated without watermarks.")
 
 ## دروس ذات صلة
 
-- [تطبيق ترخيص Metered في .NET باستخدام Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [كيفية ضبط مهلة Timeout في Aspose.HTML لخدمة Java Runtime](/html/english/java/configuring-environment/configure-runtime-service/)
+- [تطبيق ترخيص Metered في .NET باستخدام Aspose.HTML](/html/ar/net/licensing-and-initialization/apply-metered-license/)
+- [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [كيفية ضبط مهلة Timeout في Aspose.HTML لخدمة Java Runtime](/html/ar/java/configuring-environment/configure-runtime-service/)

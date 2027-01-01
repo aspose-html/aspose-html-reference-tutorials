@@ -239,6 +239,6 @@ A continuación, explora temas relacionados como **parsear contenido dinámico c
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/es/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [Iterate NodeList Java – Read HTML & Get Image src](/html/es/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/es/java/creating-managing-html-documents/load-html-documents-from-file/)

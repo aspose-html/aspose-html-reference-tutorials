@@ -152,6 +152,6 @@ save_opts.resource_handling_options = resource_opts
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगा सकें।
 
-- [Java के लिए Aspose.HTML में HTML दस्तावेज़ सहेजें](/html/english/java/saving-html-documents/save-html-document/)
-- [Java के लिए Aspose.HTML में HTML दस्तावेज़ फ़ाइल में सहेजें](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Java के लिए Aspose.HTML में HTML दस्तावेज़ ट्री को संपादित करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Java के लिए Aspose.HTML में HTML दस्तावेज़ सहेजें](/html/hi/java/saving-html-documents/save-html-document/)
+- [Java के लिए Aspose.HTML में HTML दस्तावेज़ फ़ाइल में सहेजें](/html/hi/java/saving-html-documents/save-html-to-file/)
+- [Java के लिए Aspose.HTML में HTML दस्तावेज़ ट्री को संपादित करें](/html/hi/java/editing-html-documents/edit-html-document-tree/)

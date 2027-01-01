@@ -199,6 +199,6 @@ Deneyin, seçenekleri senaryonuza göre ayarlayın ve PDF çıktısının kendin
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.HTML ile HTML'yi PDF'ye Dönüştür – Tam Manipülasyon Kılavuzu](/html/english/)
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [.NET'te Aspose.HTML ile HTML'yi PDF'ye Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML ile HTML'yi PDF'ye Dönüştür – Tam Manipülasyon Kılavuzu](/html/tr/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [.NET'te Aspose.HTML ile HTML'yi PDF'ye Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)

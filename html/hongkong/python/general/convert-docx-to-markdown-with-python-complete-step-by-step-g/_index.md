@@ -231,6 +231,6 @@ A: 把 `convert_docx_to_markdown` 包在 `for` 迴圈裡，使用 `Path.glob('*.
 
 ## 接下來可以學什麼？
 
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [convert docx to png – create zip archive c# tutorial](/html/zh-hant/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

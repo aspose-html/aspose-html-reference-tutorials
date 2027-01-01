@@ -275,6 +275,6 @@ A: PNG はデフォルトで透過をサポートしています。HTML に背�
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML to PNG Java - Aspose.HTML を使用した HTML の PNG 変換](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML to PNG Java - Aspose.HTML を使用した HTML の PNG 変換](/html/ja/java/converting-html-to-various-image-formats/convert-html-to-png/)

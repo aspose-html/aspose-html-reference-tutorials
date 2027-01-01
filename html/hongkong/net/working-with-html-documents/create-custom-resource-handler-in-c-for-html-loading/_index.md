@@ -284,6 +284,6 @@ All resources processed.
 
 以下教學與本指南技術緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [在 C# 中從字串建立 HTML – 自訂資源處理程式指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [C# 自訂資源處理程式 – 將 HTML 轉成 ZIP 教程](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [如何在 C# 中保存 HTML – 使用自訂資源處理程式的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [在 C# 中從字串建立 HTML – 自訂資源處理程式指南](/html/zh-hant/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [C# 自訂資源處理程式 – 將 HTML 轉成 ZIP 教程](/html/zh-hant/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [如何在 C# 中保存 HTML – 使用自訂資源處理程式的完整指南](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

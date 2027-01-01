@@ -296,6 +296,6 @@ class Program
 
 以下教學與本篇內容緊密相關，能進一步深化你對 API 的運用與其他實作方式：
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/zh-hant/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [How to Zip HTML in C# – Save HTML to Zip](/html/zh-hant/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

@@ -269,6 +269,6 @@ Silakan bereksperimen dengan pengaturan `ImageRenderingOptions` yang berbeda, ko
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [HTML to Image Tutorial – Render HTML to PNG in C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/id/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Render HTML as PNG in .NET with Aspose.HTML](/html/id/net/rendering-html-documents/render-html-as-png/)
+- [HTML to Image Tutorial – Render HTML to PNG in C#](/html/id/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)

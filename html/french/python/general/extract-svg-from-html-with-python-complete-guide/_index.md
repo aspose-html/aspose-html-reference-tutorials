@@ -224,6 +224,6 @@ Des questions sur **how to export SVG files** dans un environnement différent, 
 
 ## Tutoriels associés
 
-- [Convertir SVG en image en .NET avec Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Convertir SVG en PDF en .NET avec Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Créer et gérer des documents SVG dans Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Convertir SVG en image en .NET avec Aspose.HTML](/html/fr/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Convertir SVG en PDF en .NET avec Aspose.HTML](/html/fr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Créer et gérer des documents SVG dans Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/create-manage-svg-documents/)

@@ -244,6 +244,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Преобразовать HTML в PDF с Aspose.HTML – Полное пошаговое руководство](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Преобразовать HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/english/)
-- [Как преобразовать HTML в PDF на Java – Используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Преобразовать HTML в PDF с Aspose.HTML – Полное пошаговое руководство](/html/ru/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Преобразовать HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/ru/)
+- [Как преобразовать HTML в PDF на Java – Используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)

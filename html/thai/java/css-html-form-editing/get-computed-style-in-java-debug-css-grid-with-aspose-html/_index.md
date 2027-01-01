@@ -267,6 +267,6 @@ Row gap     : 10px
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [วิธีแก้ไข CSS - การแก้ไข CSS ภายนอกขั้นสูงด้วย Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML for Java](/html/th/java/editing-html-documents/add-inline-css-html-documents/)
+- [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML for Java](/html/th/java/editing-html-documents/edit-html-document-tree/)
+- [วิธีแก้ไข CSS - การแก้ไข CSS ภายนอกขั้นสูงด้วย Aspose.HTML for Java](/html/th/java/editing-html-documents/advanced-external-css-editing/)

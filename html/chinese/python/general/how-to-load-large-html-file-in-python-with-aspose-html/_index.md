@@ -258,6 +258,6 @@ python load_large_html_file.py
 
 以下教程涵盖与本指南技术紧密相关的主题，每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [在 Aspose.HTML for Java 中处理文档加载事件](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [如何设置超时 – 在 Aspose.HTML for Java 中管理网络超时](/html/english/java/message-handling-networking/network-timeout/)
+- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/zh/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [在 Aspose.HTML for Java 中处理文档加载事件](/html/zh/java/creating-managing-html-documents/handle-document-load-events/)
+- [如何设置超时 – 在 Aspose.HTML for Java 中管理网络超时](/html/zh/java/message-handling-networking/network-timeout/)

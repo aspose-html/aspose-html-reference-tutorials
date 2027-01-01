@@ -259,6 +259,6 @@ Ha bármilyen problémába ütköztél, vagy van ötleted a bővítésekhez, hag
 
 ## Kapcsolódó útmutatók
 
-- [Hogyan konvertáljunk SVG-t képpé az Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [SVG dokumentum renderelése PNG‑ként .NET‑ben az Aspose.HTML segítségével](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [SVG konvertálása PDF‑be .NET‑ben az Aspose.HTML segítségével](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Hogyan konvertáljunk SVG-t képpé az Aspose.HTML for Java segítségével](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [SVG dokumentum renderelése PNG‑ként .NET‑ben az Aspose.HTML segítségével](/html/hu/net/rendering-html-documents/render-svg-doc-as-png/)
+- [SVG konvertálása PDF‑be .NET‑ben az Aspose.HTML segítségével](/html/hu/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

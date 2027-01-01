@@ -246,6 +246,6 @@ public class Main {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Markdown в HTML на Java — Конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Как конвертировать HTML в PDF на Java — Используя Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Конвертация HTML в PDF на Java — Настройка окружения в Aspose.HTML](/html/english/java/configuring-environment/)
+- [Markdown в HTML на Java — Конвертация с Aspose.HTML](/html/ru/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Как конвертировать HTML в PDF на Java — Используя Aspose.HTML for Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Конвертация HTML в PDF на Java — Настройка окружения в Aspose.HTML](/html/ru/java/configuring-environment/)

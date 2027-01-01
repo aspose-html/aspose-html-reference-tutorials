@@ -264,6 +264,6 @@ Kodlamaktan keyif alın ve PDF'leriniz her zaman istediğiniz gibi görünsün!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.HTML ile HTML'yi PDF'ye Dönüştür – Tam Manipülasyon Kılavuzu](/html/english/)
-- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML'den PDF Oluştur – C# Adım Adım Kılavuz](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Aspose.HTML ile HTML'yi PDF'ye Dönüştür – Tam Manipülasyon Kılavuzu](/html/tr/)
+- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML'den PDF Oluştur – C# Adım Adım Kılavuz](/html/tr/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

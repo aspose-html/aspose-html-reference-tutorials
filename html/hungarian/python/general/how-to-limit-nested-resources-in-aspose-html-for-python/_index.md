@@ -229,6 +229,6 @@ Nyugodtan kísérletezzen különböző mélységértékekkel, és ossza meg ere
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Egyéni erőforráskezelő az Aspose HTML‑ben – Mentés stream‑be útmutató](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Hogyan szandboxoljuk a JavaScript‑et – Teljes Aspose.HTML útmutató](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [HTML renderelése PDF‑be az Aspose.HTML‑el – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Egyéni erőforráskezelő az Aspose HTML‑ben – Mentés stream‑be útmutató](/html/hu/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Hogyan szandboxoljuk a JavaScript‑et – Teljes Aspose.HTML útmutató](/html/hu/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [HTML renderelése PDF‑be az Aspose.HTML‑el – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

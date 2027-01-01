@@ -259,6 +259,6 @@ A: Absolutamente. O sandbox roda puramente na memória; nenhuma interface gráfi
 
 ## Tutoriais Relacionados
 
-- [HTML para PNG Java - Converter HTML para PNG com Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Converter HTML para PNG com Aspose.HTML para Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Converter HTML para PNG com Manipuladores de Mensagem Aspose.HTML em Java](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML para PNG Java - Converter HTML para PNG com Aspose.HTML](/html/pt/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Converter HTML para PNG com Aspose.HTML para Java](/html/pt/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Converter HTML para PNG com Manipuladores de Mensagem Aspose.HTML em Java](/html/pt/java/configuring-environment/use-message-handlers/)

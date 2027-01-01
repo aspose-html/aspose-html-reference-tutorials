@@ -211,6 +211,6 @@ Passen Sie das Skript gern an Ihre Projektanforderungen an und viel Spaß beim C
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man beim Konvertieren von HTML zu Markdown in Java einen Offset festlegt](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-- [Markdown zu HTML – Java‑Leitfaden mit PDF‑Ausgabe](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-- [Markdown zu HTML Java – Konvertieren mit Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Wie man beim Konvertieren von HTML zu Markdown in Java einen Offset festlegt](/html/de/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Markdown zu HTML – Java‑Leitfaden mit PDF‑Ausgabe](/html/de/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Markdown zu HTML Java – Konvertieren mit Aspose.HTML](/html/de/java/conversion-html-to-other-formats/convert-markdown-to-html/)

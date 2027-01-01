@@ -305,6 +305,6 @@ Har du fler frågor om inbäddade resurser eller licensiering? Lämna en komment
 
 ## Relaterade handledningar
 
-- [Applicera mättad licens i .NET med Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Skapa HTML från sträng i C# – Guide för anpassad resurs‑hanterare](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Läs in HTML‑dokument från fil i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Applicera mättad licens i .NET med Aspose.HTML](/html/sv/net/licensing-and-initialization/apply-metered-license/)
+- [Skapa HTML från sträng i C# – Guide för anpassad resurs‑hanterare](/html/sv/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Läs in HTML‑dokument från fil i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-file/)

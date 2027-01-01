@@ -202,6 +202,6 @@ Sinta‑se à vontade para experimentar diferentes expressões XPath e estrutura
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como analisar HTML em Java – Carregar, Consultar e Contar Elementos](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Como consultar HTML em Java – Selecionar elementos, filtrar por atributo e obter texto](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [Carregar documento HTML Java – Guia completo com XPath e CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Como analisar HTML em Java – Carregar, Consultar e Contar Elementos](/html/pt/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Como consultar HTML em Java – Selecionar elementos, filtrar por atributo e obter texto](/html/pt/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [Carregar documento HTML Java – Guia completo com XPath e CSS](/html/pt/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)

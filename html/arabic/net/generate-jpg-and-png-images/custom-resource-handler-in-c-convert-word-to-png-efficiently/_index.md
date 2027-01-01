@@ -303,6 +303,6 @@ class MemoryDocumentHandler : ResourceHandler
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [إنشاء HTML من سلسلة في C# – دليل معالج موارد مخصص](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [إنشاء PNG من HTML – دليل كامل للعرض في C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/ar/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [إنشاء HTML من سلسلة في C# – دليل معالج موارد مخصص](/html/ar/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [إنشاء PNG من HTML – دليل كامل للعرض في C#](/html/ar/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

@@ -250,6 +250,6 @@ Selanjutnya, jelajahi topik terkait seperti **membaca html dengan python** untuk
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [How to Save HTML with Aspose.Html – Complete C# Guide](/html/id/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/id/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)

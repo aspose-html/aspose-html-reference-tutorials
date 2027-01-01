@@ -259,6 +259,6 @@ Denemekten, şeyleri kırmaktan çekinmeyin ve ardından hızlı bir hatırlatma
 
 ## İlgili Öğreticiler
 
-- [Aspose.HTML for Java Kullanarak HTML'yi JPEG'ye Dönüştürme](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Aspose.HTML for Java Kullanarak HTML'yi PDF'ye Dönüştürme – Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Sayfa Kenar Boşluklarını Ayarlama](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Aspose.HTML for Java Kullanarak HTML'yi JPEG'ye Dönüştürme](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Aspose.HTML for Java Kullanarak HTML'yi PDF'ye Dönüştürme – Java](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Sayfa Kenar Boşluklarını Ayarlama](/html/tr/java/advanced-usage/css-extensions-adding-title-page-number/)

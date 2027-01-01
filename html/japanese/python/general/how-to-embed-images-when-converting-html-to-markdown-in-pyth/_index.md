@@ -208,6 +208,6 @@ Python を使用して **HTML を Markdown に変換** する際に **画像を�
 
 このガイドで示した手法を基に、以下のチュートリアルで関連トピックを学べます。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Java で HTML を Markdown に変換する際のオフセット設定方法](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-- [Markdown を HTML に変換 – PDF 出力付き Java ガイド](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-- [Markdown から HTML へ（Java） - Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Java で HTML を Markdown に変換する際のオフセット設定方法](/html/ja/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Markdown を HTML に変換 – PDF 出力付き Java ガイド](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Markdown から HTML へ（Java） - Aspose.HTML で変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)

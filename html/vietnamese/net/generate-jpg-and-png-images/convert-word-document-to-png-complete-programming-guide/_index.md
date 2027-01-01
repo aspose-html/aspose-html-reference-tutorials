@@ -218,6 +218,6 @@ Chúc bạn lập trình vui vẻ, và đừng ngại để lại bình luận n
 
 ## Các Tutorial Liên Quan
 
-- [chuyển đổi docx sang png – tạo file zip c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [Cách Bật Antialiasing Khi Chuyển Đổi DOCX sang PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Cách Sử Dụng Aspose Để Render HTML Sang PNG – Hướng Dẫn Từng Bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [chuyển đổi docx sang png – tạo file zip c# tutorial](/html/vi/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Cách Bật Antialiasing Khi Chuyển Đổi DOCX sang PNG/JPG](/html/vi/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Cách Sử Dụng Aspose Để Render HTML Sang PNG – Hướng Dẫn Từng Bước](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

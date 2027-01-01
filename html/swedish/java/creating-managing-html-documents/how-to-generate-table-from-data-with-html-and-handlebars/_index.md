@@ -373,6 +373,6 @@ Känn dig fri att experimentera med olika JSON‑strukturer, lägga till villkor
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa HTML-dokument med Java – Hämta JSON och generera innehåll](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Datahantering och strömhantering i Aspose.HTML för Java](/html/english/java/data-handling-stream-management/)
-- [Hur man laddar HTML i Java – Steg‑för‑steg‑guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Skapa HTML-dokument med Java – Hämta JSON och generera innehåll](/html/sv/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Datahantering och strömhantering i Aspose.HTML för Java](/html/sv/java/data-handling-stream-management/)
+- [Hur man laddar HTML i Java – Steg‑för‑steg‑guide](/html/sv/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)

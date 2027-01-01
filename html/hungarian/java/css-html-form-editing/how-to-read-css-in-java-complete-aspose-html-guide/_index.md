@@ -224,6 +224,6 @@ Ezek a kiegészítések mind ugyanazokra az alapvető koncepciókra épülnek, a
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Hogyan szerkesszünk CSS‑t – Haladó külső CSS szerkesztés Aspose.HTML for Java-val](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Hogyan kérdezzünk le HTML-t Java‑ban – Teljes oktatóanyag](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hogyan szerkesszünk CSS‑t – Haladó külső CSS szerkesztés Aspose.HTML for Java-val](/html/hu/java/editing-html-documents/advanced-external-css-editing/)
+- [Hogyan kérdezzünk le HTML-t Java‑ban – Teljes oktatóanyag](/html/hu/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

@@ -356,6 +356,6 @@ class Template {
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java를 사용하여 HTML 편집하기](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Aspose.HTML for Java를 사용하여 HTML을 문자열로 변환하기](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java를 사용하여 HTML 편집하기](/html/ko/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Aspose.HTML for Java를 사용하여 HTML을 문자열로 변환하기](/html/ko/java/editing-html-documents/manage-inner-outer-html-properties/)

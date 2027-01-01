@@ -304,6 +304,6 @@ var entry = _zip.CreateEntry($"assets/{info.ResourceName}");
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [HTML को ZIP के रूप में सहेजें – पूर्ण C# ट्यूटोरियल](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [C# में HTML को ZIP में सहेजें – पूर्ण इन‑मेमोरी उदाहरण](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [C# में HTML को कैसे सहेजें – कस्टम रिसोर्स हैंडलर का उपयोग करके पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML को ZIP के रूप में सहेजें – पूर्ण C# ट्यूटोरियल](/html/hi/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [C# में HTML को ZIP में सहेजें – पूर्ण इन‑मेमोरी उदाहरण](/html/hi/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [C# में HTML को कैसे सहेजें – कस्टम रिसोर्स हैंडलर का उपयोग करके पूर्ण गाइड](/html/hi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

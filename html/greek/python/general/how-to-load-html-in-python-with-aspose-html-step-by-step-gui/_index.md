@@ -263,6 +263,6 @@ Modified document saved to output/modified_index.html
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να φορτώσετε HTML σε Java – Οδηγός βήμα‑βήμα](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [Πώς να ενεργοποιήσετε JavaScript στο Aspose HTML – Φόρτωση HTML & Λήψη κειμένου](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Δημιουργία εγγράφου html σε java με εσωτερικό CSS χρησιμοποιώντας Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Πώς να φορτώσετε HTML σε Java – Οδηγός βήμα‑βήμα](/html/el/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Πώς να ενεργοποιήσετε JavaScript στο Aspose HTML – Φόρτωση HTML & Λήψη κειμένου](/html/el/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Δημιουργία εγγράφου html σε java με εσωτερικό CSS χρησιμοποιώντας Aspose.HTML](/html/el/java/editing-html-documents/implement-internal-css-html-documents/)

@@ -265,6 +265,6 @@ Buona programmazione!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [How to Load HTML in Java – Step‑by‑Step Guide](/html/it/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/it/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Create html document java with internal CSS using Aspose.HTML](/html/it/java/editing-html-documents/implement-internal-css-html-documents/)

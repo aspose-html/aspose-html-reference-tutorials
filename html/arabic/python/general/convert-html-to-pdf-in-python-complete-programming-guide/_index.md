@@ -197,6 +197,6 @@ python convert_html_to_pdf.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [تحويل HTML إلى PDF في Java – تكوين البيئة في Aspose.HTML](/html/english/java/configuring-environment/)
-- [تحويل HTML إلى PDF – تنفيذ طلب ويب في Aspose.HTML للـ Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [تحويل HTML إلى PDF في Java – تكوين البيئة في Aspose.HTML](/html/ar/java/configuring-environment/)
+- [تحويل HTML إلى PDF – تنفيذ طلب ويب في Aspose.HTML للـ Java](/html/ar/java/message-handling-networking/web-request-execution/)

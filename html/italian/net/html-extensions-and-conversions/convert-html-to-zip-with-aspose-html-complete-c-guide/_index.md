@@ -334,6 +334,6 @@ Aspose.HTML cercherà di scaricare la risorsa remota usando le impostazioni di r
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Salvare HTML in C# – Guida Completa con un Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Creare HTML da Stringa in C# – Guida al Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Leggere File ZIP Java – Tutorial sul Message Handler di Aspose.HTML](/html/english/java/handling-zip-files/zip-archive-message-handler/)
+- [Come Salvare HTML in C# – Guida Completa con un Custom Resource Handler](/html/it/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Creare HTML da Stringa in C# – Guida al Custom Resource Handler](/html/it/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Leggere File ZIP Java – Tutorial sul Message Handler di Aspose.HTML](/html/it/java/handling-zip-files/zip-archive-message-handler/)

@@ -224,6 +224,6 @@ public class CustomSandboxDemo {
 
 निम्नलिखित ट्यूटोरियल्स निकट‑संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Java में HTML क्वेरी कैसे करें – पूर्ण ट्यूटोरियल](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Java में क्लास द्वारा एलिमेंट चयन – पूर्ण गाइड](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को कैसे संपादित करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Java में HTML क्वेरी कैसे करें – पूर्ण ट्यूटोरियल](/html/hi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Java में क्लास द्वारा एलिमेंट चयन – पूर्ण गाइड](/html/hi/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को कैसे संपादित करें](/html/hi/java/editing-html-documents/edit-html-document-tree/)

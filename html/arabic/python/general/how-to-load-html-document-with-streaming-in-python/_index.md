@@ -222,6 +222,6 @@ print(f"Memory after save: {process.memory_info().rss / 1024**2:.2f} MB")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من التعليمات البرمجية مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحميل مستند HTML Java – دليل كامل مع XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [تحميل HTML باستخدام URL في .NET مع Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [كيفية تمكين JavaScript في Aspose HTML – تحميل HTML والحصول على النص](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [تحميل مستند HTML Java – دليل كامل مع XPath & CSS](/html/ar/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [تحميل HTML باستخدام URL في .NET مع Aspose.HTML](/html/ar/net/html-document-manipulation/load-html-using-url/)
+- [كيفية تمكين JavaScript في Aspose HTML – تحميل HTML والحصول على النص](/html/ar/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

@@ -223,6 +223,6 @@ Máte otázky ohledně **how to export SVG files** v jiném prostředí, nebo po
 
 ## Související tutoriály
 
-- [Převod SVG na obrázek v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Převod SVG na PDF v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Vytváření a správa SVG dokumentů v Aspose.HTML pro Javu](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Převod SVG na obrázek v .NET s Aspose.HTML](/html/cs/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Převod SVG na PDF v .NET s Aspose.HTML](/html/cs/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Vytváření a správa SVG dokumentů v Aspose.HTML pro Javu](/html/cs/java/creating-managing-html-documents/create-manage-svg-documents/)

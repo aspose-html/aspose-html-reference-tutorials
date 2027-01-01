@@ -201,6 +201,6 @@ Ahora sabes cómo **limitar la profundidad de recursos anidados** al trabajar co
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/es/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/es/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Message Handling and Networking in Aspose.HTML for Java](/html/es/java/message-handling-networking/)

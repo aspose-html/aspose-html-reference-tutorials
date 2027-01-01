@@ -204,6 +204,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [How to Enable Antialiasing in C# – Smooth Edges](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [How to Enable Antialiasing in C# – Smooth Edges](/html/zh/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/zh/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/zh/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

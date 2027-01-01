@@ -200,6 +200,6 @@ print(f"Loaded pages: {len(doc.pages)}")
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在项目中探索替代实现方式。
 
-- [如何设置超时 – 在 Aspose.HTML for Java 中管理网络超时](/html/english/java/message-handling-networking/network-timeout/)
-- [在 Aspose.HTML for Java 运行时服务中设置超时](/html/english/java/configuring-environment/configure-runtime-service/)
-- [在 Aspose.HTML for Java 中设置字符集](/html/english/java/configuring-environment/set-character-set/)
+- [如何设置超时 – 在 Aspose.HTML for Java 中管理网络超时](/html/zh/java/message-handling-networking/network-timeout/)
+- [在 Aspose.HTML for Java 运行时服务中设置超时](/html/zh/java/configuring-environment/configure-runtime-service/)
+- [在 Aspose.HTML for Java 中设置字符集](/html/zh/java/configuring-environment/set-character-set/)

@@ -263,6 +263,6 @@ Boldog kódolást!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [How to Load HTML in Java – Step‑by‑Step Guide](/html/hu/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/hu/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Create html document java with internal CSS using Aspose.HTML](/html/hu/java/editing-html-documents/implement-internal-css-html-documents/)

@@ -225,6 +225,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [تطبيق ترخيص مدفوع في .NET باستخدام Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [كيفية تحويل HTML إلى PDF باستخدام Aspose HTML – دليل Java غير المتزامن](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [تطبيق ترخيص مدفوع في .NET باستخدام Aspose.HTML](/html/ar/net/licensing-and-initialization/apply-metered-license/)
+- [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [كيفية تحويل HTML إلى PDF باستخدام Aspose HTML – دليل Java غير المتزامن](/html/ar/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)

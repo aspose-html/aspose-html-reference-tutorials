@@ -306,6 +306,6 @@ class MemoryDocumentHandler : ResourceHandler
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Salvar HTML em C# – Guia Completo Usando um Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Criar HTML a partir de String em C# – Guia de Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Criar PNG a partir de HTML – Guia Completo de Renderização em C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Como Salvar HTML em C# – Guia Completo Usando um Custom Resource Handler](/html/pt/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Criar HTML a partir de String em C# – Guia de Custom Resource Handler](/html/pt/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Criar PNG a partir de HTML – Guia Completo de Renderização em C#](/html/pt/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

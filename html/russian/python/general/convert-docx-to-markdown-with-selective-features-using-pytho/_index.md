@@ -214,5 +214,5 @@ options.features = [
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Markdown в HTML Java — преобразование с помощью Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Преобразование Markdown в PDF на Java — полное руководство](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
+- [Markdown в HTML Java — преобразование с помощью Aspose.HTML](/html/ru/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Преобразование Markdown в PDF на Java — полное руководство](/html/ru/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)

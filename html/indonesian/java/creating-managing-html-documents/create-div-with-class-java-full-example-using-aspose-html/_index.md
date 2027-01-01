@@ -281,6 +281,6 @@ Kami telah membahas seluruh siklus hidup **create div with class java**: dari **
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Membuat Dokumen HTML Kosong di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Menambahkan Elemen ke Body dengan Aspose.HTML untuk Java menggunakan DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Membuat Dokumen HTML Kosong di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/editing-html-documents/add-inline-css-html-documents/)
+- [Menambahkan Elemen ke Body dengan Aspose.HTML untuk Java menggunakan DOM Mutation Observer](/html/id/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

@@ -199,6 +199,6 @@ Zorlandığınız garip bir SVG'niz mi var? Yorum bırakın, birlikte sorun gide
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java için Aspose.HTML'de SVG Belgesi Kaydet](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Aspose.HTML ile .NET'te SVG Belgesini PNG Olarak Render Et](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Java için Aspose.HTML'de SVG Belgesi Kaydet](/html/tr/java/saving-html-documents/save-svg-document/)
+- [svg to png java – Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştür](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Aspose.HTML ile .NET'te SVG Belgesini PNG Olarak Render Et](/html/tr/net/rendering-html-documents/render-svg-doc-as-png/)

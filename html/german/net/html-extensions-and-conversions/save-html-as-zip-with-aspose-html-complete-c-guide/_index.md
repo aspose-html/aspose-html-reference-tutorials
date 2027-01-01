@@ -335,6 +335,6 @@ Nächste Schritte? Versuchen Sie, den `MemoryStream` durch einen `FileStream` zu
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML als ZIP speichern – Vollständiges C#‑Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Wie man HTML in C# speichert – Vollständige Anleitung mit benutzerdefiniertem Resource‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML in ZIP speichern in C# – Vollständiges In‑Memory‑Beispiel](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [HTML als ZIP speichern – Vollständiges C#‑Tutorial](/html/de/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Wie man HTML in C# speichert – Vollständige Anleitung mit benutzerdefiniertem Resource‑Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML in ZIP speichern in C# – Vollständiges In‑Memory‑Beispiel](/html/de/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

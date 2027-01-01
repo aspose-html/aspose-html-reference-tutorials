@@ -209,6 +209,6 @@ Punya pertanyaan atau contoh penggunaan menarik yang ingin dibagikan? Tinggalkan
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Create html document java with internal CSS using Aspose.HTML](/html/id/java/editing-html-documents/implement-internal-css-html-documents/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/id/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document in Aspose.HTML for Java](/html/id/java/saving-html-documents/save-html-document/)

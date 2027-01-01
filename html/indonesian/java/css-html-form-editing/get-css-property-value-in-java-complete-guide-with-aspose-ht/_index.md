@@ -283,6 +283,6 @@ Cobalah, ubah CSS, dan lihat bagaimana angka berubah. Jika ada kendala, tinggalk
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cara Mengedit CSS - Pengeditan CSS Eksternal Lanjutan dengan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Buat dokumen html java dengan CSS internal menggunakan Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cara Mengedit CSS - Pengeditan CSS Eksternal Lanjutan dengan Aspose.HTML untuk Java](/html/id/java/editing-html-documents/advanced-external-css-editing/)
+- [Buat dokumen html java dengan CSS internal menggunakan Aspose.HTML](/html/id/java/editing-html-documents/implement-internal-css-html-documents/)

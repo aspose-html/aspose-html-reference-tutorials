@@ -249,6 +249,6 @@ public class HtmlToPdfA2b {
 
 以下教學與本指南緊密相關，能進一步深化你對 API 的掌握，並探索其他實作方式：
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/zh-hant/java/configuring-environment/set-user-style-sheet/)
+- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/zh-hant/java/configuring-environment/implement-sandboxing/)

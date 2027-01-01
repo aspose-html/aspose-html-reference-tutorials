@@ -219,6 +219,6 @@ Har du frågor eller vill dela hur du utökade detta exempel? Lämna en kommenta
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera HTML till PDF med Aspose.HTML – Fullständig manipuleringsguide](/html/english/)
-- [Skapa PDF från HTML – C# steg‑för‑steg‑guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [Hur man konverterar HTML till PDF Java – Använd Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Konvertera HTML till PDF med Aspose.HTML – Fullständig manipuleringsguide](/html/sv/)
+- [Skapa PDF från HTML – C# steg‑för‑steg‑guide](/html/sv/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Hur man konverterar HTML till PDF Java – Använd Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)

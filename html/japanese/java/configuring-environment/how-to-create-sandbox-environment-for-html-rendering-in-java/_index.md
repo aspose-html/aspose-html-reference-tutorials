@@ -187,6 +187,6 @@ Rendered image size: 1024×768
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトでの代替実装アプローチを探求するのに役立ちます。
 
-- [サンドボックスの使用方法 – ユーザーエージェントの設定とビューポートサイズの取得](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-- [Aspose サンドボックス Java の作成方法 – 完全ガイド](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
-- [HTML を PDF に変換するためのサンドボックス使用方法（Java） – ステップバイステップガイド](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
+- [サンドボックスの使用方法 – ユーザーエージェントの設定とビューポートサイズの取得](/html/ja/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
+- [Aspose サンドボックス Java の作成方法 – 完全ガイド](/html/ja/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
+- [HTML を PDF に変換するためのサンドボックス使用方法（Java） – ステップバイステップガイド](/html/ja/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)

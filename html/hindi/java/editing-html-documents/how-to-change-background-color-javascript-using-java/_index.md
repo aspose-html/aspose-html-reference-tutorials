@@ -232,6 +232,6 @@ Background color changed to 'lightblue' and saved to YOUR_DIRECTORY/js_modified.
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर में निपुण बनने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करेंगे।
 
-- [गणना किया गया स्टाइल Java – HTML से बैकग्राउंड रंग निकालें](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-- [HTML लोड करें, डिवाइस DPI सेट करें और बैकग्राउंड रंग पढ़ें](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [जावा में JavaScript से HTML जेनरेट करें – पूर्ण चरण‑दर‑चरण गाइड](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
+- [गणना किया गया स्टाइल Java – HTML से बैकग्राउंड रंग निकालें](/html/hi/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [HTML लोड करें, डिवाइस DPI सेट करें और बैकग्राउंड रंग पढ़ें](/html/hi/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [जावा में JavaScript से HTML जेनरेट करें – पूर्ण चरण‑दर‑चरण गाइड](/html/hi/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)

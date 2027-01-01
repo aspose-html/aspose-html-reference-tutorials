@@ -178,6 +178,6 @@ Dále můžete prozkoumat **jak nastavit vlastní cookies** nebo **zachytit rend
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vysoké DPI renderování v Javě – Zachycení screenshotů webových stránek s vlastním uživatelským agentem](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [Jak načíst HTML, nastavit DPI zařízení a přečíst barvu pozadí](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Vytvoření HTML souboru v Javě a nastavení síťové služby (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Vysoké DPI renderování v Javě – Zachycení screenshotů webových stránek s vlastním uživatelským agentem](/html/cs/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [Jak načíst HTML, nastavit DPI zařízení a přečíst barvu pozadí](/html/cs/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Vytvoření HTML souboru v Javě a nastavení síťové služby (Aspose.HTML)](/html/cs/java/configuring-environment/setup-network-service/)

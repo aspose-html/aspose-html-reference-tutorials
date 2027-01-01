@@ -253,6 +253,6 @@ Als je een probleem tegenkomt, laat dan een reactie achter of raadpleeg de offic
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML naar PDF te converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML‑document opslaan in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Hoe Aspose.HTML te gebruiken om lettertypen te configureren voor HTML‑naar‑PDF in Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Hoe HTML naar PDF te converteren in Java – Met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML‑document opslaan in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/save-html-document/)
+- [Hoe Aspose.HTML te gebruiken om lettertypen te configureren voor HTML‑naar‑PDF in Java](/html/nl/java/configuring-environment/configure-fonts/)

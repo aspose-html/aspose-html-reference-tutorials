@@ -210,6 +210,6 @@ public class DomManipulation {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς τομείς που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Δημιουργία HTML από κώδικα με Aspose.HTML για Java και αποθήκευση](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Πώς να αποθηκεύσετε έγγραφο HTML στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Δημιουργία νέου στοιχείου html με Java – Πλήρης οδηγός Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Δημιουργία HTML από κώδικα με Aspose.HTML για Java και αποθήκευση](/html/el/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Πώς να αποθηκεύσετε έγγραφο HTML στο Aspose.HTML για Java](/html/el/java/saving-html-documents/save-html-document/)
+- [Δημιουργία νέου στοιχείου html με Java – Πλήρης οδηγός Aspose.HTML](/html/el/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

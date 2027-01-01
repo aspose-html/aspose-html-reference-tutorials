@@ -224,6 +224,6 @@ Denemeler yapmaktan çekinmeyin—giriş yolunu uzak bir URL ile değiştirin, a
 
 ## İlgili Öğreticiler
 
-- [SVG'yi .NET'te Görüntüye Dönüştürme – Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [SVG'yi PDF'ye Dönüştürme – Aspose.HTML .NET](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Aspose.HTML for Java'da SVG Belgeleri Oluşturma ve Yönetme](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [SVG'yi .NET'te Görüntüye Dönüştürme – Aspose.HTML](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [SVG'yi PDF'ye Dönüştürme – Aspose.HTML .NET](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML for Java'da SVG Belgeleri Oluşturma ve Yönetme](/html/tr/java/creating-managing-html-documents/create-manage-svg-documents/)

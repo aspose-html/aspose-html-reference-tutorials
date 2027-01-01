@@ -222,6 +222,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML laden via een externe server in .NET met Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [HTML laden via URL in .NET met Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [HTML opslaan in C# – Complete gids met een aangepaste resource‑handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML laden via een externe server in .NET met Aspose.HTML](/html/nl/net/html-document-manipulation/load-html-using-remote-server/)
+- [HTML laden via URL in .NET met Aspose.HTML](/html/nl/net/html-document-manipulation/load-html-using-url/)
+- [HTML opslaan in C# – Complete gids met een aangepaste resource‑handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

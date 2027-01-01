@@ -244,6 +244,6 @@ HTML saved to MemoryStream and written to output.html
 
 以下教學涵蓋與本指南緊密相關的主題，並以此技術為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 C# 中儲存 HTML – 使用自訂資源處理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [從字串建立 HTML（C#） – 自訂資源處理程序指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [使用 Aspose.HTML 將 HTML 轉換為 PDF – 完整操作指南](/html/english/)
+- [如何在 C# 中儲存 HTML – 使用自訂資源處理程序的完整指南](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [從字串建立 HTML（C#） – 自訂資源處理程序指南](/html/zh-hant/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [使用 Aspose.HTML 將 HTML 轉換為 PDF – 完整操作指南](/html/zh-hant/)

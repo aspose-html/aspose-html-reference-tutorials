@@ -268,6 +268,6 @@ Artık **HTML'den PNG oluşturma** konusunda uzmanlaştığınıza göre, şunla
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML'yi PNG Olarak Render Etme – Tam C# Kılavuzu](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [HTML'den PNG Oluşturma – Tam C# Render Kılavuzu](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/tr/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML'yi PNG Olarak Render Etme – Tam C# Kılavuzu](/html/tr/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [HTML'den PNG Oluşturma – Tam C# Render Kılavuzu](/html/tr/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

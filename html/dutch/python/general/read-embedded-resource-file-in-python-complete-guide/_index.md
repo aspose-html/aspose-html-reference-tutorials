@@ -305,6 +305,6 @@ Heb je meer vragen over embedded resources of licenties? Laat een reactie achter
 
 ## Gerelateerde tutorials
 
-- [Metered licentie toepassen in .NET met Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [HTML maken vanuit string in C# – Gids voor aangepaste resourcehandler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [HTML-documenten laden vanuit bestand in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Metered licentie toepassen in .NET met Aspose.HTML](/html/nl/net/licensing-and-initialization/apply-metered-license/)
+- [HTML maken vanuit string in C# – Gids voor aangepaste resourcehandler](/html/nl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [HTML-documenten laden vanuit bestand in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/load-html-documents-from-file/)

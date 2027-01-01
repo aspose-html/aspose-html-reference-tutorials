@@ -218,6 +218,6 @@ Pythonで **HTMLをMarkdownに変換** し、変換オプションを設定し�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加のAPI機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.HTML を使用した .NET での HTML から Markdown への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Aspose.HTML for Java での HTML から Markdown への変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown から HTML への変換（Java） – Aspose.HTML を使用](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML を使用した .NET での HTML から Markdown への変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Aspose.HTML for Java での HTML から Markdown への変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown から HTML への変換（Java） – Aspose.HTML を使用](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)

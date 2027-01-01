@@ -296,6 +296,6 @@ Des questions ? Laissez un commentaire ci‑dessous, ou fork le dépôt et exp
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités d’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [svg to png java – Convertir SVG en image avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Rendre le document SVG en PNG avec .NET et Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – Convertir SVG en image avec Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Rendre le document SVG en PNG avec .NET et Aspose.HTML](/html/fr/net/rendering-html-documents/render-svg-doc-as-png/)
 - [svg a png java – Convertir SVG en image avec Aspose.HTML pour Java](/html/spanish/java/conversion-html-to-other-formats/convert-svg-to-image/)

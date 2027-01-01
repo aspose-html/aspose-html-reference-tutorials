@@ -266,6 +266,6 @@ Jika Anda merasa panduan ini membantu, silakan bagikan, beri bintang pada reposi
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menambahkan CSS – Inline CSS ke Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cara Mengedit CSS - Penyuntingan CSS Eksternal Lanjutan dengan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Cara Menambahkan CSS – Inline CSS ke Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cara Mengedit CSS - Penyuntingan CSS Eksternal Lanjutan dengan Aspose.HTML untuk Java](/html/id/java/editing-html-documents/advanced-external-css-editing/)
+- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/editing-html-documents/edit-html-document-tree/)

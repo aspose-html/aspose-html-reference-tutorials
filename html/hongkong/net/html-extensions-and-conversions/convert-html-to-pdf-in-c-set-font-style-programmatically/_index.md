@@ -222,6 +222,6 @@ Conversion succeeded. PDF saved to: C:\Path\To\Your\App\output.pdf
 
 以下教學與本指南的技巧密切相關，能幫助您進一步掌握 API 功能，並在自己的專案中探索其他實作方式。
 
-- [將 HTML 轉換為 PDF（.NET + Aspose.HTML）](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [建立具樣式文字的 HTML 文件並匯出為 PDF – 完整指南](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [將 SVG 轉換為 PDF（.NET + Aspose.HTML）](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [將 HTML 轉換為 PDF（.NET + Aspose.HTML）](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [建立具樣式文字的 HTML 文件並匯出為 PDF – 完整指南](/html/zh-hant/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [將 SVG 轉換為 PDF（.NET + Aspose.HTML）](/html/zh-hant/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

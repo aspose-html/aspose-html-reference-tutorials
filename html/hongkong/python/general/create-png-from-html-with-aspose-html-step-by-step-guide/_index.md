@@ -283,6 +283,6 @@ if __name__ == "__main__":
 
 ## 相關教學
 
-- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明指南](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG](/html/english/java/conversion-html-to-various-image-forms/convert-html-to-jpeg/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF](/html/english/java/conversion-html-to-other-forms/convert-html-to-pdf/)

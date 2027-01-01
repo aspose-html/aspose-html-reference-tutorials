@@ -213,6 +213,6 @@ Neváhejte experimentovat s možnostmi a nechte logiku konverze stát se znovupo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod HTML na PDF v Javě – Konfigurace prostředí v Aspose.HTML](/html/english/java/configuring-environment/)
-- [Převod HTML na PDF v Javě – Kompletní průvodce s vložením fontů](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [Jak převést HTML na PDF v Javě – Nastavení okrajů stránky s Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Převod HTML na PDF v Javě – Konfigurace prostředí v Aspose.HTML](/html/cs/java/configuring-environment/)
+- [Převod HTML na PDF v Javě – Kompletní průvodce s vložením fontů](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [Jak převést HTML na PDF v Javě – Nastavení okrajů stránky s Aspose.HTML](/html/cs/java/advanced-usage/css-extensions-adding-title-page-number/)

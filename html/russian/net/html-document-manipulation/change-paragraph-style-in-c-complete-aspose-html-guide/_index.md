@@ -250,6 +250,6 @@ paragraph.ClassName = "highlight";
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Загрузка HTML по URL в .NET с Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Загрузка HTML с удалённого сервера в .NET с Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Асинхронная загрузка HTML‑документов в .NET с Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
+- [Загрузка HTML по URL в .NET с Aspose.HTML](/html/ru/net/html-document-manipulation/load-html-using-url/)
+- [Загрузка HTML с удалённого сервера в .NET с Aspose.HTML](/html/ru/net/html-document-manipulation/load-html-using-remote-server/)
+- [Асинхронная загрузка HTML‑документов в .NET с Aspose.HTML](/html/ru/net/html-document-manipulation/load-html-doc-asynchronously/)

@@ -276,6 +276,6 @@ Voel je vrij om te experimenteren met DPI, achtergrondkleuren en multi‑page re
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Render HTML as PNG in .NET with Aspose.HTML](/html/nl/net/rendering-html-documents/render-html-as-png/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/nl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Create PNG from HTML – Full C# Rendering Guide](/html/nl/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

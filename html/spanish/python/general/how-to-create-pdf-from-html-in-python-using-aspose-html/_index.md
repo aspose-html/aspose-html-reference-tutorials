@@ -270,6 +270,6 @@ Ahora sabes cómo **crear PDF a partir de HTML** en Python usando Aspose.HTML. E
 **Próximos pasos**
 
 * Explora funciones avanzadas como encriptación de PDF, firmas digitales o agregar marcas de agua (`PdfSaveOptions`  
-* [Crear PDF a partir de HTML con Aspose.HTML – Guía paso a paso](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/)  
-* [Convertir HTML a PDF con Aspose.HTML – Guía completa paso a paso](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)  
-* [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+* [Crear PDF a partir de HTML con Aspose.HTML – Guía paso a paso](/html/es/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/)  
+* [Convertir HTML a PDF con Aspose.HTML – Guía completa paso a paso](/html/es/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)  
+* [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)

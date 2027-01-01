@@ -210,6 +210,6 @@ Stosując się do tego przewodnika, teraz wiesz, jak bezpiecznie **how to parse 
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak parsować HTML w Javie – Ładowanie, zapytania i liczenie elementów](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [jak zapytać HTML w Javie – ładowanie HTML, selektor CSS i wyodrębnianie nagłówków](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
-- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Javy](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Jak parsować HTML w Javie – Ładowanie, zapytania i liczenie elementów](/html/pl/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [jak zapytać HTML w Javie – ładowanie HTML, selektor CSS i wyodrębnianie nagłówków](/html/pl/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
+- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Javy](/html/pl/java/editing-html-documents/edit-html-document-tree/)

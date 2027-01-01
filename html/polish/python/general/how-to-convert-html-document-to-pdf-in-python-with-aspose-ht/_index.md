@@ -232,5 +232,5 @@ Postępując zgodnie z tym tutorialem, nauczyłeś się **zapisywać HTML jako P
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [convert html to pdf python – convert large html to pdf](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
-- [how to use converter – Convert HTML to PDF/A in Python](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
+- [convert html to pdf python – convert large html to pdf](/html/pl/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
+- [how to use converter – Convert HTML to PDF/A in Python](/html/pl/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)

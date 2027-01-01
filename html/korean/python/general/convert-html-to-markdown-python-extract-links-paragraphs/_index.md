@@ -161,6 +161,6 @@ md_options.features = link_only_features
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 작동 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET에서 Aspose.HTML을 사용해 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Java용 Aspose.HTML을 사용해 HTML을 PDF로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Java용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/ko/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET에서 Aspose.HTML을 사용해 HTML을 Markdown으로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Java용 Aspose.HTML을 사용해 HTML을 PDF로 변환하는 방법](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -267,6 +267,6 @@ Neváhejte experimentovat, přizpůsobit `ZipResourceHandler` vašim pojmenovac�
 
 ## Související tutoriály
 
-- [Jak zkomprimovat HTML v C# – Uložit HTML do Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Uložit HTML jako ZIP – Kompletní C# tutoriál](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Uložit HTML do ZIP v C# – Kompletní příklad v paměti](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Jak zkomprimovat HTML v C# – Uložit HTML do Zip](/html/cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Uložit HTML jako ZIP – Kompletní C# tutoriál](/html/cs/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Uložit HTML do ZIP v C# – Kompletní příklad v paměti](/html/cs/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

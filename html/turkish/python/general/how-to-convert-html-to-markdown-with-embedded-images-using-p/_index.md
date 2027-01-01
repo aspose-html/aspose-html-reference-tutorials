@@ -198,6 +198,6 @@ Orijinal başlıkları, paragrafları ve resimleri doğru şekilde render edilmi
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [HTML'yi .NET'te Aspose.HTML ile Markdown'a Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [HTML'yi Java için Aspose.HTML ile Markdown'a Dönüştür](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose HTML Converter (Java) kullanarak Markdown'tan PDF Oluştur](/html/english/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)
+- [HTML'yi .NET'te Aspose.HTML ile Markdown'a Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [HTML'yi Java için Aspose.HTML ile Markdown'a Dönüştür](/html/tr/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose HTML Converter (Java) kullanarak Markdown'tan PDF Oluştur](/html/tr/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)

@@ -231,6 +231,6 @@ Heb je vragen of een cool use‑case die je wilt delen? Laat een reactie achter 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML zippen in C# – HTML opslaan als Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Hoe Aspose te gebruiken om HTML te renderen naar PNG – Stapsgewijze gids](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Hoe HTML te renderen als PNG – Complete C# Gids](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hoe HTML zippen in C# – HTML opslaan als Zip](/html/nl/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Hoe Aspose te gebruiken om HTML te renderen naar PNG – Stapsgewijze gids](/html/nl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hoe HTML te renderen als PNG – Complete C# Gids](/html/nl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

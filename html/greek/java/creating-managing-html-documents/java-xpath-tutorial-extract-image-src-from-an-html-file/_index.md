@@ -199,6 +199,6 @@ public class XPathQuery {
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Φόρτωση εγγράφου HTML Java – Πλήρης οδηγός με XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Επανάληψη NodeList Java – Ανάγνωση HTML & Λήψη src εικόνας](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Πώς να χρησιμοποιήσετε XPath σε Java – Ανάγνωση HTML και εξαγωγή κειμένου](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [Φόρτωση εγγράφου HTML Java – Πλήρης οδηγός με XPath & CSS](/html/el/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Επανάληψη NodeList Java – Ανάγνωση HTML & Λήψη src εικόνας](/html/el/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Πώς να χρησιμοποιήσετε XPath σε Java – Ανάγνωση HTML και εξαγωγή κειμένου](/html/el/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

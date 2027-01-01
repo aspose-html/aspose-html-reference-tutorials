@@ -302,6 +302,6 @@ N’hésitez pas à ajuster les chemins, essayer différents éléments, ou mêm
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/fr/java/editing-html-documents/edit-html-document-tree/)
+- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/fr/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/fr/java/creating-managing-html-documents/load-html-documents-from-file/)

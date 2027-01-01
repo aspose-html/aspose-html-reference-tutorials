@@ -235,6 +235,6 @@ class Program
 
 ## आप आगे क्या सीखें?
 
-- [Aspose.HTML का उपयोग करके जावा में आंतरिक CSS के साथ HTML दस्तावेज़ बनाएं](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [जावा के लिए Aspose.HTML के साथ DOM Mutation Observer का उपयोग करके एलिमेंट को बॉडी में जोड़ें](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [स्टाइल्ड टेक्स्ट के साथ HTML दस्तावेज़ बनाएं और PDF में एक्सपोर्ट करें – पूर्ण गाइड](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Aspose.HTML का उपयोग करके जावा में आंतरिक CSS के साथ HTML दस्तावेज़ बनाएं](/html/hi/java/editing-html-documents/implement-internal-css-html-documents/)
+- [जावा के लिए Aspose.HTML के साथ DOM Mutation Observer का उपयोग करके एलिमेंट को बॉडी में जोड़ें](/html/hi/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [स्टाइल्ड टेक्स्ट के साथ HTML दस्तावेज़ बनाएं और PDF में एक्सपोर्ट करें – पूर्ण गाइड](/html/hi/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

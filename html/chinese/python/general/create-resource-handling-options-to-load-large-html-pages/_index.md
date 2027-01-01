@@ -176,6 +176,6 @@ Root children count: 42
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在实际项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [如何渲染 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Aspose HTML 中的自定义资源处理程序 – 保存到流指南](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [如何渲染 HTML – 使用自定义资源处理程序的完整指南](/html/zh/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Aspose HTML 中的自定义资源处理程序 – 保存到流指南](/html/zh/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

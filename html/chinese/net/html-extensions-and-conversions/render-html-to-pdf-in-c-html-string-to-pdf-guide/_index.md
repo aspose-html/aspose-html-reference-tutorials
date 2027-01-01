@@ -264,6 +264,6 @@ Debug PDF saved as debug_output.pdf
 
 以下教程涵盖了与本指南紧密相关的主题，基于本教程展示的技术。每篇资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方式。
 
-- [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [使用 Aspose.HTML 将 HTML 转换为 PDF（.NET）](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [使用 Aspose.HTML 将 SVG 转换为 PDF（.NET）](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [使用 Aspose.HTML 将 HTML 转换为 PDF（.NET）](/html/zh/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [使用 Aspose.HTML 将 SVG 转换为 PDF（.NET）](/html/zh/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

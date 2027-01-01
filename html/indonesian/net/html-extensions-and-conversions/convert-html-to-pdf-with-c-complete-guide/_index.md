@@ -245,6 +245,6 @@ Apa selanjutnya? Coba tambahkan:
 
 ## Tutorial Terkait
 
-- [Mengonversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Mengonversi EPUB ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Mengonversi SVG ke PDF di .NET dengan Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Mengonversi HTML ke PDF di .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Mengonversi EPUB ke PDF di .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Mengonversi SVG ke PDF di .NET dengan Aspose.HTML](/html/id/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

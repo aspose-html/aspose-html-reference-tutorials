@@ -177,6 +177,6 @@ Root children count: 42
 
 ## Что вам стоит изучить дальше?
 
-- [Как отрисовать HTML – Полное руководство с пользовательским обработчиком ресурсов](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Пользовательский обработчик ресурсов в Aspose HTML – Руководство по сохранению в поток](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Как отрисовать HTML – Полное руководство с пользовательским обработчиком ресурсов](/html/ru/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Пользовательский обработчик ресурсов в Aspose HTML – Руководство по сохранению в поток](/html/ru/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

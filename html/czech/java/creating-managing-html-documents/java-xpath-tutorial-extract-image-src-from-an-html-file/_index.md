@@ -194,6 +194,6 @@ Dále prozkoumejte související témata, jako je **read html file java** s Jsou
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Load HTML Document Java – Kompletní průvodce s XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Iterate NodeList Java – Načíst HTML a získat src obrázku](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [How to Use XPath in Java – Načíst HTML a extrahovat text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [Load HTML Document Java – Kompletní průvodce s XPath & CSS](/html/cs/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Iterate NodeList Java – Načíst HTML a získat src obrázku](/html/cs/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [How to Use XPath in Java – Načíst HTML a extrahovat text](/html/cs/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

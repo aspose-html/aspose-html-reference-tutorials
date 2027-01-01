@@ -191,6 +191,6 @@ Streaming complete: YOUR_DIRECTORY/input.html → YOUR_DIRECTORY/output.html
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to Enable Streaming in Aspose HTML for Python – Complete Guide](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
-- [How to Use SaveOptions in Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
-- [how to load license in Aspose.HTML Python – Complete Step‑by‑Step Guide](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [How to Enable Streaming in Aspose HTML for Python – Complete Guide](/html/el/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
+- [How to Use SaveOptions in Aspose.HTML (Python)](/html/el/python/general/how-to-use-saveoptions-in-aspose-html-python/)
+- [how to load license in Aspose.HTML Python – Complete Step‑by‑Step Guide](/html/el/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)

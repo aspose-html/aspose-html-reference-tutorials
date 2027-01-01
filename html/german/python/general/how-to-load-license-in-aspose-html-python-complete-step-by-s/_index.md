@@ -232,6 +232,6 @@ Fragen oder ein Problem? Hinterlassen Sie einen Kommentar unten, und happy codin
 
 ## Verwandte Tutorials
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/de/net/licensing-and-initialization/apply-metered-license/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/de/net/html-document-manipulation/load-html-using-url/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/de/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

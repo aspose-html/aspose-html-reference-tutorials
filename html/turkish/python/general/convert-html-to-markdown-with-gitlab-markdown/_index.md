@@ -192,6 +192,6 @@ Deneyin, seçenekleri iş akışınıza göre ayarlayın ve **gitlab flavored ma
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Java için Aspose.HTML'de HTML'yi Markdown'a Dönüştür](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET ile Aspose.HTML'de HTML'yi Markdown'a Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown'tan HTML'e Java - Aspose.HTML ile Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Java için Aspose.HTML'de HTML'yi Markdown'a Dönüştür](/html/tr/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET ile Aspose.HTML'de HTML'yi Markdown'a Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown'tan HTML'e Java - Aspose.HTML ile Dönüştür](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -190,6 +190,6 @@ Ezután fedezd fel a kapcsolódó témákat, például a **több HTML‑fájl k�
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása Markdown‑re Aspose.HTML‑ben Java‑hoz](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML konvertálása Markdown‑re .NET‑ben Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown konvertálása HTML‑re – Java útmutató PDF‑kimenettel](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [HTML konvertálása Markdown‑re Aspose.HTML‑ben Java‑hoz](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML konvertálása Markdown‑re .NET‑ben Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown konvertálása HTML‑re – Java útmutató PDF‑kimenettel](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

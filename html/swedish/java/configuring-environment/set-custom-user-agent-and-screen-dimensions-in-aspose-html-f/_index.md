@@ -177,6 +177,6 @@ Lycka till med kodandet!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [High DPI-rendering i Java – Fånga webbsideskärmbilder med anpassad användaragent](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [Hur man laddar HTML, sätter enhetens DPI & läser bakgrundsfärg](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Skapa HTML‑fil i Java & konfigurera nätverkstjänst (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [High DPI-rendering i Java – Fånga webbsideskärmbilder med anpassad användaragent](/html/sv/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [Hur man laddar HTML, sätter enhetens DPI & läser bakgrundsfärg](/html/sv/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Skapa HTML‑fil i Java & konfigurera nätverkstjänst (Aspose.HTML)](/html/sv/java/configuring-environment/setup-network-service/)

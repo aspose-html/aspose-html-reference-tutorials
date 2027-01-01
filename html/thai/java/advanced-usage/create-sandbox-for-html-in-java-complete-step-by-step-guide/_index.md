@@ -257,6 +257,6 @@ Document loaded with CSP enforcement.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [สร้าง PDF จาก HTML ด้วย Aspose.HTML สำหรับ Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [สร้างเอกสาร HTML ว่างใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [สร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [สร้าง PDF จาก HTML ด้วย Aspose.HTML สำหรับ Java – Sandbox](/html/th/java/configuring-environment/implement-sandboxing/)
+- [สร้างเอกสาร HTML ว่างใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/create-empty-html-documents/)
+- [สร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/create-html-documents-from-string/)

@@ -268,6 +268,6 @@ if __name__ == "__main__":
 
 ## 接下来该学习什么？
 
-- [如何使用 Aspose.HTML for Java 编辑 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [如何在 Java 中查询 HTML – 完整教程](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [如何将 HTML 转换为 PDF（Java） – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML for Java 编辑 HTML](/html/zh/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [如何在 Java 中查询 HTML – 完整教程](/html/zh/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [如何将 HTML 转换为 PDF（Java） – 使用 Aspose.HTML for Java](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)

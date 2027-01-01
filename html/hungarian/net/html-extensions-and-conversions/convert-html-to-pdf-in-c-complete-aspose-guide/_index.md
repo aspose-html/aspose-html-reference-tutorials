@@ -263,6 +263,6 @@ Nyugodtan kísérletezz – cseréld
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML PDF‑re konvertálása .NET‑ben Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [EPUB PDF‑re konvertálása .NET‑ben Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [SVG PDF‑re konvertálása .NET‑ben Aspose.HTML használatával](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [HTML PDF‑re konvertálása .NET‑ben Aspose.HTML használatával](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [EPUB PDF‑re konvertálása .NET‑ben Aspose.HTML használatával](/html/hu/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [SVG PDF‑re konvertálása .NET‑ben Aspose.HTML használatával](/html/hu/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

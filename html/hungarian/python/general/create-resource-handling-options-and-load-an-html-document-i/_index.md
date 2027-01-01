@@ -223,6 +223,6 @@ Kísérletezzen különböző mélységértékekkel, egyedi letöltés‑kezelő
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/hu/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/hu/net/html-document-manipulation/load-html-using-url/)
+- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/hu/net/html-document-manipulation/load-html-using-remote-server/)

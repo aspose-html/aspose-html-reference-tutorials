@@ -263,6 +263,6 @@ Viel Spaß beim Coden! 🚀
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML per URL in .NET mit Aspose.HTML laden](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [HTML per Remote‑Server in .NET mit Aspose.HTML laden](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [HTML‑Dokumente asynchron in .NET mit Aspose.HTML laden](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
+- [HTML per URL in .NET mit Aspose.HTML laden](/html/de/net/html-document-manipulation/load-html-using-url/)
+- [HTML per Remote‑Server in .NET mit Aspose.HTML laden](/html/de/net/html-document-manipulation/load-html-using-remote-server/)
+- [HTML‑Dokumente asynchron in .NET mit Aspose.HTML laden](/html/de/net/html-document-manipulation/load-html-doc-asynchronously/)

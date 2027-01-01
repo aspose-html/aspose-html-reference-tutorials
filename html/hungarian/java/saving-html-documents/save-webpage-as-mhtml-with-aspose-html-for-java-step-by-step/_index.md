@@ -236,6 +236,6 @@ Próbáld ki, finomhangold a beállításokat, és tudasd velünk, hogyan műkö
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML mentése MHTML‑be az Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-html-to-mhtml/)
-- [Hogyan konvertálj HTML‑t MHTML‑be az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [HTML dokumentum mentése az Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-html-document/)
+- [HTML mentése MHTML‑be az Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/save-html-to-mhtml/)
+- [Hogyan konvertálj HTML‑t MHTML‑be az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [HTML dokumentum mentése az Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/save-html-document/)

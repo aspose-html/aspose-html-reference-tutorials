@@ -289,6 +289,6 @@ Aspose.Words for Python を使って **docx を markdown に変換** するた�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、代替実装アプローチを自プロジェクトで探求したりするのに役立ちます。
 
-- [Java 用 Aspose.HTML で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Java 用 Aspose.HTML で Markdown を HTML に変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [docx を png に変換 – zip アーカイブ作成 C# チュートリアル](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Java 用 Aspose.HTML で HTML を Markdown に変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [Java 用 Aspose.HTML で Markdown を HTML に変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [docx を png に変換 – zip アーカイブ作成 C# チュートリアル](/html/ja/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

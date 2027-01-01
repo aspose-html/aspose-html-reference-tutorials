@@ -209,6 +209,6 @@ Ezután fedezd fel a kapcsolódó témákat, például **hogyan generáljunk HTM
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási módokat is felfedezhess a saját projektjeidben.
 
-- [Create HTML from Code with Aspose.HTML for Java and Save](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [How to Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Create HTML from Code with Aspose.HTML for Java and Save](/html/hu/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [How to Save HTML Document in Aspose.HTML for Java](/html/hu/java/saving-html-documents/save-html-document/)
+- [Create new html element with Java – Full Aspose.HTML Guide](/html/hu/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

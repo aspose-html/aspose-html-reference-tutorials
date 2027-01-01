@@ -237,6 +237,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **dynamische content
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML in Java te queryen – Elementen selecteren, filteren op attribuut, en tekst ophalen](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [NodeList Java itereren – HTML lezen & Image src ophalen](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [HTML‑documenten laden vanuit bestand in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Hoe HTML in Java te queryen – Elementen selecteren, filteren op attribuut, en tekst ophalen](/html/nl/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [NodeList Java itereren – HTML lezen & Image src ophalen](/html/nl/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [HTML‑documenten laden vanuit bestand in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/load-html-documents-from-file/)

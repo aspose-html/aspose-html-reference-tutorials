@@ -239,6 +239,6 @@ Veel plezier met coderen, en voel je vrij om een reactie achter te laten als je 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML naar PNG Java - HTML naar PNG converteren met Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [HTML naar PNG converteren met Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [svg naar png java – SVG naar afbeelding converteren met Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [HTML naar PNG Java - HTML naar PNG converteren met Aspose.HTML](/html/nl/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [HTML naar PNG converteren met Aspose.HTML Message Handlers in Java](/html/nl/java/configuring-environment/use-message-handlers/)
+- [svg naar png java – SVG naar afbeelding converteren met Aspose.HTML for Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-image/)

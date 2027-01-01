@@ -232,6 +232,6 @@ A: いいえ。インラインリソースは元の HTML の一部であり、�
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Aspose.HTML for Java でハンドラを追加する方法](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Aspose.HTML for Java におけるデータハンドリングとストリーム管理](/html/english/java/data-handling-stream-management/)
+- [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Aspose.HTML for Java でハンドラを追加する方法](/html/ja/java/message-handling-networking/custom-message-handler/)
+- [Aspose.HTML for Java におけるデータハンドリングとストリーム管理](/html/ja/java/data-handling-stream-management/)

@@ -200,6 +200,6 @@ Ha hasznosnak találtad ezt az útmutatót, oszd meg, hagyj megjegyzést, vagy n
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan kérdezzünk le HTML-t Java-ban – Teljes útmutató](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Hogyan szerkesszük a HTML dokumentum fát Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hogyan kérdezzünk le HTML-t Java-ban – Teljes útmutató](/html/hu/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Hogyan szerkesszük a HTML dokumentum fát Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/edit-html-document-tree/)
+- [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/add-inline-css-html-documents/)

@@ -251,6 +251,6 @@ Az alábbiakban egy kompakt verzió látható, amelyet egyetlen fájlba másolha
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF létrehozása HTML-ből Java‑ban – Teljes lépésről‑lépésre útmutató](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [PDF létrehozása HTML‑ből – C# lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [PDF létrehozása HTML-ből Java‑ban – Teljes lépésről‑lépésre útmutató](/html/hu/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [PDF létrehozása HTML‑ből – C# lépésről‑lépésre útmutató](/html/hu/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)

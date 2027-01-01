@@ -220,6 +220,6 @@ class MemoryResourceHandler : ResourceHandler
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [โหลด HTML โดยใช้เซิร์ฟเวอร์ระยะไกลใน .NET ด้วย Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [โหลด HTML ด้วย URL ใน .NET ด้วย Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [โหลด HTML โดยใช้เซิร์ฟเวอร์ระยะไกลใน .NET ด้วย Aspose.HTML](/html/th/net/html-document-manipulation/load-html-using-remote-server/)
+- [โหลด HTML ด้วย URL ใน .NET ด้วย Aspose.HTML](/html/th/net/html-document-manipulation/load-html-using-url/)
+- [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/th/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

@@ -235,6 +235,6 @@ Szczęśliwego kodowania i niech Twoje zrzuty ekranu zawsze będą idealnie piks
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [HTML do PNG Java - Konwertuj HTML do PNG przy użyciu Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Jak konwertować HTML do JPEG przy użyciu Aspose.HTML dla Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML do PNG Java - Konwertuj HTML do PNG przy użyciu Aspose.HTML](/html/pl/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Jak konwertować HTML do JPEG przy użyciu Aspose.HTML dla Java](/html/pl/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/pl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

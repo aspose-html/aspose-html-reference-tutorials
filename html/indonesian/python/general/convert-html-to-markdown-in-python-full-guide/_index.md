@@ -258,6 +258,6 @@ Punya potongan HTML rumit yang tidak terrender seperti yang diharapkan? Tinggalk
 
 ## Tutorial Terkait
 
-- [Mengonversi HTML ke Markdown dalam .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Mengonversi HTML ke Markdown dalam Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Mengonversi HTML ke Markdown dalam .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Mengonversi HTML ke Markdown dalam Aspose.HTML untuk Java](/html/id/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/id/java/conversion-html-to-other-formats/convert-markdown-to-html/)

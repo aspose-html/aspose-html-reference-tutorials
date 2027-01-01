@@ -261,6 +261,6 @@ Dans ce guide, vous avez appris comment **load large HTML file** en Python avec 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Charger des documents HTML depuis un fichier dans Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Gérer les événements de chargement de document dans Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Comment définir le délai d’attente – Gérer le timeout réseau dans Aspose.HTML pour Java](/html/english/java/message-handling-networking/network-timeout/)
+- [Charger des documents HTML depuis un fichier dans Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Gérer les événements de chargement de document dans Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/handle-document-load-events/)
+- [Comment définir le délai d’attente – Gérer le timeout réseau dans Aspose.HTML pour Java](/html/fr/java/message-handling-networking/network-timeout/)

@@ -172,6 +172,6 @@ Aspose.HTML 은 입력 파일 디렉터리를 기준으로 상대 URL을 해석�
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하는 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [svg to png java – Aspose.HTML for Java를 사용하여 SVG를 이미지로 변환](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-- [Convert EPUB to High Quality TIFF with Aspose.HTML for Java](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
+- [svg to png java – Aspose.HTML for Java를 사용하여 SVG를 이미지로 변환](/html/ko/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/ko/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [Convert EPUB to High Quality TIFF with Aspose.HTML for Java](/html/ko/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)

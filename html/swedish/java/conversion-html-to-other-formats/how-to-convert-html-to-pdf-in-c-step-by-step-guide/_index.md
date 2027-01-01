@@ -259,6 +259,6 @@ Känn dig fri att anpassa koden, prova olika sidstorlekar, eller integrera den i
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa PDF från HTML i C# – Komplett steg‑för‑steg guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [Konvertera HTML till PDF med Aspose.HTML – Full steg‑för‑steg guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Konvertera HTML till PDF med Aspose.HTML – Full manipuleringsguide](/html/english/)
+- [Skapa PDF från HTML i C# – Komplett steg‑för‑steg guide](/html/sv/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [Konvertera HTML till PDF med Aspose.HTML – Full steg‑för‑steg guide](/html/sv/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Konvertera HTML till PDF med Aspose.HTML – Full manipuleringsguide](/html/sv/)

@@ -295,6 +295,6 @@ du -sh YOUR_DIRECTORY/images
 
 ## संबंधित ट्यूटोरियल
 
-- [HTML को PDF में Java के साथ कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML को JPEG में कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनिपुलेशन गाइड](/html/english/)
+- [HTML को PDF में Java के साथ कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML को JPEG में कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/hi/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनिपुलेशन गाइड](/html/hi/)

@@ -202,6 +202,6 @@ Tem perguntas ou quer compartilhar um caso de uso interessante? Deixe um coment�
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
+- [How to Run JavaScript in Java – Complete Guide](/html/pt/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/pt/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Add Handler with Aspose.HTML for Java](/html/pt/java/message-handling-networking/custom-message-handler/)

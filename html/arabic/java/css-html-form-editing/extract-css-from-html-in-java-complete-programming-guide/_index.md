@@ -203,6 +203,6 @@ System.out.println("Title font-size: " + fontSize);
 
 ## Related Tutorials
 
-- [كيفية استعلام HTML في Java – دليل كامل](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [كيفية تحرير CSS - تحرير CSS خارجي متقدم باستخدام Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [كيفية استعلام HTML في Java – دليل كامل](/html/ar/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML for Java](/html/ar/java/editing-html-documents/add-inline-css-html-documents/)
+- [كيفية تحرير CSS - تحرير CSS خارجي متقدم باستخدام Aspose.HTML for Java](/html/ar/java/editing-html-documents/advanced-external-css-editing/)

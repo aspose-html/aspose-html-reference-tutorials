@@ -220,6 +220,6 @@ Generated PDF files:
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
-- [Convert HTML to PDF Java – Aspose.HTML에서 환경 구성](/html/english/java/configuring-environment/)
-- [HTML을 PDF로 변환하는 방법 Java – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Fixed thread pool java – ExecutorService를 이용한 병렬 HTML 정리](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Convert HTML to PDF Java – Aspose.HTML에서 환경 구성](/html/ko/java/configuring-environment/)
+- [HTML을 PDF로 변환하는 방법 Java – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Fixed thread pool java – ExecutorService를 이용한 병렬 HTML 정리](/html/ko/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

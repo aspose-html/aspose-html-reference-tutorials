@@ -223,6 +223,6 @@ A continuación, podrías explorar la **conversión de HTML a imagen** sustituye
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cargar HTML usando un servidor remoto en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Cargar HTML usando URL en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Cómo guardar HTML en C# – Guía completa usando un controlador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cargar HTML usando un servidor remoto en .NET con Aspose.HTML](/html/es/net/html-document-manipulation/load-html-using-remote-server/)
+- [Cargar HTML usando URL en .NET con Aspose.HTML](/html/es/net/html-document-manipulation/load-html-using-url/)
+- [Cómo guardar HTML en C# – Guía completa usando un controlador de recursos personalizado](/html/es/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

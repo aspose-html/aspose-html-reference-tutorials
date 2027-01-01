@@ -260,6 +260,6 @@ def batch_convert(source_dir: pathlib.Path, dest_dir: pathlib.Path, dpi: int = 9
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ.
 
-- [svg to png java – แปลง SVG เป็นภาพด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [เรนเดอร์เอกสาร SVG เป็น PNG ใน .NET ด้วย Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – แปลง SVG เป็นภาพด้วย Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [เรนเดอร์เอกสาร SVG เป็น PNG ใน .NET ด้วย Aspose.HTML](/html/th/net/rendering-html-documents/render-svg-doc-as-png/)
 - [ใช้ Aspose.HTML ใน .NET เพื่อเรนเดอร์เอกสาร SVG เป็น PNG](/html/chinese/net/rendering-html-documents/render-svg-doc-as-png/)

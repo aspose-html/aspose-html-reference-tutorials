@@ -208,6 +208,6 @@ Em seguida, explore tópicos relacionados como **como gerar HTML Java** com esti
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Create HTML from Code with Aspose.HTML for Java and Save](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [How to Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Create HTML from Code with Aspose.HTML for Java and Save](/html/pt/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [How to Save HTML Document in Aspose.HTML for Java](/html/pt/java/saving-html-documents/save-html-document/)
+- [Create new html element with Java – Full Aspose.HTML Guide](/html/pt/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

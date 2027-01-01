@@ -267,6 +267,6 @@ Wypróbuj to, dostosuj opcje do swojego projektu i pozwól, aby osadzone obrazy 
 
 ## Powiązane tutoriale
 
-- [Konwertuj HTML do Markdown w Aspose.HTML dla Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Konwertuj HTML do Markdown w .NET przy użyciu Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown do HTML Java – konwersja przy użyciu Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Konwertuj HTML do Markdown w Aspose.HTML dla Java](/html/pl/java/saving-html-documents/convert-html-to-markdown/)
+- [Konwertuj HTML do Markdown w .NET przy użyciu Aspose.HTML](/html/pl/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown do HTML Java – konwersja przy użyciu Aspose.HTML](/html/pl/java/conversion-html-to-other-formats/convert-markdown-to-html/)

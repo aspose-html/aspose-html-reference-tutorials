@@ -220,6 +220,6 @@ Dessa tillägg låter dig bygga fullständiga dokumentpipeline samtidigt som du 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Applicera Metered License i .NET med Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [Applicera Metered License i .NET med Aspose.HTML](/html/sv/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Aspose.HTML för att tillämpa Metered License i .NET](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)

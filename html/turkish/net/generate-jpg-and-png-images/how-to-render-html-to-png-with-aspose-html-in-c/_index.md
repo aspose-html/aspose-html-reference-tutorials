@@ -264,6 +264,6 @@ Farklı `ImageRenderingOptions` ayarları, font yapılandırmaları ve çıktı 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Aspose.HTML ile .NET'te HTML'yi PNG olarak Render Et](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [HTML'den Görüntüye Öğretici – C#'ta HTML'yi PNG'ye Render Et](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/tr/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose.HTML ile .NET'te HTML'yi PNG olarak Render Et](/html/tr/net/rendering-html-documents/render-html-as-png/)
+- [HTML'den Görüntüye Öğretici – C#'ta HTML'yi PNG'ye Render Et](/html/tr/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)

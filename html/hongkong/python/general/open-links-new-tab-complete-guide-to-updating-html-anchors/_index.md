@@ -257,5 +257,5 @@ anchors = soup.select(selector)
 
 以下教學涵蓋與本指南密切相關的主題，建立在所示技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何使用 Aspose.HTML for Java 編輯 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [如何在 Aspose.HTML for Java 中加入 CSS – 內嵌 CSS 到 HTML 文件](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [如何使用 Aspose.HTML for Java 編輯 HTML](/html/zh-hant/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [如何在 Aspose.HTML for Java 中加入 CSS – 內嵌 CSS 到 HTML 文件](/html/zh-hant/java/editing-html-documents/add-inline-css-html-documents/)

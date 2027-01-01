@@ -287,6 +287,6 @@ python edit_html.py page.html page_updated.html --header "Updated title" --title
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [HTML दस्तावेज़ ट्री को Aspose.HTML for Java में कैसे संपादित करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java में HTML को कैसे संपादित करें](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Aspose.HTML for Java में HTML दस्तावेज़ों में CSS – इनलाइन CSS कैसे जोड़ें](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [HTML दस्तावेज़ ट्री को Aspose.HTML for Java में कैसे संपादित करें](/html/hi/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java में HTML को कैसे संपादित करें](/html/hi/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Aspose.HTML for Java में HTML दस्तावेज़ों में CSS – इनलाइन CSS कैसे जोड़ें](/html/hi/java/editing-html-documents/add-inline-css-html-documents/)

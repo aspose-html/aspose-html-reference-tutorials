@@ -230,5 +230,5 @@ pdf_options.jpeg_quality = 80  # quality range: 0‑100
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [convert html to pdf python – convert large html to pdf](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
-- [how to use converter – Convert HTML to PDF/A in Python](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
+- [convert html to pdf python – convert large html to pdf](/html/ru/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
+- [how to use converter – Convert HTML to PDF/A in Python](/html/ru/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)

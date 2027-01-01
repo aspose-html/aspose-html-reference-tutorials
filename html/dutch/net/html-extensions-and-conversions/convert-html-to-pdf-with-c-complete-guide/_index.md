@@ -243,6 +243,6 @@ Wat is de volgende stap? Probeer toe te voegen:
 
 ## Gerelateerde tutorials
 
-- [HTML naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [EPUB naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [SVG naar PDF converteren in .NET met Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [HTML naar PDF converteren in .NET met Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [EPUB naar PDF converteren in .NET met Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [SVG naar PDF converteren in .NET met Aspose.HTML](/html/nl/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

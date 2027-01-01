@@ -210,6 +210,6 @@ if __name__ == "__main__":
 
 以下教學與本指南緊密相關，能進一步深化您所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 Aspose.HTML for Java 於 Java 中將 HTML 轉換為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [為平行 HTML 轉 PDF 建立固定執行緒池](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-- [如何在 Aspose HTML 中啟用 JavaScript – 載入 HTML 並取得文字](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [如何使用 Aspose.HTML for Java 於 Java 中將 HTML 轉換為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [為平行 HTML 轉 PDF 建立固定執行緒池](/html/zh-hant/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
+- [如何在 Aspose HTML 中啟用 JavaScript – 載入 HTML 並取得文字](/html/zh-hant/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

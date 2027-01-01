@@ -227,6 +227,6 @@ Des questions ou un cas d’utilisation intéressant à partager ? Laissez un 
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Comment compresser HTML en C# – Enregistrer HTML en ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Comment utiliser Aspose pour rendre le HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Comment rendre le HTML en PNG – Guide complet C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Comment compresser HTML en C# – Enregistrer HTML en ZIP](/html/fr/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Comment utiliser Aspose pour rendre le HTML en PNG – Guide étape par étape](/html/fr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Comment rendre le HTML en PNG – Guide complet C#](/html/fr/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

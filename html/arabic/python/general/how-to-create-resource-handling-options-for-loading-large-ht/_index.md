@@ -252,6 +252,6 @@ with FileStream(document_path, FileStream.READ) as stream:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [إنشاء HTML من سلسلة في C# – دليل معالج موارد مخصص](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [إنشاء مستند HTML باستخدام Aspose.HTML – دليل خطوة بخطوة](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/ar/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [إنشاء HTML من سلسلة في C# – دليل معالج موارد مخصص](/html/ar/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [إنشاء مستند HTML باستخدام Aspose.HTML – دليل خطوة بخطوة](/html/ar/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

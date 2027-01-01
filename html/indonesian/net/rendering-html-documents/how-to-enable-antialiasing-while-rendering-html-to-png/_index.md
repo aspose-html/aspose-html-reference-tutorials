@@ -229,6 +229,6 @@ Silakan bereksperimen dengan opsi rendering lainnya, seperti warna latar belakan
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Cara Merender HTML ke PNG – Panduan Langkah‑per‑Langkah Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-- [Cara Mengatur DPI Saat Mengonversi HTML ke PNG – Panduan Lengkap](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
+- [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/id/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Cara Merender HTML ke PNG – Panduan Langkah‑per‑Langkah Lengkap](/html/id/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [Cara Mengatur DPI Saat Mengonversi HTML ke PNG – Panduan Lengkap](/html/id/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)

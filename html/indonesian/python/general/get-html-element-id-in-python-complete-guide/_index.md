@@ -247,6 +247,6 @@ Punya potongan HTML rumit yang tidak dapat Anda parse? Tinggalkan komentar di ba
 
 ## Tutorial Terkait
 
-- [Menambahkan Elemen ke Body dengan Aspose.HTML untuk Java menggunakan DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cara Mengonversi HTML ke JPEG Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Menambahkan Elemen ke Body dengan Aspose.HTML untuk Java menggunakan DOM Mutation Observer](/html/id/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cara Mengonversi HTML ke JPEG Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

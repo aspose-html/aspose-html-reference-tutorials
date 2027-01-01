@@ -238,6 +238,6 @@ Experimentera med dessa variationer för att anpassa lösningen till din specifi
 
 De följande handledningarna behandlar närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konfigurerar HTML‑resurshantering i Python och laddar ett HTML‑dokument](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Ladda HTML‑fil Python – Sätt maxdjup & parsar stora filer](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [Hur man begränsar resurser i Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [Hur man konfigurerar HTML‑resurshantering i Python och laddar ett HTML‑dokument](/html/sv/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Ladda HTML‑fil Python – Sätt maxdjup & parsar stora filer](/html/sv/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [Hur man begränsar resurser i Aspose.HTML Python](/html/sv/python/general/how-to-limit-resources-in-aspose-html-python/)

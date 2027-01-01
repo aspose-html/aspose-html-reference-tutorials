@@ -176,6 +176,6 @@ Nyugodtan kísérletezz különböző mélység‑értékekkel és erőforrás�
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk az erőforrás beállításokat az Aspose.HTML for Python-nál](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
-- [HTML dokumentum mentése erőforráskorlátokkal – Teljes Python útmutató](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
-- [Hogyan állítsuk be a max_handling_depth értéket az Aspose.HTML Pythonban – Teljes útmutató](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Hogyan használjuk az erőforrás beállításokat az Aspose.HTML for Python-nál](/html/hu/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
+- [HTML dokumentum mentése erőforráskorlátokkal – Teljes Python útmutató](/html/hu/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
+- [Hogyan állítsuk be a max_handling_depth értéket az Aspose.HTML Pythonban – Teljes útmutató](/html/hu/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)

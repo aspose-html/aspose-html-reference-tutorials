@@ -202,6 +202,6 @@ Se você tiver dúvidas, deixe um comentário — feliz codificação!
 
 ## Tutoriais Relacionados
 
-- [Como editar HTML usando Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Como editar a árvore de documentos HTML no Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Como converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Como editar HTML usando Aspose.HTML para Java](/html/pt/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Como editar a árvore de documentos HTML no Aspose.HTML para Java](/html/pt/java/editing-html-documents/edit-html-document-tree/)
+- [Como converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/pt/java/conversion-html-to-other-formats/convert-html-to-pdf/)

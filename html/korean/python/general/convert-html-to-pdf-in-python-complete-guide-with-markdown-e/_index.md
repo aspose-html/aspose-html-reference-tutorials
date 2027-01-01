@@ -231,6 +231,6 @@ Markdown generated: YOUR_DIRECTORY/large_page.md
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 한 연관 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.HTML로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
-- [Aspose.HTML를 이용한 .NET에서 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/ko/)
+- [Aspose.HTML를 이용한 .NET에서 HTML을 PDF로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/ko/java/saving-html-documents/convert-html-to-markdown/)

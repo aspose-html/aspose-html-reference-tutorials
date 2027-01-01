@@ -275,6 +275,6 @@ Remember:
 
 ## 관련 튜토리얼
 
-- [Aspose.HTML를 사용한 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
-- [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [.NET에서 Aspose.HTML를 사용한 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML를 사용한 HTML을 PDF로 변환 – 전체 조작 가이드](/html/ko/)
+- [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [.NET에서 Aspose.HTML를 사용한 HTML을 PDF로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf/)

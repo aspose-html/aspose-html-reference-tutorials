@@ -269,6 +269,6 @@ Feel free to experiment with different XML structures and template designs. The 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML を MHTML に変換する方法 – Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [HTML を JPEG に変換する方法 – Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML を MHTML に変換する方法 – Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [HTML を JPEG に変換する方法 – Aspose.HTML for Java](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

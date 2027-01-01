@@ -235,6 +235,6 @@ Sorularınız mı var ya da tuhaf bir kenar durumu mu yaşadınız? Aşağıya y
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [HTML'yi PNG'ye Dönüştürün Aspose.HTML for Java ile](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Aspose.HTML Message Handlers ile Java’da HTML'yi PNG'ye Dönüştürün](/html/english/java/configuring-environment/use-message-handlers/)
-- [svg to png java – Aspose.HTML for Java ile SVG'yi Görsele Dönüştürün](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [HTML'yi PNG'ye Dönüştürün Aspose.HTML for Java ile](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Aspose.HTML Message Handlers ile Java’da HTML'yi PNG'ye Dönüştürün](/html/tr/java/configuring-environment/use-message-handlers/)
+- [svg to png java – Aspose.HTML for Java ile SVG'yi Görsele Dönüştürün](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-image/)

@@ -213,6 +213,6 @@ Teraz, gdy opanowałeś **save HTML as ZIP**, rozważ zgłębienie następujący
 
 ## Powiązane samouczki
 
-- [Jak spakować HTML w C# – Zapisz HTML do Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Zapisz HTML jako ZIP – Kompletny samouczek C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Zapisz HTML do ZIP w C# – Kompletny przykład w pamięci](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Jak spakować HTML w C# – Zapisz HTML do Zip](/html/pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Zapisz HTML jako ZIP – Kompletny samouczek C#](/html/pl/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Zapisz HTML do ZIP w C# – Kompletny przykład w pamięci](/html/pl/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

@@ -299,6 +299,6 @@ Selanjutnya Anda dapat menjelajahi properti `HtmlSaveOptions` lainnya seperti `I
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [How to Use Aspose to Render HTML to PNG in C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Save HTML with Aspose.Html – Complete C# Guide](/html/id/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [How to Use Aspose to Render HTML to PNG in C#](/html/id/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/id/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

@@ -257,6 +257,6 @@ test_markdown_file(output_path)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Java向け Aspose.HTMLでHTMLをMarkdownに変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NETでAspose.HTMLを使用してHTMLをMarkdownに変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/ja/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Java向け Aspose.HTMLでHTMLをMarkdownに変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [.NETでAspose.HTMLを使用してHTMLをMarkdownに変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)

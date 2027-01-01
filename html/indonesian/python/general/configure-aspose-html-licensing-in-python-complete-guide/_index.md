@@ -259,6 +259,6 @@ Ada pertanyaan lebih lanjut tentang **lisensi Aspose.HTML** atau butuh bantuan m
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Terapkan Lisensi Metered di .NET dengan Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Terapkan Lisensi Metered di .NET dengan Aspose.HTML](/html/id/net/licensing-and-initialization/apply-metered-license/)
+- [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/id/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)

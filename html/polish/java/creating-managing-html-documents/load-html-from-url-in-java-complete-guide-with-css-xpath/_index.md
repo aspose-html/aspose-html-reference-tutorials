@@ -290,6 +290,6 @@ Właśnie pokazaliśmy, jak **załadować HTML z URL** w Javie, następnie **prz
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Ładowanie dokumentów HTML ze strumienia przy użyciu Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Ładowanie dokumentów HTML z pliku w Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Obsługa zdarzeń ładowania dokumentu w Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Ładowanie dokumentów HTML ze strumienia przy użyciu Aspose.HTML for Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Ładowanie dokumentów HTML z pliku w Aspose.HTML for Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Obsługa zdarzeń ładowania dokumentu w Aspose.HTML for Java](/html/pl/java/creating-managing-html-documents/handle-document-load-events/)

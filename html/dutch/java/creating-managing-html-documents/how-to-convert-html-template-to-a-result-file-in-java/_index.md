@@ -276,6 +276,6 @@ Je hebt nu een stevige basis voor **HTML‑templates omzetten** taken in Java. E
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML‑document maken met Java – JSON ophalen en inhoud genereren](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Hoe HTML naar PDF om te zetten met Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML naar string omzetten met Aspose.HTML voor Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [HTML‑document maken met Java – JSON ophalen en inhoud genereren](/html/nl/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Hoe HTML naar PDF om te zetten met Java – Met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML naar string omzetten met Aspose.HTML voor Java](/html/nl/java/editing-html-documents/manage-inner-outer-html-properties/)

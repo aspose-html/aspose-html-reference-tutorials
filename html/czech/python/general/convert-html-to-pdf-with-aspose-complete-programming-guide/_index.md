@@ -292,6 +292,6 @@ Další kroky? Zkuste přidat čísla stránek, vodoznaky nebo ochranu heslem do
 
 ## Související tutoriály
 
-- [Jak převést HTML do PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Jak převést HTML do JPEG pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
+- [Jak převést HTML do PDF v Javě – pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak převést HTML do JPEG pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/cs/)

@@ -241,5 +241,5 @@ document.save("YOUR_DIRECTORY/trimmed_output.html")
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Διαχείριση Μηνυμάτων και Δικτύωσης στο Aspose.HTML για Java](/html/english/java/message-handling-networking/)
-- [Διαχείριση Δεδομένων και Διαχείριση Ροής στο Aspose.HTML για Java](/html/english/java/data-handling-stream-management/)
+- [Διαχείριση Μηνυμάτων και Δικτύωσης στο Aspose.HTML για Java](/html/el/java/message-handling-networking/)
+- [Διαχείριση Δεδομένων και Διαχείριση Ροής στο Aspose.HTML για Java](/html/el/java/data-handling-stream-management/)

@@ -249,6 +249,6 @@ Co dál? Zkuste vyměnit inline CSS za a
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvoření HTML ze řetězce v C# – Průvodce vlastním resource handlerem](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Vytvoření HTML dokumentu se stylovaným textem a export do PDF – Kompletní průvodce](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Vytvoření PDF z HTML – C# krok za krokem průvodce](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Vytvoření HTML ze řetězce v C# – Průvodce vlastním resource handlerem](/html/cs/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Vytvoření HTML dokumentu se stylovaným textem a export do PDF – Kompletní průvodce](/html/cs/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Vytvoření PDF z HTML – C# krok za krokem průvodce](/html/cs/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

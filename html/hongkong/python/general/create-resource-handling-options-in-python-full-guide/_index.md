@@ -230,6 +230,6 @@ Loaded 'YOUR_DIRECTORY/preview_page.html' with max depth 1.
 
 以下教學與本指南的技巧密切相關，能幫助你在自己的專案中進一步掌握 API 功能與替代實作方式，每篇都附有完整可執行的程式碼範例與逐步說明。
 
-- [在 C# 中從字串建立 HTML – 自訂資源處理器指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [如何在 C# 中儲存 HTML – 使用自訂資源處理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [在 Java 中為 HTML 建立沙盒 – 步驟說明指南](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [在 C# 中從字串建立 HTML – 自訂資源處理器指南](/html/zh-hant/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [如何在 C# 中儲存 HTML – 使用自訂資源處理器的完整指南](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [在 Java 中為 HTML 建立沙盒 – 步驟說明指南](/html/zh-hant/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

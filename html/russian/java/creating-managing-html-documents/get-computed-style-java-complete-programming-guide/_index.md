@@ -224,6 +224,6 @@ public class ComputedStyleExample {
 
 Следующие руководства охватывают смежные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Обработка событий загрузки документа в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Сохранение HTML‑документа в Aspose.HTML для Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/ru/java/editing-html-documents/edit-html-document-tree/)
+- [Обработка событий загрузки документа в Aspose.HTML для Java](/html/ru/java/creating-managing-html-documents/handle-document-load-events/)
+- [Сохранение HTML‑документа в Aspose.HTML для Java](/html/ru/java/saving-html-documents/save-html-document/)

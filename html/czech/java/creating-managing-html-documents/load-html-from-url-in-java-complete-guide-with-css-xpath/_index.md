@@ -290,6 +290,6 @@ Neváhejte upravit selektory
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Načíst HTML dokumenty ze streamu s Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Načíst HTML dokumenty ze souboru v Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Zpracovat události načítání dokumentu v Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Načíst HTML dokumenty ze streamu s Aspose.HTML for Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Načíst HTML dokumenty ze souboru v Aspose.HTML for Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Zpracovat události načítání dokumentu v Aspose.HTML for Java](/html/cs/java/creating-managing-html-documents/handle-document-load-events/)

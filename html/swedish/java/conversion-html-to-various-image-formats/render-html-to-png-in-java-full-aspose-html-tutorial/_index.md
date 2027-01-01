@@ -252,6 +252,6 @@ A: Absolut. Sandboxen körs helt i minnet; inget GUI krävs.
 
 ## Relaterade handledningar
 
-- [HTML till PNG Java - Konvertera HTML till PNG med Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Konvertera HTML till PNG med Aspose.HTML för Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Konvertera HTML till PNG med Aspose.HTML Message Handlers i Java](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML till PNG Java - Konvertera HTML till PNG med Aspose.HTML](/html/sv/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Konvertera HTML till PNG med Aspose.HTML för Java](/html/sv/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Konvertera HTML till PNG med Aspose.HTML Message Handlers i Java](/html/sv/java/configuring-environment/use-message-handlers/)

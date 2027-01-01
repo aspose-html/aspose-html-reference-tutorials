@@ -236,6 +236,6 @@ Setelah menjalankan contoh, buka `output.pdf` dengan penampil PDF apa pun. Anda 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Membuat PDF dari HTML – Panduan Langkah‑per‑Langkah C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [Mengonversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Membuat Dokumen HTML dengan Teks Bergaya dan Mengekspor ke PDF – Panduan Lengkap](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Membuat PDF dari HTML – Panduan Langkah‑per‑Langkah C#](/html/id/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Mengonversi HTML ke PDF di .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Membuat Dokumen HTML dengan Teks Bergaya dan Mengekspor ke PDF – Panduan Lengkap](/html/id/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

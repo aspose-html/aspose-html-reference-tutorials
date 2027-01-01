@@ -276,6 +276,6 @@ namespace HtmlToPngDemo
 
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.HTML을 사용한 .NET에서 HTML을 PNG로 렌더링](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [HTML을 PNG로 렌더링하는 방법 – 완전한 C# 가이드](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [HTML에서 PNG 만들기 – 전체 C# 렌더링 가이드](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Aspose.HTML을 사용한 .NET에서 HTML을 PNG로 렌더링](/html/ko/net/rendering-html-documents/render-html-as-png/)
+- [HTML을 PNG로 렌더링하는 방법 – 완전한 C# 가이드](/html/ko/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [HTML에서 PNG 만들기 – 전체 C# 렌더링 가이드](/html/ko/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

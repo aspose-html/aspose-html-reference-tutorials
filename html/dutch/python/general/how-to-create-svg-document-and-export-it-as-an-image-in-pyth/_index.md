@@ -199,6 +199,6 @@ Verken vervolgens extra **SVG Python‑tutorials** zoals het tekenen van paden, 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [SVG-documenten maken en beheren in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [SVG-document opslaan in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg naar png java – SVG converteren naar afbeelding met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [SVG-documenten maken en beheren in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [SVG-document opslaan in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/save-svg-document/)
+- [svg naar png java – SVG converteren naar afbeelding met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-image/)

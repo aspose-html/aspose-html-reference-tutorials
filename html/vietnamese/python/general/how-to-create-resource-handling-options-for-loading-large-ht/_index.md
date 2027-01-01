@@ -257,6 +257,6 @@ Hãy tự do thử nghiệm với các giá trị `max_handling_depth` khác nha
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Lưu HTML trong C# – Hướng Dẫn Toàn Diện Sử Dụng Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Tạo HTML từ Chuỗi trong C# – Hướng Dẫn Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Tạo Tài Liệu HTML với Aspose.HTML – Hướng Dẫn Từng Bước](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Cách Lưu HTML trong C# – Hướng Dẫn Toàn Diện Sử Dụng Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Tạo HTML từ Chuỗi trong C# – Hướng Dẫn Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/vi/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Tạo Tài Liệu HTML với Aspose.HTML – Hướng Dẫn Từng Bước](/html/vi/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

@@ -296,6 +296,6 @@ Pokud chcete tento nástroj distribuovat jako jediný spustitelný JAR (bez Mave
 
 ## Související tutoriály
 
-- [Převod EPUB do PDF a obrázků pomocí Aspose.HTML pro Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-- [Jak vložit písma při převodu EPUB do PDF v Javě](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [Jak převést HTML do PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Převod EPUB do PDF a obrázků pomocí Aspose.HTML pro Java](/html/cs/java/conversion-epub-to-image-and-pdf/)
+- [Jak vložit písma při převodu EPUB do PDF v Javě](/html/cs/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Jak převést HTML do PDF v Javě – pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)

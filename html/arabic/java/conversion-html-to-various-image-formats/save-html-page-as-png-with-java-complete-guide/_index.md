@@ -233,6 +233,6 @@ document.save("output/full-page.png", opts);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [HTML إلى PNG Java - تحويل HTML إلى PNG باستخدام Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [كيفية تحويل HTML إلى JPEG باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML إلى PNG Java - تحويل HTML إلى PNG باستخدام Aspose.HTML](/html/ar/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [كيفية تحويل HTML إلى JPEG باستخدام Aspose.HTML for Java](/html/ar/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

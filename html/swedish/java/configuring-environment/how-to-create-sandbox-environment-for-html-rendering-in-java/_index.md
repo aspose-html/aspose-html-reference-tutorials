@@ -190,6 +190,6 @@ Nästa steg är att utforska relaterade ämnen som **hur man sätter viewport** 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man använder sandlåda – ange User Agent & få viewport‑storlek](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-- [Hur man skapar Aspose sandlåda java – komplett guide](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
-- [Hur man använder sandlåda för HTML till PDF Java – steg‑för‑steg‑guide](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
+- [Hur man använder sandlåda – ange User Agent & få viewport‑storlek](/html/sv/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
+- [Hur man skapar Aspose sandlåda java – komplett guide](/html/sv/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
+- [Hur man använder sandlåda för HTML till PDF Java – steg‑för‑steg‑guide](/html/sv/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)

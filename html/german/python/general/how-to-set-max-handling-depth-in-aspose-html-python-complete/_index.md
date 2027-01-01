@@ -262,6 +262,6 @@ Viel Spaß beim Coden, und möge Ihre HTML‑Verarbeitung schnell und sicher ble
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Nachrichtenverarbeitung und Netzwerk in Aspose.HTML für Java](/html/english/java/message-handling-networking/)
-- [Wie man einen Handler mit Aspose.HTML für Java hinzufügt](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Datenverarbeitung und Stream‑Management in Aspose.HTML für Java](/html/english/java/data-handling-stream-management/)
+- [Nachrichtenverarbeitung und Netzwerk in Aspose.HTML für Java](/html/de/java/message-handling-networking/)
+- [Wie man einen Handler mit Aspose.HTML für Java hinzufügt](/html/de/java/message-handling-networking/custom-message-handler/)
+- [Datenverarbeitung und Stream‑Management in Aspose.HTML für Java](/html/de/java/data-handling-stream-management/)

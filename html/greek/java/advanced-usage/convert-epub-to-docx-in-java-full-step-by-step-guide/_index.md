@@ -215,6 +215,6 @@ mvn clean compile exec:java -Dexec.mainClass=EpubToDocx
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε EPUB σε PDF με Java – Χρησιμοποιώντας Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Aspose HTML Java – Οδηγός Μετατροπής EPUB σε XPS](/html/english/java/converting-epub-to-xps/)
-- [Μετατροπή EPUB σε Εικόνες Χρησιμοποιώντας Aspose HTML για Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Πώς να Μετατρέψετε EPUB σε PDF με Java – Χρησιμοποιώντας Aspose.HTML](/html/el/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Aspose HTML Java – Οδηγός Μετατροπής EPUB σε XPS](/html/el/java/converting-epub-to-xps/)
+- [Μετατροπή EPUB σε Εικόνες Χρησιμοποιώντας Aspose HTML για Java](/html/el/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

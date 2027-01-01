@@ -301,6 +301,6 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να χρησιμοποιήσετε XPath σε Java – Διαβάστε HTML και εξάγετε κείμενο](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-- [Πώς να αναλύσετε HTML σε Java – Εξάγετε κείμενο από άρθρα HTML](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Εξαγωγή κειμένου από HTML με Java – Πλήρης οδηγός βήμα‑βήμα](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
+- [Πώς να χρησιμοποιήσετε XPath σε Java – Διαβάστε HTML και εξάγετε κείμενο](/html/el/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [Πώς να αναλύσετε HTML σε Java – Εξάγετε κείμενο από άρθρα HTML](/html/el/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Εξαγωγή κειμένου από HTML με Java – Πλήρης οδηγός βήμα‑βήμα](/html/el/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)

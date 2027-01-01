@@ -205,6 +205,6 @@ public class HTMLDocument {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [JavaでHTMLをPDFに変換する方法 – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [JavaでHTMLをPDFに変換 – Aspose.HTML の環境設定](/html/english/java/configuring-environment/)
-- [JavaでHTMLをPDFに変換 – ページサイズ設定付きステップバイステップガイド](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [JavaでHTMLをPDFに変換する方法 – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [JavaでHTMLをPDFに変換 – Aspose.HTML の環境設定](/html/ja/java/configuring-environment/)
+- [JavaでHTMLをPDFに変換 – ページサイズ設定付きステップバイステップガイド](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

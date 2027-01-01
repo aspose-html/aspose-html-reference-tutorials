@@ -240,6 +240,6 @@ public override Stream HandleResource(ResourceInfo info)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.HTML でハンドラを使用する – HTML をロードし ZIP として保存](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-- [C# で HTML を ZIP にする – Aspose.HTML でウェブページを ZIP にエクスポート](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
-- [C# で HTML を保存する – カスタムリソースハンドラと ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [Aspose.HTML でハンドラを使用する – HTML をロードし ZIP として保存](/html/ja/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [C# で HTML を ZIP にする – Aspose.HTML でウェブページを ZIP にエクスポート](/html/ja/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
+- [C# で HTML を保存する – カスタムリソースハンドラと ZIP](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)

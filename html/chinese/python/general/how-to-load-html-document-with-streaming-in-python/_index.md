@@ -223,6 +223,6 @@ print(f"Memory after save: {process.memory_info().rss / 1024**2:.2f} MB")
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/zh/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/zh/net/html-document-manipulation/load-html-using-url/)
+- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/zh/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

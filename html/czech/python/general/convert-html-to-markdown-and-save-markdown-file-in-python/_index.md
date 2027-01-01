@@ -203,6 +203,6 @@ Neváhejte experimentovat s doplňkovým klíčovým slovem **html to markdown p
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod HTML na Markdown – krok za krokem Python průvodce](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
-- [Převod HTML na Markdown s Pythonem – kompletní průvodce](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-- [Převod HTML na Markdown v Pythonu – uložení HTML jako Markdown s Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
+- [Převod HTML na Markdown – krok za krokem Python průvodce](/html/cs/python/general/convert-html-to-markdown-step-by-step-python-guide/)
+- [Převod HTML na Markdown s Pythonem – kompletní průvodce](/html/cs/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- [Převod HTML na Markdown v Pythonu – uložení HTML jako Markdown s Aspose.HTML](/html/cs/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)

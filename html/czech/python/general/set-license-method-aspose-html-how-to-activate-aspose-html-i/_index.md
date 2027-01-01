@@ -241,6 +241,6 @@ Experimentujte s různými HTML vstupy, vkládejte CSS nebo integrujte konverzi 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Použít měřenou licenci v .NET s Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [Použít měřenou licenci v .NET s Aspose.HTML](/html/cs/net/licensing-and-initialization/apply-metered-license/)
 - [Tutoriál a kompletní příklad Aspose.HTML pro .NET](/html/indonesian/net/)
 - [Kompletní tutoriál a příklady Aspose.HTML pro .NET](/html/italian/net/)

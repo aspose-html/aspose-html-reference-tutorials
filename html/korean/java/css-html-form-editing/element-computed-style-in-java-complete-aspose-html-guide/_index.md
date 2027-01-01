@@ -180,6 +180,6 @@ for (String name : computedStyle) {
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java에서 HTML 쿼리 방법 – 완전 튜토리얼](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Java에서 클래스별 요소 선택 – 완전 가이드](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [CSS 추가 방법 – Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 삽입](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Java에서 HTML 쿼리 방법 – 완전 튜토리얼](/html/ko/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Java에서 클래스별 요소 선택 – 완전 가이드](/html/ko/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [CSS 추가 방법 – Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 삽입](/html/ko/java/editing-html-documents/add-inline-css-html-documents/)

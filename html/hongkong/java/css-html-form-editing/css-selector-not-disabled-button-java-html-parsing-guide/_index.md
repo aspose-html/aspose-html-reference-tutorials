@@ -178,6 +178,6 @@ NodeList visibleSpecialLinks = specialLinks.querySelectorAll("a:not([hidden])");
 
 以下教學與本篇內容密切相關，能進一步擴展你的技巧。每篇都提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在專案中嘗試不同的實作方式。
 
-- [如何在 Aspose.HTML for Java 中為 HTML 文件新增內嵌 CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [如何編輯 CSS – 使用 Aspose.HTML for Java 進行進階外部 CSS 編輯](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [使用 Aspose.HTML 在 Java 中建立內部 CSS 的 HTML 文件](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [如何在 Aspose.HTML for Java 中為 HTML 文件新增內嵌 CSS](/html/zh-hant/java/editing-html-documents/add-inline-css-html-documents/)
+- [如何編輯 CSS – 使用 Aspose.HTML for Java 進行進階外部 CSS 編輯](/html/zh-hant/java/editing-html-documents/advanced-external-css-editing/)
+- [使用 Aspose.HTML 在 Java 中建立內部 CSS 的 HTML 文件](/html/zh-hant/java/editing-html-documents/implement-internal-css-html-documents/)

@@ -300,6 +300,6 @@ Có thêm câu hỏi? Để lại bình luận bên dưới, hoặc fork repo v�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [svg to png java – Chuyển đổi SVG sang Hình ảnh với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Render SVG Doc as PNG trong .NET với Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – Chuyển đổi SVG sang Hình ảnh với Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Render SVG Doc as PNG trong .NET với Aspose.HTML](/html/vi/net/rendering-html-documents/render-svg-doc-as-png/)
 - [svg a png java – Chuyển đổi SVG sang hình ảnh với Aspose.HTML cho Java](/html/spanish/java/conversion-html-to-other-formats/convert-svg-to-image/)

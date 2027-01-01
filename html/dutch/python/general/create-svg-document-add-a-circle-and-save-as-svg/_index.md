@@ -197,6 +197,6 @@ Veel plezier met coderen, en moge je vectoren altijd scherp blijven!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [SVG-document opslaan in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [SVG-documenten maken en beheren in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [svg naar png java – SVG naar afbeelding converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [SVG-document opslaan in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/save-svg-document/)
+- [SVG-documenten maken en beheren in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [svg naar png java – SVG naar afbeelding converteren met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-image/)

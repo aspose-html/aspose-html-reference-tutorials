@@ -169,6 +169,6 @@ Selanjutnya, jelajahi topik terkait seperti **memodifikasi atribut**, **menghapu
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat elemen html baru dengan Java – Panduan Lengkap Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-- [tambahkan child ke body di Java – Tutorial Lengkap Aspose.HTML](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
-- [Tambahkan Elemen ke Body dengan Aspose.HTML untuk Java menggunakan DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Buat elemen html baru dengan Java – Panduan Lengkap Aspose.HTML](/html/id/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [tambahkan child ke body di Java – Tutorial Lengkap Aspose.HTML](/html/id/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
+- [Tambahkan Elemen ke Body dengan Aspose.HTML untuk Java menggunakan DOM Mutation Observer](/html/id/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

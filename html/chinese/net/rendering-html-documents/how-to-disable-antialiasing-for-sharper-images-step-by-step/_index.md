@@ -213,6 +213,6 @@ class SharpImageDemo
 
 ## 相关教程
 
-- [如何使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Aspose.HTML for Java 的 HTML5 与 Canvas 渲染](/html/english/java/html5-canvas-rendering/)
-- [如何使用 Aspose.HTML for Java - 精通 HTML5 Canvas 渲染](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [如何使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/zh/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose.HTML for Java 的 HTML5 与 Canvas 渲染](/html/zh/java/html5-canvas-rendering/)
+- [如何使用 Aspose.HTML for Java - 精通 HTML5 Canvas 渲染](/html/zh/java/html5-canvas-rendering/html5-canvas/)

@@ -229,6 +229,6 @@ Fühlen Sie sich frei, mit verschiedenen Tiefenwerten zu experimentieren und Ihr
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Benutzerdefinierter Ressourcen‑Handler in Aspose HTML – Anleitung zum Speichern in einen Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Wie man JavaScript sandboxed – Vollständige Aspose.HTML‑Anleitung](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [HTML mit Aspose.HTML zu PDF rendern – Schritt‑für‑Schritt‑Anleitung](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Benutzerdefinierter Ressourcen‑Handler in Aspose HTML – Anleitung zum Speichern in einen Stream](/html/de/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Wie man JavaScript sandboxed – Vollständige Aspose.HTML‑Anleitung](/html/de/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [HTML mit Aspose.HTML zu PDF rendern – Schritt‑für‑Schritt‑Anleitung](/html/de/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

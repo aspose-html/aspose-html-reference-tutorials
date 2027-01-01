@@ -188,6 +188,6 @@ Aspose.HTML offers a rich set of knobs you can turn:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [在 .NET 中使用 Aspose.HTML 將 HTML 轉換為 PNG](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [在 .NET 中使用 Aspose.HTML 將 HTML 轉換為 PNG](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-png/)
+- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)

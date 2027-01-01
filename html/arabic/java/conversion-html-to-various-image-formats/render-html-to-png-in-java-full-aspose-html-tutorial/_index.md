@@ -262,6 +262,6 @@ public class HtmlToPngDemo {
 
 ## دروس ذات صلة
 
-- [HTML إلى PNG جافا - تحويل HTML إلى PNG باستخدام Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [تحويل HTML إلى PNG باستخدام Aspose.HTML لجافا](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [تحويل HTML إلى PNG باستخدام معالجات الرسائل Aspose.HTML في جافا](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML إلى PNG جافا - تحويل HTML إلى PNG باستخدام Aspose.HTML](/html/ar/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [تحويل HTML إلى PNG باستخدام Aspose.HTML لجافا](/html/ar/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [تحويل HTML إلى PNG باستخدام معالجات الرسائل Aspose.HTML في جافا](/html/ar/java/configuring-environment/use-message-handlers/)

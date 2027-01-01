@@ -294,6 +294,6 @@ else:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروح خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [إنشاء PDF من HTML باستخدام Aspose.HTML for Java – بيئة معزولة](/html/english/java/configuring-environment/implement-sandboxing/)
-- [تحويل HTML إلى PDF مع Aspose.HTML – دليل شامل للتعامل](/html/english/)
+- [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [إنشاء PDF من HTML باستخدام Aspose.HTML for Java – بيئة معزولة](/html/ar/java/configuring-environment/implement-sandboxing/)
+- [تحويل HTML إلى PDF مع Aspose.HTML – دليل شامل للتعامل](/html/ar/)

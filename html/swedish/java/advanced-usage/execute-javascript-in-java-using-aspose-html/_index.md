@@ -211,6 +211,6 @@ Prova det i ditt nästa Java‑projekt – ingen Selenium, ingen Chrome, bara re
 
 ## What Should You Learn Next?
 
-- [Hur du kör JavaScript i Java – Komplett guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Ladda HTML‑dokument från fil i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Hur du redigerar HTML‑dokumentträd i Aspose.HTML för Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Hur du kör JavaScript i Java – Komplett guide](/html/sv/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Ladda HTML‑dokument från fil i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Hur du redigerar HTML‑dokumentträd i Aspose.HTML för Java](/html/sv/java/editing-html-documents/edit-html-document-tree/)

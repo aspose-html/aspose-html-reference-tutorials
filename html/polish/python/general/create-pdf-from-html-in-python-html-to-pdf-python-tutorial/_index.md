@@ -219,6 +219,6 @@ Miłego kodowania i przyjemności z przekształcania stron internetowych w elega
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które budują na technikach przedstawionych w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertuj HTML do PDF przy użyciu Aspose.HTML – Kompletny przewodnik manipulacji](/html/english/)
-- [Konwertuj HTML do PDF w .NET przy użyciu Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Utwórz PDF z HTML – Przewodnik krok po kroku w C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Konwertuj HTML do PDF przy użyciu Aspose.HTML – Kompletny przewodnik manipulacji](/html/pl/)
+- [Konwertuj HTML do PDF w .NET przy użyciu Aspose.HTML](/html/pl/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Utwórz PDF z HTML – Przewodnik krok po kroku w C#](/html/pl/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

@@ -224,6 +224,6 @@ options.resource_handling_event_handler = lambda sender, args: \
 
 以下教學涵蓋與本指南示範技術密切相關的主題。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [Aspose HTML 自訂資源處理程式 – 儲存至串流指南](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [如何為 JavaScript 建立沙箱 – 完整 Aspose.HTML 指南](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [使用 Aspose.HTML 將 HTML 轉換為 PDF – 步驟說明指南](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Aspose HTML 自訂資源處理程式 – 儲存至串流指南](/html/zh-hant/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [如何為 JavaScript 建立沙箱 – 完整 Aspose.HTML 指南](/html/zh-hant/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [使用 Aspose.HTML 將 HTML 轉換為 PDF – 步驟說明指南](/html/zh-hant/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

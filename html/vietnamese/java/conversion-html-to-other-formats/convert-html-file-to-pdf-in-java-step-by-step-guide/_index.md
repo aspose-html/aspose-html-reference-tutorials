@@ -211,6 +211,6 @@ Thử nghiệm với các đầu vào HTML khác nhau, điều chỉnh các tùy
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/english/java/configuring-environment/)
-- [Cách chuyển đổi HTML sang PDF Java - Đặt lề trang với Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Chuyển đổi HTML sang PDF trong Java – Đặt kích thước trang PDF, độ phân giải và lưu HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/vi/java/configuring-environment/)
+- [Cách chuyển đổi HTML sang PDF Java - Đặt lề trang với Aspose.HTML](/html/vi/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Chuyển đổi HTML sang PDF trong Java – Đặt kích thước trang PDF, độ phân giải và lưu HTML](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)

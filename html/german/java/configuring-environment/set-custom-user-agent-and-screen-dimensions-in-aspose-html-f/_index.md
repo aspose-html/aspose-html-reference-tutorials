@@ -181,6 +181,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [High‑DPI‑Rendering in Java – Webseiten‑Screenshots mit benutzerdefiniertem User‑Agent erfassen](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [Wie man HTML lädt, Geräte‑DPI festlegt & Hintergrundfarbe ausliest](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [HTML‑Datei in Java erstellen & Netzwerk‑Service einrichten (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [High‑DPI‑Rendering in Java – Webseiten‑Screenshots mit benutzerdefiniertem User‑Agent erfassen](/html/de/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [Wie man HTML lädt, Geräte‑DPI festlegt & Hintergrundfarbe ausliest](/html/de/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [HTML‑Datei in Java erstellen & Netzwerk‑Service einrichten (Aspose.HTML)](/html/de/java/configuring-environment/setup-network-service/)

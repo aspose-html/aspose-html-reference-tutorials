@@ -289,6 +289,6 @@ public class ExtractBackgroundColor {
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Get CSS Property in Java – Read Element Background Color](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
-- [how to use getcomputedstyle in Java – Extract background color and other CSS](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
-- [How to Read CSS in Java – Extract Computed Styles Step‑by‑Step](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
+- [How to Get CSS Property in Java – Read Element Background Color](/html/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
+- [how to use getcomputedstyle in Java – Extract background color and other CSS](/html/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
+- [How to Read CSS in Java – Extract Computed Styles Step‑by‑Step](/html/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)

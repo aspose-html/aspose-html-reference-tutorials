@@ -243,6 +243,6 @@ Co dál? Zkuste přidat:
 
 ## Související tutoriály
 
-- [Převod HTML do PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Převod EPUB do PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Převod SVG do PDF v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Převod HTML do PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Převod EPUB do PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Převod SVG do PDF v .NET s Aspose.HTML](/html/cs/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

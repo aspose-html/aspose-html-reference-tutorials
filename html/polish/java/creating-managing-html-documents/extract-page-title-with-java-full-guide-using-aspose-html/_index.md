@@ -235,6 +235,6 @@ Gotowy, aby wpleść to w większy crawler? Dodaj pulę wątków, podaj listę U
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Ładowanie dokumentów HTML z URL w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Obsługa zdarzeń ładowania dokumentu w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Tworzenie piaskownicy dla HTML w Java – przewodnik krok po kroku](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Ładowanie dokumentów HTML z URL w Aspose.HTML dla Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Obsługa zdarzeń ładowania dokumentu w Aspose.HTML dla Java](/html/pl/java/creating-managing-html-documents/handle-document-load-events/)
+- [Tworzenie piaskownicy dla HTML w Java – przewodnik krok po kroku](/html/pl/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

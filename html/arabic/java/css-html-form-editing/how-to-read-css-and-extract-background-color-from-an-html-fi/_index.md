@@ -255,6 +255,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية الحصول على خاصية CSS في جافا – قراءة لون خلفية العنصر](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
-- [كيفية استخدام getcomputedstyle في جافا – استخراج لون الخلفية وخصائص CSS أخرى](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
-- [كيفية قراءة CSS في جافا – استخراج الأنماط المحسوبة خطوة بخطوة](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
+- [كيفية الحصول على خاصية CSS في جافا – قراءة لون خلفية العنصر](/html/ar/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
+- [كيفية استخدام getcomputedstyle في جافا – استخراج لون الخلفية وخصائص CSS أخرى](/html/ar/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
+- [كيفية قراءة CSS في جافا – استخراج الأنماط المحسوبة خطوة بخطوة](/html/ar/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)

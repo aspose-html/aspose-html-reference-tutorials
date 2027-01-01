@@ -246,6 +246,6 @@ if __name__ == "__main__":
 
 ## 관련 튜토리얼
 
-- [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드하기](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for Java에서 HTML 문서 트리 편집하기](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java에서 CSS 추가 – HTML 문서에 인라인 CSS 삽입하기](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드하기](/html/ko/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for Java에서 HTML 문서 트리 편집하기](/html/ko/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java에서 CSS 추가 – HTML 문서에 인라인 CSS 삽입하기](/html/ko/java/editing-html-documents/add-inline-css-html-documents/)

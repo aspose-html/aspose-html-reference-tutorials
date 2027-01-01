@@ -300,6 +300,6 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как использовать XPath в Java – чтение HTML и извлечение текста](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-- [Как парсить HTML в Java – извлечение текста из HTML‑статей](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Извлечение текста из HTML с помощью Java – полное пошаговое руководство](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
+- [Как использовать XPath в Java – чтение HTML и извлечение текста](/html/ru/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [Как парсить HTML в Java – извлечение текста из HTML‑статей](/html/ru/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Извлечение текста из HTML с помощью Java – полное пошаговое руководство](/html/ru/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)

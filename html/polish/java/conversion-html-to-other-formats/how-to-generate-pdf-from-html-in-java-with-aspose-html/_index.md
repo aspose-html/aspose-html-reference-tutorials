@@ -273,6 +273,6 @@ Teraz wiesz, **jak generować pdf** z HTML w Javie przy użyciu Aspose.HTML. Dod
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Jak konwertować HTML do PDF przy użyciu Aspose HTML – Asynchroniczny przewodnik Java](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-- [Jak używać Aspose – wsadowa konwersja HTML do PDF w Javie](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML for Java](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak konwertować HTML do PDF przy użyciu Aspose HTML – Asynchroniczny przewodnik Java](/html/pl/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [Jak używać Aspose – wsadowa konwersja HTML do PDF w Javie](/html/pl/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

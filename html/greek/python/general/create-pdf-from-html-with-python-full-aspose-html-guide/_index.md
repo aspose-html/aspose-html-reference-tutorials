@@ -275,6 +275,6 @@ A: Απόλυτα. Αντικαταστήστε το `input_path` με τη δι
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Πώς να Χρησιμοποιήσετε το Aspose.HTML για Διαμόρφωση Γραμματοσειρών για HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Δημιουργία PDF από HTML – Ορισμός Φύλλου Στυλ Χρήστη σε Aspose.HTML για Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/el/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Πώς να Χρησιμοποιήσετε το Aspose.HTML για Διαμόρφωση Γραμματοσειρών για HTML‑to‑PDF Java](/html/el/java/configuring-environment/configure-fonts/)
+- [Δημιουργία PDF από HTML – Ορισμός Φύλλου Στυλ Χρήστη σε Aspose.HTML για Java](/html/el/java/configuring-environment/set-user-style-sheet/)

@@ -217,6 +217,6 @@ Experimente con estas variantes para adaptarlas a los requisitos de su proyecto.
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo guardar HTML en C# – Manejadores de recursos personalizados y ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [Guardar HTML a ZIP en C# – Ejemplo completo en memoria](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [Cómo comprimir HTML en C# – Guía completa paso a paso](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)
+- [Cómo guardar HTML en C# – Manejadores de recursos personalizados y ZIP](/html/es/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [Guardar HTML a ZIP en C# – Ejemplo completo en memoria](/html/es/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Cómo comprimir HTML en C# – Guía completa paso a paso](/html/es/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)

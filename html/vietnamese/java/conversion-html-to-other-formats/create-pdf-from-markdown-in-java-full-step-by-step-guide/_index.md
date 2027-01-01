@@ -229,6 +229,6 @@ Các bài kiểm tra tự động là cách tuyệt vời để đảm bảo r�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Markdown sang HTML Java - Chuyển đổi với Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Cách Chuyển Đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cách Sử Dụng Aspose.HTML để Cấu Hình Phông Chữ cho HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Markdown sang HTML Java - Chuyển đổi với Aspose.HTML](/html/vi/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Cách Chuyển Đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cách Sử Dụng Aspose.HTML để Cấu Hình Phông Chữ cho HTML‑to‑PDF Java](/html/vi/java/configuring-environment/configure-fonts/)

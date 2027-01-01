@@ -218,6 +218,6 @@ class MemoryResourceHandler : ResourceHandler
 
 以下教學與本指南緊密相關，能進一步深化您對 API 的掌握，並提供其他實作方式的範例。
 
-- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/zh-hant/net/html-document-manipulation/load-html-using-remote-server/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/zh-hant/net/html-document-manipulation/load-html-using-url/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

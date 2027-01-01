@@ -278,6 +278,6 @@ Ada pertanyaan atau ingin berbagi kasus penggunaan menarik? Tinggalkan komentar 
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Pemuat File Lanjutan untuk Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/id/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Pemuat File Lanjutan untuk Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

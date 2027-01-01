@@ -265,6 +265,6 @@ Betik çalıştırıldığında, daha büyük otomasyon boru hatlarına entegre 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.HTML ile .NET'te SVG'yi PDF'ye Dönüştürme](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [svg to pdf java – Aspose.HTML for Java ile SVG'den PDF Oluşturma](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [Aspose.HTML ile .NET'te SVG'yi PDF'ye Dönüştürme](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [svg to pdf java – Aspose.HTML for Java ile SVG'den PDF Oluşturma](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
 - [Aspose.HTML ile .NET'te SVG'yi PDF'ye Dönüştürme](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

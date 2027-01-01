@@ -244,6 +244,6 @@ Hemos cubierto **cómo analizar HTML** en Python de principio a fin: cargar un a
 
 ## Tutoriales relacionados
 
-- [Cargar documentos HTML desde archivo en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Cómo añadir CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cargar documentos HTML desde archivo en Aspose.HTML para Java](/html/es/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/edit-html-document-tree/)
+- [Cómo añadir CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/add-inline-css-html-documents/)

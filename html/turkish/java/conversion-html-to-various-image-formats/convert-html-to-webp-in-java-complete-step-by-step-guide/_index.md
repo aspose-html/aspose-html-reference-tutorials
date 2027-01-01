@@ -222,6 +222,6 @@ Sonra, isteğe bağlı yeniden boyutlandırma parametreleriyle denemeler yapın 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [HTML to Image Java – Aspose.HTML ile HTML'yi TIFF'e Dönüştür](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [svg to png java – Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Aspose.HTML for Java Kullanarak EPUB'yi Görüntüye Dönüştür – Özel Sayfa Boyutu Ayarla](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [HTML to Image Java – Aspose.HTML ile HTML'yi TIFF'e Dönüştür](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [svg to png java – Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştür](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Aspose.HTML for Java Kullanarak EPUB'yi Görüntüye Dönüştür – Özel Sayfa Boyutu Ayarla](/html/tr/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)

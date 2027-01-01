@@ -220,6 +220,6 @@ N'hésitez pas à expérimenter avec les options, et laissez la logique de conve
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Convertir HTML en PDF en Java – Définir la taille de page PDF, la résolution et enregistrer HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [Tutoriel HTML vers PDF : Convertir des pages web en PDF avec Java](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
-- [html to pdf tutorial : Convertir HTML en PDF en Java en une ligne](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+- [Convertir HTML en PDF en Java – Définir la taille de page PDF, la résolution et enregistrer HTML](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [Tutoriel HTML vers PDF : Convertir des pages web en PDF avec Java](/html/fr/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
+- [html to pdf tutorial : Convertir HTML en PDF en Java en une ligne](/html/fr/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)

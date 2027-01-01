@@ -211,6 +211,6 @@ Kodlamaktan keyif alın ve e‑kitapları net görüntülere dönüştürmenin t
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.HTML for Java Kullanarak EPUB’u Görüntüye Dönüştür – Özel Sayfa Boyutu Ayarla](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-- [Java ile EPUB’u PDF’ye Dönüştürme – Aspose.HTML Kullanarak](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Aspose.HTML for Java Kullanarak EPUB’u XPS’ye Dönüştürme](/html/english/java/converting-epub-to-xps/)
+- [Aspose.HTML for Java Kullanarak EPUB’u Görüntüye Dönüştür – Özel Sayfa Boyutu Ayarla](/html/tr/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [Java ile EPUB’u PDF’ye Dönüştürme – Aspose.HTML Kullanarak](/html/tr/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Aspose.HTML for Java Kullanarak EPUB’u XPS’ye Dönüştürme](/html/tr/java/converting-epub-to-xps/)

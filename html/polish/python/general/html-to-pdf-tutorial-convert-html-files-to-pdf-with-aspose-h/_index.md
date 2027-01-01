@@ -276,6 +276,6 @@ Miłego kodowania i niech Twoje PDF‑y zawsze wyglądają tak dopracowanie jak 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletny działający kod z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Tworzenie PDF z HTML przy użyciu Aspose.HTML dla Javy – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Konwertowanie HTML do PDF przy użyciu Aspose.HTML – Pełny przewodnik manipulacji](/html/english/)
+- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Tworzenie PDF z HTML przy użyciu Aspose.HTML dla Javy – Sandbox](/html/pl/java/configuring-environment/implement-sandboxing/)
+- [Konwertowanie HTML do PDF przy użyciu Aspose.HTML – Pełny przewodnik manipulacji](/html/pl/)

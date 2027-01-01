@@ -259,6 +259,6 @@ A: Aspose 提供 30 天完整功能的試用版。長期專案可依需求選擇
 
 ## 相關教學
 
-- [如何使用 Aspose.HTML for Java 將 SVG 轉換為影像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [在 .NET 中使用 Aspose.HTML 將 SVG 文件渲染為 PNG](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [使用 Aspose.HTML 在 .NET 中將 SVG 轉換為 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [如何使用 Aspose.HTML for Java 將 SVG 轉換為影像](/html/zh-hant/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [在 .NET 中使用 Aspose.HTML 將 SVG 文件渲染為 PNG](/html/zh-hant/net/rendering-html-documents/render-svg-doc-as-png/)
+- [使用 Aspose.HTML 在 .NET 中將 SVG 轉換為 PDF](/html/zh-hant/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

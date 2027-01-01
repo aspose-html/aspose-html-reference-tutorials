@@ -202,6 +202,6 @@ Nedan är ett självständigt program du kan kopiera och klistra in i en konsola
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Memory Stream Provider i .NET med Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Skapa Stream Provider i .NET med Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Skapa HTML-dokument med formaterad text och exportera till PDF – Fullständig guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Memory Stream Provider i .NET med Aspose.HTML](/html/sv/net/advanced-features/memory-stream-provider/)
+- [Skapa Stream Provider i .NET med Aspose.HTML](/html/sv/net/advanced-features/create-stream-provider/)
+- [Skapa HTML-dokument med formaterad text och exportera till PDF – Fullständig guide](/html/sv/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

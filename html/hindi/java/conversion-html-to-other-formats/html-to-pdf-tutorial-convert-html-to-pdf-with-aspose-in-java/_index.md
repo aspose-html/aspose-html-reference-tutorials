@@ -209,6 +209,6 @@ my-pdf-project/
 
 ## आगे आप क्या सीखें?
 
-- [HTML को PDF में Java के साथ कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Java में HTML को PDF में बदलें – पेज साइज सेटिंग्स के साथ स्टेप‑बाय‑स्टेप गाइड](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Aspose.HTML का उपयोग करके HTML‑to‑PDF Java के लिए फ़ॉन्ट कॉन्फ़िगर करने का तरीका](/html/english/java/configuring-environment/configure-fonts/)
+- [HTML को PDF में Java के साथ कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Java में HTML को PDF में बदलें – पेज साइज सेटिंग्स के साथ स्टेप‑बाय‑स्टेप गाइड](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Aspose.HTML का उपयोग करके HTML‑to‑PDF Java के लिए फ़ॉन्ट कॉन्फ़िगर करने का तरीका](/html/hi/java/configuring-environment/configure-fonts/)

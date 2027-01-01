@@ -253,6 +253,6 @@ Sonraki adımda, başlık/altbilgi ekleme, PDF şifreleme veya toplu işleme gib
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikler üzerine inşa edilen yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [HTML'yi PDF'e Dönüştürme Java - Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Java'da HTML'yi PDF'e Dönüştürme – Sayfa Boyutu Ayarlarıyla Adım‑Adım Kılavuz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [HTML'yi PDF'e Dönüştürme Java – Aspose.HTML'de Ortamı Yapılandırma](/html/english/java/configuring-environment/)
+- [HTML'yi PDF'e Dönüştürme Java - Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/tr/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Java'da HTML'yi PDF'e Dönüştürme – Sayfa Boyutu Ayarlarıyla Adım‑Adım Kılavuz](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [HTML'yi PDF'e Dönüştürme Java – Aspose.HTML'de Ortamı Yapılandırma](/html/tr/java/configuring-environment/)

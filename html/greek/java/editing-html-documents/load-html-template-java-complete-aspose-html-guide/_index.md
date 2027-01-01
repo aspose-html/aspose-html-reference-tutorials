@@ -304,6 +304,6 @@ try (InputStream is = Files.newInputStream(Paths.get("template.html"))) {
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/el/java/editing-html-documents/edit-html-document-tree/)
+- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/el/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-file/)

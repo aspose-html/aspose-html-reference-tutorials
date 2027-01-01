@@ -301,6 +301,6 @@ html = load_html(input_html).encode("utf-8", errors="ignore").decode()
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하면서도, 관련 주제를 심화시켜 줍니다. 각 자료는 완전한 코드 예시와 단계별 설명을 포함하고 있어, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML을 이용한 .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown을 HTML로 변환 – Aspose.HTML Java](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/ko/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML을 이용한 .NET에서 HTML을 Markdown으로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown을 HTML로 변환 – Aspose.HTML Java](/html/ko/java/conversion-html-to-other-formats/convert-markdown-to-html/)

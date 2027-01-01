@@ -224,6 +224,6 @@ Cada una de estas extensiones se basa en los mismos conceptos centrales que cubr
 
 ## Tutoriales relacionados
 
-- [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cómo editar CSS - Edición avanzada de CSS externo con Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Cómo consultar HTML en Java – Tutorial completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cómo editar CSS - Edición avanzada de CSS externo con Aspose.HTML para Java](/html/es/java/editing-html-documents/advanced-external-css-editing/)
+- [Cómo consultar HTML en Java – Tutorial completo](/html/es/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

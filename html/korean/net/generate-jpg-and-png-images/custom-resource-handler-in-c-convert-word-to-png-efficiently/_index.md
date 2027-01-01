@@ -287,6 +287,6 @@ class MemoryDocumentHandler : ResourceHandler
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제들을 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 HTML 저장하기 – Custom Resource Handler를 활용한 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [C#에서 문자열로 HTML 만들기 – Custom Resource Handler 가이드](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [HTML에서 PNG 만들기 – 전체 C# 렌더링 가이드](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [C#에서 HTML 저장하기 – Custom Resource Handler를 활용한 완전 가이드](/html/ko/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [C#에서 문자열로 HTML 만들기 – Custom Resource Handler 가이드](/html/ko/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [HTML에서 PNG 만들기 – 전체 C# 렌더링 가이드](/html/ko/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

@@ -231,6 +231,6 @@ Voel je vrij om met de opties te experimenteren en je resultaten te delen in de 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML naar Markdown converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [HTML naar Markdown converteren in Aspose.HTML voor Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Hoe offset instellen bij het converteren van HTML naar Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [HTML naar Markdown converteren in .NET met Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [HTML naar Markdown converteren in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/convert-html-to-markdown/)
+- [Hoe offset instellen bij het converteren van HTML naar Markdown in Java](/html/nl/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)

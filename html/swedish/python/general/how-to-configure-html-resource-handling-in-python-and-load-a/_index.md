@@ -184,6 +184,6 @@ Happy coding!
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man renderar HTML – Komplett guide med anpassad resurshanterare](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Skapa HTML‑dokument med Aspose.HTML – Steg‑för‑steg‑guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [Skapa HTML från sträng i C# – Guide för anpassad resurshanterare](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Hur man renderar HTML – Komplett guide med anpassad resurshanterare](/html/sv/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Skapa HTML‑dokument med Aspose.HTML – Steg‑för‑steg‑guide](/html/sv/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Skapa HTML från sträng i C# – Guide för anpassad resurshanterare](/html/sv/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

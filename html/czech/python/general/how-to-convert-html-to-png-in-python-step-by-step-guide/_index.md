@@ -291,6 +291,6 @@ Neváhejte experimentovat s dalšími možnostmi `imgkit` – například `zoo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Převod HTML na PNG – Kompletní Python průvodce](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [Převod HTML na PNG v Pythonu – Kompletní průvodce ukládáním streamu](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [Převod SVG na PNG v Pythonu pomocí Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [Převod HTML na PNG – Kompletní Python průvodce](/html/cs/python/general/convert-html-to-png-complete-python-guide/)
+- [Převod HTML na PNG v Pythonu – Kompletní průvodce ukládáním streamu](/html/cs/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [Převod SVG na PNG v Pythonu pomocí Aspose.HTML](/html/cs/python/general/convert-svg-to-png-in-python-using-aspose-html/)

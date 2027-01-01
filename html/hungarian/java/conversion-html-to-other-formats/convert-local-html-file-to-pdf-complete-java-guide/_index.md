@@ -215,6 +215,6 @@ Van kérdésed vagy egy szokatlan esetbe ütköztél? Hagyj megjegyzést alább 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk HTML-t PDF-re Java – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML PDF-re konvertálása Java – Környezet beállítása az Aspose.HTML-ben](/html/english/java/configuring-environment/)
-- [PDF oldalméret beállítása – HTML PDF-re konvertálása Java-ban](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Hogyan konvertáljunk HTML-t PDF-re Java – Az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML PDF-re konvertálása Java – Környezet beállítása az Aspose.HTML-ben](/html/hu/java/configuring-environment/)
+- [PDF oldalméret beállítása – HTML PDF-re konvertálása Java-ban](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

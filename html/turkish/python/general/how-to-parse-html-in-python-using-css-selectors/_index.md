@@ -210,6 +210,6 @@ Artık Python'da **how to parse html**, **load html document python**, **how to 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Python'da HTML kaynak yönetimini yapılandırma ve bir HTML belgesi yükleme](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Python'da HTML Ayrıştırma – Tam Kılavuz](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [Python'da HTML Yükleme – Adım Adım Kılavuz](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [Python'da HTML kaynak yönetimini yapılandırma ve bir HTML belgesi yükleme](/html/tr/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Python'da HTML Ayrıştırma – Tam Kılavuz](/html/tr/python/general/how-to-parse-html-in-python-complete-guide/)
+- [Python'da HTML Yükleme – Adım Adım Kılavuz](/html/tr/python/general/how-to-load-html-in-python-step-by-step-guide/)

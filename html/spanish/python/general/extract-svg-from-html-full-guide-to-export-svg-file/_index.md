@@ -171,6 +171,6 @@ A continuación se muestra el script completo, listo para pegar en una ventana d
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar documento SVG en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Cómo convertir SVG a XPS con Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Guardar documento SVG en Aspose.HTML para Java](/html/es/java/saving-html-documents/save-svg-document/)
+- [Cómo convertir SVG a XPS con Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Crear PDF a partir de SVG con Aspose.HTML para Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

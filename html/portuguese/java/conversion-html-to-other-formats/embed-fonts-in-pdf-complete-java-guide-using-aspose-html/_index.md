@@ -214,6 +214,6 @@ A mesma lógica **aspose convert html to pdf** se aplica; as fontes permanecem i
 
 ## Tutoriais relacionados
 
-- [Como usar Aspose.HTML para configurar fontes para HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Como converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Como incorporar fontes ao converter EPUB para PDF em Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Como usar Aspose.HTML para configurar fontes para HTML‑to‑PDF Java](/html/pt/java/configuring-environment/configure-fonts/)
+- [Como converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/pt/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Como incorporar fontes ao converter EPUB para PDF em Java](/html/pt/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

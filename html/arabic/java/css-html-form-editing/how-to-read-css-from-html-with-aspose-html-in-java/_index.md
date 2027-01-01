@@ -262,6 +262,6 @@ java -cp ".:path/to/aspose-html.jar" CssExtraction
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [How to Get CSS in Java – Retrieve Computed Style with Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
-- [how to read css in Java – Complete Guide with Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
-- [Get Computed Style Java – Extract Background Color from HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [How to Get CSS in Java – Retrieve Computed Style with Aspose.HTML](/html/ar/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
+- [how to read css in Java – Complete Guide with Aspose.HTML](/html/ar/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
+- [Get Computed Style Java – Extract Background Color from HTML](/html/ar/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)

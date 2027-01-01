@@ -267,6 +267,6 @@ Silakan bereksperimen dengan pengaturan opsional, dan biarkan kemampuan konversi
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Mengonversi HTML ke PNG di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cara Mengonversi HTML ke JPEG Menggunakan Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Mengonversi HTML ke PNG di .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML for Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cara Mengonversi HTML ke JPEG Menggunakan Aspose.HTML for Java](/html/id/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

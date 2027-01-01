@@ -252,6 +252,6 @@ md_options.features = MarkdownFeatures.LINKS | MarkdownFeatures.PARAGRAPHS | Mar
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [كيفية ضبط الإزاحة عند تحويل HTML إلى Markdown في Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/ar/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/ar/java/saving-html-documents/convert-html-to-markdown/)
+- [كيفية ضبط الإزاحة عند تحويل HTML إلى Markdown في Java](/html/ar/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)

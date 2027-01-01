@@ -213,6 +213,6 @@ Essayez‑le, modifiez le script, et laissez le rendu côté Java faire le trava
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer des documents HTML de façon asynchrone avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Gérer les événements de chargement de document dans Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Créer un bac à sable pour HTML en Java – Guide étape par étape](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Créer des documents HTML de façon asynchrone avec Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/create-html-documents-async/)
+- [Gérer les événements de chargement de document dans Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/handle-document-load-events/)
+- [Créer un bac à sable pour HTML en Java – Guide étape par étape](/html/fr/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

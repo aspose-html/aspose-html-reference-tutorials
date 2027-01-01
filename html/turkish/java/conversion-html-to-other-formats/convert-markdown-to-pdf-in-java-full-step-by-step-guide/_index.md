@@ -258,6 +258,6 @@ Her sayfada sayfa numarası ya da bir başlık istiyorsanız, biraz CSS ve bir H
 
 Bu öğreticide gösterilen tekniklere dayanan, yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Markdown’tan HTML’e Java – Aspose.HTML ile Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [HTML’i PDF’e Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML’i PDF’e Dönüştürme Java – Aspose.HTML’de Ortamı Yapılandırma](/html/english/java/configuring-environment/)
+- [Markdown’tan HTML’e Java – Aspose.HTML ile Dönüştürme](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML’i PDF’e Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML’i PDF’e Dönüştürme Java – Aspose.HTML’de Ortamı Yapılandırma](/html/tr/java/configuring-environment/)

@@ -197,5 +197,5 @@ Ha bármilyen akadályba ütközöl, nézd át újra az **Aspose licenc aktivál
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Mérő licenc alkalmazása .NET-ben az Aspose.HTML használatával](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Hogyan használjuk az Aspose-t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Mérő licenc alkalmazása .NET-ben az Aspose.HTML használatával](/html/hu/net/licensing-and-initialization/apply-metered-license/)
+- [Hogyan használjuk az Aspose-t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

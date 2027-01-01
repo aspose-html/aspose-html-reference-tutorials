@@ -233,6 +233,6 @@ String description = doc.querySelector("meta[name='description']").getAttribute(
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحميل مستندات HTML من URL في Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [معالجة أحداث تحميل المستند في Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [إنشاء sandbox لـ HTML في Java – دليل خطوة بخطوة](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [تحميل مستندات HTML من URL في Aspose.HTML for Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [معالجة أحداث تحميل المستند في Aspose.HTML for Java](/html/ar/java/creating-managing-html-documents/handle-document-load-events/)
+- [إنشاء sandbox لـ HTML في Java – دليل خطوة بخطوة](/html/ar/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

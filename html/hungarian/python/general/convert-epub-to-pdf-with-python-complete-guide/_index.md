@@ -264,6 +264,6 @@ Ha bármilyen problémába ütköztél vagy ötleteid vannak a bővítésekhez, 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk EPUB‑t PDF‑be Java‑val – Aspose.HTML használatával](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [EPUB konvertálása PDF‑be .NET‑ben az Aspose.HTML‑lel](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Hogyan konvertáljunk EPUB‑t PNG‑be az Aspose.HTML for Java használatával](/html/english/java/converting-epub-to-pdf/convert-epub-to-png/)
+- [Hogyan konvertáljunk EPUB‑t PDF‑be Java‑val – Aspose.HTML használatával](/html/hu/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [EPUB konvertálása PDF‑be .NET‑ben az Aspose.HTML‑lel](/html/hu/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Hogyan konvertáljunk EPUB‑t PNG‑be az Aspose.HTML for Java használatával](/html/hu/java/converting-epub-to-pdf/convert-epub-to-png/)

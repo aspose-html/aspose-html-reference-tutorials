@@ -220,6 +220,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनीपुलेशन गाइड](/html/english/)
-- [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML से PDF बनाएं – C# स्टेप‑बाय‑स्टेप गाइड](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनीपुलेशन गाइड](/html/hi/)
+- [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML से PDF बनाएं – C# स्टेप‑बाय‑स्टेप गाइड](/html/hi/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

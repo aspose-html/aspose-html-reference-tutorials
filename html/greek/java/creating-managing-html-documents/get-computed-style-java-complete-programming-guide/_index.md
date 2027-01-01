@@ -222,6 +222,6 @@ public class ComputedStyleExample {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Επεξεργαστείτε το Δέντρο Εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Διαχείριση Συμβάντων Φόρτωσης Εγγράφου στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Αποθήκευση Εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Πώς να Επεξεργαστείτε το Δέντρο Εγγράφου HTML στο Aspose.HTML για Java](/html/el/java/editing-html-documents/edit-html-document-tree/)
+- [Διαχείριση Συμβάντων Φόρτωσης Εγγράφου στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/handle-document-load-events/)
+- [Αποθήκευση Εγγράφου HTML στο Aspose.HTML για Java](/html/el/java/saving-html-documents/save-html-document/)

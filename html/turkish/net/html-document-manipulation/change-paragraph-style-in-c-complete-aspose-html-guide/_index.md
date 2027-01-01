@@ -251,6 +251,6 @@ Kodlamanın tadını çıkarın! 🚀
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [URL Kullanarak .NET'te HTML Yükleme – Aspose.HTML ile](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Uzak Sunucu Kullanarak .NET'te HTML Yükleme – Aspose.HTML ile](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [.NET'te Asenkron HTML Belgeleri Yükleme – Aspose.HTML ile](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
+- [URL Kullanarak .NET'te HTML Yükleme – Aspose.HTML ile](/html/tr/net/html-document-manipulation/load-html-using-url/)
+- [Uzak Sunucu Kullanarak .NET'te HTML Yükleme – Aspose.HTML ile](/html/tr/net/html-document-manipulation/load-html-using-remote-server/)
+- [.NET'te Asenkron HTML Belgeleri Yükleme – Aspose.HTML ile](/html/tr/net/html-document-manipulation/load-html-doc-asynchronously/)

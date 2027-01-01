@@ -237,5 +237,5 @@ html_doc = HTMLDocument.from_string(response.text)
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本教程展示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/zh/java/saving-html-documents/convert-html-to-markdown/)
+- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/zh/net/html-extensions-and-conversions/convert-html-to-markdown/)

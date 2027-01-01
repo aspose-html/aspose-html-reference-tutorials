@@ -219,6 +219,6 @@ Jeśli ten przewodnik okazał się pomocny, podziel się nim, zostaw komentarz l
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapytać HTML w Javie – Kompletny tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Javy](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML dla Javy](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Jak zapytać HTML w Javie – Kompletny tutorial](/html/pl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Javy](/html/pl/java/editing-html-documents/edit-html-document-tree/)
+- [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML dla Javy](/html/pl/java/editing-html-documents/add-inline-css-html-documents/)

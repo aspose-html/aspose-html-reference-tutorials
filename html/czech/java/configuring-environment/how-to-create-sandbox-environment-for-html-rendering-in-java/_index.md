@@ -191,6 +191,6 @@ Dále prozkoumejte související témata, jako je **jak dynamicky nastavit viewp
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak používat Sandbox – nastavit User Agent a získat velikost viewportu](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-- [Jak vytvořit Aspose sandbox v Javě – kompletní průvodce](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
-- [Jak používat Sandbox pro HTML do PDF v Javě – krok za krokem průvodce](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
+- [Jak používat Sandbox – nastavit User Agent a získat velikost viewportu](/html/cs/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
+- [Jak vytvořit Aspose sandbox v Javě – kompletní průvodce](/html/cs/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
+- [Jak používat Sandbox pro HTML do PDF v Javě – krok za krokem průvodce](/html/cs/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)

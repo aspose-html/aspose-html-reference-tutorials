@@ -211,6 +211,6 @@ file YOUR_DIRECTORY/huge-page.png
 
 ## आगे आप क्या सीखें?
 
-- [Aspose का उपयोग करके HTML को PNG में रेंडर करने का चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML to PNG Java - Aspose.HTML के साथ HTML को PNG में बदलें](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Aspose के साथ HTML को PNG में रेंडर करने का पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose का उपयोग करके HTML को PNG में रेंडर करने का चरण‑दर‑चरण गाइड](/html/hi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML to PNG Java - Aspose.HTML के साथ HTML को PNG में बदलें](/html/hi/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Aspose के साथ HTML को PNG में रेंडर करने का पूर्ण गाइड](/html/hi/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

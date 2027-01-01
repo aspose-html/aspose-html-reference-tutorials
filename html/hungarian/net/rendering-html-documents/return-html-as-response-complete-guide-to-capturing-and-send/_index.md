@@ -238,6 +238,6 @@ Boldog kódolást, és nyugodtan hagyj kommentet, ha elakadsz!
 
 ## Kapcsolódó útmutatók
 
-- [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML PNG‑re renderelése Aspose‑szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Adatkezelés és adatfolyam-kezelés az Aspose.HTML‑ben Java‑hoz](/html/english/java/data-handling-stream-management/)
+- [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML PNG‑re renderelése Aspose‑szal – Teljes útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Adatkezelés és adatfolyam-kezelés az Aspose.HTML‑ben Java‑hoz](/html/hu/java/data-handling-stream-management/)

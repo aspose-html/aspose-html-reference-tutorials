@@ -260,6 +260,6 @@ Sekarang Anda tahu **cara membaca dokumen HTML di Python** menggunakan kelas `HT
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Simpan Dokumen HTML ke File di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/editing-html-documents/edit-html-document-tree/)
+- [Simpan Dokumen HTML ke File di Aspose.HTML untuk Java](/html/id/java/saving-html-documents/save-html-to-file/)

@@ -278,6 +278,6 @@ Har du frågor eller vill dela ett coolt användningsfall? Lämna en kommentar n
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ladda HTML-dokument från fil i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Hur man frågar HTML i Java – Komplett handledning](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Avancerad filinläsning för HTML-dokument i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Ladda HTML-dokument från fil i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Hur man frågar HTML i Java – Komplett handledning](/html/sv/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Avancerad filinläsning för HTML-dokument i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

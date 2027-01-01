@@ -260,6 +260,6 @@ public class ConvertHtmlToPdfOneLine {
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [แปลง HTML เป็น PDF Java – การกำหนดสภาพแวดล้อมใน Aspose.HTML](/html/english/java/configuring-environment/)
-- [วิธีแปลง HTML เป็น PDF Java - ตั้งค่าขอบหน้าด้วย Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนโดยละเอียดพร้อมการตั้งค่าขนาดหน้า](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [แปลง HTML เป็น PDF Java – การกำหนดสภาพแวดล้อมใน Aspose.HTML](/html/th/java/configuring-environment/)
+- [วิธีแปลง HTML เป็น PDF Java - ตั้งค่าขอบหน้าด้วย Aspose.HTML](/html/th/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนโดยละเอียดพร้อมการตั้งค่าขนาดหน้า](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

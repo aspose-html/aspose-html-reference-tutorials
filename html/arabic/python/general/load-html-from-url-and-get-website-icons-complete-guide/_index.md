@@ -192,6 +192,6 @@ for site in domains:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [تحميل مستندات HTML من تدفق مع Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [معالجة أحداث تحميل المستند في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [تحميل مستندات HTML من تدفق مع Aspose.HTML للـ Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [معالجة أحداث تحميل المستند في Aspose.HTML للـ Java](/html/ar/java/creating-managing-html-documents/handle-document-load-events/)

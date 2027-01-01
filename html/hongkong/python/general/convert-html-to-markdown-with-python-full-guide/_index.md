@@ -295,6 +295,6 @@ doc = HTMLDocument(raw_html, is_raw_html=True)
 
 以下教學與本指南緊密相關，能在此基礎上延伸更多 API 功能與不同實作方式：
 
-- [使用 Aspose.HTML 於 .NET 轉換 HTML 為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [使用 Aspose.HTML for Java 轉換 HTML 為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown 轉 HTML（Java）─ 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [使用 Aspose.HTML 於 .NET 轉換 HTML 為 Markdown](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [使用 Aspose.HTML for Java 轉換 HTML 為 Markdown](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown 轉 HTML（Java）─ 使用 Aspose.HTML](/html/zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-html/)

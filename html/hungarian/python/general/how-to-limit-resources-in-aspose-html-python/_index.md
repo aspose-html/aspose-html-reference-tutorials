@@ -198,6 +198,6 @@ Van még kérdésed, vagy egy nehéz oldal, ami még mindig felrobbantja a memó
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-- [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
-- [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
+- [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/hu/java/message-handling-networking/network-timeout/)
+- [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/hu/java/configuring-environment/configure-runtime-service/)
+- [How to Set Charset in Aspose.HTML for Java](/html/hu/java/configuring-environment/set-character-set/)

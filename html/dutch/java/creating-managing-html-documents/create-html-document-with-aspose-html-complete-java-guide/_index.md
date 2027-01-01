@@ -208,6 +208,6 @@ Heb je vragen of een cool use‑case die je wilt delen? Laat een reactie achter 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML-document maken in Java met interne CSS met Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [Hoe HTML‑documentboom bewerken in Aspose.HTML voor Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [HTML‑document opslaan in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-html-document/)
+- [HTML-document maken in Java met interne CSS met Aspose.HTML](/html/nl/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Hoe HTML‑documentboom bewerken in Aspose.HTML voor Java](/html/nl/java/editing-html-documents/edit-html-document-tree/)
+- [HTML‑document opslaan in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/save-html-document/)

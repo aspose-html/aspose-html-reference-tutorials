@@ -254,6 +254,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [PDF maken van HTML in Java – Complete stapsgewijze handleiding](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [PDF maken van HTML in C# – Complete stapsgewijze handleiding](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [Hoe Aspose.HTML te gebruiken om lettertypen te configureren voor HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [PDF maken van HTML in Java – Complete stapsgewijze handleiding](/html/nl/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [PDF maken van HTML in C# – Complete stapsgewijze handleiding](/html/nl/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [Hoe Aspose.HTML te gebruiken om lettertypen te configureren voor HTML‑to‑PDF Java](/html/nl/java/configuring-environment/configure-fonts/)

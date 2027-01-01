@@ -188,6 +188,6 @@ Krótki przegląd **retrieve computed style**:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [wybierz element po klasie w Javie – Kompletny przewodnik How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML dla Javy](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Jak edytować CSS – Zaawansowana edycja zewnętrznego CSS z Aspose.HTML dla Javy](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [wybierz element po klasie w Javie – Kompletny przewodnik How‑To Guide](/html/pl/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML dla Javy](/html/pl/java/editing-html-documents/add-inline-css-html-documents/)
+- [Jak edytować CSS – Zaawansowana edycja zewnętrznego CSS z Aspose.HTML dla Javy](/html/pl/java/editing-html-documents/advanced-external-css-editing/)

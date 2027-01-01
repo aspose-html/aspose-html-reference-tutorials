@@ -214,6 +214,6 @@ sandbox.setConsole(new MyConsole()); // MyConsole implements com.aspose.html.san
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 작동 코드 예제와 단계별 설명을 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.HTML for Java – 샌드박스를 이용한 HTML에서 PDF 생성](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Aspose.HTML for Java – 웹 요청 실행을 통한 HTML to PDF 변환](/html/english/java/message-handling-networking/web-request-execution/)
+- [Aspose.HTML for Java – 샌드박스를 이용한 HTML에서 PDF 생성](/html/ko/java/configuring-environment/implement-sandboxing/)
+- [Aspose.HTML for Java – 웹 요청 실행을 통한 HTML to PDF 변환](/html/ko/java/message-handling-networking/web-request-execution/)
 - [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/swedish/java/html5-canvas-rendering/)

@@ -187,6 +187,6 @@ PNG가 빈 화면이거나 왜곡되어 보이면 다음을 점검하세요:
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 동작 코드를 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [svg to png java – Aspose.HTML for Java로 SVG를 이미지로 변환](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Convert SVG to PNG in Java – 배치 변환 가이드](/html/english/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-batch-conversion-guide/)
-- [Convert SVG to PNG in Python using Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [svg to png java – Aspose.HTML for Java로 SVG를 이미지로 변환](/html/ko/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convert SVG to PNG in Java – 배치 변환 가이드](/html/ko/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-batch-conversion-guide/)
+- [Convert SVG to PNG in Python using Aspose.HTML](/html/ko/python/general/convert-svg-to-png-in-python-using-aspose-html/)

@@ -262,6 +262,6 @@ Inténtalo, ajusta el estilo, y deja que la biblioteca maneje lo pesado
 
 ## Tutoriales relacionados
 
-- [Convertir HTML a PDF Java – Configuración del entorno en Aspose.HTML](/html/english/java/configuring-environment/)
-- [Cómo convertir HTML a PDF Java - Establecer márgenes de página con Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Convertir HTML a PDF en Java – Guía paso a paso con configuración de tamaño de página](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Convertir HTML a PDF Java – Configuración del entorno en Aspose.HTML](/html/es/java/configuring-environment/)
+- [Cómo convertir HTML a PDF Java - Establecer márgenes de página con Aspose.HTML](/html/es/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Convertir HTML a PDF en Java – Guía paso a paso con configuración de tamaño de página](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

@@ -244,6 +244,6 @@ Vous avez une variante à partager ? Peut‑être avez‑vous besoin de géné
 
 ## Tutoriels associés
 
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/fr/java/saving-html-documents/save-html-to-file/)
+- [Save HTML Document in Aspose.HTML for Java](/html/fr/java/saving-html-documents/save-html-document/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/fr/java/editing-html-documents/edit-html-document-tree/)

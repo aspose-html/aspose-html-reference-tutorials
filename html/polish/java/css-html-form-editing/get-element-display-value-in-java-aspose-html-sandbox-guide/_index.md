@@ -226,6 +226,6 @@ Masz pytania o przypadki brzegowe lub chcesz zobaczyć, jak wyeksportować cały
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapytać HTML w Javie – Kompletny samouczek](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [wybierz element po klasie w Javie – Kompletny przewodnik](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Javy](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Jak zapytać HTML w Javie – Kompletny samouczek](/html/pl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [wybierz element po klasie w Javie – Kompletny przewodnik](/html/pl/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Javy](/html/pl/java/editing-html-documents/edit-html-document-tree/)

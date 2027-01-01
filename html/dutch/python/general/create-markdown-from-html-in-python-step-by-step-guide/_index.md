@@ -260,6 +260,6 @@ Dat is de kern van **hoe html te converteren** op een schone, herhaalbare manier
 
 ## Gerelateerde tutorials
 
-- [HTML naar Markdown converteren in Aspose.HTML voor Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML naar Markdown converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown naar HTML Java - Converteren met Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML naar Markdown converteren in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML naar Markdown converteren in .NET met Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown naar HTML Java - Converteren met Aspose.HTML](/html/nl/java/conversion-html-to-other-formats/convert-markdown-to-html/)

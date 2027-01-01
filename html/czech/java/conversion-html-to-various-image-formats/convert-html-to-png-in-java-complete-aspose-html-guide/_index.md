@@ -239,6 +239,6 @@ Máte další otázky ohledně renderování HTML v Javě, nebo o převodu HTML 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést HTML na JPEG pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML na obrázek v Javě – Převod HTML na TIFF pomocí Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak převést HTML na JPEG pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML na obrázek v Javě – Převod HTML na TIFF pomocí Aspose.HTML](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)

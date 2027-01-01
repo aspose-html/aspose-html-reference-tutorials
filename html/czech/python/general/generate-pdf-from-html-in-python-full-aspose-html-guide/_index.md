@@ -289,6 +289,6 @@ Neváhejte experimentovat a pokud narazíte na problémy, zanechte komentář n�
 
 ## Související tutoriály
 
-- [Převod HTML na PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
-- [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Převod HTML na PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Převod HTML na PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/cs/)
+- [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Převod HTML na PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf/)

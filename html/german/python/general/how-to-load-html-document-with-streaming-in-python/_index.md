@@ -223,6 +223,6 @@ Viel Spaß beim Coden und genießen Sie die speicherschonende Methode, **load ht
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML-Dokument in Java laden – Vollständiger Leitfaden mit XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [HTML über URL in .NET mit Aspose.HTML laden](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Wie man JavaScript in Aspose HTML aktiviert – HTML laden & Text erhalten](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [HTML-Dokument in Java laden – Vollständiger Leitfaden mit XPath & CSS](/html/de/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [HTML über URL in .NET mit Aspose.HTML laden](/html/de/net/html-document-manipulation/load-html-using-url/)
+- [Wie man JavaScript in Aspose HTML aktiviert – HTML laden & Text erhalten](/html/de/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

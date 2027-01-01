@@ -224,6 +224,6 @@ Siéntete libre de experimentar—cambia el script por una función más complej
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo consultar HTML en Java – Tutorial completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Cómo editar HTML usando Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Cómo añadir CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cómo consultar HTML en Java – Tutorial completo](/html/es/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Cómo editar HTML usando Aspose.HTML para Java](/html/es/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Cómo añadir CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/add-inline-css-html-documents/)

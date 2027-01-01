@@ -224,6 +224,6 @@ Hãy tự do thử nghiệm với các hình dạng, màu sắc và kích thư�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo và Quản lý Tài liệu SVG trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Lưu Tài liệu SVG trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Cách Chuyển Đổi SVG – Hướng Dẫn Toàn Diện Sử Dụng Aspose HTML Converter](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
+- [Tạo và Quản lý Tài liệu SVG trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Lưu Tài liệu SVG trong Aspose.HTML cho Java](/html/vi/java/saving-html-documents/save-svg-document/)
+- [Cách Chuyển Đổi SVG – Hướng Dẫn Toàn Diện Sử Dụng Aspose HTML Converter](/html/vi/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)

@@ -224,6 +224,6 @@ public class PdfConversionExample {
 
 以下教學涵蓋與本指南密切相關的主題，建立在已示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何在 Java 中將 HTML 轉換為 PDF - 使用 Aspose.HTML 設定頁邊距](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [如何使用 Aspose.HTML 為 Java HTML‑to‑PDF 設定字型](/html/english/java/configuring-environment/configure-fonts/)
-- [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [如何在 Java 中將 HTML 轉換為 PDF - 使用 Aspose.HTML 設定頁邊距](/html/zh-hant/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [如何使用 Aspose.HTML 為 Java HTML‑to‑PDF 設定字型](/html/zh-hant/java/configuring-environment/configure-fonts/)
+- [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/zh-hant/java/configuring-environment/set-user-style-sheet/)

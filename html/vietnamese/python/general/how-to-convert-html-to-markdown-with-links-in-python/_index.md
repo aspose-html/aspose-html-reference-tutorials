@@ -233,6 +233,6 @@ Hãy tự do thử nghiệm các tùy chọn, kết hợp chúng với các scri
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Sử Dụng Aspose – Chuyển Đổi HTML sang Markdown và Trích Xuất Liên Kết](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
-- [Cách Xuất Liên Kết: Chuyển Đổi HTML sang Markdown với Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
-- [Chuyển Đổi HTML sang Markdown với Aspose – Hướng Dẫn Python Đầy Đủ](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
+- [Cách Sử Dụng Aspose – Chuyển Đổi HTML sang Markdown và Trích Xuất Liên Kết](/html/vi/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
+- [Cách Xuất Liên Kết: Chuyển Đổi HTML sang Markdown với Aspose.Words](/html/vi/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
+- [Chuyển Đổi HTML sang Markdown với Aspose – Hướng Dẫn Python Đầy Đủ](/html/vi/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)

@@ -200,6 +200,6 @@ java -cp "out:libs/*" JsEngineDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как выполнить JavaScript в Java – Полное руководство](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Как добавить CSS – Inline CSS в HTML‑документы в Aspose.HTML для Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Как добавить обработчик с Aspose.HTML для Java](/html/english/java/message-handling-networking/custom-message-handler/)
+- [Как выполнить JavaScript в Java – Полное руководство](/html/ru/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Как добавить CSS – Inline CSS в HTML‑документы в Aspose.HTML для Java](/html/ru/java/editing-html-documents/add-inline-css-html-documents/)
+- [Как добавить обработчик с Aspose.HTML для Java](/html/ru/java/message-handling-networking/custom-message-handler/)

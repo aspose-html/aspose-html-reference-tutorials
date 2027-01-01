@@ -202,6 +202,6 @@ print(f"Loaded pages: {len(doc.pages)}")
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [시간 제한 설정 방법 – Aspose.HTML for Java에서 네트워크 시간 제한 관리](/html/english/java/message-handling-networking/network-timeout/)
-- [Aspose.HTML for Java 런타임 서비스에서 시간 제한 설정 방법](/html/english/java/configuring-environment/configure-runtime-service/)
-- [Aspose.HTML for Java에서 문자 집합 설정 방법](/html/english/java/configuring-environment/set-character-set/)
+- [시간 제한 설정 방법 – Aspose.HTML for Java에서 네트워크 시간 제한 관리](/html/ko/java/message-handling-networking/network-timeout/)
+- [Aspose.HTML for Java 런타임 서비스에서 시간 제한 설정 방법](/html/ko/java/configuring-environment/configure-runtime-service/)
+- [Aspose.HTML for Java에서 문자 집합 설정 방법](/html/ko/java/configuring-environment/set-character-set/)

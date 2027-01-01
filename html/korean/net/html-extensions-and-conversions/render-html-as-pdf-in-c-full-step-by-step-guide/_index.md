@@ -297,6 +297,6 @@ namespace HtmlToPdfDemo
 
 ## 관련 튜토리얼
 
-- [Aspose.HTML을 사용한 .NET에서 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [스타일이 적용된 텍스트로 HTML 문서 만들고 PDF로 내보내기 – 전체 가이드](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Aspose.HTML을 사용한 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
+- [Aspose.HTML을 사용한 .NET에서 HTML을 PDF로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [스타일이 적용된 텍스트로 HTML 문서 만들고 PDF로 내보내기 – 전체 가이드](/html/ko/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Aspose.HTML을 사용한 HTML을 PDF로 변환 – 전체 조작 가이드](/html/ko/)

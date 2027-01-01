@@ -236,6 +236,6 @@ Chúc lập trình vui vẻ, và mong PNG của bạn luôn pixel‑perfect!
 
 Các hướng dẫn dưới đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách render HTML thành PNG với Aspose – Hướng dẫn đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Cách sử dụng Aspose để render HTML thành PNG – Hướng dẫn từng bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Render HTML thành PNG trong .NET với Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Cách render HTML thành PNG với Aspose – Hướng dẫn đầy đủ](/html/vi/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Cách sử dụng Aspose để render HTML thành PNG – Hướng dẫn từng bước](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Render HTML thành PNG trong .NET với Aspose.HTML](/html/vi/net/rendering-html-documents/render-html-as-png/)

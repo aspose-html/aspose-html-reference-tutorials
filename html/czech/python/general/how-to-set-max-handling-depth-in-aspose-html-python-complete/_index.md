@@ -260,6 +260,6 @@ Jste připraveni na další krok? Vyzkoušejte kombinaci této techniky s **udá
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Zpracování zpráv a síťování v Aspose.HTML pro Java](/html/english/java/message-handling-networking/)
-- [Jak přidat handler v Aspose.HTML pro Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Zpracování dat a správa streamů v Aspose.HTML pro Java](/html/english/java/data-handling-stream-management/)
+- [Zpracování zpráv a síťování v Aspose.HTML pro Java](/html/cs/java/message-handling-networking/)
+- [Jak přidat handler v Aspose.HTML pro Java](/html/cs/java/message-handling-networking/custom-message-handler/)
+- [Zpracování dat a správa streamů v Aspose.HTML pro Java](/html/cs/java/data-handling-stream-management/)

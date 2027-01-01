@@ -246,6 +246,6 @@ Aspose HTML license applied – ready for use.
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Aspose.HTML Python 中加载许可证 – 完整分步指南](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [如何设置 Aspose 许可证 – 完整 Python 指南](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [在 Python 中配置 Aspose HTML 许可证 – 完整指南](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [如何在 Aspose.HTML Python 中加载许可证 – 完整分步指南](/html/zh/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [如何设置 Aspose 许可证 – 完整 Python 指南](/html/zh/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [在 Python 中配置 Aspose HTML 许可证 – 完整指南](/html/zh/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

@@ -217,6 +217,6 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, để lại b
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Query HTML trong Java – Tutorial Toàn Diện](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Cách Thêm CSS – Inline CSS vào Tài Liệu HTML trong Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cách Query HTML trong Java – Tutorial Toàn Diện](/html/vi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML for Java](/html/vi/java/editing-html-documents/edit-html-document-tree/)
+- [Cách Thêm CSS – Inline CSS vào Tài Liệu HTML trong Aspose.HTML for Java](/html/vi/java/editing-html-documents/add-inline-css-html-documents/)

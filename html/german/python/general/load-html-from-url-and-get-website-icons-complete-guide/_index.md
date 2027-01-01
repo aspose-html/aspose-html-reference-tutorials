@@ -197,6 +197,6 @@ Haben Sie Fragen zu Sonderfällen oder möchten Sie einen cleveren Trick teilen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [HTML‑Dokumente aus Datei laden in Aspose.HTML für Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [HTML‑Dokumente aus Stream laden in Aspose.HTML für Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Dokument‑Lade‑Events in Aspose.HTML für Java verarbeiten](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [HTML‑Dokumente aus Datei laden in Aspose.HTML für Java](/html/de/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [HTML‑Dokumente aus Stream laden in Aspose.HTML für Java](/html/de/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Dokument‑Lade‑Events in Aspose.HTML für Java verarbeiten](/html/de/java/creating-managing-html-documents/handle-document-load-events/)

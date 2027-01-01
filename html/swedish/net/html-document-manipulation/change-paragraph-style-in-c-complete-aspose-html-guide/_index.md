@@ -262,6 +262,6 @@ Happy coding! 🚀
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Load HTML Documents Asynchronously in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/sv/net/html-document-manipulation/load-html-using-url/)
+- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/sv/net/html-document-manipulation/load-html-using-remote-server/)
+- [Load HTML Documents Asynchronously in .NET with Aspose.HTML](/html/sv/net/html-document-manipulation/load-html-doc-asynchronously/)

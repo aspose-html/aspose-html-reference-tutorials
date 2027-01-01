@@ -256,6 +256,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى PNG في .NET باستخدام Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [كيفية تحويل HTML إلى PNG – دليل كامل C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [تحويل HTML إلى PNG في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
+- [تحويل HTML إلى PNG في .NET باستخدام Aspose.HTML](/html/ar/net/rendering-html-documents/render-html-as-png/)
+- [كيفية تحويل HTML إلى PNG – دليل كامل C#](/html/ar/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [تحويل HTML إلى PNG في .NET باستخدام Aspose.HTML](/html/ar/net/html-extensions-and-conversions/convert-html-to-png/)

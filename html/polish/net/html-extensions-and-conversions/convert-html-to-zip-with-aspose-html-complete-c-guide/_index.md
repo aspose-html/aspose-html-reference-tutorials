@@ -334,6 +334,6 @@ Aspose.HTML spróbuje pobrać zdalny zasób przy użyciu domyślnych ustawień s
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem niestandardowego obsługującego zasoby](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Tworzenie HTML z łańcucha znaków w C# – Przewodnik po niestandardowym obsługującym zasoby](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Odczyt pliku ZIP w Javie – Samouczek Aspose.HTML Message Handler](/html/english/java/handling-zip-files/zip-archive-message-handler/)
+- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem niestandardowego obsługującego zasoby](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Tworzenie HTML z łańcucha znaków w C# – Przewodnik po niestandardowym obsługującym zasoby](/html/pl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Odczyt pliku ZIP w Javie – Samouczek Aspose.HTML Message Handler](/html/pl/java/handling-zip-files/zip-archive-message-handler/)

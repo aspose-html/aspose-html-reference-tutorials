@@ -198,6 +198,6 @@ Je weet nu hoe je **html vanuit een bestand in Python kunt laden** met de `HTMLD
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML‑documenten laden vanuit URL in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [HTML‑documenten laden vanuit stream met Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [HTML‑document opslaan naar bestand in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [HTML‑documenten laden vanuit URL in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [HTML‑documenten laden vanuit stream met Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [HTML‑document opslaan naar bestand in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/save-html-to-file/)

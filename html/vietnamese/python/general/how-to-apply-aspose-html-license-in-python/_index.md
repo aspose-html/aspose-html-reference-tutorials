@@ -249,6 +249,6 @@ Hãy tự do điều chỉnh đoạn mã, chia sẻ kinh nghiệm của bạn tr
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [cách tải giấy phép trong Aspose.HTML Python – Hướng dẫn chi tiết từng bước](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [Cách đặt giấy phép Aspose – Hướng dẫn Python đầy đủ](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [Cấu hình cấp phép Aspose HTML trong Python – Hướng dẫn toàn diện](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [cách tải giấy phép trong Aspose.HTML Python – Hướng dẫn chi tiết từng bước](/html/vi/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Cách đặt giấy phép Aspose – Hướng dẫn Python đầy đủ](/html/vi/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [Cấu hình cấp phép Aspose HTML trong Python – Hướng dẫn toàn diện](/html/vi/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

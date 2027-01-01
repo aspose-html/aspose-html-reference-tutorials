@@ -190,6 +190,6 @@ Hemos cubierto **cómo establecer la licencia de Aspose** para Python de princip
 
 ## Tutoriales relacionados
 
-- [Aplicar licencia medida en .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Cómo usar Aspose para renderizar HTML a PNG – Guía paso a paso](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Cómo establecer tiempo de espera en Aspose.HTML para el servicio de tiempo de ejecución de Java](/html/english/java/configuring-environment/configure-runtime-service/)
+- [Aplicar licencia medida en .NET con Aspose.HTML](/html/es/net/licensing-and-initialization/apply-metered-license/)
+- [Cómo usar Aspose para renderizar HTML a PNG – Guía paso a paso](/html/es/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cómo establecer tiempo de espera en Aspose.HTML para el servicio de tiempo de ejecución de Java](/html/es/java/configuring-environment/configure-runtime-service/)

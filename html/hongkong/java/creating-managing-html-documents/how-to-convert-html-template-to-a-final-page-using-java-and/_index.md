@@ -269,6 +269,6 @@ Conversion completed. Result saved to: YOUR_DIRECTORY/result.html
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何在 Java 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何在 Java 中使用 Aspose.HTML 轉換 HTML 為 MHTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [如何使用 Aspose – 在 Java 中批次將 HTML 轉換為 PDF](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [如何在 Java 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何在 Java 中使用 Aspose.HTML 轉換 HTML 為 MHTML](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [如何使用 Aspose – 在 Java 中批次將 HTML 轉換為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

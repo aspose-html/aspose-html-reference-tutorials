@@ -198,6 +198,6 @@ Converter.convert_html(html_doc, pdf_save_options, "YOUR_DIRECTORY/output.pdf")
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как конвертировать HTML в PDF на Java — используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Создание PDF из HTML с использованием Aspose.HTML для Java — Песочница](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Создание PDF из HTML — установка пользовательской таблицы стилей в Aspose.HTML для Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Как конвертировать HTML в PDF на Java — используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Создание PDF из HTML с использованием Aspose.HTML для Java — Песочница](/html/ru/java/configuring-environment/implement-sandboxing/)
+- [Создание PDF из HTML — установка пользовательской таблицы стилей в Aspose.HTML для Java](/html/ru/java/configuring-environment/set-user-style-sheet/)

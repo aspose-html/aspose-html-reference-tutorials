@@ -245,6 +245,6 @@ Feel free to experiment with different depth settings or output formats to match
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [HTML konvertálása Markdown-ra .NET-ben az Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [HTML konvertálása Markdown-ra Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown HTML-re Java - Konvertálás az Aspose.HTML használatával](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML konvertálása Markdown-ra .NET-ben az Aspose.HTML használatával](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [HTML konvertálása Markdown-ra Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown HTML-re Java - Konvertálás az Aspose.HTML használatával](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)

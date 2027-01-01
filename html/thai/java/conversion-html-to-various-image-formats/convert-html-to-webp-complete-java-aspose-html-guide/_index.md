@@ -259,6 +259,6 @@ public class WebpExportExample {
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีแปลง HTML เป็น JPEG ด้วย Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [วิธีแปลง HTML เป็น PDF ด้วย Java - ตั้งค่าขอบหน้าด้วย Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [วิธีแปลง HTML เป็น JPEG ด้วย Aspose.HTML for Java](/html/th/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java - ตั้งค่าขอบหน้าด้วย Aspose.HTML](/html/th/java/advanced-usage/css-extensions-adding-title-page-number/)

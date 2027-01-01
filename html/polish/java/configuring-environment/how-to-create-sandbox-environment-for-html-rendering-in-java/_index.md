@@ -189,6 +189,6 @@ Następnie poznaj tematy pokrewne, takie jak **dynamiczne ustawianie viewportu**
 
 ## Co warto nauczyć się dalej?
 
-- [Jak używać Sandbox – Ustaw User Agent i pobierz rozmiar viewportu](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-- [Jak stworzyć sandbox Aspose w Javie – kompletny przewodnik](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
-- [Jak używać Sandbox do konwersji HTML na PDF w Javie – przewodnik krok po kroku](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
+- [Jak używać Sandbox – Ustaw User Agent i pobierz rozmiar viewportu](/html/pl/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
+- [Jak stworzyć sandbox Aspose w Javie – kompletny przewodnik](/html/pl/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
+- [Jak używać Sandbox do konwersji HTML na PDF w Javie – przewodnik krok po kroku](/html/pl/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)

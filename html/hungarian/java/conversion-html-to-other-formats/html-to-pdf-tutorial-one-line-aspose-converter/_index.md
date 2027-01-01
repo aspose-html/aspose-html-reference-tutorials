@@ -235,6 +235,6 @@ Boldog kódolást, és legyenek a PDF‑jeid mindig olyan kifinomultak, mint a H
 
 Az alábbi oktatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Az Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML‑t PDF‑re konvertálás Java‑ban – Környezet beállítása az Aspose.HTML‑ben](/html/english/java/configuring-environment/)
-- [HTML‑t PDF‑re konvertálás – Webkérés végrehajtása az Aspose.HTML for Java‑ban](/html/english/java/message-handling-networking/web-request-execution/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Az Aspose.HTML for Java használata](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML‑t PDF‑re konvertálás Java‑ban – Környezet beállítása az Aspose.HTML‑ben](/html/hu/java/configuring-environment/)
+- [HTML‑t PDF‑re konvertálás – Webkérés végrehajtása az Aspose.HTML for Java‑ban](/html/hu/java/message-handling-networking/web-request-execution/)

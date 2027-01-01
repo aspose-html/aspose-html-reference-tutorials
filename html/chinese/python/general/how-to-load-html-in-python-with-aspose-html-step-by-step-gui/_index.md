@@ -262,6 +262,6 @@ Modified document saved to output/modified_index.html
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步扩展技巧。每篇资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并探索替代实现方式。
 
-- [如何在 Java 中加载 HTML – 步骤指南](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [如何在 Aspose HTML 中启用 JavaScript – 加载 HTML 并获取文本](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [使用 Aspose.HTML 在 Java 中创建带内部 CSS 的 html 文档](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [如何在 Java 中加载 HTML – 步骤指南](/html/zh/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [如何在 Aspose HTML 中启用 JavaScript – 加载 HTML 并获取文本](/html/zh/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [使用 Aspose.HTML 在 Java 中创建带内部 CSS 的 html 文档](/html/zh/java/editing-html-documents/implement-internal-css-html-documents/)

@@ -231,6 +231,6 @@ Viel Spaß beim Coden! 🚀
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [HTML‑Dokument in Java mit internem CSS erstellen mit Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [Element zum Body hinzufügen mit Aspose.HTML für Java unter Verwendung eines DOM Mutation Observers](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [HTML‑Dokument mit formatiertem Text erstellen und nach PDF exportieren – Vollständige Anleitung](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [HTML‑Dokument in Java mit internem CSS erstellen mit Aspose.HTML](/html/de/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Element zum Body hinzufügen mit Aspose.HTML für Java unter Verwendung eines DOM Mutation Observers](/html/de/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [HTML‑Dokument mit formatiertem Text erstellen und nach PDF exportieren – Vollständige Anleitung](/html/de/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

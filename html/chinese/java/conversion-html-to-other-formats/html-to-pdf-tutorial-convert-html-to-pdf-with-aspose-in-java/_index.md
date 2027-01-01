@@ -207,6 +207,6 @@ my-pdf-project/
 
 ## 接下来该学习什么？
 
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [在 Java 中将 HTML 转换为 PDF – 带页面尺寸设置的分步指南](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [如何使用 Aspose.HTML 为 HTML‑to‑PDF（Java）配置字体](/html/english/java/configuring-environment/configure-fonts/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [在 Java 中将 HTML 转换为 PDF – 带页面尺寸设置的分步指南](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [如何使用 Aspose.HTML 为 HTML‑to‑PDF（Java）配置字体](/html/zh/java/configuring-environment/configure-fonts/)

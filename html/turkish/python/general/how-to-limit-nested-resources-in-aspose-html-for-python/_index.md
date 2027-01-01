@@ -227,6 +227,6 @@ Farklı derinlik değerleriyle denemeler yapmaktan ve bulgularınızı yorumlard
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose HTML'de Özel Kaynak İşleyici – Akışa Kaydetme Kılavuzu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [JavaScript'i Kum havuzunda Çalıştırma – Tam Aspose.HTML Kılavuzu](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Aspose HTML'de Özel Kaynak İşleyici – Akışa Kaydetme Kılavuzu](/html/tr/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [JavaScript'i Kum havuzunda Çalıştırma – Tam Aspose.HTML Kılavuzu](/html/tr/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Adım Adım Kılavuz](/html/tr/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

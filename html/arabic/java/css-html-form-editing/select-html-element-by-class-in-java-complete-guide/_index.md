@@ -297,6 +297,6 @@ Computed color: rgb(34, 34, 34)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [تحميل مستندات HTML من ملف في Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [كيفية تعديل شجرة مستند HTML في Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [تحميل مستندات HTML من ملف في Aspose.HTML for Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [كيفية تعديل شجرة مستند HTML في Aspose.HTML for Java](/html/ar/java/editing-html-documents/edit-html-document-tree/)
+- [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML for Java](/html/ar/java/editing-html-documents/add-inline-css-html-documents/)

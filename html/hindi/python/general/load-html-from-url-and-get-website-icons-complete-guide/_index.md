@@ -194,6 +194,6 @@ for site in domains:
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.HTML for Java में फ़ाइल से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for Java के साथ स्ट्रीम से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Aspose.HTML for Java में दस्तावेज़ लोड इवेंट्स को संभालें](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Aspose.HTML for Java में फ़ाइल से HTML दस्तावेज़ लोड करें](/html/hi/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for Java के साथ स्ट्रीम से HTML दस्तावेज़ लोड करें](/html/hi/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Aspose.HTML for Java में दस्तावेज़ लोड इवेंट्स को संभालें](/html/hi/java/creating-managing-html-documents/handle-document-load-events/)

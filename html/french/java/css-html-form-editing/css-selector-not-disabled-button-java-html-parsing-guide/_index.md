@@ -179,6 +179,6 @@ Vous avez une structure HTML compliquée que vous n’arrivez pas à décoder 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment ajouter du CSS – CSS en ligne aux documents HTML avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Comment éditer le CSS – Édition avancée de CSS externe avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Créer un document html java avec CSS interne en utilisant Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Comment ajouter du CSS – CSS en ligne aux documents HTML avec Aspose.HTML pour Java](/html/fr/java/editing-html-documents/add-inline-css-html-documents/)
+- [Comment éditer le CSS – Édition avancée de CSS externe avec Aspose.HTML pour Java](/html/fr/java/editing-html-documents/advanced-external-css-editing/)
+- [Créer un document html java avec CSS interne en utilisant Aspose.HTML](/html/fr/java/editing-html-documents/implement-internal-css-html-documents/)

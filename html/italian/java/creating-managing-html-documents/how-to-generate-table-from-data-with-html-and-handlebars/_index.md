@@ -370,6 +370,6 @@ Sentiti libero di sperimentare con forme JSON diverse, aggiungere colonne condiz
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea documento HTML con Java – Recupera JSON e genera contenuto](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Gestione dei dati e dei flussi in Aspose.HTML per Java](/html/english/java/data-handling-stream-management/)
-- [Come caricare HTML in Java – Guida passo‑passo](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Crea documento HTML con Java – Recupera JSON e genera contenuto](/html/it/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Gestione dei dati e dei flussi in Aspose.HTML per Java](/html/it/java/data-handling-stream-management/)
+- [Come caricare HTML in Java – Guida passo‑passo](/html/it/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)

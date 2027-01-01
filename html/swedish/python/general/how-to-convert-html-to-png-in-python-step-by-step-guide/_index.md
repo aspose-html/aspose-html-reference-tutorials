@@ -292,6 +292,6 @@ Lycka till med kodningen, och njut av de pixel‑perfekta skärmdumparna!
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Convert HTML to PNG – Complete Python Guide](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [Convert HTML to PNG in Python – Complete Streaming Save Guide](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [Convert SVG to PNG in Python using Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [Convert HTML to PNG – Complete Python Guide](/html/sv/python/general/convert-html-to-png-complete-python-guide/)
+- [Convert HTML to PNG in Python – Complete Streaming Save Guide](/html/sv/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [Convert SVG to PNG in Python using Aspose.HTML](/html/sv/python/general/convert-svg-to-png-in-python-using-aspose-html/)

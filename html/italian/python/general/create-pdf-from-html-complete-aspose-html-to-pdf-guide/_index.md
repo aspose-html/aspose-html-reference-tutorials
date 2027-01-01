@@ -263,6 +263,6 @@ Hai domande su casi limite, licenze o prestazioni? Lascia un commento qui sotto 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come convertire HTML in PDF Java – Usando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Crea PDF da HTML usando Aspose.HTML per Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Crea PDF da HTML – Imposta foglio di stile utente in Aspose.HTML per Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Come convertire HTML in PDF Java – Usando Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Crea PDF da HTML usando Aspose.HTML per Java – Sandbox](/html/it/java/configuring-environment/implement-sandboxing/)
+- [Crea PDF da HTML – Imposta foglio di stile utente in Aspose.HTML per Java](/html/it/java/configuring-environment/set-user-style-sheet/)

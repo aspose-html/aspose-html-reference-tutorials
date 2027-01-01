@@ -178,6 +178,6 @@ viewer.set_logging(True)  # Enable detailed logs
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Как упаковать HTML в C# – Руководство по пользовательскому обработчику ресурсов](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
-- [Как создать пользовательский обработчик схемы с Aspose.HTML для Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
+- [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Как упаковать HTML в C# – Руководство по пользовательскому обработчику ресурсов](/html/ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
+- [Как создать пользовательский обработчик схемы с Aspose.HTML для Java](/html/ru/java/custom-schema-message-handling/custom-schema-message-handler/)

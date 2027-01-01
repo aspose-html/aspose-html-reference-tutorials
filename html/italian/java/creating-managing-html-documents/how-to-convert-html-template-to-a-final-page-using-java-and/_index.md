@@ -269,6 +269,6 @@ Sentiti libero di adattare il codice per i tuoi progetti, sperimentare con diver
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come convertire HTML in PDF con Java – Usando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Come convertire HTML in MHTML con Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Come usare Aspose – Conversione batch di HTML in PDF con Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Come convertire HTML in PDF con Java – Usando Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Come convertire HTML in MHTML con Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Come usare Aspose – Conversione batch di HTML in PDF con Java](/html/it/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

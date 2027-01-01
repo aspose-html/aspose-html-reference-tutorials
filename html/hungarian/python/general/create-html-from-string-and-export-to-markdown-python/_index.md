@@ -261,6 +261,6 @@ Nyugodtan adaptáld a kódot más nyelvekre vagy keretrendszerekre – a legtöb
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML létrehozása karakterláncból C#‑ban – Egyéni erőforráskezelő útmutató](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [HTML konvertálása Markdownba Aspose.HTML‑ben Java számára](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML konvertálása Markdownba .NET‑ben Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [HTML létrehozása karakterláncból C#‑ban – Egyéni erőforráskezelő útmutató](/html/hu/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [HTML konvertálása Markdownba Aspose.HTML‑ben Java számára](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML konvertálása Markdownba .NET‑ben Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)

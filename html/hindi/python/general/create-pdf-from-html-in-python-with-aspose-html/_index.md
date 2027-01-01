@@ -275,6 +275,6 @@ pdf_options
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Java में HTML से PDF बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [HTML से PDF बनाएं – C# चरण‑दर‑चरण गाइड](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [Java में HTML को PDF में कैसे कनवर्ट करें – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Java में HTML से PDF बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/html/hi/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [HTML से PDF बनाएं – C# चरण‑दर‑चरण गाइड](/html/hi/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Java में HTML को PDF में कैसे कनवर्ट करें – Aspose.HTML for Java का उपयोग करके](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)

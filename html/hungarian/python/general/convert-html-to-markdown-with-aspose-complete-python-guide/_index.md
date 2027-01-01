@@ -311,6 +311,6 @@ Van kérdésed a **aspose html converter**‑rel kapcsolatban, vagy szeretnél m
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [HTML konvertálása Markdown-re .NET‑ben az Aspose.HTML‑szel](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown‑ból HTML‑re Java - Konvertálás az Aspose.HTML‑szel](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [HTML konvertálása Markdown-re az Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML konvertálása Markdown-re .NET‑ben az Aspose.HTML‑szel](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown‑ból HTML‑re Java - Konvertálás az Aspose.HTML‑szel](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML konvertálása Markdown-re az Aspose.HTML for Java‑ban](/html/hu/java/saving-html-documents/convert-html-to-markdown/)

@@ -306,6 +306,6 @@ Máte otázky ohledně zpracování chyb nebo stylování?
 
 ## Související tutoriály
 
-- [Vytvořit HTML dokumenty asynchronně v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Vytvořit HTML dokumenty ze stringu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Vytvořit HTML soubor Java a nastavit síťovou službu (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Vytvořit HTML dokumenty asynchronně v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/create-html-documents-async/)
+- [Vytvořit HTML dokumenty ze stringu v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Vytvořit HTML soubor Java a nastavit síťovou službu (Aspose.HTML)](/html/cs/java/configuring-environment/setup-network-service/)

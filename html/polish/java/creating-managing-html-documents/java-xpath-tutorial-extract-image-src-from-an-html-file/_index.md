@@ -196,6 +196,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Ładowanie dokumentu HTML w Javie – Kompletny przewodnik z XPath i CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Iterowanie NodeList w Javie – Odczyt HTML i pobieranie src obrazu](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Jak używać XPath w Javie – Odczyt HTML i wyodrębnianie tekstu](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [Ładowanie dokumentu HTML w Javie – Kompletny przewodnik z XPath i CSS](/html/pl/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Iterowanie NodeList w Javie – Odczyt HTML i pobieranie src obrazu](/html/pl/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Jak używać XPath w Javie – Odczyt HTML i wyodrębnianie tekstu](/html/pl/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

@@ -265,6 +265,6 @@ Saved YOUR_DIRECTORY/svg_output/svg_1.svg
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
-- [Αποθήκευση Εγγράφου SVG στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg σε png java – Μετατροπή SVG σε Εικόνα με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [svg σε pdf java – Δημιουργία PDF από SVG με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [Αποθήκευση Εγγράφου SVG στο Aspose.HTML για Java](/html/el/java/saving-html-documents/save-svg-document/)
+- [svg σε png java – Μετατροπή SVG σε Εικόνα με Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [svg σε pdf java – Δημιουργία PDF από SVG με Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

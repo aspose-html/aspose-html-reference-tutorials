@@ -277,6 +277,6 @@ Vous disposez maintenant d’une base solide pour les tâches de **conversion de
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un document HTML avec Java – Récupérer du JSON et générer du contenu](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Comment convertir du HTML en PDF avec Java – Utiliser Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convertir du HTML en chaîne avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Créer un document HTML avec Java – Récupérer du JSON et générer du contenu](/html/fr/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Comment convertir du HTML en PDF avec Java – Utiliser Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convertir du HTML en chaîne avec Aspose.HTML pour Java](/html/fr/java/editing-html-documents/manage-inner-outer-html-properties/)

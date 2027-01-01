@@ -257,6 +257,6 @@ Zor bir HTML parçacığı beklediğiniz gibi render olmadı mı? Bir yorum bır
 
 ## İlgili Öğreticiler
 
-- [Aspose.HTML ile .NET’te HTML’yi Markdown’a Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Aspose.HTML for Java’da HTML’yi Markdown’a Dönüştürme](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown’tan HTML’e Java - Aspose.HTML ile Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML ile .NET’te HTML’yi Markdown’a Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Aspose.HTML for Java’da HTML’yi Markdown’a Dönüştürme](/html/tr/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown’tan HTML’e Java - Aspose.HTML ile Dönüştürme](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-html/)

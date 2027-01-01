@@ -264,6 +264,6 @@ Boldog kódolást, és nyugodtan kísérletezzen különböző szelektorokkal é
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [How to Get CSS in Java – Retrieve Computed Style with Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
-- [how to read css in Java – Complete Guide with Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
-- [Get Computed Style Java – Extract Background Color from HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [How to Get CSS in Java – Retrieve Computed Style with Aspose.HTML](/html/hu/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
+- [how to read css in Java – Complete Guide with Aspose.HTML](/html/hu/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
+- [Get Computed Style Java – Extract Background Color from HTML](/html/hu/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)

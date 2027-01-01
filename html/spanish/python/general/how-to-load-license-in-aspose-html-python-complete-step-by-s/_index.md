@@ -233,6 +233,6 @@ Hemos cubierto **cómo cargar la licencia** para Aspose.HTML en Python usando un
 
 ## Tutoriales relacionados
 
-- [Aplicar licencia medida en .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Cargar HTML usando URL en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Cómo renderizar HTML a PNG con Aspose – Guía completa](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aplicar licencia medida en .NET con Aspose.HTML](/html/es/net/licensing-and-initialization/apply-metered-license/)
+- [Cargar HTML usando URL en .NET con Aspose.HTML](/html/es/net/html-document-manipulation/load-html-using-url/)
+- [Cómo renderizar HTML a PNG con Aspose – Guía completa](/html/es/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

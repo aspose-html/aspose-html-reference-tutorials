@@ -266,6 +266,6 @@ Nyugodtan kísérletezz nagyobb HTML terhelésekkel, különböző erőforrás t
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Egyedi erőforrás kezelő C#-ban – HTML konvertálása ZIP-re útmutató](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [HTML zip-elése C#-ban – HTML mentése ZIP-be](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML mentése ZIP-ként – Teljes C# útmutató](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Egyedi erőforrás kezelő C#-ban – HTML konvertálása ZIP-re útmutató](/html/hu/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [HTML zip-elése C#-ban – HTML mentése ZIP-be](/html/hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML mentése ZIP-ként – Teljes C# útmutató](/html/hu/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

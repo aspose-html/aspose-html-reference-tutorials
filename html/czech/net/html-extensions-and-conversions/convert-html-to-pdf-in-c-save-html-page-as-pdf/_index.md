@@ -245,6 +245,6 @@ Máte otázky nebo složitý scénář? Zanechte komentář a hodně štěstí p
 
 ## Související tutoriály
 
-- [Převod HTML na PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Převod EPUB na PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Převod HTML na PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
+- [Převod HTML na PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Převod EPUB na PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Převod HTML na PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/cs/)

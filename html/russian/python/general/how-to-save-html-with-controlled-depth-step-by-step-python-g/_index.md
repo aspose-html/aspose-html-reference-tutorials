@@ -233,6 +233,6 @@ else:
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Сохранить HTML‑документ в Aspose.HTML для Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Сохранить HTML‑документ в файл в Aspose.HTML для Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Сохранить HTML‑документ в Aspose.HTML для Java](/html/ru/java/saving-html-documents/save-html-document/)
+- [Сохранить HTML‑документ в файл в Aspose.HTML для Java](/html/ru/java/saving-html-documents/save-html-to-file/)
+- [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/ru/java/editing-html-documents/edit-html-document-tree/)

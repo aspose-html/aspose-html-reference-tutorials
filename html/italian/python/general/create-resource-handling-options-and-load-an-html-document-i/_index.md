@@ -219,6 +219,6 @@ Sentiti libero di sperimentare con valori di profondità diversi, gestori di dow
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come renderizzare HTML – Guida completa con gestore di risorse personalizzato](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Carica HTML usando URL in .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Carica HTML usando un server remoto in .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Come renderizzare HTML – Guida completa con gestore di risorse personalizzato](/html/it/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Carica HTML usando URL in .NET con Aspose.HTML](/html/it/net/html-document-manipulation/load-html-using-url/)
+- [Carica HTML usando un server remoto in .NET con Aspose.HTML](/html/it/net/html-document-manipulation/load-html-using-remote-server/)

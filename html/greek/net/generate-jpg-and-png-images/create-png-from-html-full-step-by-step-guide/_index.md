@@ -298,6 +298,6 @@ File.WriteAllBytes(Path.Combine("YOUR_DIRECTORY", "sprite.png"), finalSprite);
 
 ## Σχετικά Μαθήματα
 
-- [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑Βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Πώς να Αποδώσετε HTML σε PNG με το Aspose – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Απόδοση HTML ως PNG σε .NET με το Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑Βήμα](/html/el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Πώς να Αποδώσετε HTML σε PNG με το Aspose – Πλήρης Οδηγός](/html/el/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Απόδοση HTML ως PNG σε .NET με το Aspose.HTML](/html/el/net/rendering-html-documents/render-html-as-png/)

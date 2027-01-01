@@ -217,6 +217,6 @@ Od tego momentu możesz zgłębiać bardziej zaawansowane funkcje Aspose.HTML, t
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zastosuj licencję metrowaną w .NET z Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [Zastosuj licencję metrowaną w .NET z Aspose.HTML](/html/pl/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)

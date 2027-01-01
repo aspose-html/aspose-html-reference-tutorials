@@ -194,6 +194,6 @@ Found 0 logo images.
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何在 Java 中解析 HTML – 載入、查詢與計算元素](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [如何在 Java 中查詢 HTML – 選取元素、依屬性過濾並取得文字](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [載入 HTML 文件 Java – 完整指南（含 XPath 與 CSS）](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [如何在 Java 中解析 HTML – 載入、查詢與計算元素](/html/zh-hant/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [如何在 Java 中查詢 HTML – 選取元素、依屬性過濾並取得文字](/html/zh-hant/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [載入 HTML 文件 Java – 完整指南（含 XPath 與 CSS）](/html/zh-hant/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)

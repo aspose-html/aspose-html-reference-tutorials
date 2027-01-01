@@ -240,6 +240,6 @@ Wypróbuj, dostosuj opcje i daj nam znać, jak to działa w Twoim przypadku. Pow
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Save HTML to MHTML in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-mhtml/)
-- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Save HTML to MHTML in Aspose.HTML for Java](/html/pl/java/saving-html-documents/save-html-to-mhtml/)
+- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/pl/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Save HTML Document in Aspose.HTML for Java](/html/pl/java/saving-html-documents/save-html-document/)

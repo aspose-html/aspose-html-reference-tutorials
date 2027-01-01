@@ -220,6 +220,6 @@ Boldog kódolást, és élvezd a weboldalak elegáns PDF‑vé alakítását!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [HTML PDF konvertálása Aspose.HTML‑vel – Teljes manipulációs útmutató](/html/english/)
-- [.NET‑ben HTML PDF konvertálása Aspose.HTML‑vel](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [PDF létrehozása HTML‑ből – C# lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [HTML PDF konvertálása Aspose.HTML‑vel – Teljes manipulációs útmutató](/html/hu/)
+- [.NET‑ben HTML PDF konvertálása Aspose.HTML‑vel](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [PDF létrehozása HTML‑ből – C# lépésről‑lépésre útmutató](/html/hu/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

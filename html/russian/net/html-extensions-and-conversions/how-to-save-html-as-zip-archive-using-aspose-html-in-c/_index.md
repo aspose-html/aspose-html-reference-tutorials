@@ -302,6 +302,6 @@ HTML successfully saved as ZIP at YOUR_DIRECTORY/output.zip
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Пользовательский обработчик ресурсов в C# – Руководство по конвертации HTML в ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [Как сохранить HTML в C# – Пользовательские обработчики ресурсов и ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [Как заархивировать HTML в C# – Сохранить HTML в ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Пользовательский обработчик ресурсов в C# – Руководство по конвертации HTML в ZIP](/html/ru/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [Как сохранить HTML в C# – Пользовательские обработчики ресурсов и ZIP](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [Как заархивировать HTML в C# – Сохранить HTML в ZIP](/html/ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

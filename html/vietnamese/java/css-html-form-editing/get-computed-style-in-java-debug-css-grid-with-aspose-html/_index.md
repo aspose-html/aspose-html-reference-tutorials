@@ -269,6 +269,6 @@ Chúc bạn gỡ lỗi vui vẻ, và hy vọng các lưới của bạn luôn th
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Thêm CSS – CSS Nội tuyến vào Tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cách Chỉnh sửa Cây Tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Cách Chỉnh sửa CSS - Chỉnh sửa CSS Ngoại vi Nâng cao với Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Cách Thêm CSS – CSS Nội tuyến vào Tài liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cách Chỉnh sửa Cây Tài liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/edit-html-document-tree/)
+- [Cách Chỉnh sửa CSS - Chỉnh sửa CSS Ngoại vi Nâng cao với Aspose.HTML cho Java](/html/vi/java/editing-html-documents/advanced-external-css-editing/)

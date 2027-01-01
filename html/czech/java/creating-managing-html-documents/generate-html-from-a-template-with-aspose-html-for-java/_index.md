@@ -253,6 +253,6 @@ Pokud nahradíte `data.xml` JSON souborem se stejnými klíči, výsledek bude i
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit nové HTML dokumenty pomocí Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
-- [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Jak převést HTML na JPEG pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Vytvořit nové HTML dokumenty pomocí Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/generate-new-html-documents/)
+- [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak převést HTML na JPEG pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

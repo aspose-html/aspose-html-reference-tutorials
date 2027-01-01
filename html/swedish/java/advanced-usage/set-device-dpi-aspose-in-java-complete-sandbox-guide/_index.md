@@ -197,6 +197,6 @@ Om du stöter på problem, lämna en kommentar nedan eller kolla Aspose.HTML fö
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa PDF från HTML med Aspose.HTML för Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Skapa PDF från HTML – Ställ in användar‑stilmall i Aspose.HTML för Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Hur man ställer in teckenkodning i Aspose.HTML för Java](/html/english/java/configuring-environment/set-character-set/)
+- [Skapa PDF från HTML med Aspose.HTML för Java – Sandbox](/html/sv/java/configuring-environment/implement-sandboxing/)
+- [Skapa PDF från HTML – Ställ in användar‑stilmall i Aspose.HTML för Java](/html/sv/java/configuring-environment/set-user-style-sheet/)
+- [Hur man ställer in teckenkodning i Aspose.HTML för Java](/html/sv/java/configuring-environment/set-character-set/)

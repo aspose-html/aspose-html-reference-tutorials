@@ -231,6 +231,6 @@ else:
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索替代實作方式。
 
-- [在 Aspose.HTML for Java 中儲存 HTML 文件](/html/english/java/saving-html-documents/save-html-document/)
-- [在 Aspose.HTML for Java 中將 HTML 文件儲存至檔案](/html/english/java/saving-html-documents/save-html-to-file/)
-- [如何編輯 Aspose.HTML for Java 中的 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [在 Aspose.HTML for Java 中儲存 HTML 文件](/html/zh-hant/java/saving-html-documents/save-html-document/)
+- [在 Aspose.HTML for Java 中將 HTML 文件儲存至檔案](/html/zh-hant/java/saving-html-documents/save-html-to-file/)
+- [如何編輯 Aspose.HTML for Java 中的 HTML 文件樹](/html/zh-hant/java/editing-html-documents/edit-html-document-tree/)

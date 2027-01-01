@@ -263,6 +263,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [C# 中的自定义资源处理程序 – 将 HTML 转换为 ZIP 教程](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [如何在 C# 中压缩 HTML – 将 HTML 保存为 Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [将 HTML 保存为 ZIP – 完整 C# 教程](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [C# 中的自定义资源处理程序 – 将 HTML 转换为 ZIP 教程](/html/zh/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [如何在 C# 中压缩 HTML – 将 HTML 保存为 Zip](/html/zh/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [将 HTML 保存为 ZIP – 完整 C# 教程](/html/zh/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

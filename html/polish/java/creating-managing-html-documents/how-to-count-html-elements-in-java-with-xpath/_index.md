@@ -202,6 +202,6 @@ Kolejne kroki, które możesz rozważyć, to:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak parsować HTML w Javie – Ładowanie, zapytania i liczenie elementów](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Jak zapytać HTML w Javie – Wybieranie elementów, filtrowanie po atrybucie i pobieranie tekstu](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [Ładowanie dokumentu HTML w Javie – Kompletny przewodnik z XPath i CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Jak parsować HTML w Javie – Ładowanie, zapytania i liczenie elementów](/html/pl/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Jak zapytać HTML w Javie – Wybieranie elementów, filtrowanie po atrybucie i pobieranie tekstu](/html/pl/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [Ładowanie dokumentu HTML w Javie – Kompletny przewodnik z XPath i CSS](/html/pl/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)

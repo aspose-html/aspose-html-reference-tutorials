@@ -268,6 +268,6 @@ Silakan sesuaikan pola ini dengan struktur data lain, coba kolom tambahan, atau 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Gabungkan HTML dengan Json di .NET dengan Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
-- [Gabungkan HTML dengan XML di .NET dengan Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
-- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Gabungkan HTML dengan Json di .NET dengan Aspose.HTML](/html/id/net/html-document-manipulation/merge-html-with-json/)
+- [Gabungkan HTML dengan XML di .NET dengan Aspose.HTML](/html/id/net/html-document-manipulation/merge-html-with-xml/)
+- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/editing-html-documents/edit-html-document-tree/)

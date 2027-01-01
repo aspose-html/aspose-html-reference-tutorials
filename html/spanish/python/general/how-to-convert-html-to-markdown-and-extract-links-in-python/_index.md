@@ -231,6 +231,6 @@ Ahora sabes cómo **convertir HTML a Markdown** en Python, extraer enlaces de HT
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convert HTML to Markdown Python – extract links & paragraphs](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
-- [Convert HTML to Markdown in Python – GitLab Flavored Guide](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
-- [Convert HTML to Markdown with Python – Complete Guide](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- [Convert HTML to Markdown Python – extract links & paragraphs](/html/es/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
+- [Convert HTML to Markdown in Python – GitLab Flavored Guide](/html/es/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
+- [Convert HTML to Markdown with Python – Complete Guide](/html/es/python/general/convert-html-to-markdown-with-python-complete-guide/)

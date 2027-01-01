@@ -206,6 +206,6 @@ Boldog kódolást!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása Markdown-re – Lépésről‑lépésre Python útmutató](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
-- [HTML konvertálása Markdown-re Python‑nal – Teljes útmutató](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-- [HTML konvertálása Markdown-re Pythonban – HTML mentése Markdown‑ként Aspose.HTML‑el](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
+- [HTML konvertálása Markdown-re – Lépésről‑lépésre Python útmutató](/html/hu/python/general/convert-html-to-markdown-step-by-step-python-guide/)
+- [HTML konvertálása Markdown-re Python‑nal – Teljes útmutató](/html/hu/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- [HTML konvertálása Markdown-re Pythonban – HTML mentése Markdown‑ként Aspose.HTML‑el](/html/hu/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)

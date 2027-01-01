@@ -211,6 +211,6 @@ foreach (var htmlFile in Directory.GetFiles(inputFolder, "*.html"))
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [دروس HTML إلى صورة – تصيير HTML إلى PNG في C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [إنشاء PNG من HTML باستخدام Aspose.Html – دليل خطوة بخطوة](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
+- [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [دروس HTML إلى صورة – تصيير HTML إلى PNG في C#](/html/ar/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [إنشاء PNG من HTML باستخدام Aspose.Html – دليل خطوة بخطوة](/html/ar/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)

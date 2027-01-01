@@ -234,6 +234,6 @@ Hai imparato a **convertire HTML in PNG** usando Aspose.HTML per Python. Il tuto
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-- [Convert HTML to PNG – Batch Conversion Guide](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
+- [Convert HTML to PNG in .NET with Aspose.HTML](/html/it/net/html-extensions-and-conversions/convert-html-to-png/)
+- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/it/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [Convert HTML to PNG – Batch Conversion Guide](/html/it/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)

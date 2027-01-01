@@ -203,6 +203,6 @@ public static void SaveHtmlAsPng(string html, string outputPath, bool antialias 
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να χρησιμοποιήσετε το Aspose για να αποδώσετε HTML σε PNG – Οδηγός βήμα‑βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Πώς να αποδώσετε HTML σε PNG με το Aspose – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Απόδοση HTML ως PNG σε .NET με το Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Πώς να χρησιμοποιήσετε το Aspose για να αποδώσετε HTML σε PNG – Οδηγός βήμα‑βήμα](/html/el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Πώς να αποδώσετε HTML σε PNG με το Aspose – Πλήρης Οδηγός](/html/el/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Απόδοση HTML ως PNG σε .NET με το Aspose.HTML](/html/el/net/rendering-html-documents/render-html-as-png/)

@@ -233,6 +233,6 @@ PdfGenerator.AddPdfPages(pdf, htmlContent, PageSize.A4,
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء PDF من HTML – دليل C# خطوة بخطوة](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [تحويل HTML إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [إنشاء مستند HTML بنص منسق وتصديره إلى PDF – دليل كامل](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [إنشاء PDF من HTML – دليل C# خطوة بخطوة](/html/ar/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [تحويل HTML إلى PDF في .NET باستخدام Aspose.HTML](/html/ar/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [إنشاء مستند HTML بنص منسق وتصديره إلى PDF – دليل كامل](/html/ar/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

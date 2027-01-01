@@ -224,6 +224,6 @@ Ahora sabes cómo **get computed style java** para cualquier elemento, cómo **r
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo editar el árbol del documento HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Manejar eventos de carga de documento en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Guardar documento HTML en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Cómo editar el árbol del documento HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/edit-html-document-tree/)
+- [Manejar eventos de carga de documento en Aspose.HTML para Java](/html/es/java/creating-managing-html-documents/handle-document-load-events/)
+- [Guardar documento HTML en Aspose.HTML para Java](/html/es/java/saving-html-documents/save-html-document/)

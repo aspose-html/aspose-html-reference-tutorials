@@ -266,6 +266,6 @@ imageOptions.Resolution = 300; // DPI
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [تصيير HTML كـ PNG في .NET باستخدام Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [دروس HTML إلى صورة – تصيير HTML إلى PNG في C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [كيفية تحويل HTML إلى PNG باستخدام Aspose – دليل كامل](/html/ar/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [تصيير HTML كـ PNG في .NET باستخدام Aspose.HTML](/html/ar/net/rendering-html-documents/render-html-as-png/)
+- [دروس HTML إلى صورة – تصيير HTML إلى PNG في C#](/html/ar/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)

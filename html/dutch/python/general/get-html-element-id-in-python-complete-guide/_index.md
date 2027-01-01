@@ -245,6 +245,6 @@ Heb je een lastig HTML‑fragment dat je niet kunt parseren? Laat een reactie ac
 
 ## Gerelateerde Tutorials
 
-- [Element toevoegen aan body met Aspose.HTML voor Java met een DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hoe HTML naar JPEG converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Element toevoegen aan body met Aspose.HTML voor Java met een DOM Mutation Observer](/html/nl/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hoe HTML naar JPEG converteren met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

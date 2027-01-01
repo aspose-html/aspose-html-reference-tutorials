@@ -199,6 +199,6 @@ Boldog kódolást, és legyenek a képernyőképeid mindig pixel‑tökéletesek
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML to PNG Java – HTML konvertálása PNG‑re Aspose.HTML‑el](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [HTML to Image Java – HTML konvertálása TIFF‑re Aspose.HTML‑el](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [HTML konvertálása PNG‑re Aspose.HTML üzenetkezelőkkel Java‑ban](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML to PNG Java – HTML konvertálása PNG‑re Aspose.HTML‑el](/html/hu/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [HTML to Image Java – HTML konvertálása TIFF‑re Aspose.HTML‑el](/html/hu/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [HTML konvertálása PNG‑re Aspose.HTML üzenetkezelőkkel Java‑ban](/html/hu/java/configuring-environment/use-message-handlers/)

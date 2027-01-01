@@ -261,6 +261,6 @@ Selamat coding, semoga pemrosesan HTML Anda tetap cepat dan aman!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Penanganan Pesan dan Jaringan di Aspose.HTML untuk Java](/html/english/java/message-handling-networking/)
-- [Cara Menambahkan Handler dengan Aspose.HTML untuk Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Penanganan Data dan Manajemen Stream di Aspose.HTML untuk Java](/html/english/java/data-handling-stream-management/)
+- [Penanganan Pesan dan Jaringan di Aspose.HTML untuk Java](/html/id/java/message-handling-networking/)
+- [Cara Menambahkan Handler dengan Aspose.HTML untuk Java](/html/id/java/message-handling-networking/custom-message-handler/)
+- [Penanganan Data dan Manajemen Stream di Aspose.HTML untuk Java](/html/id/java/data-handling-stream-management/)

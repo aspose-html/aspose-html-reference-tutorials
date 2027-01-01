@@ -248,6 +248,6 @@ Masz pytania lub trudny przypadek SVG, którym chciałbyś się podzielić? Doda
 
 ## Co powinieneś nauczyć się dalej?
 
-- [wybierz element po klasie w Javie – Kompletny przewodnik How‑To](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Dodaj element do ciała dokumentu przy użyciu Aspose.HTML dla Javy i obserwatora mutacji DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Jak przekonwertować SVG do XPS przy użyciu Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [wybierz element po klasie w Javie – Kompletny przewodnik How‑To](/html/pl/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Dodaj element do ciała dokumentu przy użyciu Aspose.HTML dla Javy i obserwatora mutacji DOM](/html/pl/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Jak przekonwertować SVG do XPS przy użyciu Aspose.HTML dla Javy](/html/pl/java/conversion-html-to-other-formats/convert-svg-to-xps/)

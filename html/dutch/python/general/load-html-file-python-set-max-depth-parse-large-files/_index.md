@@ -220,6 +220,6 @@ class HTMLDocument:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML‑documenten laden vanuit bestand in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Geavanceerd bestandsladen voor HTML‑documenten in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-- [HTML‑document opslaan naar bestand in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [HTML‑documenten laden vanuit bestand in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Geavanceerd bestandsladen voor HTML‑documenten in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [HTML‑document opslaan naar bestand in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/save-html-to-file/)

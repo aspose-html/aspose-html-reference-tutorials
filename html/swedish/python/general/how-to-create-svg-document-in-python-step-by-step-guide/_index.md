@@ -224,6 +224,6 @@ Känn dig fri att experimentera med olika former, färger och storlekar. Samma m
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa och hantera SVG-dokument i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Spara SVG-dokument i Aspose.HTML för Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Hur man konverterar SVG – Komplett guide med Aspose HTML Converter](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
+- [Skapa och hantera SVG-dokument i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Spara SVG-dokument i Aspose.HTML för Java](/html/sv/java/saving-html-documents/save-svg-document/)
+- [Hur man konverterar SVG – Komplett guide med Aspose HTML Converter](/html/sv/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)

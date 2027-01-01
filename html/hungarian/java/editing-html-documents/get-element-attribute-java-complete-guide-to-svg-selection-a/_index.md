@@ -250,6 +250,6 @@ Van kérdésed, vagy egy nehéz SVG esetet szeretnél megosztani? Írj egy megje
 
 ## Mit érdemes még tanulni?
 
-- [elem kiválasztása osztály alapján Java-ban – Teljes útmutató](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Elem hozzáadása a body-hoz Aspose.HTML for Java használatával DOM Mutation Observer segítségével](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Hogyan konvertáljunk SVG-t XPS-be Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [elem kiválasztása osztály alapján Java-ban – Teljes útmutató](/html/hu/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Elem hozzáadása a body-hoz Aspose.HTML for Java használatával DOM Mutation Observer segítségével](/html/hu/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Hogyan konvertáljunk SVG-t XPS-be Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-xps/)

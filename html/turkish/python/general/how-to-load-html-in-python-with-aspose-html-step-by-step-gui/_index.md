@@ -263,6 +263,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java'da HTML Nasıl Yüklenir – Adım‑Adım Rehber](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [Aspose HTML'de JavaScript Nasıl Etkinleştirilir – HTML Yükle & Metin Al](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Aspose.HTML Kullanarak Java'da Dahili CSS ile HTML Belgesi Oluşturma](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Java'da HTML Nasıl Yüklenir – Adım‑Adım Rehber](/html/tr/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Aspose HTML'de JavaScript Nasıl Etkinleştirilir – HTML Yükle & Metin Al](/html/tr/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Aspose.HTML Kullanarak Java'da Dahili CSS ile HTML Belgesi Oluşturma](/html/tr/java/editing-html-documents/implement-internal-css-html-documents/)

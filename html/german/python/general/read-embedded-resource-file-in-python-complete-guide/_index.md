@@ -292,6 +292,6 @@ Haben Sie weitere Fragen zu eingebetteten Ressourcen oder Lizenzierung? Hinterla
 
 ## Verwandte Tutorials
 
-- [Lizenz mit Messung in .NET mit Aspose.HTML anwenden](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen-Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [HTML‑Dokumente aus Datei in Aspose.HTML für Java laden](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Lizenz mit Messung in .NET mit Aspose.HTML anwenden](/html/de/net/licensing-and-initialization/apply-metered-license/)
+- [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen-Handler](/html/de/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [HTML‑Dokumente aus Datei in Aspose.HTML für Java laden](/html/de/java/creating-managing-html-documents/load-html-documents-from-file/)

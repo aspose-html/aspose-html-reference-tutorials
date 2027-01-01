@@ -256,6 +256,6 @@ Nyugodtan kísérletezz a `max_handling_depth` értékkel és a PDF elrendezési
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása PDF-re Aspose.HTML‑del – Teljes manipulációs útmutató](/html/english/)
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML konvertálása PDF-re .NET‑ben az Aspose.HTML‑del](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML konvertálása PDF-re Aspose.HTML‑del – Teljes manipulációs útmutató](/html/hu/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML konvertálása PDF-re .NET‑ben az Aspose.HTML‑del](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)

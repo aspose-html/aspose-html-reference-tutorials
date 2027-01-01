@@ -225,6 +225,6 @@ Teraz wiesz, jak **create SVG document** w Pythonie, **how to create SVG** eleme
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Tworzenie i zarządzanie dokumentami SVG w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Zapisz dokument SVG w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Jak konwertować SVG – Kompletny przewodnik z użyciem Aspose HTML Converter](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
+- [Tworzenie i zarządzanie dokumentami SVG w Aspose.HTML dla Java](/html/pl/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Zapisz dokument SVG w Aspose.HTML dla Java](/html/pl/java/saving-html-documents/save-svg-document/)
+- [Jak konwertować SVG – Kompletny przewodnik z użyciem Aspose HTML Converter](/html/pl/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)

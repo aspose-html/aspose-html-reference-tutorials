@@ -200,6 +200,6 @@ print(html_from_md[:200])
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [HTML を Markdown に変換 – ステップバイステップ Python ガイド](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
-- [Python で HTML を Markdown に変換 – 完全ガイド](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-- [Python で HTML を Markdown に変換 – Aspose.HTML で HTML を Markdown として保存](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
+- [HTML を Markdown に変換 – ステップバイステップ Python ガイド](/html/ja/python/general/convert-html-to-markdown-step-by-step-python-guide/)
+- [Python で HTML を Markdown に変換 – 完全ガイド](/html/ja/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- [Python で HTML を Markdown に変換 – Aspose.HTML で HTML を Markdown として保存](/html/ja/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)

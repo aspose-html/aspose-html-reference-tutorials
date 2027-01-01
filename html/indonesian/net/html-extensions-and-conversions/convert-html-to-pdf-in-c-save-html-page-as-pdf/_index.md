@@ -264,6 +264,6 @@ Ada pertanyaan atau skenario rumit? Tinggalkan komentar, dan selamat coding!
 
 ## Tutorial Terkait
 
-- [Konversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Konversi EPUB ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Manipulasi Lengkap](/html/english/)
+- [Konversi HTML ke PDF di .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Konversi EPUB ke PDF di .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Manipulasi Lengkap](/html/id/)

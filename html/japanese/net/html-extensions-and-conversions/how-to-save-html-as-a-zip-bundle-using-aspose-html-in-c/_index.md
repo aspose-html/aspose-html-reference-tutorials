@@ -219,6 +219,6 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自のプロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [C# で HTML を ZIP に圧縮する方法 – HTML を ZIP に保存](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML を ZIP として保存 – 完全 C# チュートリアル](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [C# で HTML を ZIP に保存 – 完全インメモリ例](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [C# で HTML を ZIP に圧縮する方法 – HTML を ZIP に保存](/html/ja/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML を ZIP として保存 – 完全 C# チュートリアル](/html/ja/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [C# で HTML を ZIP に保存 – 完全インメモリ例](/html/ja/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

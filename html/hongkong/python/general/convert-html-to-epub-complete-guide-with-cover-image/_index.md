@@ -219,6 +219,6 @@ aw.Converter.convert(master_doc, epub_opt, "YOUR_DIRECTORY/full_book.epub")
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何使用 Aspose.HTML 於 Java 將 EPUB 轉換為 PDF](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [使用 Aspose.HTML for Java 將 EPUB 轉換為 PDF 與圖片](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Aspose HTML Java – EPUB 轉 XPS 教學](/html/english/java/conversion-epub-to-xps/)
+- [如何使用 Aspose.HTML 於 Java 將 EPUB 轉換為 PDF](/html/zh-hant/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [使用 Aspose.HTML for Java 將 EPUB 轉換為 PDF 與圖片](/html/zh-hant/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Aspose HTML Java – EPUB 轉 XPS 教學](/html/zh-hant/java/conversion-epub-to-xps/)

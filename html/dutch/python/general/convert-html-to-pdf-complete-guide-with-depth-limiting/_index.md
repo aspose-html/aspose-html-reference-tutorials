@@ -279,6 +279,6 @@ Als je ergens vastloopt, laat dan een reactie achter – ik help je graag. Veel 
 
 ## Gerelateerde tutorials
 
-- [HTML naar PDF converteren met Aspose.HTML – Volledige manipulatiegids](/html/english/)
-- [Hoe HTML naar PDF converteren Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML naar PDF converteren met Aspose.HTML – Volledige manipulatiegids](/html/nl/)
+- [Hoe HTML naar PDF converteren Java – Met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML naar PDF converteren in .NET met Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-html-to-pdf/)

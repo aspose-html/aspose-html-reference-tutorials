@@ -181,6 +181,6 @@ Successivamente, considera l'esplorazione di tecniche di **parsing di documenti 
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come rendere l'HTML – Guida completa con gestore di risorse personalizzato](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Come salvare l'HTML in C# – Guida completa usando un gestore di risorse personalizzato](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Gestore di risorse personalizzato in Aspose HTML – Guida al salvataggio su stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Come rendere l'HTML – Guida completa con gestore di risorse personalizzato](/html/it/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Come salvare l'HTML in C# – Guida completa usando un gestore di risorse personalizzato](/html/it/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Gestore di risorse personalizzato in Aspose HTML – Guida al salvataggio su stream](/html/it/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

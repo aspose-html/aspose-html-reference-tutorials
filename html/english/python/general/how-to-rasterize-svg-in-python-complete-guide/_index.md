@@ -260,6 +260,6 @@ If you ran into any snags or have ideas for extensions, drop a comment below. Ha
 
 ## Related Tutorials
 
-- [How to Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [How to Convert SVG to Image with Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Convert SVG to PDF in .NET with Aspose.HTML](/html/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

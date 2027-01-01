@@ -202,6 +202,6 @@ Van kérdésed a **markdown file to pdf** munkafolyamattal kapcsolatban? Hagyj e
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Markdown to HTML Java – Konvertálás Aspose.HTML‑el](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [HTML PDF‑re konvertálása Java‑ban – Aspose.HTML használata Java‑hoz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML használata betűkészletek konfigurálásához HTML‑to‑PDF Java‑ban](/html/english/java/configuring-environment/configure-fonts/)
+- [Markdown to HTML Java – Konvertálás Aspose.HTML‑el](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML PDF‑re konvertálása Java‑ban – Aspose.HTML használata Java‑hoz](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML használata betűkészletek konfigurálásához HTML‑to‑PDF Java‑ban](/html/hu/java/configuring-environment/configure-fonts/)

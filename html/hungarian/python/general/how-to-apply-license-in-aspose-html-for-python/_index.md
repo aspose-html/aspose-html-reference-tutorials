@@ -223,6 +223,6 @@ A szkript futtatása a következőket eredményezi:
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket felfedezni saját projektjeiben.
 
-- [Metered licenc alkalmazása .NET-ben az Aspose.HTML segítségével](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Hogyan használja az Aspose-t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Hogyan konvertáljon HTML‑t PDF‑re az Aspose HTML‑lel – Aszinkron Java útmutató](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [Metered licenc alkalmazása .NET-ben az Aspose.HTML segítségével](/html/hu/net/licensing-and-initialization/apply-metered-license/)
+- [Hogyan használja az Aspose-t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hogyan konvertáljon HTML‑t PDF‑re az Aspose HTML‑lel – Aszinkron Java útmutató](/html/hu/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)

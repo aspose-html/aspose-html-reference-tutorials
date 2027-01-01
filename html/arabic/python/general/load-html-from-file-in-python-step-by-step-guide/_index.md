@@ -197,6 +197,6 @@ print("String heading:", string_doc.find("h2").text)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [تحميل مستندات HTML من URL في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [تحميل مستندات HTML من تدفق مع Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [حفظ مستند HTML إلى ملف في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [تحميل مستندات HTML من URL في Aspose.HTML للـ Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [تحميل مستندات HTML من تدفق مع Aspose.HTML للـ Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [حفظ مستند HTML إلى ملف في Aspose.HTML للـ Java](/html/ar/java/saving-html-documents/save-html-to-file/)

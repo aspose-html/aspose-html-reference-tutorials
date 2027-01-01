@@ -258,6 +258,6 @@ class Program
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [在 .NET 中使用 Aspose.HTML 轉換 EPUB 為 PDF](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [在 .NET 中使用 Aspose.HTML 轉換 SVG 為 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [在 .NET 中使用 Aspose.HTML 轉換 EPUB 為 PDF](/html/zh-hant/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [在 .NET 中使用 Aspose.HTML 轉換 SVG 為 PDF](/html/zh-hant/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

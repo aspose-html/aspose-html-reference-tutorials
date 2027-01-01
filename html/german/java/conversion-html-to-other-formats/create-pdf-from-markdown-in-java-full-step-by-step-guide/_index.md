@@ -229,6 +229,6 @@ Automatisierte Tests sind ein großartiger Weg, um sicherzustellen, dass Ihre **
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Guide gezeigten Techniken aufbauen. Jede Ressource enthält komplette, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Markdown zu HTML Java – Konvertieren mit Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Wie man HTML zu PDF in Java konvertiert – Mit Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Wie man Aspose.HTML verwendet, um Schriften für HTML‑zu‑PDF in Java zu konfigurieren](/html/english/java/configuring-environment/configure-fonts/)
+- [Markdown zu HTML Java – Konvertieren mit Aspose.HTML](/html/de/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Wie man HTML zu PDF in Java konvertiert – Mit Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Wie man Aspose.HTML verwendet, um Schriften für HTML‑zu‑PDF in Java zu konfigurieren](/html/de/java/configuring-environment/configure-fonts/)

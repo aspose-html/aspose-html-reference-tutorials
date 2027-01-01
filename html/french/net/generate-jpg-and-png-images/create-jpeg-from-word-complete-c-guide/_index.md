@@ -275,6 +275,6 @@ Vous avez d'autres questions ou un cas d'utilisation intéressant ? Laissez un
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [convertir docx en png – créer une archive zip tutoriel c#](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [Comment activer l'anticrénelage lors de la conversion de DOCX en PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Convertir HTML en JPEG avec .NET et Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
+- [convertir docx en png – créer une archive zip tutoriel c#](/html/fr/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Comment activer l'anticrénelage lors de la conversion de DOCX en PNG/JPG](/html/fr/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Convertir HTML en JPEG avec .NET et Aspose.HTML](/html/fr/net/html-extensions-and-conversions/convert-html-to-jpeg/)

@@ -296,6 +296,6 @@ Wenn Sie dies als einzelnes ausführbares JAR bereitstellen möchten (kein Maven
 
 ## Verwandte Tutorials
 
-- [EPUB in PDF und Bilder mit Aspose.HTML für Java konvertieren](/html/english/java/conversion-epub-to-image-and-pdf/)
-- [Wie man Schriftarten beim Konvertieren von EPUB zu PDF in Java einbettet](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [Wie man HTML in PDF mit Java konvertiert – Verwendung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [EPUB in PDF und Bilder mit Aspose.HTML für Java konvertieren](/html/de/java/conversion-epub-to-image-and-pdf/)
+- [Wie man Schriftarten beim Konvertieren von EPUB zu PDF in Java einbettet](/html/de/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Wie man HTML in PDF mit Java konvertiert – Verwendung von Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -198,6 +198,6 @@ print(f"Loaded pages: {len(doc.pages)}")
 
 以下教學與本指南的技巧密切相關，能幫助你進一步掌握 API 功能，並在專案中探索其他實作方式。
 
-- [如何設定逾時 – 管理 Aspose.HTML for Java 的網路逾時](/html/english/java/message-handling-networking/network-timeout/)
-- [如何在 Aspose.HTML for Java 執行服務中設定逾時](/html/english/java/configuring-environment/configure-runtime-service/)
-- [如何在 Aspose.HTML for Java 中設定字元集](/html/english/java/configuring-environment/set-character-set/)
+- [如何設定逾時 – 管理 Aspose.HTML for Java 的網路逾時](/html/zh-hant/java/message-handling-networking/network-timeout/)
+- [如何在 Aspose.HTML for Java 執行服務中設定逾時](/html/zh-hant/java/configuring-environment/configure-runtime-service/)
+- [如何在 Aspose.HTML for Java 中設定字元集](/html/zh-hant/java/configuring-environment/set-character-set/)

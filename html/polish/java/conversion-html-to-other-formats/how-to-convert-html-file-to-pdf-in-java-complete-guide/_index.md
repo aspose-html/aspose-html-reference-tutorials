@@ -236,6 +236,6 @@ Masz pytania lub chcesz podzielić się sprytnym trikiem? zostaw komentarz poni�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny, działający kod wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertowanie HTML na PDF w Javie – Konfiguracja środowiska w Aspose.HTML](/html/english/java/configuring-environment/)
-- [Tworzenie PDF z HTML – Ustawianie arkusza stylów użytkownika w Aspose.HTML dla Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Ustaw rozmiar strony PDF – Konwertowanie HTML na PDF w Javie](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Konwertowanie HTML na PDF w Javie – Konfiguracja środowiska w Aspose.HTML](/html/pl/java/configuring-environment/)
+- [Tworzenie PDF z HTML – Ustawianie arkusza stylów użytkownika w Aspose.HTML dla Java](/html/pl/java/configuring-environment/set-user-style-sheet/)
+- [Ustaw rozmiar strony PDF – Konwertowanie HTML na PDF w Javie](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

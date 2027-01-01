@@ -273,6 +273,6 @@ Khả năng là vô hạn, và với Aspose.HTML bạn có một engine mạnh m
 
 ## Các hướng dẫn liên quan
 
-- [Cách render HTML thành PNG với Aspose – Hướng dẫn đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Cách sử dụng Aspose để render HTML thành PNG – Hướng dẫn từng bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Cách render HTML thành PNG – Hướng dẫn C# đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Cách render HTML thành PNG với Aspose – Hướng dẫn đầy đủ](/html/vi/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Cách sử dụng Aspose để render HTML thành PNG – Hướng dẫn từng bước](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cách render HTML thành PNG – Hướng dẫn C# đầy đủ](/html/vi/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

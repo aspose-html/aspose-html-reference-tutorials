@@ -266,6 +266,6 @@ Otevřete `output.pdf` v libovolném prohlížeči a uvidíte živý rendering `
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Převod HTML do PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Generování šifrovaného PDF pomocí PdfDevice v .NET s Aspose.HTML](/html/english/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
-- [Převod EPUB do PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Převod HTML do PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Generování šifrovaného PDF pomocí PdfDevice v .NET s Aspose.HTML](/html/cs/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
+- [Převod EPUB do PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-epub-to-pdf/)

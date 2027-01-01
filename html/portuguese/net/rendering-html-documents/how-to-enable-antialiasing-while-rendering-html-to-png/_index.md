@@ -227,6 +227,6 @@ Sinta‑se à vontade para experimentar outras opções de renderização, como 
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como renderizar HTML para PNG com Aspose – Guia completo](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Como renderizar HTML para PNG – Guia completo passo a passo](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-- [Como definir DPI ao converter HTML para PNG – Guia completo](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
+- [Como renderizar HTML para PNG com Aspose – Guia completo](/html/pt/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Como renderizar HTML para PNG – Guia completo passo a passo](/html/pt/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [Como definir DPI ao converter HTML para PNG – Guia completo](/html/pt/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)

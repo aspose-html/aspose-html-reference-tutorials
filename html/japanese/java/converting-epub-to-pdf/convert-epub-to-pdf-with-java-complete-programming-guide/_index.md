@@ -307,6 +307,6 @@ Maven Shade プラグインを使って単一の実行可能 JAR（ターゲッ�
 
 ## 関連チュートリアル
 
-- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-- [How to Embed Fonts When Converting EPUB to PDF in Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/ja/java/conversion-epub-to-image-and-pdf/)
+- [How to Embed Fonts When Converting EPUB to PDF in Java](/html/ja/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)

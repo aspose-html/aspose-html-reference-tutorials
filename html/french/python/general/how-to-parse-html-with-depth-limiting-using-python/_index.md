@@ -208,6 +208,6 @@ En suivant ce guide, vous savez maintenant **how to parse html** en toute sécur
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment analyser le HTML en Java – Charger, interroger et compter les éléments](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Comment interroger le HTML en Java – charger le HTML, sélecteur CSS et extraire les titres](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
-- [Comment modifier l'arbre du document HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Comment analyser le HTML en Java – Charger, interroger et compter les éléments](/html/fr/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Comment interroger le HTML en Java – charger le HTML, sélecteur CSS et extraire les titres](/html/fr/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
+- [Comment modifier l'arbre du document HTML dans Aspose.HTML pour Java](/html/fr/java/editing-html-documents/edit-html-document-tree/)

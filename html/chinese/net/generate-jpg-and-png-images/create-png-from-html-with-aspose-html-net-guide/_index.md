@@ -235,6 +235,6 @@ using Aspose.Html
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本指南演示的技巧之上。每篇资源都提供完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 .NET 中使用 Aspose.HTML 将 HTML 渲染为 PNG](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PNG](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [如何使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [在 .NET 中使用 Aspose.HTML 将 HTML 渲染为 PNG](/html/zh/net/rendering-html-documents/render-html-as-png/)
+- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PNG](/html/zh/net/html-extensions-and-conversions/convert-html-to-png/)
+- [如何使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/zh/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

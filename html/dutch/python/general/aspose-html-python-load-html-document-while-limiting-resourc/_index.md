@@ -184,6 +184,6 @@ Voel je vrij om de code aan te passen aan de behoeften van je project, en deel j
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML-documenten laden vanuit bestand in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [HTML-documenten laden vanuit URL in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [HTML-documenten laden vanuit stream met Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [HTML-documenten laden vanuit bestand in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [HTML-documenten laden vanuit URL in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [HTML-documenten laden vanuit stream met Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/load-html-documents-from-stream/)

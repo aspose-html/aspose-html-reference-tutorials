@@ -164,6 +164,6 @@ Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn gern, geben dem Reposit
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/de/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create Stream Provider in .NET with Aspose.HTML](/html/de/net/advanced-features/create-stream-provider/)

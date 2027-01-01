@@ -232,6 +232,6 @@ Kísérletezzen különböző mélységértékekkel, és figyelje meg, hogyan v�
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Üzenetkezelés és hálózatkezelés az Aspose.HTML for Java-ban](/html/english/java/message-handling-networking/)
-- [Egyedi séma szűrő és üzenetkezelés az Aspose.HTML for Java-ban](/html/english/java/custom-schema-message-handling/)
-- [Adatkezelés és adatfolyam-kezelés az Aspose.HTML for Java-ban](/html/english/java/data-handling-stream-management/)
+- [Üzenetkezelés és hálózatkezelés az Aspose.HTML for Java-ban](/html/hu/java/message-handling-networking/)
+- [Egyedi séma szűrő és üzenetkezelés az Aspose.HTML for Java-ban](/html/hu/java/custom-schema-message-handling/)
+- [Adatkezelés és adatfolyam-kezelés az Aspose.HTML for Java-ban](/html/hu/java/data-handling-stream-management/)

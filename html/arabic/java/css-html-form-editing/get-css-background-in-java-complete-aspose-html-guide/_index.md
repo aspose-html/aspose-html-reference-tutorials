@@ -265,6 +265,6 @@ Font size (computed): 18px
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [كيفية تحرير CSS - تحرير CSS خارجي متقدم باستخدام Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [إنشاء مستند HTML Java مع CSS داخلي باستخدام Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML for Java](/html/ar/java/editing-html-documents/add-inline-css-html-documents/)
+- [كيفية تحرير CSS - تحرير CSS خارجي متقدم باستخدام Aspose.HTML for Java](/html/ar/java/editing-html-documents/advanced-external-css-editing/)
+- [إنشاء مستند HTML Java مع CSS داخلي باستخدام Aspose.HTML](/html/ar/java/editing-html-documents/implement-internal-css-html-documents/)

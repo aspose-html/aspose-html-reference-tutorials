@@ -176,6 +176,6 @@ Sentiti libero di sperimentare con valori di profondità e limiti di risorse div
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come utilizzare le opzioni di risorsa con Aspose.HTML per Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
-- [Come salvare un documento HTML con limiti di risorse – Guida completa Python](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
-- [Come impostare max_handling_depth in Aspose.HTML Python – Guida completa](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Come utilizzare le opzioni di risorsa con Aspose.HTML per Python](/html/it/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
+- [Come salvare un documento HTML con limiti di risorse – Guida completa Python](/html/it/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
+- [Come impostare max_handling_depth in Aspose.HTML Python – Guida completa](/html/it/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)

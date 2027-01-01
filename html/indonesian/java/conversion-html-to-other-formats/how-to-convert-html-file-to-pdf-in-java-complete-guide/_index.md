@@ -235,6 +235,6 @@ Ada pertanyaan atau ingin berbagi trik cerdas? Tinggalkan komentar di bawah – 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Mengonversi HTML ke PDF Java – Mengonfigurasi Lingkungan di Aspose.HTML](/html/english/java/configuring-environment/)
-- [Membuat PDF dari HTML – Menetapkan User Style Sheet di Aspose.HTML untuk Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Mengatur Ukuran Halaman PDF - Mengonversi HTML ke PDF di Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Mengonversi HTML ke PDF Java – Mengonfigurasi Lingkungan di Aspose.HTML](/html/id/java/configuring-environment/)
+- [Membuat PDF dari HTML – Menetapkan User Style Sheet di Aspose.HTML untuk Java](/html/id/java/configuring-environment/set-user-style-sheet/)
+- [Mengatur Ukuran Halaman PDF - Mengonversi HTML ke PDF di Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

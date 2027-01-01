@@ -266,6 +266,6 @@ A: `resource_opts.embed_images = False` と設定します。コンバータは�
 
 ## 関連チュートリアル
 
-- [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET で Aspose.HTML を使用して HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Java で Markdown を HTML に変換 - Aspose.HTML を使用](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java で HTML を Markdown に変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET で Aspose.HTML を使用して HTML を Markdown に変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Java で Markdown を HTML に変換 - Aspose.HTML を使用](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)

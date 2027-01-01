@@ -210,6 +210,6 @@ Heb je vragen over het afstemmen van de prestaties of het toevoegen van watermer
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML naar PDF converteren Java – Omgeving configureren in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Hoe HTML naar PDF converteren Java - Paginamarges instellen met Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Fixed thread pool java – Parallel HTML opschonen met ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [HTML naar PDF converteren Java – Omgeving configureren in Aspose.HTML](/html/nl/java/configuring-environment/)
+- [Hoe HTML naar PDF converteren Java - Paginamarges instellen met Aspose.HTML](/html/nl/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Fixed thread pool java – Parallel HTML opschonen met ExecutorService](/html/nl/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

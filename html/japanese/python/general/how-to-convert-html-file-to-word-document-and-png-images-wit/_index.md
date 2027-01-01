@@ -263,6 +263,6 @@ Converter.convert_async(input_html_path, output_docx_path).wait()
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.HTML を使用した .NET での HTML から PNG への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [Aspose.HTML for Java を使用した Java での HTML から PDF への変換](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java を使用した Java での HTML から JPEG への変換](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Aspose.HTML を使用した .NET での HTML から PNG への変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Aspose.HTML for Java を使用した Java での HTML から PDF への変換](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java を使用した Java での HTML から JPEG への変換](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

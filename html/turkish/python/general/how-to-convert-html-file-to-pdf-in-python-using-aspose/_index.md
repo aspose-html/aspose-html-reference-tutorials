@@ -210,6 +210,6 @@ Farklı düzenler, yazı tipleri ve güvenlik seçenekleriyle denemeler yapmakta
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.HTML ile HTML'yi PDF'e Dönüştürme – Tam Manipülasyon Kılavuzu](/html/english/)
-- [Aspose.HTML ile HTML'yi PDF'e Dönüştürme – Tam Adım‑Adım Kılavuz](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [HTML'yi PDF'e Dönüştür – Kapsamlı Aspose.HTML Öğreticileri](/html/english/java/)
+- [Aspose.HTML ile HTML'yi PDF'e Dönüştürme – Tam Manipülasyon Kılavuzu](/html/tr/)
+- [Aspose.HTML ile HTML'yi PDF'e Dönüştürme – Tam Adım‑Adım Kılavuz](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [HTML'yi PDF'e Dönüştür – Kapsamlı Aspose.HTML Öğreticileri](/html/tr/java/)

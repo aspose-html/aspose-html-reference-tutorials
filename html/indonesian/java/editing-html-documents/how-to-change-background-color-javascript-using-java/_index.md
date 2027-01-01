@@ -233,6 +233,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Get Computed Style Java – Extract Background Color from HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-- [How to Load HTML, Set Device DPI & Read Background Color](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Generate HTML from JavaScript in Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
+- [Get Computed Style Java – Extract Background Color from HTML](/html/id/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [How to Load HTML, Set Device DPI & Read Background Color](/html/id/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Generate HTML from JavaScript in Java – Complete Step‑by‑Step Guide](/html/id/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)

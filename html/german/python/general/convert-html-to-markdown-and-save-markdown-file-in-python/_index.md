@@ -202,6 +202,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML in Markdown konvertieren – Schritt‑für‑Schritt‑Python‑Leitfaden](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
-- [HTML in Markdown mit Python konvertieren – Vollständiger Leitfaden](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-- [HTML in Markdown in Python konvertieren – HTML als Markdown speichern mit Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
+- [HTML in Markdown konvertieren – Schritt‑für‑Schritt‑Python‑Leitfaden](/html/de/python/general/convert-html-to-markdown-step-by-step-python-guide/)
+- [HTML in Markdown mit Python konvertieren – Vollständiger Leitfaden](/html/de/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- [HTML in Markdown in Python konvertieren – HTML als Markdown speichern mit Aspose.HTML](/html/de/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)

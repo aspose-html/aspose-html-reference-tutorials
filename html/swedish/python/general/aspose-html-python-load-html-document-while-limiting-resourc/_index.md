@@ -168,6 +168,6 @@ Känn dig fri att anpassa koden efter ditt projekts behov, och dela dina resulta
 
 Följande tutorials täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ladda HTML-dokument från fil i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Ladda HTML-dokument från URL i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Ladda HTML-dokument från ström med Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Ladda HTML-dokument från fil i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Ladda HTML-dokument från URL i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Ladda HTML-dokument från ström med Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-stream/)

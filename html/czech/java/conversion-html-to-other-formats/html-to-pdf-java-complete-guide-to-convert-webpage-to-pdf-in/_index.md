@@ -263,6 +263,6 @@ Vyzkoušejte to, upravte stylování a nechte knihovnu zvládnout těžkou čás
 
 ## Související tutoriály
 
-- [Převod HTML do PDF v Javě – Nastavení prostředí v Aspose.HTML](/html/english/java/configuring-environment/)
-- [Jak převést HTML do PDF v Javě – Nastavení okrajů stránky pomocí Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Převod HTML do PDF v Javě – Průvodce krok za krokem s nastavením velikosti stránky](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Převod HTML do PDF v Javě – Nastavení prostředí v Aspose.HTML](/html/cs/java/configuring-environment/)
+- [Jak převést HTML do PDF v Javě – Nastavení okrajů stránky pomocí Aspose.HTML](/html/cs/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Převod HTML do PDF v Javě – Průvodce krok za krokem s nastavením velikosti stránky](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

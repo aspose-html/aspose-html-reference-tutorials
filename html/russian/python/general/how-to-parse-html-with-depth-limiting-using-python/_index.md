@@ -210,6 +210,6 @@ python parse_report.py
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как парсить HTML на Java – загрузка, запрос и подсчёт элементов](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [как запросить html в Java – загрузка HTML, CSS‑селектор и извлечение заголовков](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
-- [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Как парсить HTML на Java – загрузка, запрос и подсчёт элементов](/html/ru/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [как запросить html в Java – загрузка HTML, CSS‑селектор и извлечение заголовков](/html/ru/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
+- [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/ru/java/editing-html-documents/edit-html-document-tree/)

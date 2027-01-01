@@ -232,6 +232,6 @@ JPEG saved: YOUR_DIRECTORY/sample.jpg (37,105 bytes)
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod HTML na PNG s Aspose.HTML pro Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Jak převést HTML na JPEG pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML na Image Java – Převod HTML na TIFF s Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Převod HTML na PNG s Aspose.HTML pro Java](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Jak převést HTML na JPEG pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML na Image Java – Převod HTML na TIFF s Aspose.HTML](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)

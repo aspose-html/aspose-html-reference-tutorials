@@ -294,6 +294,6 @@ HTML saved successfully to 'YOUR_DIRECTORY/output.html'.
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 Aspose.Html 儲存 HTML – 完整 C# 指南](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [如何使用 Aspose 在 C# 中將 HTML 渲染為 PNG](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何使用 Aspose.Html 儲存 HTML – 完整 C# 指南](/html/zh-hant/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [如何使用 Aspose 在 C# 中將 HTML 渲染為 PNG](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明指南](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

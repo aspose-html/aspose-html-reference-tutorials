@@ -222,6 +222,6 @@ Szczęśliwego tworzenia e‑książek! 🚀
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które budują na technikach przedstawionych w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak przekonwertować EPUB do PDF w Javie – używając Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Konwertuj EPUB do PDF i obrazów z Aspose.HTML dla Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Aspose HTML Java – Samouczek konwersji EPUB do XPS](/html/english/java/conversion-epub-to-xps/)
+- [Jak przekonwertować EPUB do PDF w Javie – używając Aspose.HTML](/html/pl/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Konwertuj EPUB do PDF i obrazów z Aspose.HTML dla Java](/html/pl/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Aspose HTML Java – Samouczek konwersji EPUB do XPS](/html/pl/java/conversion-epub-to-xps/)

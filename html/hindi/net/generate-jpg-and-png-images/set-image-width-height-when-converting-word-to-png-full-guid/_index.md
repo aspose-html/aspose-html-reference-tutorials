@@ -247,6 +247,6 @@ namespace WordToPngDemo
 
 ## संबंधित ट्यूटोरियल्स
 
-- [DOCX को PNG/JPG में बदलते समय एंटीएलियासिंग कैसे सक्षम करें](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [convert docx to png – zip आर्काइव बनाएं c# ट्यूटोरियल](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [Aspose का उपयोग करके HTML को PNG में रेंडर कैसे करें – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [DOCX को PNG/JPG में बदलते समय एंटीएलियासिंग कैसे सक्षम करें](/html/hi/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [convert docx to png – zip आर्काइव बनाएं c# ट्यूटोरियल](/html/hi/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Aspose का उपयोग करके HTML को PNG में रेंडर कैसे करें – चरण‑दर‑चरण गाइड](/html/hi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

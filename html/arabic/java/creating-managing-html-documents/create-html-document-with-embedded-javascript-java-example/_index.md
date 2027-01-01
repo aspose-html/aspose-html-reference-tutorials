@@ -221,6 +221,6 @@ Final counter value: 5
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستندات HTML فارغة في Aspose.HTML لـ Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [إنشاء مستندات HTML من سلسلة في Aspose.HTML لـ Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [حفظ مستند HTML في Aspose.HTML لـ Java](/html/english/java/saving-html-documents/save-html-document/)
+- [إنشاء مستندات HTML فارغة في Aspose.HTML لـ Java](/html/ar/java/creating-managing-html-documents/create-empty-html-documents/)
+- [إنشاء مستندات HTML من سلسلة في Aspose.HTML لـ Java](/html/ar/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [حفظ مستند HTML في Aspose.HTML لـ Java](/html/ar/java/saving-html-documents/save-html-document/)

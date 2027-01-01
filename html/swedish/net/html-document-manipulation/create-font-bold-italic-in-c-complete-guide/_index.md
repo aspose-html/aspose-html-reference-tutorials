@@ -174,5 +174,5 @@ Känn dig fri att justera exemplet, lägga in det i en större webb‑generering
 ## Vad bör du lära dig härnäst?
 
 - [Hur man kombinerar teckensnitt programatiskt i C# – Steg‑för‑steg‑guide](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [Skapa PDF från HTML – Ställ in användar‑stilmall i Aspose.HTML för Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Skapa PDF från HTML – Ställ in användar‑stilmall i Aspose.HTML för Java](/html/sv/java/configuring-environment/set-user-style-sheet/)
 - [Hur man bäddar in teckensnitt vid konvertering av EPUB till PDF i Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

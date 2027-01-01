@@ -184,6 +184,6 @@ Hãy tự do thử nghiệm với các vị trí giấy phép khác nhau và tí
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Áp dụng giấy phép Metered trong .NET với Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [Áp dụng giấy phép Metered trong .NET với Aspose.HTML](/html/vi/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)

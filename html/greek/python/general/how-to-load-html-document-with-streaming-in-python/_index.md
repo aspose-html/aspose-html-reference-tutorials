@@ -223,6 +223,6 @@ print(f"Memory after save: {process.memory_info().rss / 1024**2:.2f} MB")
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Φόρτωση εγγράφου HTML Java – Πλήρης οδηγός με XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Φόρτωση HTML χρησιμοποιώντας URL σε .NET με Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Πώς να ενεργοποιήσετε JavaScript στο Aspose HTML – Φόρτωση HTML & Λήψη κειμένου](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Φόρτωση εγγράφου HTML Java – Πλήρης οδηγός με XPath & CSS](/html/el/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Φόρτωση HTML χρησιμοποιώντας URL σε .NET με Aspose.HTML](/html/el/net/html-document-manipulation/load-html-using-url/)
+- [Πώς να ενεργοποιήσετε JavaScript στο Aspose HTML – Φόρτωση HTML & Λήψη κειμένου](/html/el/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

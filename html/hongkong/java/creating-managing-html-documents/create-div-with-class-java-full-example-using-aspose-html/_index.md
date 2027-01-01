@@ -259,6 +259,6 @@ private static Element buildCard(HTMLDocument doc, String title, String body) {
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本教學示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [在 Aspose.HTML for Java 中建立空的 HTML 文件](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [如何在 Aspose.HTML for Java 中為 HTML 文件加入 CSS – 內嵌 CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [使用 DOM 變更觀察器在 Aspose.HTML for Java 中將元素附加至 Body](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [在 Aspose.HTML for Java 中建立空的 HTML 文件](/html/zh-hant/java/creating-managing-html-documents/create-empty-html-documents/)
+- [如何在 Aspose.HTML for Java 中為 HTML 文件加入 CSS – 內嵌 CSS](/html/zh-hant/java/editing-html-documents/add-inline-css-html-documents/)
+- [使用 DOM 變更觀察器在 Aspose.HTML for Java 中將元素附加至 Body](/html/zh-hant/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

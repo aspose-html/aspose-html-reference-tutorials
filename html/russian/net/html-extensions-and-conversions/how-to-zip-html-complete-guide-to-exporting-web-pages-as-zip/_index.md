@@ -267,6 +267,6 @@ using var zipStream = new FileStream("temp.zip", FileMode.Create, FileAccess.Rea
 
 ## Связанные руководства
 
-- [Как заархивировать HTML в C# — Сохранить HTML в Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Сохранить HTML как ZIP — Полное руководство по C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Сохранить HTML в ZIP в C# — Полный пример в памяти](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Как заархивировать HTML в C# — Сохранить HTML в Zip](/html/ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Сохранить HTML как ZIP — Полное руководство по C#](/html/ru/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Сохранить HTML в ZIP в C# — Полный пример в памяти](/html/ru/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

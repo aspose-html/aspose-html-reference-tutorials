@@ -190,6 +190,6 @@ Als Nächstes können Sie verwandte Themen erkunden, wie **stream html output** 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Streaming in Aspose HTML für Python aktiviert – Vollständige Anleitung](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
-- [Wie man SaveOptions in Aspose.HTML (Python) verwendet](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
-- [Wie man eine Lizenz in Aspose.HTML Python lädt – Vollständige Schritt‑für‑Schritt‑Anleitung](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Wie man Streaming in Aspose HTML für Python aktiviert – Vollständige Anleitung](/html/de/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
+- [Wie man SaveOptions in Aspose.HTML (Python) verwendet](/html/de/python/general/how-to-use-saveoptions-in-aspose-html-python/)
+- [Wie man eine Lizenz in Aspose.HTML Python lädt – Vollständige Schritt‑für‑Schritt‑Anleitung](/html/de/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)

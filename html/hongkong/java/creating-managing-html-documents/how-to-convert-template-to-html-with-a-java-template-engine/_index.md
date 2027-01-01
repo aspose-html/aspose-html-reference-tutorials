@@ -354,6 +354,6 @@ class Template {
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Java 將 HTML 轉換為 PDF – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose.HTML for Java 編輯 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [使用 Aspose.HTML for Java 將 HTML 轉換為字串](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [如何使用 Java 將 HTML 轉換為 PDF – 使用 Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML for Java 編輯 HTML](/html/zh-hant/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [使用 Aspose.HTML for Java 將 HTML 轉換為字串](/html/zh-hant/java/editing-html-documents/manage-inner-outer-html-properties/)

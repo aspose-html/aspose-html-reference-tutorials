@@ -239,6 +239,6 @@ Buon coding, e sentiti libero di lasciare un commento se incontri problemi!
 
 ## Tutorial correlati
 
-- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Come renderizzare HTML in PNG con Aspose – Guida completa](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Gestione dei dati e degli stream in Aspose.HTML per Java](/html/english/java/data-handling-stream-management/)
+- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑passo](/html/it/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Come renderizzare HTML in PNG con Aspose – Guida completa](/html/it/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Gestione dei dati e degli stream in Aspose.HTML per Java](/html/it/java/data-handling-stream-management/)

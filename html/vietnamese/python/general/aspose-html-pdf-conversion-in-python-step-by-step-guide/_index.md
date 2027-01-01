@@ -286,6 +286,6 @@ Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dư�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ code hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển Đổi HTML sang PDF với Aspose.HTML – Hướng Dẫn Toàn Diện](/html/english/)
-- [Cách Chuyển Đổi HTML sang PDF Java – Sử Dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Chuyển Đổi HTML sang PDF trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Chuyển Đổi HTML sang PDF với Aspose.HTML – Hướng Dẫn Toàn Diện](/html/vi/)
+- [Cách Chuyển Đổi HTML sang PDF Java – Sử Dụng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Chuyển Đổi HTML sang PDF trong .NET với Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-html-to-pdf/)

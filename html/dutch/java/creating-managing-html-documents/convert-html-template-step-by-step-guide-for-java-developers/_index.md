@@ -279,6 +279,6 @@ Experimenteer met verschillende sjablonen, grotere datasets en alternatieve uitv
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hoe HTML naar MHTML converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [HTML naar String converteren met Aspose.HTML voor Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hoe HTML naar MHTML converteren met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [HTML naar String converteren met Aspose.HTML voor Java](/html/nl/java/editing-html-documents/manage-inner-outer-html-properties/)

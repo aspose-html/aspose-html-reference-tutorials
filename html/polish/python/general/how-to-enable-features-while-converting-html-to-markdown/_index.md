@@ -206,6 +206,6 @@ Teraz wiesz **how to enable features** podczas **convert html to markdown**, jak
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertuj HTML na Markdown w Aspose.HTML dla Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown do HTML Java – konwertuj przy użyciu Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Jak włączyć JavaScript w Aspose HTML – załaduj HTML i pobierz tekst](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Konwertuj HTML na Markdown w Aspose.HTML dla Java](/html/pl/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown do HTML Java – konwertuj przy użyciu Aspose.HTML](/html/pl/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Jak włączyć JavaScript w Aspose HTML – załaduj HTML i pobierz tekst](/html/pl/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

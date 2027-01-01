@@ -206,6 +206,6 @@ Dále prozkoumejte související témata, jako **jak generovat HTML v Javě** s 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit HTML z kódu s Aspose.HTML pro Java a uložit](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Jak uložit HTML dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Vytvořit nový HTML element v Javě – Kompletní průvodce Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Vytvořit HTML z kódu s Aspose.HTML pro Java a uložit](/html/cs/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Jak uložit HTML dokument v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-html-document/)
+- [Vytvořit nový HTML element v Javě – Kompletní průvodce Aspose.HTML](/html/cs/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

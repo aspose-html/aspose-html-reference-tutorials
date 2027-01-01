@@ -234,6 +234,6 @@ Máte otázky nebo obtížnou stránku, která vás stále zaskočí? Zanechte k
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvoření HTML ze stringu v C# – Průvodce vlastním správcem zdrojů](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního správce zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Vytvoření sandboxu pro HTML v Javě – Krok za krokem průvodce](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Vytvoření HTML ze stringu v C# – Průvodce vlastním správcem zdrojů](/html/cs/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního správce zdrojů](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Vytvoření sandboxu pro HTML v Javě – Krok za krokem průvodce](/html/cs/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

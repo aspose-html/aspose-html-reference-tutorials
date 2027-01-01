@@ -263,6 +263,6 @@ S těmito stavebními bloky můžete automatizovat pipeline zpracování HTML, g
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak načíst HTML v Javě – krok za krokem průvodce](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [Jak povolit JavaScript v Aspose HTML – načíst HTML a získat text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Vytvořit HTML dokument v Javě s interním CSS pomocí Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Jak načíst HTML v Javě – krok za krokem průvodce](/html/cs/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Jak povolit JavaScript v Aspose HTML – načíst HTML a získat text](/html/cs/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Vytvořit HTML dokument v Javě s interním CSS pomocí Aspose.HTML](/html/cs/java/editing-html-documents/implement-internal-css-html-documents/)

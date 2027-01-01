@@ -258,6 +258,6 @@ Har du fler frågor om **Aspose.HTML‑licensiering** eller behöver hjälp med 
 
 ## Vad bör du lära dig härnäst?
 
-- [Applicera mätlicens i .NET med Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Applicera mätlicens i .NET med Aspose.HTML](/html/sv/net/licensing-and-initialization/apply-metered-license/)
+- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/sv/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Handledning och komplett exempel för Aspose.HTML för .NET](/html/indonesian/net/)

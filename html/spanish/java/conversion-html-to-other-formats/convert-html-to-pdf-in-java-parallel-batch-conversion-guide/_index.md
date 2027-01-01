@@ -213,6 +213,6 @@ Acabamos de mostrarte cómo **convertir HTML a PDF** en Java usando un **fixed t
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir HTML a PDF Java – Configuración del entorno en Aspose.HTML](/html/english/java/configuring-environment/)
-- [Cómo convertir HTML a PDF Java - Establecer márgenes de página con Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Fixed thread pool java – Limpieza paralela de HTML con ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Convertir HTML a PDF Java – Configuración del entorno en Aspose.HTML](/html/es/java/configuring-environment/)
+- [Cómo convertir HTML a PDF Java - Establecer márgenes de página con Aspose.HTML](/html/es/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Fixed thread pool java – Limpieza paralela de HTML con ExecutorService](/html/es/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

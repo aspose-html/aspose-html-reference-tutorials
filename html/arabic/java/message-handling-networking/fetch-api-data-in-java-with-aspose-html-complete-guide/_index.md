@@ -263,6 +263,6 @@ await fetch('https://api.example.com/secure', {
 
 ## دروس ذات صلة
 
-- [كيفية تشغيل JavaScript في Java – دليل كامل](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [إضافة عنصر إلى الـ Body باستخدام Aspose.HTML for Java ومراقب تعديل DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [كيفية ضبط مهلة – إدارة مهلة الشبكة في Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
+- [كيفية تشغيل JavaScript في Java – دليل كامل](/html/ar/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [إضافة عنصر إلى الـ Body باستخدام Aspose.HTML for Java ومراقب تعديل DOM](/html/ar/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [كيفية ضبط مهلة – إدارة مهلة الشبكة في Aspose.HTML for Java](/html/ar/java/message-handling-networking/network-timeout/)

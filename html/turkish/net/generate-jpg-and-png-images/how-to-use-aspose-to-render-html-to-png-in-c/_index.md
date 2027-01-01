@@ -188,5 +188,5 @@ Bu uzantılar, burada gösterilen aynı kavramlar üzerine inşa edilir ve sağl
 
 Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML'yi PNG'ye Render Etme – Tam Adım Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/tr/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML'yi PNG'ye Render Etme – Tam Adım Adım Kılavuz](/html/tr/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)

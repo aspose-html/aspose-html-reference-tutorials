@@ -253,6 +253,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全に動作するコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [How to Get CSS Property in Java – Read Element Background Color](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
-- [how to use getcomputedstyle in Java – Extract background color and other CSS](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
-- [How to Read CSS in Java – Extract Computed Styles Step‑by‑Step](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
+- [How to Get CSS Property in Java – Read Element Background Color](/html/ja/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
+- [how to use getcomputedstyle in Java – Extract background color and other CSS](/html/ja/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
+- [How to Read CSS in Java – Extract Computed Styles Step‑by‑Step](/html/ja/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)

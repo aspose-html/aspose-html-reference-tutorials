@@ -199,6 +199,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Features zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML‑Dokument in Java laden – Vollständiger Leitfaden mit XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [NodeList in Java iterieren – HTML lesen & Bild‑src erhalten](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Wie man XPath in Java verwendet – HTML lesen und Text extrahieren](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [HTML‑Dokument in Java laden – Vollständiger Leitfaden mit XPath & CSS](/html/de/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [NodeList in Java iterieren – HTML lesen & Bild‑src erhalten](/html/de/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Wie man XPath in Java verwendet – HTML lesen und Text extrahieren](/html/de/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

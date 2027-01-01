@@ -240,6 +240,6 @@ A: Para HTML de varias páginas, la biblioteca paginará automáticamente. Sin e
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear Documento HTML con Texto con Estilo y Exportar a PDF – Guía Completa](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Convertir HTML a PDF con Aspose.HTML – Guía Completa de Manipulación](/html/english/)
-- [Cómo Convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Crear Documento HTML con Texto con Estilo y Exportar a PDF – Guía Completa](/html/es/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Convertir HTML a PDF con Aspose.HTML – Guía Completa de Manipulación](/html/es/)
+- [Cómo Convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)

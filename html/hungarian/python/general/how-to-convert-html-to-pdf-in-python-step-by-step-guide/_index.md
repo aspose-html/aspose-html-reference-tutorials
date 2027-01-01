@@ -265,6 +265,6 @@ Boldog kódolást, és legyenek a PDF-jeid mindig pontosan úgy, ahogy elképzel
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása PDF-re Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
-- [.NET‑ben HTML konvertálása PDF-re Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [PDF létrehozása HTML‑ből – C# lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [HTML konvertálása PDF-re Aspose.HTML‑el – Teljes manipulációs útmutató](/html/hu/)
+- [.NET‑ben HTML konvertálása PDF-re Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [PDF létrehozása HTML‑ből – C# lépésről‑lépésre útmutató](/html/hu/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

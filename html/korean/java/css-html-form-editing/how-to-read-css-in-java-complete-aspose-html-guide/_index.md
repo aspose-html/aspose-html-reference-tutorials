@@ -222,6 +222,6 @@ public class ComputedStyleExample {
 
 ## 관련 튜토리얼
 
-- [Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 추가 방법](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Aspose.HTML for Java를 사용한 고급 외부 CSS 편집 방법](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Java에서 HTML 쿼리하기 – 완전 튜토리얼](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 추가 방법](/html/ko/java/editing-html-documents/add-inline-css-html-documents/)
+- [Aspose.HTML for Java를 사용한 고급 외부 CSS 편집 방법](/html/ko/java/editing-html-documents/advanced-external-css-editing/)
+- [Java에서 HTML 쿼리하기 – 완전 튜토리얼](/html/ko/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

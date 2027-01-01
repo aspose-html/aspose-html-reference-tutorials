@@ -249,6 +249,6 @@ License loaded successfully – Aspose.HTML is ready.
 
 以下教學與本篇內容密切相關，能進一步延伸你在其他平台的授權與設定技巧。每篇都有完整範例與逐步說明，助你在實際專案中靈活運用。
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
-- [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/zh-hant/net/licensing-and-initialization/apply-metered-license/)
+- [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/zh-hant/java/configuring-environment/configure-runtime-service/)
+- [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/zh-hant/java/configuring-environment/setup-network-service/)

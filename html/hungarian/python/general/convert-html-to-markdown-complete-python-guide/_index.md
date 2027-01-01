@@ -225,6 +225,6 @@ Boldog kódolást! 🚀
 
 ## Kapcsolódó oktatóanyagok
 
-- [Markdown to HTML Java – konvertálás Aspose.HTML‑vel](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [HTML konvertálása Markdown-re Aspose.HTML for Java‑ben](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET‑ben HTML konvertálása Markdown-re Aspose.HTML‑vel](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown to HTML Java – konvertálás Aspose.HTML‑vel](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML konvertálása Markdown-re Aspose.HTML for Java‑ben](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET‑ben HTML konvertálása Markdown-re Aspose.HTML‑vel](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)

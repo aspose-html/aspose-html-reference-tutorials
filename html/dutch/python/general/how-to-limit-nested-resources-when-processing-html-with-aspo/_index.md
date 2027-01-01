@@ -232,6 +232,6 @@ Experimenteer met verschillende diepte‑waarden en observeer hoe het aantal gel
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke resource bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Berichtenafhandeling en netwerken in Aspose.HTML voor Java](/html/english/java/message-handling-networking/)
-- [Aangepaste schemafilter en berichtenafhandeling in Aspose.HTML voor Java](/html/english/java/custom-schema-message-handling/)
-- [Gegevensafhandeling en streambeheer in Aspose.HTML voor Java](/html/english/java/data-handling-stream-management/)
+- [Berichtenafhandeling en netwerken in Aspose.HTML voor Java](/html/nl/java/message-handling-networking/)
+- [Aangepaste schemafilter en berichtenafhandeling in Aspose.HTML voor Java](/html/nl/java/custom-schema-message-handling/)
+- [Gegevensafhandeling en streambeheer in Aspose.HTML voor Java](/html/nl/java/data-handling-stream-management/)

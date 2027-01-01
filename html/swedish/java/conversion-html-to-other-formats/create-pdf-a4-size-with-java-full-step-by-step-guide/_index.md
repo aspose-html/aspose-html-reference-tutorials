@@ -299,6 +299,6 @@ Känn dig fri att experimentera, och om du stöter på problem, lämna en kommen
 
 ## Relaterade handledningar
 
-- [Konvertera HTML till PDF i Java – Steg‑för‑steg‑guide med sidstorleksinställningar](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Justera PDF‑sidstorlek med Aspose.HTML för Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-- [Skapa PDF från HTML – Ställ in användar‑stilmall i Aspose.HTML för Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Konvertera HTML till PDF i Java – Steg‑för‑steg‑guide med sidstorleksinställningar](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Justera PDF‑sidstorlek med Aspose.HTML för Java](/html/sv/java/advanced-usage/adjust-pdf-page-size/)
+- [Skapa PDF från HTML – Ställ in användar‑stilmall i Aspose.HTML för Java](/html/sv/java/configuring-environment/set-user-style-sheet/)

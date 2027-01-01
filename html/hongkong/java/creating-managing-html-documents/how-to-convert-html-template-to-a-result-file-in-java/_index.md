@@ -275,6 +275,6 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 
 以下教學與本指南緊密相關，能進一步深化您所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並探索替代實作方式。
 
-- [使用 Java 建立 HTML 文件 – 取得 JSON 並產生內容](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [如何使用 Java 將 HTML 轉換為 PDF – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [使用 Aspose.HTML for Java 將 HTML 轉換為字串](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [使用 Java 建立 HTML 文件 – 取得 JSON 並產生內容](/html/zh-hant/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [如何使用 Java 將 HTML 轉換為 PDF – 使用 Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [使用 Aspose.HTML for Java 將 HTML 轉換為字串](/html/zh-hant/java/editing-html-documents/manage-inner-outer-html-properties/)

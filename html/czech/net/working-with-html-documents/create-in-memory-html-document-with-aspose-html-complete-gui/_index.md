@@ -202,6 +202,6 @@ Níže je samostatný program, který můžete zkopírovat a vložit do konzolov
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
 
-- [Poskytovatel paměťového streamu v .NET s Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Vytvoření poskytovatele streamu v .NET s Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Vytvoření HTML dokumentu se stylovaným textem a export do PDF – Kompletní průvodce](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Poskytovatel paměťového streamu v .NET s Aspose.HTML](/html/cs/net/advanced-features/memory-stream-provider/)
+- [Vytvoření poskytovatele streamu v .NET s Aspose.HTML](/html/cs/net/advanced-features/create-stream-provider/)
+- [Vytvoření HTML dokumentu se stylovaným textem a export do PDF – Kompletní průvodce](/html/cs/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

@@ -332,6 +332,6 @@ Az Aspose.HTML megpróbálja letölteni a távoli erőforrást az alapértelmeze
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan menthetünk HTML-t C#‑ben – Teljes útmutató egyedi erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML létrehozása karakterláncból C#‑ben – Egyedi erőforráskezelő útmutató](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [ZIP fájl olvasása Java‑ban – Aspose.HTML üzenetkezelő oktatóanyag](/html/english/java/handling-zip-files/zip-archive-message-handler/)
+- [Hogyan menthetünk HTML-t C#‑ben – Teljes útmutató egyedi erőforráskezelő használatával](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML létrehozása karakterláncból C#‑ben – Egyedi erőforráskezelő útmutató](/html/hu/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [ZIP fájl olvasása Java‑ban – Aspose.HTML üzenetkezelő oktatóanyag](/html/hu/java/handling-zip-files/zip-archive-message-handler/)

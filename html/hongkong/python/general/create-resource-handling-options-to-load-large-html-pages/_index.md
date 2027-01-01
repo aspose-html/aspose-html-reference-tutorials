@@ -176,6 +176,6 @@ Root children count: 42
 
 以下教學與本指南所示技巧密切相關，提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [如何渲染 HTML – 完整指南與自訂資源處理器](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [如何在 C# 中儲存 HTML – 使用自訂資源處理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Aspose HTML 中的自訂資源處理器 – 儲存至串流指南](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [如何渲染 HTML – 完整指南與自訂資源處理器](/html/zh-hant/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [如何在 C# 中儲存 HTML – 使用自訂資源處理器的完整指南](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Aspose HTML 中的自訂資源處理器 – 儲存至串流指南](/html/zh-hant/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

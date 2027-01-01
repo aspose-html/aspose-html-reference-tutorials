@@ -254,6 +254,6 @@ verify_pdf(output_pdf)
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать PDF из HTML на Java – Полное пошаговое руководство](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [Создать PDF из HTML на C# – Полное пошаговое руководство](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [Как использовать Aspose.HTML для настройки шрифтов для HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Создать PDF из HTML на Java – Полное пошаговое руководство](/html/ru/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [Создать PDF из HTML на C# – Полное пошаговое руководство](/html/ru/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [Как использовать Aspose.HTML для настройки шрифтов для HTML‑to‑PDF Java](/html/ru/java/configuring-environment/configure-fonts/)

@@ -169,6 +169,6 @@ public class DomManipulation {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [जावा के साथ नया HTML तत्व बनाएं – पूर्ण Aspose.HTML गाइड](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-- [जावा में बॉडी में चाइल्ड जोड़ें – पूर्ण Aspose.HTML ट्यूटोरियल](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
-- [Aspose.HTML for Java के साथ DOM म्यूटेशन ऑब्ज़र्वर का उपयोग करके बॉडी में तत्व जोड़ें](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [जावा के साथ नया HTML तत्व बनाएं – पूर्ण Aspose.HTML गाइड](/html/hi/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [जावा में बॉडी में चाइल्ड जोड़ें – पूर्ण Aspose.HTML ट्यूटोरियल](/html/hi/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
+- [Aspose.HTML for Java के साथ DOM म्यूटेशन ऑब्ज़र्वर का उपयोग करके बॉडी में तत्व जोड़ें](/html/hi/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

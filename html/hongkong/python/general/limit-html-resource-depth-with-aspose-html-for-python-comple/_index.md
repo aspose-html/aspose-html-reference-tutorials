@@ -221,5 +221,5 @@ document.save("YOUR_DIRECTORY/trimmed_output.html")
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上進一步說明。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
+- [Message Handling and Networking in Aspose.HTML for Java](/html/zh-hant/java/message-handling-networking/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/zh-hant/java/data-handling-stream-management/)

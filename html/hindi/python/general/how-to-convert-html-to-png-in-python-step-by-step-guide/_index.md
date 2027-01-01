@@ -293,6 +293,6 @@ verify_png(png_path)
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच का अन्वेषण कर सकें।
 
-- [HTML को PNG में बदलें – पूर्ण Python गाइड](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [HTML को PNG में बदलें Python में – पूर्ण स्ट्रीमिंग सेव गाइड](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [SVG को PNG में बदलें Python में Aspose.HTML का उपयोग करके](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [HTML को PNG में बदलें – पूर्ण Python गाइड](/html/hi/python/general/convert-html-to-png-complete-python-guide/)
+- [HTML को PNG में बदलें Python में – पूर्ण स्ट्रीमिंग सेव गाइड](/html/hi/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [SVG को PNG में बदलें Python में Aspose.HTML का उपयोग करके](/html/hi/python/general/convert-svg-to-png-in-python-using-aspose-html/)

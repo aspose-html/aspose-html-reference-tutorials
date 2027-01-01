@@ -280,6 +280,6 @@ Response.ContentType = "text/html";
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose HTML のカスタムリソースハンドラ – ストリーム保存ガイド](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Aspose HTML 保存オプション: C# で HTML をストリームに保存](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
-- [カスタムリソースハンドラを使用した C# での HTML 保存方法](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
+- [Aspose HTML のカスタムリソースハンドラ – ストリーム保存ガイド](/html/ja/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Aspose HTML 保存オプション: C# で HTML をストリームに保存](/html/ja/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
+- [カスタムリソースハンドラを使用した C# での HTML 保存方法](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)

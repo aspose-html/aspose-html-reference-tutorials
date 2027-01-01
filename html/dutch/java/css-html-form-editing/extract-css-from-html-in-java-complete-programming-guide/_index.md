@@ -204,6 +204,6 @@ Heb je vragen of een lastig HTML‑fragment dat je niet kunt kraken? Laat een re
 
 ## Gerelateerde tutorials
 
-- [Hoe HTML te queryen in Java – Complete tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Hoe CSS toe te voegen – Inline CSS aan HTML‑documenten in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Hoe CSS te bewerken – Geavanceerde externe CSS‑bewerking met Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Hoe HTML te queryen in Java – Complete tutorial](/html/nl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Hoe CSS toe te voegen – Inline CSS aan HTML‑documenten in Aspose.HTML for Java](/html/nl/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hoe CSS te bewerken – Geavanceerde externe CSS‑bewerking met Aspose.HTML for Java](/html/nl/java/editing-html-documents/advanced-external-css-editing/)

@@ -216,6 +216,6 @@ Eksperymentuj z tymi wariantami, aby dopasować je do wymagań Twojego projektu.
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać HTML w C# – Niestandardowe obsługi zasobów i ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [Zapisz HTML do ZIP w C# – Kompletny przykład w pamięci](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [Jak spakować HTML w C# – Kompletny przewodnik krok po kroku](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)
+- [Jak zapisać HTML w C# – Niestandardowe obsługi zasobów i ZIP](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [Zapisz HTML do ZIP w C# – Kompletny przykład w pamięci](/html/pl/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Jak spakować HTML w C# – Kompletny przewodnik krok po kroku](/html/pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)

@@ -259,6 +259,6 @@ Ha bármilyen problémába ütközöl, hagyj megjegyzést alább – jó kódol�
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Egyedi PDF oldalméret - PDF Save Options megadása EPUB‑ról PDF‑re](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [Hogyan ágyazz be betűtípusokat EPUB‑ról PDF‑re konvertáláskor Java‑ban](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [EPUB konvertálása PDF‑re és képekre Aspose.HTML for Java‑val](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Egyedi PDF oldalméret - PDF Save Options megadása EPUB‑ról PDF‑re](/html/hu/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [Hogyan ágyazz be betűtípusokat EPUB‑ról PDF‑re konvertáláskor Java‑ban](/html/hu/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [EPUB konvertálása PDF‑re és képekre Aspose.HTML for Java‑val](/html/hu/java/conversion-epub-to-image-and-pdf/)

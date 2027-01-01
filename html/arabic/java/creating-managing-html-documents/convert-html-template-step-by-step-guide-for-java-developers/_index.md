@@ -273,6 +273,6 @@ public class HtmlTemplateConverter {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [كيفية تحويل HTML إلى MHTML باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [تحويل HTML إلى سلسلة باستخدام Aspose.HTML للـ Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [كيفية تحويل HTML إلى MHTML باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [تحويل HTML إلى سلسلة باستخدام Aspose.HTML للـ Java](/html/ar/java/editing-html-documents/manage-inner-outer-html-properties/)

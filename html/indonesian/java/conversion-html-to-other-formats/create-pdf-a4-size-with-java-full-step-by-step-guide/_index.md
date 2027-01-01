@@ -297,6 +297,6 @@ Silakan bereksperimen, dan jika Anda menemui kendala, tinggalkan komentar di baw
 
 ## Tutorial Terkait
 
-- [Konversi HTML ke PDF di Java – Panduan Langkah‑per‑Langkah dengan Pengaturan Ukuran Halaman](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Sesuaikan Ukuran Halaman PDF dengan Aspose.HTML untuk Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-- [Buat PDF dari HTML – Atur Lembar Gaya Pengguna di Aspose.HTML untuk Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Konversi HTML ke PDF di Java – Panduan Langkah‑per‑Langkah dengan Pengaturan Ukuran Halaman](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Sesuaikan Ukuran Halaman PDF dengan Aspose.HTML untuk Java](/html/id/java/advanced-usage/adjust-pdf-page-size/)
+- [Buat PDF dari HTML – Atur Lembar Gaya Pengguna di Aspose.HTML untuk Java](/html/id/java/configuring-environment/set-user-style-sheet/)

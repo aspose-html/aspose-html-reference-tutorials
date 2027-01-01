@@ -214,6 +214,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.HTMLでHTMLをPDFに変換する – 完全操作ガイド](/html/english/)
-- [JavaでHTMLをPDFに変換する方法 – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [.NETでAspose.HTMLを使用してHTMLをPDFに変換する](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTMLでHTMLをPDFに変換する – 完全操作ガイド](/html/ja/)
+- [JavaでHTMLをPDFに変換する方法 – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [.NETでAspose.HTMLを使用してHTMLをPDFに変換する](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf/)

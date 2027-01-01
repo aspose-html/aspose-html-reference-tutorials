@@ -222,6 +222,6 @@ print(f"Processed HTML saved to {output_path}")
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Пользовательский обработчик ресурсов в Aspose HTML – Руководство по сохранению в поток](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Как упаковать HTML в C# – Загрузка HTML и использование пользовательского обработчика](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
-- [Загрузка HTML по URL в .NET с Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
+- [Пользовательский обработчик ресурсов в Aspose HTML – Руководство по сохранению в поток](/html/ru/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Как упаковать HTML в C# – Загрузка HTML и использование пользовательского обработчика](/html/ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
+- [Загрузка HTML по URL в .NET с Aspose.HTML](/html/ru/net/html-document-manipulation/load-html-using-url/)

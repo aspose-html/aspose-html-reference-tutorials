@@ -235,6 +235,6 @@ Saved inline SVG #3 to inline_svg_3.svg
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करती हैं।
 
-- [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Aspose.HTML के साथ .NET में SVG को इमेज में बदलें](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Aspose.HTML for Java के साथ SVG को XPS में कैसे बदलें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/hi/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Aspose.HTML के साथ .NET में SVG को इमेज में बदलें](/html/hi/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Aspose.HTML for Java के साथ SVG को XPS में कैसे बदलें](/html/hi/java/conversion-html-to-other-formats/convert-svg-to-xps/)

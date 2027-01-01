@@ -263,6 +263,6 @@ for start in range(0, len(svg_nodes), batch_size):
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.HTML for Java में SVG डॉक्यूमेंट सहेजें](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [.NET में Aspose.HTML के साथ SVG को PDF में बदलें](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML for Java में SVG डॉक्यूमेंट सहेजें](/html/hi/java/saving-html-documents/save-svg-document/)
+- [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/hi/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [.NET में Aspose.HTML के साथ SVG को PDF में बदलें](/html/hi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

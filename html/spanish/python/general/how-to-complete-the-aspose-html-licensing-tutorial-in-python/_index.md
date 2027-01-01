@@ -194,6 +194,6 @@ Al seguir estos pasos eliminas las limitaciones de evaluación y desbloqueas el 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Aplicar licencia medida en .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Usar plantillas HTML en .NET con Aspose.HTML](/html/english/net/advanced-features/using-html-templates/)
-- [Cargar HTML usando un servidor remoto en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Aplicar licencia medida en .NET con Aspose.HTML](/html/es/net/licensing-and-initialization/apply-metered-license/)
+- [Usar plantillas HTML en .NET con Aspose.HTML](/html/es/net/advanced-features/using-html-templates/)
+- [Cargar HTML usando un servidor remoto en .NET con Aspose.HTML](/html/es/net/html-document-manipulation/load-html-using-remote-server/)

@@ -291,6 +291,6 @@ PDF generated – license applied successfully!
 
 ## دروس ذات صلة
 
-- [تطبيق رخصة Metered في .NET مع Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [إنشاء HTML من سلسلة في C# – دليل معالج الموارد المخصص](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [تطبيق رخصة Metered في .NET مع Aspose.HTML](/html/ar/net/licensing-and-initialization/apply-metered-license/)
+- [إنشاء HTML من سلسلة في C# – دليل معالج الموارد المخصص](/html/ar/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-file/)

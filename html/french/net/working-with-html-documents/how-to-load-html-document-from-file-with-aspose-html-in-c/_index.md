@@ -223,6 +223,6 @@ Bonne programmation !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Charger du HTML à l'aide d'un serveur distant en .NET avec Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Charger du HTML à l'aide d'une URL en .NET avec Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Charger du HTML à l'aide d'un serveur distant en .NET avec Aspose.HTML](/html/fr/net/html-document-manipulation/load-html-using-remote-server/)
+- [Charger du HTML à l'aide d'une URL en .NET avec Aspose.HTML](/html/fr/net/html-document-manipulation/load-html-using-url/)
+- [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/fr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

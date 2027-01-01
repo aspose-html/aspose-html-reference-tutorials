@@ -198,6 +198,6 @@ Converted: book2.epub → book2.pdf
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как конвертировать EPUB в PDF с Java — используя Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Конвертировать EPUB в PDF в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Конвертировать EPUB в PDF и изображения с Aspose.HTML для Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Как конвертировать EPUB в PDF с Java — используя Aspose.HTML](/html/ru/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Конвертировать EPUB в PDF в .NET с Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Конвертировать EPUB в PDF и изображения с Aspose.HTML для Java](/html/ru/java/conversion-epub-to-image-and-pdf/)

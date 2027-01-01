@@ -191,6 +191,6 @@ md_options.resource_saving_callback = SelectiveEmbedCallback()
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 한 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있도록 돕습니다.
 
-- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET에서 Aspose.HTML을 사용해 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Aspose.HTML을 이용한 Java에서 Markdown을 HTML로 변환](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/ko/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET에서 Aspose.HTML을 사용해 HTML을 Markdown으로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Aspose.HTML을 이용한 Java에서 Markdown을 HTML로 변환](/html/ko/java/conversion-html-to-other-formats/convert-markdown-to-html/)

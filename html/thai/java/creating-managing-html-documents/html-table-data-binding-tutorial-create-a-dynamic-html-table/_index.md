@@ -266,6 +266,6 @@ Feel free to adapt the pattern to other data structures, experiment with additio
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบทางเลือกในโครงการของคุณเอง
 
-- [รวม HTML กับ Json ใน .NET ด้วย Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
-- [รวม HTML กับ XML ใน .NET ด้วย Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
-- [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [รวม HTML กับ Json ใน .NET ด้วย Aspose.HTML](/html/th/net/html-document-manipulation/merge-html-with-json/)
+- [รวม HTML กับ XML ใน .NET ด้วย Aspose.HTML](/html/th/net/html-document-manipulation/merge-html-with-xml/)
+- [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/editing-html-documents/edit-html-document-tree/)

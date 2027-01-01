@@ -312,6 +312,6 @@ HTML successfully saved as ZIP at YOUR_DIRECTORY/output.zip
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [C# 自定义资源处理程序 – 将 HTML 转换为 ZIP 教程](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [如何在 C# 中保存 HTML – 自定义资源处理程序与 ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [如何在 C# 中压缩 HTML – 将 HTML 保存为 Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [C# 自定义资源处理程序 – 将 HTML 转换为 ZIP 教程](/html/zh/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [如何在 C# 中保存 HTML – 自定义资源处理程序与 ZIP](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [如何在 C# 中压缩 HTML – 将 HTML 保存为 Zip](/html/zh/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

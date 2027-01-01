@@ -220,6 +220,6 @@ Seçeneklerle özgürce denemeler yapın ve dönüşüm mantığını kendi iş 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Java'da HTML'yi PDF'ye Dönüştür – PDF Sayfa Boyutunu, Çözünürlüğü Ayarla ve HTML'yi Kaydet](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [HTML'den PDF'ye Öğretici: Web Sayfalarını Java ile PDF'ye Dönüştür](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
-- [html to pdf tutorial: Java'da HTML'yi Tek Satırda PDF'ye Dönüştür](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+- [Java'da HTML'yi PDF'ye Dönüştür – PDF Sayfa Boyutunu, Çözünürlüğü Ayarla ve HTML'yi Kaydet](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [HTML'den PDF'ye Öğretici: Web Sayfalarını Java ile PDF'ye Dönüştür](/html/tr/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
+- [html to pdf tutorial: Java'da HTML'yi Tek Satırda PDF'ye Dönüştür](/html/tr/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)

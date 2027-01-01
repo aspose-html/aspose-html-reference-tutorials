@@ -177,6 +177,6 @@ public class SandboxDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दर्शाए गए तकनीकों पर निर्मित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करती हैं।
 
-- [जावा में हाई DPI रेंडरिंग – कस्टम यूज़र एजेंट के साथ वेबपेज स्क्रीनशॉट कैप्चर करें](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [HTML लोड करना, डिवाइस DPI सेट करना और बैकग्राउंड कलर पढ़ना](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [जावा में HTML फ़ाइल बनाना और नेटवर्क सर्विस सेट अप करना (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [जावा में हाई DPI रेंडरिंग – कस्टम यूज़र एजेंट के साथ वेबपेज स्क्रीनशॉट कैप्चर करें](/html/hi/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [HTML लोड करना, डिवाइस DPI सेट करना और बैकग्राउंड कलर पढ़ना](/html/hi/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [जावा में HTML फ़ाइल बनाना और नेटवर्क सर्विस सेट अप करना (Aspose.HTML)](/html/hi/java/configuring-environment/setup-network-service/)

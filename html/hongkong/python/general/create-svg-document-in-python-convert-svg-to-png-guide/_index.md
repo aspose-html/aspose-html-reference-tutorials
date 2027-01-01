@@ -197,6 +197,6 @@ print("Custom rectangle PNG created.")
 
 以下教學涵蓋與本指南密切相關的主題，建立在此處示範的技巧之上。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [在 Aspose.HTML for Java 中儲存 SVG 文件](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – 使用 Aspose.HTML for Java 將 SVG 轉為影像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [在 .NET 中使用 Aspose.HTML 將 SVG 文件渲染為 PNG](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [在 Aspose.HTML for Java 中儲存 SVG 文件](/html/zh-hant/java/saving-html-documents/save-svg-document/)
+- [svg to png java – 使用 Aspose.HTML for Java 將 SVG 轉為影像](/html/zh-hant/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [在 .NET 中使用 Aspose.HTML 將 SVG 文件渲染為 PNG](/html/zh-hant/net/rendering-html-documents/render-svg-doc-as-png/)

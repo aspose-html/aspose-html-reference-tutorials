@@ -281,6 +281,6 @@ Van még kérdésed vagy egy izgalmas felhasználási eseted? Írj egy megjegyz�
 
 A következő tutorialok szorosan kapcsolódnak a jelen cikkben bemutatott technikákhoz, és lépésről‑lépésre magyarázzák a további API‑funkciók használatát, valamint alternatív megvalósítási megközelítéseket.
 
-- [docx konvertálása png-re – zip archívum létrehozása C# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [Hogyan engedélyezzük az antialiasingot DOCX png/JPG konvertálásakor](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [HTML konvertálása JPEG-re .NET-ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
+- [docx konvertálása png-re – zip archívum létrehozása C# tutorial](/html/hu/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Hogyan engedélyezzük az antialiasingot DOCX png/JPG konvertálásakor](/html/hu/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [HTML konvertálása JPEG-re .NET-ben az Aspose.HTML segítségével](/html/hu/net/html-extensions-and-conversions/convert-html-to-jpeg/)

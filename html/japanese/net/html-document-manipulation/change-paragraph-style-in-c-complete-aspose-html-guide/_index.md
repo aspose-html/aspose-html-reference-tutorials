@@ -261,6 +261,6 @@ Happy coding! 🚀
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.HTML を使用した .NET で URL から HTML をロード](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Aspose.HTML を使用した .NET でリモートサーバーから HTML をロード](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Aspose.HTML を使用した .NET で HTML ドキュメントを非同期にロード](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
+- [Aspose.HTML を使用した .NET で URL から HTML をロード](/html/ja/net/html-document-manipulation/load-html-using-url/)
+- [Aspose.HTML を使用した .NET でリモートサーバーから HTML をロード](/html/ja/net/html-document-manipulation/load-html-using-remote-server/)
+- [Aspose.HTML を使用した .NET で HTML ドキュメントを非同期にロード](/html/ja/net/html-document-manipulation/load-html-doc-asynchronously/)

@@ -249,6 +249,6 @@ Voel je vrij om de snippet aan te passen, je ervaring te delen in de reacties, o
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [hoe een licentie te laden in Aspose.HTML Python – Complete stap‑voor‑stap gids](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [Hoe een Aspose‑licentie in te stellen – Complete Python‑gids](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [Configureer Aspose HTML-licenties in Python – Complete gids](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [hoe een licentie te laden in Aspose.HTML Python – Complete stap‑voor‑stap gids](/html/nl/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Hoe een Aspose‑licentie in te stellen – Complete Python‑gids](/html/nl/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [Configureer Aspose HTML-licenties in Python – Complete gids](/html/nl/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

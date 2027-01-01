@@ -224,6 +224,6 @@ Running `python svg_to_png
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [PythonでSVGをラスタライズする方法 – 完全ガイド](/html/english/python/general/how-to-rasterize-svg-in-python-complete-guide/)
-- [PythonでSVGをPNGに変換 – 高解像度エクスポートガイド](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
-- [PythonでSVGドキュメントを作成 – SVGをPNGに変換ガイド](/html/english/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)
+- [PythonでSVGをラスタライズする方法 – 完全ガイド](/html/ja/python/general/how-to-rasterize-svg-in-python-complete-guide/)
+- [PythonでSVGをPNGに変換 – 高解像度エクスポートガイド](/html/ja/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
+- [PythonでSVGドキュメントを作成 – SVGをPNGに変換ガイド](/html/ja/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)

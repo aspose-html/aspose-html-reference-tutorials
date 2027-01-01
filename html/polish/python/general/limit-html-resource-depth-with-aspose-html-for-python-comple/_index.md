@@ -245,5 +245,5 @@ Miłego kodowania, a w razie problemów zostaw komentarz!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Obsługa wiadomości i sieci w Aspose.HTML dla Javy](/html/english/java/message-handling-networking/)
-- [Obsługa danych i zarządzanie strumieniami w Aspose.HTML dla Javy](/html/english/java/data-handling-stream-management/)
+- [Obsługa wiadomości i sieci w Aspose.HTML dla Javy](/html/pl/java/message-handling-networking/)
+- [Obsługa danych i zarządzanie strumieniami w Aspose.HTML dla Javy](/html/pl/java/data-handling-stream-management/)

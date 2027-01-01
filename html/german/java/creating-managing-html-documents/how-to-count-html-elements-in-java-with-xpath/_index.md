@@ -202,6 +202,6 @@ Fühlen Sie sich frei, mit verschiedenen XPath‑Ausdrücken und Dokumentstruktu
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man HTML in Java parst — Laden, Abfragen & Elemente zählen](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Wie man HTML in Java abfragt — Elemente auswählen, nach Attribut filtern und Text erhalten](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [HTML‑Dokument in Java laden — Kompletter Leitfaden mit XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Wie man HTML in Java parst — Laden, Abfragen & Elemente zählen](/html/de/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Wie man HTML in Java abfragt — Elemente auswählen, nach Attribut filtern und Text erhalten](/html/de/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [HTML‑Dokument in Java laden — Kompletter Leitfaden mit XPath & CSS](/html/de/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)

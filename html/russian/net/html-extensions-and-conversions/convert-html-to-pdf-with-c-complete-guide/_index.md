@@ -244,6 +244,6 @@ class Program
 
 ## Похожие руководства
 
-- [Преобразовать HTML в PDF в .NET с помощью Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Преобразовать EPUB в PDF в .NET с помощью Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Преобразовать SVG в PDF в .NET с помощью Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Преобразовать HTML в PDF в .NET с помощью Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Преобразовать EPUB в PDF в .NET с помощью Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Преобразовать SVG в PDF в .NET с помощью Aspose.HTML](/html/ru/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

@@ -235,6 +235,6 @@ A: 각 `Element`를 얻은 후 `link.attr("href", "newUrl")`를 호출하고, `F
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Java에서 HTML 쿼리하기 – 요소 선택, 속성으로 필터링 및 텍스트 가져오기](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [NodeList Java 반복 – HTML 읽기 및 이미지 src 가져오기](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드하기](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Java에서 HTML 쿼리하기 – 요소 선택, 속성으로 필터링 및 텍스트 가져오기](/html/ko/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [NodeList Java 반복 – HTML 읽기 및 이미지 src 가져오기](/html/ko/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드하기](/html/ko/java/creating-managing-html-documents/load-html-documents-from-file/)

@@ -239,6 +239,6 @@ Grafik boru hattınızı otomatikleştirmeye hazır mısınız? Bugün bir klas�
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [svg to png java – Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Java’da SVG’den PNG Oluşturma – Tam Adım‑Adım Rehber](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
-- [.NET’te Aspose.HTML ile SVG Belgesini PNG Olarak Render Et](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştür](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Java’da SVG’den PNG Oluşturma – Tam Adım‑Adım Rehber](/html/tr/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
+- [.NET’te Aspose.HTML ile SVG Belgesini PNG Olarak Render Et](/html/tr/net/rendering-html-documents/render-svg-doc-as-png/)

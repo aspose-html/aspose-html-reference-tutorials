@@ -232,6 +232,6 @@ Prova det, justera viewport eller user‑agent för att matcha din målgrupp, oc
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man använder Aspose.HTML för att konfigurera typsnitt för HTML‑till‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Skapa PDF från HTML – Ställ in användarstilmall i Aspose.HTML för Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Hur man konverterar HTML till PDF Java – Använda Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hur man använder Aspose.HTML för att konfigurera typsnitt för HTML‑till‑PDF Java](/html/sv/java/configuring-environment/configure-fonts/)
+- [Skapa PDF från HTML – Ställ in användarstilmall i Aspose.HTML för Java](/html/sv/java/configuring-environment/set-user-style-sheet/)
+- [Hur man konverterar HTML till PDF Java – Använda Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -247,6 +247,6 @@ Dále zkuste rozšířit skript o extrakci metadat (název, autor) pomocí `book
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak převést EPUB na PDF pomocí Javy – pomocí Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [Převod EPUB na obrázky pomocí Aspose HTML pro Javu](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Převod EPUB na PDF a obrázky s Aspose.HTML pro Javu](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Jak převést EPUB na PDF pomocí Javy – pomocí Aspose.HTML](/html/cs/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [Převod EPUB na obrázky pomocí Aspose HTML pro Javu](/html/cs/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Převod EPUB na PDF a obrázky s Aspose.HTML pro Javu](/html/cs/java/conversion-epub-to-image-and-pdf/)

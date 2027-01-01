@@ -287,6 +287,6 @@ Kemungkinannya tak terbatas, dan dengan Aspose.HTML Anda memiliki mesin yang kua
 
 ## Tutorial Terkait
 
-- [Cara Render HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Cara Menggunakan Aspose untuk Render HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Cara Render HTML sebagai PNG – Panduan C# Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Cara Render HTML ke PNG dengan Aspose – Panduan Lengkap](/html/id/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Cara Menggunakan Aspose untuk Render HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/id/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cara Render HTML sebagai PNG – Panduan C# Lengkap](/html/id/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

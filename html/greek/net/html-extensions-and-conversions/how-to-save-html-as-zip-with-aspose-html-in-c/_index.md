@@ -217,6 +217,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Αποθηκεύσετε HTML σε C# – Προσαρμοσμένοι Διαχειριστές Πόρων & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [Αποθήκευση HTML σε ZIP σε C# – Πλήρες Παράδειγμα Εν‑Μνήμης](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [Πώς να Συμπιέσετε HTML σε C# – Πλήρης Οδηγός Βήμα‑Βήμα](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)
+- [Πώς να Αποθηκεύσετε HTML σε C# – Προσαρμοσμένοι Διαχειριστές Πόρων & ZIP](/html/el/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [Αποθήκευση HTML σε ZIP σε C# – Πλήρες Παράδειγμα Εν‑Μνήμης](/html/el/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Πώς να Συμπιέσετε HTML σε C# – Πλήρης Οδηγός Βήμα‑Βήμα](/html/el/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)

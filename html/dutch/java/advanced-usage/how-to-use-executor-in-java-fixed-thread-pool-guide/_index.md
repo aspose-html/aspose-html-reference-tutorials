@@ -254,6 +254,6 @@ Veel programmeerplezier, en moge je threads altijd blijven draaien (totdat je ze
 
 ## Gerelateerde tutorials
 
-- [Fixed thread pool java – Parallel HTML Cleaning met ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [Hoe HTML te queryen in Java – Complete tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Hoe Aspose.HTML voor Java te gebruiken - Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Fixed thread pool java – Parallel HTML Cleaning met ExecutorService](/html/nl/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Hoe HTML te queryen in Java – Complete tutorial](/html/nl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Hoe Aspose.HTML voor Java te gebruiken - Mastering HTML5 Canvas Rendering](/html/nl/java/html5-canvas-rendering/html5-canvas/)

@@ -296,6 +296,6 @@ java -jar epub-to-pdf.jar mybook.epub mybook.pdf
 
 ## संबंधित ट्यूटोरियल्स
 
-- [Aspose.HTML for Java के साथ EPUB को PDF और इमेज में बदलें](/html/english/java/conversion-epub-to-image-and-pdf/)
-- [Java में EPUB को PDF में बदलते समय फ़ॉन्ट एम्बेड कैसे करें](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [HTML को PDF में Java – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java के साथ EPUB को PDF और इमेज में बदलें](/html/hi/java/conversion-epub-to-image-and-pdf/)
+- [Java में EPUB को PDF में बदलते समय फ़ॉन्ट एम्बेड कैसे करें](/html/hi/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [HTML को PDF में Java – Aspose.HTML for Java का उपयोग करके](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -196,6 +196,6 @@ Converter.convert(html_path, pdf_path, options)
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代的實作方式。
 
-- [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整步驟指南](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [如何使用 Aspose.HTML 於 Java 轉換 HTML 為 PDF – 設定頁面邊距](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF（Java）](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整步驟指南](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [如何使用 Aspose.HTML 於 Java 轉換 HTML 為 PDF – 設定頁面邊距](/html/zh-hant/java/advanced-usage/css-extensions-adding-title-page-number/)

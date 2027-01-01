@@ -250,6 +250,6 @@ N’hésitez pas à adapter le fragment, partager votre expérience dans les com
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment charger une licence dans Aspose.HTML Python – Guide complet étape par étape](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [Comment définir la licence Aspose – Guide complet Python](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [Configurer la licence Aspose HTML en Python – Guide complet](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [Comment charger une licence dans Aspose.HTML Python – Guide complet étape par étape](/html/fr/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Comment définir la licence Aspose – Guide complet Python](/html/fr/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [Configurer la licence Aspose HTML en Python – Guide complet](/html/fr/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

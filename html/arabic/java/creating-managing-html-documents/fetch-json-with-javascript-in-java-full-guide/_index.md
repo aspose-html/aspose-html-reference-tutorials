@@ -211,6 +211,6 @@ public class JsAsyncExample {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستندات HTML بشكل غير متزامن في Aspose.HTML لـ Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [معالجة أحداث تحميل المستند في Aspose.HTML لـ Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [إنشاء بيئة sandbox لـ HTML في Java – دليل خطوة بخطوة](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [إنشاء مستندات HTML بشكل غير متزامن في Aspose.HTML لـ Java](/html/ar/java/creating-managing-html-documents/create-html-documents-async/)
+- [معالجة أحداث تحميل المستند في Aspose.HTML لـ Java](/html/ar/java/creating-managing-html-documents/handle-document-load-events/)
+- [إنشاء بيئة sandbox لـ HTML في Java – دليل خطوة بخطوة](/html/ar/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

@@ -185,6 +185,6 @@ with open(output_path, "r", encoding="utf-8") as f:
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能をマスターし、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java 用 Aspose.HTML で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET 用 Aspose.HTML で HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Java 用 Aspose.HTML で Markdown を HTML に変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Java 用 Aspose.HTML で HTML を Markdown に変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET 用 Aspose.HTML で HTML を Markdown に変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Java 用 Aspose.HTML で Markdown を HTML に変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)

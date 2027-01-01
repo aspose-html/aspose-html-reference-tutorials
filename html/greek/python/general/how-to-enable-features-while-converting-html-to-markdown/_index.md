@@ -206,6 +206,6 @@ Another paragraph follows without any images or tables.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες λειτουργίες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή HTML σε Markdown στο Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Πώς να Ενεργοποιήσετε JavaScript στο Aspose HTML – Φόρτωση HTML & Λήψη Κειμένου](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Μετατροπή HTML σε Markdown στο Aspose.HTML για Java](/html/el/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/el/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Πώς να Ενεργοποιήσετε JavaScript στο Aspose HTML – Φόρτωση HTML & Λήψη Κειμένου](/html/el/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

@@ -214,6 +214,6 @@ Aspose.HTML 렌더링에서 **안티앨리어싱을 비활성화하는 방법**�
 
 ## 관련 튜토리얼
 
-- [Aspose를 사용한 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Java용 Aspose.HTML를 이용한 HTML5 및 Canvas 렌더링](/html/english/java/html5-canvas-rendering/)
-- [Java용 Aspose.HTML 사용 방법 - HTML5 Canvas 렌더링 마스터](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Aspose를 사용한 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/ko/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Java용 Aspose.HTML를 이용한 HTML5 및 Canvas 렌더링](/html/ko/java/html5-canvas-rendering/)
+- [Java용 Aspose.HTML 사용 방법 - HTML5 Canvas 렌더링 마스터](/html/ko/java/html5-canvas-rendering/html5-canvas/)

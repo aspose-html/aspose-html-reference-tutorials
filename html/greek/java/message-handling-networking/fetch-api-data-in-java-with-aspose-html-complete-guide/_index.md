@@ -266,6 +266,6 @@ await fetch('https://api.example.com/secure', {
 
 ## Σχετικά Tutorials
 
-- [Πώς να Εκτελέσετε JavaScript σε Java – Πλήρης Οδηγός](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Προσθήκη Στοιχείου στο Body με Aspose.HTML για Java χρησιμοποιώντας DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Πώς να Ορίσετε Timeout – Διαχείριση Network Timeout στο Aspose.HTML για Java](/html/english/java/message-handling-networking/network-timeout/)
+- [Πώς να Εκτελέσετε JavaScript σε Java – Πλήρης Οδηγός](/html/el/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Προσθήκη Στοιχείου στο Body με Aspose.HTML για Java χρησιμοποιώντας DOM Mutation Observer](/html/el/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Πώς να Ορίσετε Timeout – Διαχείριση Network Timeout στο Aspose.HTML για Java](/html/el/java/message-handling-networking/network-timeout/)

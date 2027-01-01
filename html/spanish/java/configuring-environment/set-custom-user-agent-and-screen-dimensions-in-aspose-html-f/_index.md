@@ -181,6 +181,6 @@ A continuación, podría explorar **cómo establecer cookies personalizadas** o 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Renderizado de alta DPI en Java – Capturar capturas de pantalla de páginas web con agente de usuario personalizado](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [Cómo cargar HTML, establecer DPI del dispositivo y leer el color de fondo](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Crear archivo HTML Java y configurar el servicio de red (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Renderizado de alta DPI en Java – Capturar capturas de pantalla de páginas web con agente de usuario personalizado](/html/es/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [Cómo cargar HTML, establecer DPI del dispositivo y leer el color de fondo](/html/es/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Crear archivo HTML Java y configurar el servicio de red (Aspose.HTML)](/html/es/java/configuring-environment/setup-network-service/)

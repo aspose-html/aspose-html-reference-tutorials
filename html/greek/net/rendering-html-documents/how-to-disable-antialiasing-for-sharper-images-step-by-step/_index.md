@@ -217,6 +217,6 @@ class SharpImageDemo
 
 ## Σχετικά Μαθήματα
 
-- [Πώς να αποδώσετε HTML σε PNG με Aspose – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML5 και Rendering Canvas με Aspose.HTML για Java](/html/english/java/html5-canvas-rendering/)
-- [Πώς να χρησιμοποιήσετε Aspose.HTML για Java - Κατακτώντας το Rendering Canvas HTML5](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Πώς να αποδώσετε HTML σε PNG με Aspose – Πλήρης Οδηγός](/html/el/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML5 και Rendering Canvas με Aspose.HTML για Java](/html/el/java/html5-canvas-rendering/)
+- [Πώς να χρησιμοποιήσετε Aspose.HTML για Java - Κατακτώντας το Rendering Canvas HTML5](/html/el/java/html5-canvas-rendering/html5-canvas/)

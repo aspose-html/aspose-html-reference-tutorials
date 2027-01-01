@@ -249,6 +249,6 @@ Vous avez d'autres questions sur **Aspose.HTML licensing** ou besoin d'aide pour
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Appliquer une licence mesurée en .NET avec Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Comment définir le délai d’attente dans Aspose.HTML pour le service d’exécution Java](/html/english/java/configuring-environment/configure-runtime-service/)
-- [Créer un fichier HTML Java & configurer le service réseau (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Appliquer une licence mesurée en .NET avec Aspose.HTML](/html/fr/net/licensing-and-initialization/apply-metered-license/)
+- [Comment définir le délai d’attente dans Aspose.HTML pour le service d’exécution Java](/html/fr/java/configuring-environment/configure-runtime-service/)
+- [Créer un fichier HTML Java & configurer le service réseau (Aspose.HTML)](/html/fr/java/configuring-environment/setup-network-service/)

@@ -200,6 +200,6 @@ java -cp "out:libs/*" JsEngineDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、別の実装アプローチを検討したりするのに役立ちます。
 
-- [Java で JavaScript を実行する – 完全ガイド](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [CSS を追加する – Aspose.HTML for Java で HTML ドキュメントにインライン CSS を埋め込む](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [ハンドラを追加する – Aspose.HTML for Java のメッセージハンドリング](/html/english/java/message-handling-networking/custom-message-handler/)
+- [Java で JavaScript を実行する – 完全ガイド](/html/ja/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [CSS を追加する – Aspose.HTML for Java で HTML ドキュメントにインライン CSS を埋め込む](/html/ja/java/editing-html-documents/add-inline-css-html-documents/)
+- [ハンドラを追加する – Aspose.HTML for Java のメッセージハンドリング](/html/ja/java/message-handling-networking/custom-message-handler/)

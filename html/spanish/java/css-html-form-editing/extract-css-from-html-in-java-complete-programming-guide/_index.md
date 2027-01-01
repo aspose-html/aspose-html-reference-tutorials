@@ -203,6 +203,6 @@ Acabamos de recorrer un ejemplo completo, de extremo a extremo, de cómo **extra
 
 ## Tutoriales Relacionados
 
-- [Cómo Consultar HTML en Java – Tutorial Completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Cómo Añadir CSS – CSS Inline a Documentos HTML en Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cómo Editar CSS - Edición Avanzada de CSS Externo con Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Cómo Consultar HTML en Java – Tutorial Completo](/html/es/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Cómo Añadir CSS – CSS Inline a Documentos HTML en Aspose.HTML for Java](/html/es/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cómo Editar CSS - Edición Avanzada de CSS Externo con Aspose.HTML for Java](/html/es/java/editing-html-documents/advanced-external-css-editing/)

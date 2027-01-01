@@ -187,6 +187,6 @@ Dále prozkoumejte související témata, jako je **stream html output** do clou
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak povolit streamování v Aspose HTML pro Python – Kompletní průvodce](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
-- [Jak použít SaveOptions v Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
-- [Jak načíst licenci v Aspose.HTML Python – Kompletní krok‑za‑krokem průvodce](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Jak povolit streamování v Aspose HTML pro Python – Kompletní průvodce](/html/cs/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
+- [Jak použít SaveOptions v Aspose.HTML (Python)](/html/cs/python/general/how-to-use-saveoptions-in-aspose-html-python/)
+- [Jak načíst licenci v Aspose.HTML Python – Kompletní krok‑za‑krokem průvodce](/html/cs/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)

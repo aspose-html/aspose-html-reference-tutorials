@@ -233,6 +233,6 @@ Szczęśliwego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz dokument HTML w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Zapisz dokument HTML do pliku w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Zapisz dokument HTML w Aspose.HTML dla Java](/html/pl/java/saving-html-documents/save-html-document/)
+- [Zapisz dokument HTML do pliku w Aspose.HTML dla Java](/html/pl/java/saving-html-documents/save-html-to-file/)
+- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Java](/html/pl/java/editing-html-documents/edit-html-document-tree/)

@@ -198,6 +198,6 @@ Odtud můžete zkoumat pokročilá témata, jako je vlastní velikost stránky, 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak převést EPUB na PDF pomocí Javy – s použitím Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Převod EPUB na PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Převod EPUB na PDF a obrázky s Aspose.HTML pro Javu](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Jak převést EPUB na PDF pomocí Javy – s použitím Aspose.HTML](/html/cs/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Převod EPUB na PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Převod EPUB na PDF a obrázky s Aspose.HTML pro Javu](/html/cs/java/conversion-epub-to-image-and-pdf/)

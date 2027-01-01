@@ -294,6 +294,6 @@ public class ConvertWithOptions {
 
 ## 関連チュートリアル
 
-- [JavaでHTMLをPDFに変換 – ページサイズ設定付きステップバイステップガイド](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Aspose.HTML for JavaでPDFページサイズを調整](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-- [HTMLからPDFを作成 – Aspose.HTML for Javaでユーザースタイルシートを設定](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [JavaでHTMLをPDFに変換 – ページサイズ設定付きステップバイステップガイド](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Aspose.HTML for JavaでPDFページサイズを調整](/html/ja/java/advanced-usage/adjust-pdf-page-size/)
+- [HTMLからPDFを作成 – Aspose.HTML for Javaでユーザースタイルシートを設定](/html/ja/java/configuring-environment/set-user-style-sheet/)

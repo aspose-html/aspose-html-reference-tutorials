@@ -200,6 +200,6 @@ print(f"Loaded pages: {len(doc.pages)}")
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจคของคุณ
 
-- [วิธีตั้งค่า Timeout – จัดการเวลาเชื่อมต่อเครือข่ายใน Aspose.HTML สำหรับ Java](/html/english/java/message-handling-networking/network-timeout/)
-- [วิธีตั้งค่า Timeout ใน Aspose.HTML สำหรับ Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
-- [วิธีตั้งค่า Charset ใน Aspose.HTML สำหรับ Java](/html/english/java/configuring-environment/set-character-set/)
+- [วิธีตั้งค่า Timeout – จัดการเวลาเชื่อมต่อเครือข่ายใน Aspose.HTML สำหรับ Java](/html/th/java/message-handling-networking/network-timeout/)
+- [วิธีตั้งค่า Timeout ใน Aspose.HTML สำหรับ Java Runtime Service](/html/th/java/configuring-environment/configure-runtime-service/)
+- [วิธีตั้งค่า Charset ใน Aspose.HTML สำหรับ Java](/html/th/java/configuring-environment/set-character-set/)

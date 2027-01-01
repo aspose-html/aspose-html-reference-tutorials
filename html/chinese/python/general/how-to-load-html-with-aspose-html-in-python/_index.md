@@ -264,6 +264,6 @@ python load_html_demo.py
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何在 Java 中解析 HTML – 加载、查询和计数元素](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [在 Aspose.HTML for Java 中处理文档加载事件](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [如何在 Java 中解析 HTML – 加载、查询和计数元素](/html/zh/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/zh/java/editing-html-documents/edit-html-document-tree/)
+- [在 Aspose.HTML for Java 中处理文档加载事件](/html/zh/java/creating-managing-html-documents/handle-document-load-events/)

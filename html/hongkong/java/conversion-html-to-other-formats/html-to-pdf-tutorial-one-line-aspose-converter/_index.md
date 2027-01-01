@@ -232,6 +232,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 以下教學涵蓋與本指南密切相關的主題，並以示範的技術為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 Aspose.HTML for Java 於 Java 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [在 Aspose.HTML 中設定環境 – Java 轉換 HTML 為 PDF](/html/english/java/configuring-environment/)
-- [在 Aspose.HTML for Java 中執行 Web 請求 – 轉換 HTML 為 PDF](/html/english/java/message-handling-networking/web-request-execution/)
+- [如何使用 Aspose.HTML for Java 於 Java 轉換 HTML 為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [在 Aspose.HTML 中設定環境 – Java 轉換 HTML 為 PDF](/html/zh-hant/java/configuring-environment/)
+- [在 Aspose.HTML for Java 中執行 Web 請求 – 轉換 HTML 為 PDF](/html/zh-hant/java/message-handling-networking/web-request-execution/)

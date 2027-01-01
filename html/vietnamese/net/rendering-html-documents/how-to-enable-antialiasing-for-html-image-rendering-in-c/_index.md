@@ -229,6 +229,6 @@ class Program
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách render html thành ảnh với C# – Hướng Dẫn Toàn Diện](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
-- [Tutorial HTML sang Image – Render HTML thành PNG trong C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Cách Sử Dụng Aspose Để Render HTML thành PNG – Hướng Dẫn Từng Bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cách render html thành ảnh với C# – Hướng Dẫn Toàn Diện](/html/vi/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
+- [Tutorial HTML sang Image – Render HTML thành PNG trong C#](/html/vi/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Cách Sử Dụng Aspose Để Render HTML thành PNG – Hướng Dẫn Từng Bước](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

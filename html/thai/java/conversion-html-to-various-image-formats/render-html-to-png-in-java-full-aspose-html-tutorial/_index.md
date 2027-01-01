@@ -262,6 +262,6 @@ A: แน่นอน. Sandbox ทำงานทั้งหมดในหน�
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [HTML to PNG Java - แปลง HTML เป็น PNG ด้วย Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [แปลง HTML เป็น PNG ด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [แปลง HTML เป็น PNG ด้วย Aspose.HTML Message Handlers ใน Java](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML to PNG Java - แปลง HTML เป็น PNG ด้วย Aspose.HTML](/html/th/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [แปลง HTML เป็น PNG ด้วย Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [แปลง HTML เป็น PNG ด้วย Aspose.HTML Message Handlers ใน Java](/html/th/java/configuring-environment/use-message-handlers/)

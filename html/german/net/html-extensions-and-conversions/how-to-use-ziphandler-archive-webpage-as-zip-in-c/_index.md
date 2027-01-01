@@ -234,6 +234,6 @@ Viel Spaß beim Coden, und mögen Ihre ZIP‑Archive stets sauber und vollständ
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Wie man HTML in C# zippt – HTML in ZIP speichern](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Wie man HTML in C# speichert – Komplettanleitung mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Wie man HTML als PNG rendert – Komplettanleitung für C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Wie man HTML in C# zippt – HTML in ZIP speichern](/html/de/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Wie man HTML in C# speichert – Komplettanleitung mit benutzerdefiniertem Ressourcen‑Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Wie man HTML als PNG rendert – Komplettanleitung für C#](/html/de/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

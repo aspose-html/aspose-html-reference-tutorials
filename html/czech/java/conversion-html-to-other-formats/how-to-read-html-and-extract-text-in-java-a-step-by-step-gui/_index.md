@@ -300,6 +300,6 @@ Konzole zobrazí jak jednoduchou extrakci, tak podrobnou
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich vlastních projektech.
 
-- [Jak použít XPath v Javě – Číst HTML a extrahovat text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-- [Jak parsovat HTML v Javě – Extrahovat text z HTML článků](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Extrahovat text z HTML pomocí Javy – Kompletní krok‑za‑krokem průvodce](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
+- [Jak použít XPath v Javě – Číst HTML a extrahovat text](/html/cs/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [Jak parsovat HTML v Javě – Extrahovat text z HTML článků](/html/cs/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Extrahovat text z HTML pomocí Javy – Kompletní krok‑za‑krokem průvodce](/html/cs/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)

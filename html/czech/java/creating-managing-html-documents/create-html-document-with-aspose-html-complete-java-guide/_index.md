@@ -209,6 +209,6 @@ Máte otázky nebo zajímavý případ použití, který byste chtěli sdílet? 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit html dokument v Javě s interním CSS pomocí Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [Jak upravit strom HTML dokumentu v Aspose.HTML pro Javu](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Uložit HTML dokument v Aspose.HTML pro Javu](/html/english/java/saving-html-documents/save-html-document/)
+- [Vytvořit html dokument v Javě s interním CSS pomocí Aspose.HTML](/html/cs/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Jak upravit strom HTML dokumentu v Aspose.HTML pro Javu](/html/cs/java/editing-html-documents/edit-html-document-tree/)
+- [Uložit HTML dokument v Aspose.HTML pro Javu](/html/cs/java/saving-html-documents/save-html-document/)

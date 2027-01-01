@@ -258,6 +258,6 @@ Converter.convert(url, pdfPath);
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。
 
-- [将 HTML 转换为 PDF Java – 在 Aspose.HTML 中配置环境](/html/english/java/configuring-environment/)
-- [如何使用 Aspose.HTML 为 HTML‑to‑PDF Java 配置字体](/html/english/java/configuring-environment/configure-fonts/)
-- [从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [将 HTML 转换为 PDF Java – 在 Aspose.HTML 中配置环境](/html/zh/java/configuring-environment/)
+- [如何使用 Aspose.HTML 为 HTML‑to‑PDF Java 配置字体](/html/zh/java/configuring-environment/configure-fonts/)
+- [从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表](/html/zh/java/configuring-environment/set-user-style-sheet/)

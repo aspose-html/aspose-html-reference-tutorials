@@ -257,6 +257,6 @@ Ha mélyebben szeretnél elmerülni, nézd meg az Aspose dokumentációját a **
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [svg to png java – SVG konvertálása képpé az Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [SVG dokumentumok létrehozása és kezelése az Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Hogyan készítsünk gif‑et HTML‑ből az Aspose.HTML for Java használatával](/html/english/java/converting-html-to-various-image-formats/convert-html-to-gif/)
+- [svg to png java – SVG konvertálása képpé az Aspose.HTML for Java segítségével](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [SVG dokumentumok létrehozása és kezelése az Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Hogyan készítsünk gif‑et HTML‑ből az Aspose.HTML for Java használatával](/html/hu/java/converting-html-to-various-image-formats/convert-html-to-gif/)

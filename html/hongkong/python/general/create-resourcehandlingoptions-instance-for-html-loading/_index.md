@@ -161,6 +161,6 @@ if __name__ == "__main__":
 
 ## 接下來該學什麼？
 
-- [在 C# 中從字串建立 HTML – 自訂資源處理器指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [在 C# 中儲存 HTML – 使用自訂資源處理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [在 .NET 中使用 Aspose.HTML 建立 Stream Provider](/html/english/net/advanced-features/create-stream-provider/)
+- [在 C# 中從字串建立 HTML – 自訂資源處理器指南](/html/zh-hant/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [在 C# 中儲存 HTML – 使用自訂資源處理器的完整指南](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [在 .NET 中使用 Aspose.HTML 建立 Stream Provider](/html/zh-hant/net/advanced-features/create-stream-provider/)

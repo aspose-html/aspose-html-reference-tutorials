@@ -371,6 +371,6 @@ Fühlen Sie sich frei, mit verschiedenen JSON‑Strukturen zu experimentieren, b
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML-Dokument mit Java erstellen – JSON abrufen und Inhalt generieren](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Datenverarbeitung und Stream‑Management in Aspose.HTML für Java](/html/english/java/data-handling-stream-management/)
-- [HTML in Java laden – Schritt‑für‑Schritt‑Anleitung](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [HTML-Dokument mit Java erstellen – JSON abrufen und Inhalt generieren](/html/de/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Datenverarbeitung und Stream‑Management in Aspose.HTML für Java](/html/de/java/data-handling-stream-management/)
+- [HTML in Java laden – Schritt‑für‑Schritt‑Anleitung](/html/de/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)

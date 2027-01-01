@@ -228,6 +228,6 @@ python convert_html_to_markdown.py
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [HTML を Markdown に変換（Python） – リンクと段落を抽出](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
-- [Python で HTML を Markdown に変換 – GitLab 風ガイド](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
-- [Python で HTML を Markdown に変換 – 完全ガイド](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- [HTML を Markdown に変換（Python） – リンクと段落を抽出](/html/ja/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
+- [Python で HTML を Markdown に変換 – GitLab 風ガイド](/html/ja/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
+- [Python で HTML を Markdown に変換 – 完全ガイド](/html/ja/python/general/convert-html-to-markdown-with-python-complete-guide/)

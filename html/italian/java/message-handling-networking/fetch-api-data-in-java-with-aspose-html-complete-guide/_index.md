@@ -265,6 +265,6 @@ Ognuno di questi si basa sulle stesse idee fondamentali: **execute async javascr
 
 ## Tutorial correlati
 
-- [Come eseguire JavaScript in Java – Guida completa](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Aggiungere un elemento al body con Aspose.HTML per Java usando un DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Come impostare il timeout – Gestire il timeout di rete in Aspose.HTML per Java](/html/english/java/message-handling-networking/network-timeout/)
+- [Come eseguire JavaScript in Java – Guida completa](/html/it/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Aggiungere un elemento al body con Aspose.HTML per Java usando un DOM Mutation Observer](/html/it/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Come impostare il timeout – Gestire il timeout di rete in Aspose.HTML per Java](/html/it/java/message-handling-networking/network-timeout/)

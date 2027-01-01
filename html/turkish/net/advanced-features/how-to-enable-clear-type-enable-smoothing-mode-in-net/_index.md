@@ -206,6 +206,6 @@ Aşağıda, yeni bir form sınıfına yapıştırabileceğiniz, kendi içinde b�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [C#'ta Antialiasing'i Etkinleştirme – Kenarları Yumuşatma](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [DOCX'i PNG/JPG'ye Dönüştürürken Antialiasing'i Etkinleştirme](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [HTML'yi PNG Olarak Render Etme – Tam C# Rehberi](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [C#'ta Antialiasing'i Etkinleştirme – Kenarları Yumuşatma](/html/tr/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [DOCX'i PNG/JPG'ye Dönüştürürken Antialiasing'i Etkinleştirme](/html/tr/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [HTML'yi PNG Olarak Render Etme – Tam C# Rehberi](/html/tr/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

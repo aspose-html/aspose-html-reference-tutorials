@@ -295,6 +295,6 @@ public class HtmlJsDemo {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [สร้างเอกสาร HTML ว่างใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [สร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [บันทึกเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-document/)
+- [สร้างเอกสาร HTML ว่างใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/create-empty-html-documents/)
+- [สร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [บันทึกเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/saving-html-documents/save-html-document/)

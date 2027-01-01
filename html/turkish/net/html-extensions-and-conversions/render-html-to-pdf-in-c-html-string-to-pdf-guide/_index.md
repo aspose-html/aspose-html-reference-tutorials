@@ -264,6 +264,6 @@ C: `Open` çağırırken bir temel URI sağlayın, ör. `doc.Open(html, new Uri(
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri içerir.
 
-- [C#’ta HTML Nasıl Kaydedilir – Özel Resource Handler Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Aspose.HTML ile .NET’te HTML’yi PDF’ye Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML ile .NET’te SVG’yi PDF’ye Dönüştür](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [C#’ta HTML Nasıl Kaydedilir – Özel Resource Handler Kullanarak Tam Kılavuz](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Aspose.HTML ile .NET’te HTML’yi PDF’ye Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML ile .NET’te SVG’yi PDF’ye Dönüştür](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

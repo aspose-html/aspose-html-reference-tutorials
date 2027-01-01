@@ -279,6 +279,6 @@ JPEG 대신 PNG를 사용하거나 해상도를 조정하고, 모든 페이지�
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [docx를 png로 변환 – zip 아카이브 만들기 C# 튜토리얼](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [DOCX를 PNG/JPG로 변환할 때 안티앨리어싱 활성화 방법](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Aspose.HTML을 사용한 .NET에서 HTML을 JPEG로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
+- [docx를 png로 변환 – zip 아카이브 만들기 C# 튜토리얼](/html/ko/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [DOCX를 PNG/JPG로 변환할 때 안티앨리어싱 활성화 방법](/html/ko/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Aspose.HTML을 사용한 .NET에서 HTML을 JPEG로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-jpeg/)

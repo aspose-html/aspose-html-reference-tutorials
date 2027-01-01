@@ -251,6 +251,6 @@ Veel plezier met coderen! 🚀
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML laden via URL in .NET met Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [HTML laden via een externe server in .NET met Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [HTML‑documenten asynchroon laden in .NET met Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
+- [HTML laden via URL in .NET met Aspose.HTML](/html/nl/net/html-document-manipulation/load-html-using-url/)
+- [HTML laden via een externe server in .NET met Aspose.HTML](/html/nl/net/html-document-manipulation/load-html-using-remote-server/)
+- [HTML‑documenten asynchroon laden in .NET met Aspose.HTML](/html/nl/net/html-document-manipulation/load-html-doc-asynchronously/)

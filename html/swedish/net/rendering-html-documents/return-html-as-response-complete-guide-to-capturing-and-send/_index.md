@@ -238,6 +238,6 @@ Lycka till med kodandet, och känn dig fri att lämna en kommentar om du stöter
 
 ## Relaterade handledningar
 
-- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Datahantering och strömhantering i Aspose.HTML för Java](/html/english/java/data-handling-stream-management/)
+- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/sv/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/sv/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Datahantering och strömhantering i Aspose.HTML för Java](/html/sv/java/data-handling-stream-management/)

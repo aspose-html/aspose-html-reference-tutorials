@@ -234,6 +234,6 @@ Neváhejte zanechat komentář, pokud narazíte na problém nebo objevíte chytr
 
 ## Související tutoriály
 
-- [Jak uložit HTML v C# – Kompletní průvodce s použitím Custom Resource Handleru](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Vytvořit HTML ze stringu v C# – Průvodce Custom Resource Handlerem](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Jak renderovat HTML jako PNG – Kompletní C# průvodce](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Jak uložit HTML v C# – Kompletní průvodce s použitím Custom Resource Handleru](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Vytvořit HTML ze stringu v C# – Průvodce Custom Resource Handlerem](/html/cs/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Jak renderovat HTML jako PNG – Kompletní C# průvodce](/html/cs/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

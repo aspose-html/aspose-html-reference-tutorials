@@ -244,6 +244,6 @@ Em seguida, explore tópicos relacionados, como **save SVG as PNG** em modo batc
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [svg para png java – Converter SVG para Imagem com Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [svg para png java – Converter SVG para Imagem com Aspose.HTML para Java](/html/pt/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Renderizar documento SVG como PNG no .NET com Aspose.HTML](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Como definir DPI ao converter SVG para PNG com Java](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)
+- [Como definir DPI ao converter SVG para PNG com Java](/html/pt/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)

@@ -281,6 +281,6 @@ Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya bir y
 
 ## İlgili Öğreticiler
 
-- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Stil Verilmiş Metinle HTML Belgesi Oluştur ve PDF Olarak Dışa Aktar – Tam Kılavuz](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Aspose.HTML ile HTML'yi PDF'ye Dönüştür – Tam Manipülasyon Kılavuzu](/html/english/)
+- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Stil Verilmiş Metinle HTML Belgesi Oluştur ve PDF Olarak Dışa Aktar – Tam Kılavuz](/html/tr/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Aspose.HTML ile HTML'yi PDF'ye Dönüştür – Tam Manipülasyon Kılavuzu](/html/tr/)

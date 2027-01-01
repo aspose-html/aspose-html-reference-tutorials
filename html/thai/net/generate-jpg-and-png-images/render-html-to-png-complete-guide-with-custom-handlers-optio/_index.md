@@ -275,6 +275,6 @@ class Program
 
 ## Related Tutorials
 
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/th/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/th/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Create PNG from HTML – Full C# Rendering Guide](/html/th/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

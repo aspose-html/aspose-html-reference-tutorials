@@ -209,6 +209,6 @@ Tiếp theo, hãy khám phá các chủ đề liên quan như **nhúng phông ch
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cách sử dụng Aspose – Chuyển đổi hàng loạt HTML sang PDF trong Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-- [Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn đầy đủ về Manipulation](/html/english/)
+- [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cách sử dụng Aspose – Chuyển đổi hàng loạt HTML sang PDF trong Java](/html/vi/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn đầy đủ về Manipulation](/html/vi/)

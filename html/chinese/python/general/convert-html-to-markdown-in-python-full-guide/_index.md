@@ -254,6 +254,6 @@ python convert_html_to_markdown.py YOUR_DIRECTORY markdown_output
 
 ## 相关教程
 
-- [使用 Aspose.HTML 将 HTML 转换为 Markdown（.NET）](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [使用 Aspose.HTML for Java 将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown 转 HTML（Java）- 使用 Aspose.HTML 转换](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [使用 Aspose.HTML 将 HTML 转换为 Markdown（.NET）](/html/zh/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [使用 Aspose.HTML for Java 将 HTML 转换为 Markdown](/html/zh/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown 转 HTML（Java）- 使用 Aspose.HTML 转换](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html/)

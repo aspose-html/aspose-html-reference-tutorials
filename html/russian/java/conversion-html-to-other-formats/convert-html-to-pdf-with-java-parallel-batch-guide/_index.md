@@ -198,6 +198,6 @@ public class HTMLDocument {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как конвертировать HTML в PDF Java — используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Конвертировать HTML в PDF Java — настройка окружения в Aspose.HTML](/html/english/java/configuring-environment/)
-- [Конвертировать HTML в PDF в Java — пошаговое руководство с настройками размеров страниц](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Как конвертировать HTML в PDF Java — используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Конвертировать HTML в PDF Java — настройка окружения в Aspose.HTML](/html/ru/java/configuring-environment/)
+- [Конвертировать HTML в PDF в Java — пошаговое руководство с настройками размеров страниц](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

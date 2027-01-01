@@ -260,6 +260,6 @@ Converter.convert(url, pdfPath);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή HTML σε PDF Java – Ρύθμιση Περιβάλλοντος στο Aspose.HTML](/html/english/java/configuring-environment/)
-- [Πώς να χρησιμοποιήσετε το Aspose.HTML για τη ρύθμιση γραμματοσειρών για HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Δημιουργία PDF από HTML – Ορισμός Προσαρμοσμένου Φύλλου Στυλ στο Aspose.HTML για Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Μετατροπή HTML σε PDF Java – Ρύθμιση Περιβάλλοντος στο Aspose.HTML](/html/el/java/configuring-environment/)
+- [Πώς να χρησιμοποιήσετε το Aspose.HTML για τη ρύθμιση γραμματοσειρών για HTML‑to‑PDF Java](/html/el/java/configuring-environment/configure-fonts/)
+- [Δημιουργία PDF από HTML – Ορισμός Προσαρμοσμένου Φύλλου Στυλ στο Aspose.HTML για Java](/html/el/java/configuring-environment/set-user-style-sheet/)

@@ -194,6 +194,6 @@ Java ファイルを `src/main/java/` 配下に配置し、`page.html` を `reso
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [HTML ドキュメントのロード（Java） – XPath と CSS を使った完全ガイド](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [NodeList の反復（Java） – HTML を読み込み画像 src を取得](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Java で XPath を使用する方法 – HTML を読み込みテキストを抽出](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [HTML ドキュメントのロード（Java） – XPath と CSS を使った完全ガイド](/html/ja/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [NodeList の反復（Java） – HTML を読み込み画像 src を取得](/html/ja/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Java で XPath を使用する方法 – HTML を読み込みテキストを抽出](/html/ja/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

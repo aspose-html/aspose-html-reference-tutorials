@@ -216,6 +216,6 @@ Aspose.HTML 會串流 SVG 內容，並在每次轉換後釋放資源。對於非
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [svg to png java – 使用 Aspose.HTML for Java 轉換 SVG 為圖像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [在 .NET 中使用 Aspose.HTML 將 SVG 文件渲染為 PNG](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [在 Java 中從 SVG 建立 PNG – 完整步驟指南](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
+- [svg to png java – 使用 Aspose.HTML for Java 轉換 SVG 為圖像](/html/zh-hant/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [在 .NET 中使用 Aspose.HTML 將 SVG 文件渲染為 PNG](/html/zh-hant/net/rendering-html-documents/render-svg-doc-as-png/)
+- [在 Java 中從 SVG 建立 PNG – 完整步驟指南](/html/zh-hant/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)

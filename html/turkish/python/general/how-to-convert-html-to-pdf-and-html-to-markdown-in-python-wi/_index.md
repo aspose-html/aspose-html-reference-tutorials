@@ -272,5 +272,5 @@ Keyifli kodlamalar, ve Python'da Aspose.HTML ile HTML dönüştürmenin sadeliğ
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar sunar.
 
-- [Python'da HTML'yi PDF'ye Dönüştürme – Markdown dışa aktarımıyla tam rehber](/html/english/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
-- [Aspose HTML Dönüştürücü ile Python'da HTML'yi PDF'ye Dönüştürme](/html/english/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)
+- [Python'da HTML'yi PDF'ye Dönüştürme – Markdown dışa aktarımıyla tam rehber](/html/tr/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
+- [Aspose HTML Dönüştürücü ile Python'da HTML'yi PDF'ye Dönüştürme](/html/tr/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)

@@ -279,6 +279,6 @@ Anda kini memiliki fondasi yang kuat untuk tugas **mengonversi template HTML** d
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Dokumen HTML dengan Java – Ambil JSON dan Hasilkan Konten](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Cara Mengonversi HTML ke PDF dengan Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Konversi HTML ke String menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Buat Dokumen HTML dengan Java – Ambil JSON dan Hasilkan Konten](/html/id/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Cara Mengonversi HTML ke PDF dengan Java – Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Konversi HTML ke String menggunakan Aspose.HTML untuk Java](/html/id/java/editing-html-documents/manage-inner-outer-html-properties/)

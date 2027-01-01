@@ -244,6 +244,6 @@ Co dalej? Spróbuj zmienić selektor, aby celować w różne elementy, eksperyme
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i poznać alternatywne podejścia w własnych projektach.
 
-- [Jak dodać CSS – CSS inline do dokumentów HTML w Aspose.HTML dla Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Jak edytować CSS – Zaawansowana edycja zewnętrznego CSS w Aspose.HTML dla Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Utwórz dokument HTML w Javie z wewnętrznym CSS przy użyciu Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Jak dodać CSS – CSS inline do dokumentów HTML w Aspose.HTML dla Java](/html/pl/java/editing-html-documents/add-inline-css-html-documents/)
+- [Jak edytować CSS – Zaawansowana edycja zewnętrznego CSS w Aspose.HTML dla Java](/html/pl/java/editing-html-documents/advanced-external-css-editing/)
+- [Utwórz dokument HTML w Javie z wewnętrznym CSS przy użyciu Aspose.HTML](/html/pl/java/editing-html-documents/implement-internal-css-html-documents/)

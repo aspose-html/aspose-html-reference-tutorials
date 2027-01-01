@@ -231,6 +231,6 @@ Co dál? Zkuste přidat obrázky, tabulky nebo dokonce grafy řízené JavaScrip
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Převod HTML na PDF v Javě – konfigurace prostředí v Aspose.HTML](/html/english/java/configuring-environment/)
-- [Převod HTML na PDF – provádění webových požadavků v Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML for Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Převod HTML na PDF v Javě – konfigurace prostředí v Aspose.HTML](/html/cs/java/configuring-environment/)
+- [Převod HTML na PDF – provádění webových požadavků v Aspose.HTML for Java](/html/cs/java/message-handling-networking/web-request-execution/)

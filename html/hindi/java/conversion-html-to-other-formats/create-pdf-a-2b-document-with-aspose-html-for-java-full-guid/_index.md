@@ -224,6 +224,6 @@ verapdf --format text YOUR_DIRECTORY/invoice_pdfa2b.pdf
 
 निम्नलिखित ट्यूटोरियल्स इस गाइड में दिखाए गए तकनीकों पर आधारित निकट संबंधित विषयों को कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [HTML को PDF में बदलने का तरीका Java – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML से PDF बनाएं – Aspose.HTML for Java में यूज़र स्टाइल शीट सेट करें](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Aspose.HTML for Java का उपयोग करके HTML से PDF बनाएं – सैंडबॉक्स](/html/english/java/configuring-environment/implement-sandboxing/)
+- [HTML को PDF में बदलने का तरीका Java – Aspose.HTML for Java का उपयोग करके](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML से PDF बनाएं – Aspose.HTML for Java में यूज़र स्टाइल शीट सेट करें](/html/hi/java/configuring-environment/set-user-style-sheet/)
+- [Aspose.HTML for Java का उपयोग करके HTML से PDF बनाएं – सैंडबॉक्स](/html/hi/java/configuring-environment/implement-sandboxing/)

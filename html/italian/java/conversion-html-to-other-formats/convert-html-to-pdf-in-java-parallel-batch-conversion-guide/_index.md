@@ -209,6 +209,6 @@ Hai domande su come ottimizzare le prestazioni o aggiungere filigrane? Lascia un
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Convertire HTML in PDF Java – Configurare l'Ambiente in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Come Convertire HTML in PDF Java - Impostare i Margini di Pagina con Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Fixed thread pool java – Pulizia HTML Parallela con ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Convertire HTML in PDF Java – Configurare l'Ambiente in Aspose.HTML](/html/it/java/configuring-environment/)
+- [Come Convertire HTML in PDF Java - Impostare i Margini di Pagina con Aspose.HTML](/html/it/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Fixed thread pool java – Pulizia HTML Parallela con ExecutorService](/html/it/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

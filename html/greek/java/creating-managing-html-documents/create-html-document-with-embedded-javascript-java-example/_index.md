@@ -292,6 +292,6 @@ public class HtmlJsDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικό θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Κενών Εγγράφων HTML στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Δημιουργία Εγγράφων HTML από String στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Αποθήκευση Εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Δημιουργία Κενών Εγγράφων HTML στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Δημιουργία Εγγράφων HTML από String στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Αποθήκευση Εγγράφου HTML στο Aspose.HTML για Java](/html/el/java/saving-html-documents/save-html-document/)

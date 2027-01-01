@@ -264,6 +264,6 @@ A: Absoluut. De sandbox draait volledig in het geheugen; er is geen GUI vereist.
 
 ## Gerelateerde tutorials
 
-- [HTML naar PNG Java - HTML naar PNG converteren met Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [HTML naar PNG converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [HTML naar PNG converteren met Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML naar PNG Java - HTML naar PNG converteren met Aspose.HTML](/html/nl/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [HTML naar PNG converteren met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [HTML naar PNG converteren met Aspose.HTML Message Handlers in Java](/html/nl/java/configuring-environment/use-message-handlers/)

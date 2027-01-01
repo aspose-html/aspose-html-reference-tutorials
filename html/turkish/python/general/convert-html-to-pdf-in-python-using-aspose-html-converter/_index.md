@@ -330,5 +330,5 @@ Kodlamanın tadını çıkarın ve tüm belge‑dönüştürme ihtiyaçlarınız
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan örnekler içerir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri sunar; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.HTML ile HTML’yi PDF’e Dönüştürme – Tam Manipülasyon Kılavuzu](/html/english/)
-- [.NET’te Aspose.HTML ile EPUB’u PDF’e Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Aspose.HTML ile HTML’yi PDF’e Dönüştürme – Tam Manipülasyon Kılavuzu](/html/tr/)
+- [.NET’te Aspose.HTML ile EPUB’u PDF’e Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-epub-to-pdf/)

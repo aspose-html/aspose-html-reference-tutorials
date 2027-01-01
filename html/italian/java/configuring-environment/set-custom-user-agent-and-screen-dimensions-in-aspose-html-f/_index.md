@@ -179,6 +179,6 @@ Buona programmazione!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Rendering ad alta DPI in Java – Cattura screenshot di pagine web con User Agent personalizzato](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [Come caricare HTML, impostare DPI del dispositivo e leggere il colore di sfondo](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Creare file HTML Java e configurare il servizio di rete (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Rendering ad alta DPI in Java – Cattura screenshot di pagine web con User Agent personalizzato](/html/it/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [Come caricare HTML, impostare DPI del dispositivo e leggere il colore di sfondo](/html/it/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Creare file HTML Java e configurare il servizio di rete (Aspose.HTML)](/html/it/java/configuring-environment/setup-network-service/)

@@ -260,6 +260,6 @@ A: 물론입니다. sandbox는 메모리만으로 실행되며 GUI가 필요하�
 
 ## 관련 튜토리얼
 
-- [HTML to PNG Java - Aspose.HTML를 사용해 HTML을 PNG로 변환](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Aspose.HTML for Java를 사용해 HTML을 PNG로 변환](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Java에서 Aspose.HTML 메시지 핸들러를 사용해 HTML을 PNG로 변환](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML to PNG Java - Aspose.HTML를 사용해 HTML을 PNG로 변환](/html/ko/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Aspose.HTML for Java를 사용해 HTML을 PNG로 변환](/html/ko/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Java에서 Aspose.HTML 메시지 핸들러를 사용해 HTML을 PNG로 변환](/html/ko/java/configuring-environment/use-message-handlers/)

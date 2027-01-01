@@ -169,6 +169,6 @@ Następnie, zapoznaj się z powiązanymi tematami, takimi jak **modyfikowanie at
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nowy element html w Javie – Pełny przewodnik Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-- [dołącz dziecko do body w Javie – Pełny samouczek Aspose.HTML](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
-- [Dołącz element do body przy użyciu Aspose.HTML dla Java z obserwatorem mutacji DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Utwórz nowy element html w Javie – Pełny przewodnik Aspose.HTML](/html/pl/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [dołącz dziecko do body w Javie – Pełny samouczek Aspose.HTML](/html/pl/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
+- [Dołącz element do body przy użyciu Aspose.HTML dla Java z obserwatorem mutacji DOM](/html/pl/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

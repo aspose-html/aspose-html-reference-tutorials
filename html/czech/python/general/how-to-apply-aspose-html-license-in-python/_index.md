@@ -250,6 +250,6 @@ Neváhejte upravit úryvek, podělit se o své zkušenosti v komentářích nebo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [jak načíst licenci v Aspose.HTML Python – Kompletní krok‑za‑krokem průvodce](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [Jak nastavit licenci Aspose – Kompletní průvodce pro Python](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [Konfigurace licencování Aspose HTML v Pythonu – Kompletní průvodce](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [jak načíst licenci v Aspose.HTML Python – Kompletní krok‑za‑krokem průvodce](/html/cs/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Jak nastavit licenci Aspose – Kompletní průvodce pro Python](/html/cs/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [Konfigurace licencování Aspose HTML v Pythonu – Kompletní průvodce](/html/cs/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

@@ -239,6 +239,6 @@ Format: PNG, Size: (1500, 1500), Mode: RGBA
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [svg to png java – Μετατροπή SVG σε εικόνα με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Δημιουργία PNG από SVG σε Java – Πλήρης Οδηγός Βήμα‑βήμα](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
-- [Απόδοση εγγράφου SVG ως PNG σε .NET με Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – Μετατροπή SVG σε εικόνα με Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Δημιουργία PNG από SVG σε Java – Πλήρης Οδηγός Βήμα‑βήμα](/html/el/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
+- [Απόδοση εγγράφου SVG ως PNG σε .NET με Aspose.HTML](/html/el/net/rendering-html-documents/render-svg-doc-as-png/)

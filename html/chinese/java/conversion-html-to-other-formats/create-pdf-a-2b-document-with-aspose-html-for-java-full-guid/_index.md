@@ -222,6 +222,6 @@ verapdf --format text YOUR_DIRECTORY/invoice_pdfa2b.pdf
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方案。每篇资源都提供完整的可运行代码示例以及逐步解释。
 
-- [如何将 HTML 转换为 PDF（Java）– 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [使用 Aspose.HTML for Java 从 HTML 创建 PDF – 沙盒](/html/english/java/configuring-environment/implement-sandboxing/)
+- [如何将 HTML 转换为 PDF（Java）– 使用 Aspose.HTML for Java](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表](/html/zh/java/configuring-environment/set-user-style-sheet/)
+- [使用 Aspose.HTML for Java 从 HTML 创建 PDF – 沙盒](/html/zh/java/configuring-environment/implement-sandboxing/)

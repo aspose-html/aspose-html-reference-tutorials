@@ -261,6 +261,6 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 
 以下教學與本篇內容密切相關，能在此基礎上延伸技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並探索在專案中實作的其他方式。
 
-- [如何在 Aspose.HTML for Java 中加入 CSS – 內嵌 CSS 到 HTML 文件](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [如何編輯 CSS – 使用 Aspose.HTML for Java 進行進階外部 CSS 編輯](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [如何編輯 HTML 文件樹 – Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [如何在 Aspose.HTML for Java 中加入 CSS – 內嵌 CSS 到 HTML 文件](/html/zh-hant/java/editing-html-documents/add-inline-css-html-documents/)
+- [如何編輯 CSS – 使用 Aspose.HTML for Java 進行進階外部 CSS 編輯](/html/zh-hant/java/editing-html-documents/advanced-external-css-editing/)
+- [如何編輯 HTML 文件樹 – Aspose.HTML for Java](/html/zh-hant/java/editing-html-documents/edit-html-document-tree/)

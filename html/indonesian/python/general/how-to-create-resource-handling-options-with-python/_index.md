@@ -178,6 +178,6 @@ Silakan sesuaikan potongan kode dengan alur kerja Anda dan bagikan temuan Anda k
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Cara Mengompres HTML di C# – Tutorial Penangan Sumber Daya Kustom](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
-- [Cara membuat penangan skema kustom dengan Aspose.HTML untuk Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
+- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cara Mengompres HTML di C# – Tutorial Penangan Sumber Daya Kustom](/html/id/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
+- [Cara membuat penangan skema kustom dengan Aspose.HTML untuk Java](/html/id/java/custom-schema-message-handling/custom-schema-message-handler/)

@@ -281,6 +281,6 @@ Most már van egy kipróbált recepted a **HTML PDF-re konvertálásához** Java
 
 ## Mit kellene legközelebb tanulnod?
 
-- [Hogyan konvertáljunk HTML-t PDF-re Java – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML PDF-re konvertálás Java – Környezet beállítása az Aspose.HTML-ben](/html/english/java/configuring-environment/)
-- [HTML PDF-re konvertálás Java-ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Hogyan konvertáljunk HTML-t PDF-re Java – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML PDF-re konvertálás Java – Környezet beállítása az Aspose.HTML-ben](/html/hu/java/configuring-environment/)
+- [HTML PDF-re konvertálás Java-ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

@@ -212,6 +212,6 @@ Exécutez le programme (`dotnet run`) et vous verrez le PNG apparaître dans le 
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Comment rendre du HTML en PNG avec Aspose – Guide complet](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Rendre du HTML en PNG sous .NET avec Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/fr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Comment rendre du HTML en PNG avec Aspose – Guide complet](/html/fr/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Rendre du HTML en PNG sous .NET avec Aspose.HTML](/html/fr/net/rendering-html-documents/render-html-as-png/)

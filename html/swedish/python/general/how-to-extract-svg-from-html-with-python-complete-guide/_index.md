@@ -257,6 +257,6 @@ Var och en av dessa ämnen berör våra sekundära nyckelord—**read HTML docum
 
 ## Vad bör du lära dig härnäst?
 
-- [Spara SVG-dokument i Aspose.HTML för Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Hur man konverterar SVG till XPS med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Spara SVG-dokument i Aspose.HTML för Java](/html/sv/java/saving-html-documents/save-svg-document/)
+- [Hur man konverterar SVG till XPS med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Rendera ett SVG-dokument i PNG-format i .NET med Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)

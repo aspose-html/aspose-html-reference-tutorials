@@ -309,6 +309,6 @@ public class HtmlJsDemo {
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear documentos HTML vacíos en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Crear documentos HTML a partir de una cadena en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Guardar documento HTML en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Crear documentos HTML vacíos en Aspose.HTML para Java](/html/es/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Crear documentos HTML a partir de una cadena en Aspose.HTML para Java](/html/es/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Guardar documento HTML en Aspose.HTML para Java](/html/es/java/saving-html-documents/save-html-document/)

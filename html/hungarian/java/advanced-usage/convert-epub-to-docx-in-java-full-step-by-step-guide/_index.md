@@ -216,6 +216,6 @@ Ha megnyitod a Word fájlt és megnyomod a `Ctrl+End`‑et, a legutolsó fejezet
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk EPUB‑ot PDF‑re Java‑val – Aspose.HTML használatával](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Aspose HTML Java – EPUB‑t XPS‑re konvertálás útmutató](/html/english/java/converting-epub-to-xps/)
-- [EPUB konvertálása képekké az Aspose HTML for Java segítségével](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Hogyan konvertáljunk EPUB‑ot PDF‑re Java‑val – Aspose.HTML használatával](/html/hu/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Aspose HTML Java – EPUB‑t XPS‑re konvertálás útmutató](/html/hu/java/converting-epub-to-xps/)
+- [EPUB konvertálása képekké az Aspose HTML for Java segítségével](/html/hu/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

@@ -262,6 +262,6 @@ Dzięki tym elementom możesz automatyzować potoki przetwarzania HTML, generowa
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ładować HTML w Javie – Przewodnik krok po kroku](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [Jak włączyć JavaScript w Aspose HTML – Ładowanie HTML i pobieranie tekstu](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Tworzenie dokumentu html w Javie z wewnętrznym CSS przy użyciu Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Jak ładować HTML w Javie – Przewodnik krok po kroku](/html/pl/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Jak włączyć JavaScript w Aspose HTML – Ładowanie HTML i pobieranie tekstu](/html/pl/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Tworzenie dokumentu html w Javie z wewnętrznym CSS przy użyciu Aspose.HTML](/html/pl/java/editing-html-documents/implement-internal-css-html-documents/)

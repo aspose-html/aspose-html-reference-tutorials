@@ -273,6 +273,6 @@ if __name__ == "__main__":
 
 以下教程与本指南紧密相关，能够帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。每篇资源都包含完整可运行的代码示例和逐步解释。
 
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Save SVG Document in Aspose.HTML for Java](/html/zh/java/saving-html-documents/save-svg-document/)
+- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/zh/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/zh/java/conversion-html-to-other-formats/convert-svg-to-xps/)

@@ -223,6 +223,6 @@ public class ComputedStyleExample {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง.
 
-- [วิธีแก้ไขโครงสร้างต้นไม้ของ HTML Document ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [จัดการเหตุการณ์การโหลดเอกสารใน Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [บันทึก HTML Document ใน Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
+- [วิธีแก้ไขโครงสร้างต้นไม้ของ HTML Document ใน Aspose.HTML for Java](/html/th/java/editing-html-documents/edit-html-document-tree/)
+- [จัดการเหตุการณ์การโหลดเอกสารใน Aspose.HTML for Java](/html/th/java/creating-managing-html-documents/handle-document-load-events/)
+- [บันทึก HTML Document ใน Aspose.HTML for Java](/html/th/java/saving-html-documents/save-html-document/)

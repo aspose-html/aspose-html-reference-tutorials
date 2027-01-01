@@ -259,6 +259,6 @@ Van kérdésed vagy bonyolult CSP‑szcenáriód? Írj egy megjegyzést alább, 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [PDF létrehozása HTML‑ből Aspose.HTML for Java használatával – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Üres HTML dokumentumok létrehozása Aspose.HTML for Java‑ban](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [HTML dokumentumok létrehozása sztringből Aspose.HTML for Java‑ban](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [PDF létrehozása HTML‑ből Aspose.HTML for Java használatával – Sandbox](/html/hu/java/configuring-environment/implement-sandboxing/)
+- [Üres HTML dokumentumok létrehozása Aspose.HTML for Java‑ban](/html/hu/java/creating-managing-html-documents/create-empty-html-documents/)
+- [HTML dokumentumok létrehozása sztringből Aspose.HTML for Java‑ban](/html/hu/java/creating-managing-html-documents/create-html-documents-from-string/)

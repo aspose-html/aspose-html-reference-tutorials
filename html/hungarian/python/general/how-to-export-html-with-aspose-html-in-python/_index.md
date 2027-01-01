@@ -254,6 +254,6 @@ Próbáld ki, finomítsd a beállításokat a projekted igényeihez, és megtapa
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML konvertálása PDF‑re az Aspose.HTML‑del – Teljes manipulációs útmutató](/html/english/)
+- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Aspose.HTML for Java használata](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML konvertálása PDF‑re az Aspose.HTML‑del – Teljes manipulációs útmutató](/html/hu/)

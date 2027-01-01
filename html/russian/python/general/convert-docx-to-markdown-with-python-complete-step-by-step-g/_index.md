@@ -233,6 +233,6 @@ A: Оберните вызов `convert_docx_to_markdown` в цикл `for`, к�
 
 ## Что стоит изучить дальше?
 
-- [Markdown в HTML Java – Конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Конвертировать HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [convert docx to png – создать zip‑архив c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Markdown в HTML Java – Конвертация с Aspose.HTML](/html/ru/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Конвертировать HTML в Markdown в Aspose.HTML для Java](/html/ru/java/saving-html-documents/convert-html-to-markdown/)
+- [convert docx to png – создать zip‑архив c# tutorial](/html/ru/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

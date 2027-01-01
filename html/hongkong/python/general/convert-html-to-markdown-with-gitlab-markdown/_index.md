@@ -190,6 +190,6 @@ open preview.html   # macOS; use your OS’s default browser command
 
 以下教學與本篇內容緊密相關，能進一步擴展你在不同平台的應用技巧。每篇皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能與替代實作方式。
 
-- [將 HTML 轉換為 Markdown（Aspose.HTML for Java）](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET 版將 HTML 轉換為 Markdown（Aspose.HTML）](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown 轉 HTML（Java） – 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [將 HTML 轉換為 Markdown（Aspose.HTML for Java）](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET 版將 HTML 轉換為 Markdown（Aspose.HTML）](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown 轉 HTML（Java） – 使用 Aspose.HTML](/html/zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-html/)

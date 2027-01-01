@@ -358,6 +358,6 @@ fetch('/api/persons')
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java で HTML ドキュメントを作成 – JSON を取得してコンテンツを生成](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Aspose.HTML for Java におけるデータ処理とストリーム管理](/html/english/java/data-handling-stream-management/)
-- [Java で HTML をロードする方法 – ステップバイステップガイド](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Java で HTML ドキュメントを作成 – JSON を取得してコンテンツを生成](/html/ja/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Aspose.HTML for Java におけるデータ処理とストリーム管理](/html/ja/java/data-handling-stream-management/)
+- [Java で HTML をロードする方法 – ステップバイステップガイド](/html/ja/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)

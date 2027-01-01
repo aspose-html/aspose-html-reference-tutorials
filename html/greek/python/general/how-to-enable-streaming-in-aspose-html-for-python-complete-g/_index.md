@@ -150,6 +150,6 @@ save_opts.resource_handling_options = resource_opts
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Αποθήκευση εγγράφου HTML σε αρχείο στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Πώς να επεξεργαστείτε το δέντρο εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Αποθήκευση εγγράφου HTML στο Aspose.HTML για Java](/html/el/java/saving-html-documents/save-html-document/)
+- [Αποθήκευση εγγράφου HTML σε αρχείο στο Aspose.HTML για Java](/html/el/java/saving-html-documents/save-html-to-file/)
+- [Πώς να επεξεργαστείτε το δέντρο εγγράφου HTML στο Aspose.HTML για Java](/html/el/java/editing-html-documents/edit-html-document-tree/)

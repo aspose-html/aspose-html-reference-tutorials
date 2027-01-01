@@ -257,6 +257,6 @@ Jeśli chcesz pogłębić temat, zajrzyj do dokumentacji Aspose dotyczącej **co
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkryć alternatywne podejścia w własnych projektach.
 
-- [svg to png java – Konwertuj SVG na obraz przy użyciu Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Tworzenie i zarządzanie dokumentami SVG w Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Jak utworzyć gif z html przy użyciu Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-gif/)
+- [svg to png java – Konwertuj SVG na obraz przy użyciu Aspose.HTML for Java](/html/pl/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Tworzenie i zarządzanie dokumentami SVG w Aspose.HTML for Java](/html/pl/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Jak utworzyć gif z html przy użyciu Aspose.HTML for Java](/html/pl/java/converting-html-to-various-image-formats/convert-html-to-gif/)

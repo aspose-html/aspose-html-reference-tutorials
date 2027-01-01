@@ -253,6 +253,6 @@ python export_html.py
 
 ## 相關教學
 
-- [如何將 HTML 轉換為 PDF（Java） – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [使用 Aspose.HTML 將 HTML 轉換為 PDF – 完整操作指南](/html/english/)
+- [如何將 HTML 轉換為 PDF（Java） – 使用 Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟指南](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [使用 Aspose.HTML 將 HTML 轉換為 PDF – 完整操作指南](/html/zh-hant/)

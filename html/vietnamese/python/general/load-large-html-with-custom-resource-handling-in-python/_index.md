@@ -223,6 +223,6 @@ Chúc bạn lập trình vui vẻ, và tận hưởng lợi ích về hiệu nă
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trình xử lý tài nguyên tùy chỉnh trong Aspose HTML – Hướng dẫn Lưu vào Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Cách nén HTML trong C# – Tải HTML & Sử dụng Trình xử lý tùy chỉnh](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
-- [Tải HTML bằng URL trong .NET với Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
+- [Trình xử lý tài nguyên tùy chỉnh trong Aspose HTML – Hướng dẫn Lưu vào Stream](/html/vi/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Cách nén HTML trong C# – Tải HTML & Sử dụng Trình xử lý tùy chỉnh](/html/vi/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
+- [Tải HTML bằng URL trong .NET với Aspose.HTML](/html/vi/net/html-document-manipulation/load-html-using-url/)

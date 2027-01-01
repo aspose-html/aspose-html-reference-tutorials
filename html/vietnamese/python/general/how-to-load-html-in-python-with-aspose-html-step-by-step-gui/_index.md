@@ -264,6 +264,6 @@ Chúc lập trình vui vẻ!
 
 Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tải HTML trong Java – Hướng dẫn từng bước](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [Cách bật JavaScript trong Aspose HTML – Tải HTML & Lấy Văn bản](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Tạo tài liệu html java với CSS nội bộ bằng Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Cách tải HTML trong Java – Hướng dẫn từng bước](/html/vi/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Cách bật JavaScript trong Aspose HTML – Tải HTML & Lấy Văn bản](/html/vi/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Tạo tài liệu html java với CSS nội bộ bằng Aspose.HTML](/html/vi/java/editing-html-documents/implement-internal-css-html-documents/)

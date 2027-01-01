@@ -263,6 +263,6 @@ Miłego kodowania i śmiało eksperymentuj z różnymi selektorami oraz właści
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak uzyskać CSS w Javie – Pobieranie obliczonego stylu z Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
-- [jak odczytać css w Javie – Kompletny przewodnik z Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
-- [Pobierz obliczony styl Java – Wyodrębnij kolor tła z HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [Jak uzyskać CSS w Javie – Pobieranie obliczonego stylu z Aspose.HTML](/html/pl/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
+- [jak odczytać css w Javie – Kompletny przewodnik z Aspose.HTML](/html/pl/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
+- [Pobierz obliczony styl Java – Wyodrębnij kolor tła z HTML](/html/pl/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)

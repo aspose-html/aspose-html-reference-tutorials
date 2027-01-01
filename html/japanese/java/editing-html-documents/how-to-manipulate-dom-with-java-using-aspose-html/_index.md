@@ -315,6 +315,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java DOM で子要素を追加する方法 – 完全な Aspose.HTML ガイド](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-- [Java で JavaScript を有効にする方法 – 完全な Aspose.HTML ガイド](/html/english/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
-- [Aspose.HTML for Java を使用した HTML 編集方法](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Java DOM で子要素を追加する方法 – 完全な Aspose.HTML ガイド](/html/ja/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [Java で JavaScript を有効にする方法 – 完全な Aspose.HTML ガイド](/html/ja/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
+- [Aspose.HTML for Java を使用した HTML 編集方法](/html/ja/java/editing-html-documents/advanced-html-document-tree-editing/)

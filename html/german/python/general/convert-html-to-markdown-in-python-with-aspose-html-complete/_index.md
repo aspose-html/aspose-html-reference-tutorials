@@ -171,6 +171,6 @@ Als Nächstes können Sie verwandte Themen erkunden, etwa **HTML in andere Ausga
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [HTML in Markdown mit Aspose.HTML für Java konvertieren](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML in Markdown mit .NET und Aspose.HTML konvertieren](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown zu HTML in Java – Konvertierung mit Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML in Markdown mit Aspose.HTML für Java konvertieren](/html/de/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML in Markdown mit .NET und Aspose.HTML konvertieren](/html/de/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown zu HTML in Java – Konvertierung mit Aspose.HTML](/html/de/java/conversion-html-to-other-formats/convert-markdown-to-html/)

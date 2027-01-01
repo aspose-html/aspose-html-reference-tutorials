@@ -188,6 +188,6 @@ A: 每个产品都有各自的环境变量（`ASPOSE_PDF_LICENSE_PATH`、`ASPOSE
 
 ## 相关教程
 
-- [在 .NET 中使用 Aspose.HTML 应用计量许可证](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [如何在 Aspose.HTML 的 Java 运行时服务中设置超时](/html/english/java/configuring-environment/configure-runtime-service/)
+- [在 .NET 中使用 Aspose.HTML 应用计量许可证](/html/zh/net/licensing-and-initialization/apply-metered-license/)
+- [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/zh/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何在 Aspose.HTML 的 Java 运行时服务中设置超时](/html/zh/java/configuring-environment/configure-runtime-service/)

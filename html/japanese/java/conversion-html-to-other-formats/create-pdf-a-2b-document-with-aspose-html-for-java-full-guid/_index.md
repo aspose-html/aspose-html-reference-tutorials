@@ -223,6 +223,6 @@ verapdf --format text YOUR_DIRECTORY/invoice_pdfa2b.pdf
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自プロジェクトで試したりするのに役立ちます。
 
-- [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML から PDF を作成 – Aspose.HTML for Java でユーザースタイルシートを設定](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Aspose.HTML for Java を使用した HTML から PDF の作成 – サンドボックス](/html/english/java/configuring-environment/implement-sandboxing/)
+- [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML から PDF を作成 – Aspose.HTML for Java でユーザースタイルシートを設定](/html/ja/java/configuring-environment/set-user-style-sheet/)
+- [Aspose.HTML for Java を使用した HTML から PDF の作成 – サンドボックス](/html/ja/java/configuring-environment/implement-sandboxing/)

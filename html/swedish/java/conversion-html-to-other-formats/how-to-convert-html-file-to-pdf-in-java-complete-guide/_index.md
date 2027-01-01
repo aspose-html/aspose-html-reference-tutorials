@@ -236,6 +236,6 @@ Har du frågor eller vill dela med dig av ett smart knep? Lämna en kommentar ne
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera HTML till PDF Java – Konfigurera miljö i Aspose.HTML](/html/english/java/configuring-environment/)
-- [Skapa PDF från HTML – Ange användar‑stilmall i Aspose.HTML för Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Ställ in PDF‑sidstorlek – Konvertera HTML till PDF i Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Konvertera HTML till PDF Java – Konfigurera miljö i Aspose.HTML](/html/sv/java/configuring-environment/)
+- [Skapa PDF från HTML – Ange användar‑stilmall i Aspose.HTML för Java](/html/sv/java/configuring-environment/set-user-style-sheet/)
+- [Ställ in PDF‑sidstorlek – Konvertera HTML till PDF i Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
