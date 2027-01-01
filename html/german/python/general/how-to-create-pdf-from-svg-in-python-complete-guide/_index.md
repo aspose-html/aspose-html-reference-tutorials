@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Erstelle PDF aus SVG mit Python in wenigen Minuten. Lerne, SVG in PDF

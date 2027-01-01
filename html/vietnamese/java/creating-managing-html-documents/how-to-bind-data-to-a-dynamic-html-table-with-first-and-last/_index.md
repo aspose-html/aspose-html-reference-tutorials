@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: cách ràng buộc dữ liệu trong bảng HTML động – học cách tạo các dòng bảng

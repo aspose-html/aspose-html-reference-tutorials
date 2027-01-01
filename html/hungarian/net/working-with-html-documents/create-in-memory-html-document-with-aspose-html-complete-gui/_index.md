@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Hozzon létre memóriában tárolt HTML dokumentumot, és konvertálja az HTML-t

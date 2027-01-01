@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: HTML을 PDF 또는 Markdown으로 변환할 때 리소스를 제한하는 방법. PDF 내보내기, HTML에서 링크 추출, 그리고

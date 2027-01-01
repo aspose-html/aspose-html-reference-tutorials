@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Wie man HTML‑Überschriften mit Python ein Präfix hinzufügt. Lernen Sie,

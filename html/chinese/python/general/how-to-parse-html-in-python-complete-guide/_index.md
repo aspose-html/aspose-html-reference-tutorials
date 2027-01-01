@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: 如何快速在 Python 中解析 HTML——加载 HTML 文件，使用 CSS 选择器，并通过 XPath contains 示例提取

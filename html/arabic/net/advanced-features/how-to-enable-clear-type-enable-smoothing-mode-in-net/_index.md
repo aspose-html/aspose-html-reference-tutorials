@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: تعلم كيفية تمكين Clear Type في .NET وتفعيل وضع التنعيم للحصول على نص

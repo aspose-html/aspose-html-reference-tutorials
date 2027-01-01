@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Узнайте, как быстро преобразовать HTML в PNG. В этом руководстве также

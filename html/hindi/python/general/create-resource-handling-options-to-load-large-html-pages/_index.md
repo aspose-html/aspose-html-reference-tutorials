@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: संसाधन प्रबंधन विकल्प बनाएं ताकि बड़े HTML पेज फ़ाइलों को कुशलतापूर्वक

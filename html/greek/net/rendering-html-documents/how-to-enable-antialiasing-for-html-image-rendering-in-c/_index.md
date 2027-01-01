@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Πώς να ενεργοποιήσετε την εξομάλυνση (antialiasing) για την απόδοση εικόνας

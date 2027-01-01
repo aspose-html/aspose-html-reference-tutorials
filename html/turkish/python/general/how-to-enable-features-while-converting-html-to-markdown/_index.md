@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Python kullanarak HTML'yi Markdown'a dönüştürürken özellikleri nasıl

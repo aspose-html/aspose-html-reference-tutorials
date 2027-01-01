@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Konwertuj HTML do PDF przy użyciu ExecutorService w Javie. Dowiedz się,

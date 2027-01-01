@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: แปลง markdown เป็น PDF อย่างง่ายด้วย Java โดยใช้ Aspose.HTML. เรียนรู้วิธีบันทึก

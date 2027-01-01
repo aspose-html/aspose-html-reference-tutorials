@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Jak wyodrębnić ikony z pliku HTML przy użyciu Pythona. Dowiedz się, jak

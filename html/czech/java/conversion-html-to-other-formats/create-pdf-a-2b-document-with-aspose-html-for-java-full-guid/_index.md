@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Vytvořte dokument PDF/A‑2b pomocí Aspose HTML pro Javu. Naučte se krok

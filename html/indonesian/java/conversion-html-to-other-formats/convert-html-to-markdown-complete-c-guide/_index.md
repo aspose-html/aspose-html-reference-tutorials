@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: Panduan konversi Html ke markdown c# menunjukkan cara memuat dokumen

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: PythonでHTMLファイルを解析し、ファイルからHTMLドキュメントを読み込み、文字列からHTMLドキュメントを作成する、シンプルで実行可能なコード。

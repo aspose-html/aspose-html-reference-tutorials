@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: जावा का उपयोग करके मार्कडाउन को पीडीएफ में बदलें। एक सरल लाइब्रेरी के

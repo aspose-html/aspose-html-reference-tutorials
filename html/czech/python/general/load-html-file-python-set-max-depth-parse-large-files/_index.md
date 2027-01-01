@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Načtěte HTML soubor v Pythonu s omezením maximální hloubky pro efektivní

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: 学习如何使用简洁的 Python 脚本从 HTML 保存 SVG、将 HTML 转换为 SVG，以及从网页中提取 SVG。

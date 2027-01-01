@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: html till pdf‑handledning som visar hur man sparar html som pdf, konverterar

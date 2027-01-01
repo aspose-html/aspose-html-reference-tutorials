@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Comment activer le streaming pour la conversion d'HTML volumineux en

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Python에서 HTML을 로드하고, id로 요소를 가져오며, 파일에서 텍스트를 추출하는 방법을 배워보세요. 이 실용적인 튜토리얼은

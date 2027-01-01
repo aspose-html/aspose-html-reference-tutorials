@@ -289,4 +289,4 @@ Om du stötte på några problem eller har idéer för vidare förbättringar—
 
 - [Konvertera Html till Png Batchkonverteringsguide](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Konvertera Html till Webp Komplett Java‑guide med Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [Konvertera Html till Pdf i Java Parallell Fast Trådpoolsguide](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Konvertera Html till Pdf i Java Parallell Fast Trådpoolsguide

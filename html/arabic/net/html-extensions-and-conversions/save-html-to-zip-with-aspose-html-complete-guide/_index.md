@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: احفظ HTML كملف ZIP باستخدام Aspose.HTML ومعالج موارد مخصص. تعلم كيفية

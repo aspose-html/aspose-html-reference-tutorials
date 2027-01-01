@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Μάθημα html σε pdf που δείχνει πώς να μετατρέψετε html, να δημιουργήσετε

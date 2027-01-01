@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Utwórz dokument HTML w Javie i osadź JavaScript, aby zwiększyć licznik.

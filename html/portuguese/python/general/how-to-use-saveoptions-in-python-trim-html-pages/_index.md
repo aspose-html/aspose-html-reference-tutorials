@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Aprenda a usar SaveOptions para reduzir páginas HTML em Python. Este

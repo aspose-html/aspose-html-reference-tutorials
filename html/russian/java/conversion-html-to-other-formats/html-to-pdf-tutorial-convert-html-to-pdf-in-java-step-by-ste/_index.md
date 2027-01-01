@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Учебник по преобразованию HTML в PDF, показывающий, как конвертировать

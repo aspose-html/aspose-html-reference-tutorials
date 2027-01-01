@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Tanulja meg, hogyan hozhat létre Markdown‑t HTML‑ből Pythonban egy egyszerű

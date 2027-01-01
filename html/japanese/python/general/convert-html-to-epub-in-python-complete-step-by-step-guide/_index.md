@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: PythonでHTMLを迅速にEPUBに変換します。PythonでHTMLファイルを読み込む方法と、シンプルなライブラリを使ってHTMLをMHTMLに変換する方法を学びましょう。

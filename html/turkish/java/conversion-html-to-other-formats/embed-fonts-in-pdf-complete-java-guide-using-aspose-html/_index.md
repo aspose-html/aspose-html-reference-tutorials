@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Java'da Aspose ile HTML'yi PDF'ye dönüştürürken PDF'ye fontları gömün.

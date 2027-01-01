@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: تضمين الخطوط في ملف PDF أثناء تنفيذ تحويل Aspose من HTML إلى PDF في جافا.

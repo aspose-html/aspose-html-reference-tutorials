@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: 使用 Aspose.HTML 在 Python 中將 HTML 轉換為 PDF。了解 HTML 轉 PDF 的轉換方法、將 HTML 儲存為

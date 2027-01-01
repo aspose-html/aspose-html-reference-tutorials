@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Vytvořte markdown z HTML rychle pomocí Pythonu. Naučte se, jak převést

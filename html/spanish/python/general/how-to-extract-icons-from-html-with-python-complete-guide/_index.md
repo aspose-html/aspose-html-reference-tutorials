@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Cómo extraer íconos de un archivo HTML usando Python. Aprende a leer

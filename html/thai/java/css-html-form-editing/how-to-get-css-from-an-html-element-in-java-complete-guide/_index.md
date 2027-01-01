@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: วิธีดึง CSS ใน Java ด้วยตัวอย่างสั้น ๆ เรียนรู้การโหลดเอกสาร HTML, เลือกองค์ประกอบตาม

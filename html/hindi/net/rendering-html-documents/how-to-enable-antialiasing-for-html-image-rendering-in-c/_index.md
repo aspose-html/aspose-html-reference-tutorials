@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: C# में HTML इमेज रेंडरिंग के लिए एंटीएलियासिंग कैसे सक्षम करें। Aspose.HTML

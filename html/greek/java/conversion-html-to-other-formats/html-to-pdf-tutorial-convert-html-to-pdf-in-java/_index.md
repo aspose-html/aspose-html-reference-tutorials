@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Μάθετε πώς να δημιουργείτε PDF από HTML χρησιμοποιώντας ένα απλό παράδειγμα

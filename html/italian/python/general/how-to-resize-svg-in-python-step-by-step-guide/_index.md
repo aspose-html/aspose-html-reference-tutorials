@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Come ridimensionare rapidamente SVG in Python – carica file SVG con Python,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: embed fonts in pdf while performing aspose convert html to pdf in Java.

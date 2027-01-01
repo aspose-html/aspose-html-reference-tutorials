@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Tải HTML từ tệp trong Python nhanh chóng. Tìm hiểu cách đọc tệp HTML

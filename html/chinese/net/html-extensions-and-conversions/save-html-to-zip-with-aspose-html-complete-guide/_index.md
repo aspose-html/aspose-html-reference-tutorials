@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: 使用 Aspose.HTML 和自定义资源处理程序将 HTML 保存为 ZIP。了解如何将 HTML 转换为 ZIP、将 HTML 保存为

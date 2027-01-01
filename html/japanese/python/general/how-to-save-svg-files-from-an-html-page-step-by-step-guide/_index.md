@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: 簡潔なPythonスクリプトを使って、HTMLからSVGを保存し、HTMLをSVGに変換し、ウェブページからSVGを抽出する方法を学びましょう。

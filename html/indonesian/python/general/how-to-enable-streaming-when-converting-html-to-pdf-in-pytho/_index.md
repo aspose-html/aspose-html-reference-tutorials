@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: cara mengaktifkan streaming untuk konversi HTML ke PDF berukuran besar

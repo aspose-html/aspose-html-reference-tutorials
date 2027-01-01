@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Pelajari cara menghasilkan PDF dari HTML menggunakan contoh Java sederhana.

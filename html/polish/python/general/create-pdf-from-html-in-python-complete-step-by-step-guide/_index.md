@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Twórz PDF z HTML w Pythonie, używając strumieni w pamięci. Opanuj konwersję

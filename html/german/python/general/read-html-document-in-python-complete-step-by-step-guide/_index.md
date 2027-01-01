@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Lese HTML-Dokumente in Python schnell. Erfahre, wie man HTML-Dateien

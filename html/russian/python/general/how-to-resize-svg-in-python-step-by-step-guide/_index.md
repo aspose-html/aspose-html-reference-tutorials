@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Как быстро изменить размер SVG в Python – загрузить SVG‑файл в Python,

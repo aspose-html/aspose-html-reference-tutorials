@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: دليل تحويل HTML إلى PDF يوضح كيفية حفظ HTML كملف PDF، وتحويل HTML إلى

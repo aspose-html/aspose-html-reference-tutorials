@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Speichern Sie HTML als ZIP mit Aspose.HTML und einem benutzerdefinierten

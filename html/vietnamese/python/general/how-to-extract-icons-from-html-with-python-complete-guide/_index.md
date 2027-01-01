@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Cách trích xuất biểu tượng từ tệp HTML bằng Python. Học cách đọc tệp

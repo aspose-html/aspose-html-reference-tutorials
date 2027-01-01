@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: حمّل ملف SVG في بايثون بسرعة وتعلم كيفية تصدير SVG من HTML، وتضمين SVG

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Derinlik ve bellek kullanımını kontrol ederken büyük HTML sayfa dosyalarını

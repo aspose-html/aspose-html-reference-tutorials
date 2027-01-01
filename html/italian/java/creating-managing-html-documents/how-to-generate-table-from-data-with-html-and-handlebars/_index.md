@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Impara come generare una tabella dai dati e popolare la tabella da JSON

@@ -265,6 +265,6 @@ public class ParallelConversion {
 
 ## 関連チュートリアル
 
-- [Java の並列固定スレッドプールで HTML を PDF に変換するガイド](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Java の並列固定スレッドプールで HTML を PDF に変換するガイド
 - [Java スレッドプールチュートリアル：複数の HTML ファイルを PDF に変換](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [バッチ HTML から PDF 変換のための固定スレッドプール作成](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: Pelajari cara membuat dokumen SVG di Python, menyimpan SVG ke file, dan

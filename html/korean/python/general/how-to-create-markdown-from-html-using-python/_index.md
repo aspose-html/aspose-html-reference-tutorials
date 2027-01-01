@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Python에서 HTML을 마크다운으로 변환하는 간단한 3단계 스크립트 만드는 방법을 배워보세요. 변환 옵션과 내보내기 팁이

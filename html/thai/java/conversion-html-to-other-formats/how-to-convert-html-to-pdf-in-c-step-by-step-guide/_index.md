@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: แปลง HTML เป็น PDF ใน C# พร้อมตัวอย่างครบถ้วน เรียนรู้การบันทึก HTML

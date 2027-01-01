@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: كيفية تحديد الموارد أثناء تحويل HTML إلى PDF أو Markdown. تعلم تصدير

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Python'da kaynakları sınırlayarak ve büyük HTML sayfalarını verimli bir

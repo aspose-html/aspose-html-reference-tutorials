@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Leer hoe je de resource‑diepte kunt beperken en resourcebeheer kunt toepassen

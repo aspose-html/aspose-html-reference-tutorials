@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Como editar HTML rapidamente encontrando o elemento por ID para mudar

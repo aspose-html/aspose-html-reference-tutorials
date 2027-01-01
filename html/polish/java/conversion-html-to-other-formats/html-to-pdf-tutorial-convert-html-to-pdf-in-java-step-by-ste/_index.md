@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: samouczek html do pdf, który pokazuje, jak konwertować html, generować

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: HTML を PNG に素早く変換する方法を学びましょう。このチュートリアルでは、ウェブページを PNG にエクスポートする方法や、Python

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Como habilitar recursos ao converter HTML para Markdown usando Python.

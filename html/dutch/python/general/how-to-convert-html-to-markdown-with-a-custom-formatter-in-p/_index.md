@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Leer hoe je HTML naar Markdown kunt converteren en HTML als Markdown

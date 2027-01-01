@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: แปลง HTML เป็น markdown อย่างรวดเร็วและเรียนรู้วิธีฝังรูปภาพใน markdown

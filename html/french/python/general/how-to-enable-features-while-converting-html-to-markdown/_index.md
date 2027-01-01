@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Comment activer les fonctionnalités lors de la conversion de HTML en

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: 學習快速將 HTML 轉換為 Markdown，使用簡易的 Python 腳本匯出 HTML 為 Markdown，並保持圖片完整。

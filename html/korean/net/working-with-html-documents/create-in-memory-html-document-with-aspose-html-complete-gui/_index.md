@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Aspose.HTML을 사용하여 C#에서 메모리 내 HTML 문서를 생성하고 HTML을 스트림으로 변환합니다. 단계별 코드와

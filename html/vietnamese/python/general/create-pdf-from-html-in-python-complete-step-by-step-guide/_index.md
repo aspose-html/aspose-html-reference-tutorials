@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Tạo PDF từ HTML trong Python bằng các luồng bộ nhớ trong. Thành thạo

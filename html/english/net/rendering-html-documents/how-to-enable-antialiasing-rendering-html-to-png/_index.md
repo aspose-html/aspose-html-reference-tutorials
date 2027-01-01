@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Learn how to enable antialiasing when you render HTML to PNG using Aspose

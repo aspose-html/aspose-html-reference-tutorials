@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Встраивание шрифтов в PDF при выполнении преобразования HTML в PDF с

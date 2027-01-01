@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Návod na převod HTML do PDF ukazující, jak uložit HTML jako PDF, převést

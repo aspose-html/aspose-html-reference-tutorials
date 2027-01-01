@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Hoe functies in te schakelen tijdens het converteren van HTML naar Markdown

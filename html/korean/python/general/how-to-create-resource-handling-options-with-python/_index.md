@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: Python에서 Markdown 저장을 위한 리소스 처리 옵션을 만드는 방법과 최대 처리 깊이를 설정하는 방법을 배워보세요.

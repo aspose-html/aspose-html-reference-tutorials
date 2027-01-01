@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Μετατρέψτε το HTML σε markdown γρήγορα και μάθετε πώς να ενσωματώνετε

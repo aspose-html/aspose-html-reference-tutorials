@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: HTML'den SVG kaydetmeyi, HTML'yi SVG'ye dönüştürmeyi ve bir web sayfasından

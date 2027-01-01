@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: تعلم كيفية الحصول على عنصر بواسطة المعرف، تغيير لون خلفية HTML، قراءة

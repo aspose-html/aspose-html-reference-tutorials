@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: تحرير SVG باستخدام بايثون بسرعة. تعلّم كيفية تحميل مستند SVG في بايثون،

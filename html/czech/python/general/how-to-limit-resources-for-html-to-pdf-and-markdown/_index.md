@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Jak omezit zdroje při převodu HTML na PDF nebo Markdown. Naučte se exportovat

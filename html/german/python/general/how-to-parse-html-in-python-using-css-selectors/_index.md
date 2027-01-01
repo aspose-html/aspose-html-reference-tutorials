@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Lernen Sie, wie man HTML in Python parst, ein HTML‑Dokument lädt, CSS‑Selektoren

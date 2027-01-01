@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Laad HTML snel vanuit een bestand in Python. Leer hoe je een HTML‑bestand

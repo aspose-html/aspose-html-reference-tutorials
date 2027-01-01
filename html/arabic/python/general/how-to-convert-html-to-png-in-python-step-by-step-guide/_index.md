@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: تعلم كيفية تحويل HTML إلى PNG بسرعة. يغطي هذا الدرس أيضًا تصدير صفحة

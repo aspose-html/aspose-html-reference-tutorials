@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Aspose.PDF를 사용하여 C#에서 HTML 파일을 PDF로 변환하는 방법. 배치 변환, PDF 옵션을 배우고 명확한 코드

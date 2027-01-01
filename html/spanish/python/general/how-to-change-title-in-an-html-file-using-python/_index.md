@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Aprende cómo cambiar el título en un archivo HTML con Python. Esta guía

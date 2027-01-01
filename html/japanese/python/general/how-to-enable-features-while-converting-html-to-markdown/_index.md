@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Python を使用して HTML を Markdown に変換する際に機能を有効にする方法。HTML ドキュメントを変換し、機能を正確に制御しながら

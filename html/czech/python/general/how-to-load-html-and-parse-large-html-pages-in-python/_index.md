@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Jak načíst HTML v Pythonu při omezení zdrojů a efektivně parsovat velké

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Học cách lấy favicon bằng cách tải HTML từ URL và trích xuất href từ

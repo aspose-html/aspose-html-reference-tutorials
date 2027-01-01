@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Cách chỉnh sửa tệp SVG bằng Python. Học cách tải SVG, thay đổi màu tô

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Rychle načtěte HTML ze souboru v Pythonu. Naučte se, jak číst HTML soubor

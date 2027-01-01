@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Läs in SVG-filen i Python snabbt och lär dig att exportera SVG från HTML,

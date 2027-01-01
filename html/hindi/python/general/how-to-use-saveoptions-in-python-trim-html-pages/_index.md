@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: जानिए कैसे SaveOptions का उपयोग करके Python में HTML पेजों को ट्रिम किया

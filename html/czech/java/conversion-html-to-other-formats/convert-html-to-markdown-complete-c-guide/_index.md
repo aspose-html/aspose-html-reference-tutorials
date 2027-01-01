@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: Průvodce převodem Html do markdown c# ukazuje, jak načíst HTML dokument,

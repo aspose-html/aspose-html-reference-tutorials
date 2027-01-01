@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: A Html to markdown c# konverziós útmutató bemutatja, hogyan lehet betölteni

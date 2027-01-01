@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: Aspose.HTML kullanarak C#’ta HTML’yi zip olarak kaydetme – tam kod, açıklamalar

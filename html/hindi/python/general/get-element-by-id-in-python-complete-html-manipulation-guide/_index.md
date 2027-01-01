@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Python का उपयोग करके id द्वारा तत्व प्राप्त करना, HTML की पृष्ठभूमि रंग

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Tạo PDF từ SVG bằng Python trong vài phút. Học cách chuyển đổi SVG sang

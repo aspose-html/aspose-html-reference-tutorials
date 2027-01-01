@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: Tanulja meg, hogyan hozhat létre SVG-dokumentumot, adjon hozzá egy kört,

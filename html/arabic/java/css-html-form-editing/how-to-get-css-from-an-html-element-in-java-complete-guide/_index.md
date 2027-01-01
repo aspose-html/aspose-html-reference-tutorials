@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: كيفية الحصول على CSS في Java باستخدام مثال صغير. تعلم كيفية تحميل مستند

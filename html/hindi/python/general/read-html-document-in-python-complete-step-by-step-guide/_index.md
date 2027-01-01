@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Python में HTML दस्तावेज़ को जल्दी पढ़ें। जानें कि Python में HTML फ़ाइल

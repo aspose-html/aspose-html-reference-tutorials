@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: .NET에서 Aspose.HTML을 사용하여 HTML을 PNG로 만들기. HTML을 PNG로 렌더링하는 방법, HTML을 이미지로

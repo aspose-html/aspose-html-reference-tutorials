@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Convert HTML to PDF using Java's ExecutorService. Learn how to batch

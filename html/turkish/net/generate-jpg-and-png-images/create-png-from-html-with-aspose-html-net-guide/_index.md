@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Aspose.HTML kullanarak .NET’te HTML’den PNG oluşturun. HTML’yi PNG’ye

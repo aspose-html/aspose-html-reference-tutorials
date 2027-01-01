@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Tanulja meg, hogyan rasterizálhatja az SVG-t Pythonban, és konvertálhatja

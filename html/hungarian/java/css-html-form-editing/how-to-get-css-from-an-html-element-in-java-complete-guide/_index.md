@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Hogyan lehet CSS-t lekérni Java-ban egy kis példával. Tanulja meg, hogyan

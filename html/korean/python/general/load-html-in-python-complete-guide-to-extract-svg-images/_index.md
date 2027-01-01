@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Python으로 HTML을 로드하여 페이지에서 SVG 이미지를 추출하기— 단계별 코드, 팁, 그리고 예외 상황 처리.

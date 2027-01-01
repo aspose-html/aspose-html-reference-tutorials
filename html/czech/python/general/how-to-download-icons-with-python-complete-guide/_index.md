@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Naučte se, jak stahovat ikony pomocí Pythonu. Také se podíváme na to,

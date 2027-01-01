@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Naučte se, jak získat favicon načtením HTML z URL a extrahováním href

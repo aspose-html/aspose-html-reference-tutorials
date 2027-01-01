@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Μάθετε πώς να ενεργοποιήσετε το antialiasing όταν αποδίδετε HTML σε PNG

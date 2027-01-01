@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: اقرأ مستند HTML في بايثون بسرعة. تعلم كيفية تحليل ملف HTML باستخدام بايثون،

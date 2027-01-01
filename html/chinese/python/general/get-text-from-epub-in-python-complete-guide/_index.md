@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: 快速获取 EPUB 文本，并学习如何读取 EPUB 文件、将 EPUB 转换为文本以及使用 Python 提取章节。

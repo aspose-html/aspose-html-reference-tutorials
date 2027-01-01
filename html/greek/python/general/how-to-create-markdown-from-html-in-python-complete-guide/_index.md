@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Μάθετε πώς να δημιουργείτε markdown από ένα αρχείο HTML χρησιμοποιώντας

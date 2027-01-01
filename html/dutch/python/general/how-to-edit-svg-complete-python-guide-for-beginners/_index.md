@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Hoe SVG-bestanden te bewerken met Python. Leer SVG te laden, de vulkleur

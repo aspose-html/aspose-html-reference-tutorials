@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Jak přidat předponu k HTML nadpisům pomocí Pythonu. Naučte se vybrat

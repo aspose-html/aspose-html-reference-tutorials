@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Tutoriál html na pdf, který ukazuje, jak převést html, generovat pdf

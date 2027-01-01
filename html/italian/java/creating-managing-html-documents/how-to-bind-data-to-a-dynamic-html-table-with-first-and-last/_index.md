@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: come collegare i dati in una tabella HTML dinamica – impara a generare

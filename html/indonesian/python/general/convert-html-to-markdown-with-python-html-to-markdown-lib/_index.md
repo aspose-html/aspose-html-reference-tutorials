@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Konversi HTML ke Markdown menggunakan perpustakaan HTML ke Markdown yang

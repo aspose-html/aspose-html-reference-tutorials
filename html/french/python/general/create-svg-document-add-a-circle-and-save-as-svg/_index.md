@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: Apprenez à créer un document SVG, ajouter un cercle et enregistrer rapidement

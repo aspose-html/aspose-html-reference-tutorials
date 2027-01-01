@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Πώς να επεξεργαστείτε γρήγορα το HTML βρίσκοντας το στοιχείο με το id

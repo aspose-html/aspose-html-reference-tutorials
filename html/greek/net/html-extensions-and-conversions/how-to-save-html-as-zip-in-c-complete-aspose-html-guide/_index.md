@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: Πώς να αποθηκεύσετε HTML ως zip χρησιμοποιώντας το Aspose.HTML σε C#

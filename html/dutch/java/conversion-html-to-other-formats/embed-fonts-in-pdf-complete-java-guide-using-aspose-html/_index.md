@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Lettertypen insluiten in PDF tijdens het uitvoeren van Aspose HTML‑naar‑PDF

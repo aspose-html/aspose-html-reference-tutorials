@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Phân tích tệp HTML trong Python, tải tài liệu HTML từ tệp và tạo tài

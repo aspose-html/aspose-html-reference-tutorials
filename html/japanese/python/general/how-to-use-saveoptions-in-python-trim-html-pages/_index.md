@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: PythonでSaveOptionsを使用してHTMLページをトリムする方法を学びましょう。このステップバイステップガイドでは、HTMLドキュメントの読み込み方法と、ネストされたリソースを効率的に削除する方法も解説しています。

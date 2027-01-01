@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Python का उपयोग करके id द्वारा तत्व खोजें, HTML शीर्षक बदलें, HTML तत्व

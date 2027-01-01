@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: HTML‑PDF oktató, amely bemutatja, hogyan mentheted el a HTML‑t PDF‑ként,

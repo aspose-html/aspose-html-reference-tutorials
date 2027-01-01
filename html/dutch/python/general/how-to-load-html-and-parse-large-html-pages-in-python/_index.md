@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Hoe HTML in Python te laden terwijl je de resources beperkt en grote

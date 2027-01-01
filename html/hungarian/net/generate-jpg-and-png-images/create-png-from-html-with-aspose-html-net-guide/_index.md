@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Készíts PNG-t HTML-ből az Aspose.HTML segítségével .NET-ben. Tanulja

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Python’da HTML’i nasıl ayrıştıracağınızı, bir HTML belgesini nasıl yükleyeceğinizi,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Converteer EPUB naar PDF met Java en Aspose.HTML. Leer hoe je PDF genereert

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Tutorial de HTML a PDF que muestra cómo guardar HTML como PDF, convertir

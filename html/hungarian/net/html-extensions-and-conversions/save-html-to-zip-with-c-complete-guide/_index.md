@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-01
 description: HTML mentése zip-be C#-ban gyorsan – tanulja meg, hogyan rendereljen

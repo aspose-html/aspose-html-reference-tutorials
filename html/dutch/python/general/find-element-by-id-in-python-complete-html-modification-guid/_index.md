@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Zoek een element op ID met Python om de HTML‑titel te wijzigen, pas een

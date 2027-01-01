@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Apprenez à rasteriser les SVG en Python et à convertir les SVG en PNG

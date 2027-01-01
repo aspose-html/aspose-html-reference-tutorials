@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: HTML renderelése C#-ban az Aspose.Html segítségével. Tanulja meg a HTML

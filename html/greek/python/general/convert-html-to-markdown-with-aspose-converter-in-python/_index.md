@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Μετατρέψτε το HTML σε Markdown με το Aspose HTML Converter σε Python.

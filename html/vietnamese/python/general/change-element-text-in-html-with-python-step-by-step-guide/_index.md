@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Thay đổi nội dung phần tử trong tệp HTML bằng Python. Tìm hiểu cách tải

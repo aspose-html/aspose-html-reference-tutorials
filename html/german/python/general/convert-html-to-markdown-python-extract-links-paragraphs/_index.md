@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-03
 description: HTML mit Python in Markdown umwandeln. Erfahre, wie du Links aus HTML

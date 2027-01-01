@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-09
 description: كيفية تصدير HTML إلى Markdown باستخدام بايثون. تعلم تحويل HTML إلى Markdown،

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Java'nın ExecutorService'ini kullanarak HTML'yi PDF'ye dönüştürün. HTML

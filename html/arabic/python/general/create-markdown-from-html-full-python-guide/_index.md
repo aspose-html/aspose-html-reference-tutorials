@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: أنشئ ماركداون من HTML بسرعة. تعلم كيفية تحويل HTML إلى ماركداون في بايثون،

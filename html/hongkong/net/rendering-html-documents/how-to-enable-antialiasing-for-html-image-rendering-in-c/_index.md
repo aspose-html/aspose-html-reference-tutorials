@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: 如何在 C# 中啟用 HTML 圖像渲染的抗鋸齒？學習使用 Aspose.HTML 進行高品質圖像渲染，並在幾個步驟內將 HTML 渲染為圖像。

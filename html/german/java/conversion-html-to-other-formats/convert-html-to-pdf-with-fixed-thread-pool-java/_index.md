@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: HTML mit Fixed Thread Pool in Java in PDF konvertieren. Lernen Sie, HTML‑Dateien

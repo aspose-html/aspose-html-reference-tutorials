@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: Cách lưu HTML dưới dạng zip bằng Aspose.HTML trong C# – hướng dẫn từng

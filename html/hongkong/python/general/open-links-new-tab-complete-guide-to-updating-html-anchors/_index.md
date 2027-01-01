@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 使用 Python 在新分頁開啟連結 – 學習如何加入 target='_blank'、變更連結目標、使用屬性包含選擇器，並輕鬆儲存修改後的

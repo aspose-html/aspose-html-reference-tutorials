@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Hur man snabbt ändrar storlek på SVG i Python – ladda SVG‑fil i Python,

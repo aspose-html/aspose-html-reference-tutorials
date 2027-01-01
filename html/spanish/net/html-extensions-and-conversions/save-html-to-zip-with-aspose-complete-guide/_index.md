@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-29
 description: Guarda HTML en ZIP usando Aspose.HTML en C#. Aprende cómo extraer imágenes

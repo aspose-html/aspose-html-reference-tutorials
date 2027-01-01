@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: HTML'yi Markdown'a dönüştürün ve kısa bir Python betiğiyle Markdown dosyasını

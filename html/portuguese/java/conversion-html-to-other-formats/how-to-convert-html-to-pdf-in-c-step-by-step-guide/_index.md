@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Converter HTML para PDF em C# com um exemplo completo. Aprenda a salvar

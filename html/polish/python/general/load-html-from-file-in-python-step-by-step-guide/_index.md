@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Szybko wczytaj HTML z pliku w Pythonie. Dowiedz się, jak odczytać plik

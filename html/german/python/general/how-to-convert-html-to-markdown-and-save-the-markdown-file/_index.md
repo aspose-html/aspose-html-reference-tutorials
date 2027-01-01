@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Konvertiere HTML in Markdown und speichere die Markdown‑Datei mit einem

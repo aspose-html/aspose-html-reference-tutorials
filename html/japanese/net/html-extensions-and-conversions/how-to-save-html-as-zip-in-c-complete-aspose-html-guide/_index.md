@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: Aspose.HTML を使用して C# で HTML を ZIP として保存する方法 – 完全なコード、解説、インメモリ ZIP アーカイブ作成のヒントを含むステップバイステップガイド.

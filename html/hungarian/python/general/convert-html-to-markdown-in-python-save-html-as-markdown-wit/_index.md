@@ -167,4 +167,4 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [HTML konvertálása Markdown-re Aspose.HTML Java-hoz](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML konvertálása Markdown-re .NET-ben az Aspose.HTML segítségével](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [HTML konvertálása Markdown-re – Teljes C# útmutató](/html/hu/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- HTML konvertálása Markdown-re – Teljes C# útmutató

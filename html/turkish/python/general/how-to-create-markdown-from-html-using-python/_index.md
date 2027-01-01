@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Python'da HTML'den markdown oluşturmayı basit üç adımlı bir betikle öğrenin.

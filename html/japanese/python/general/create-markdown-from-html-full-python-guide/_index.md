@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: HTMLからマークダウンを素早く作成する。PythonでHTMLをマークダウンに変換する方法、HTMLをマークダウンにエクスポートする方法、そしてエッジケースを処理する方法を学びましょう。

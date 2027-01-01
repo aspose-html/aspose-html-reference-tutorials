@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Python'da SVG'yi hızlıca yeniden boyutlandırma – SVG dosyasını Python

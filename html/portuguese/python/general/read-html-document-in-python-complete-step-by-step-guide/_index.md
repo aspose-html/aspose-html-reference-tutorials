@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Ler documentos HTML em Python rapidamente. Aprenda como analisar arquivos

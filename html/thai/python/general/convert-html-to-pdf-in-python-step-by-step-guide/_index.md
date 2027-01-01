@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: แปลง HTML เป็น PDF ด้วย Python พร้อมตัวอย่างครบถ้วน เรียนรู้การสร้าง

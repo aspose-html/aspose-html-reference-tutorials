@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Gyorsan hozz létre SVG dokumentumot Pythonban. Tanuld meg, hogyan kell

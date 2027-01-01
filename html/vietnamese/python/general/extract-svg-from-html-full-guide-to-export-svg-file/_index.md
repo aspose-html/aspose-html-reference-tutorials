@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Trích xuất SVG từ HTML và xuất tệp SVG với các tùy chọn lưu SVG tùy chỉnh,

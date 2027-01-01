@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: C#'ta HTML görüntü işleme için antialiasing nasıl etkinleştirilir? Aspose.HTML

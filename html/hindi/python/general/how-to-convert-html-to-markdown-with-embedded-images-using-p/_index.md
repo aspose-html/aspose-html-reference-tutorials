@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: HTML को जल्दी से मार्कडाउन में बदलें और मार्कडाउन में छवियों को एम्बेड

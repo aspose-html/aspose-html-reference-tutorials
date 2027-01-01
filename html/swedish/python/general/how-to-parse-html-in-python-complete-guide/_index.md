@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Hur man snabbt parsar HTML i Python — ladda HTML-filen, använd en CSS‑väljare

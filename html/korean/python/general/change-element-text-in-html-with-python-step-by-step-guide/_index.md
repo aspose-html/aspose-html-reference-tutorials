@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Python을 사용하여 HTML 파일의 요소 텍스트를 변경합니다. HTML 파일을 로드하고, title 태그를 편집하며, HTML

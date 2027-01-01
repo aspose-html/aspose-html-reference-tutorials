@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-05
 description: Μετατρέψτε HTML σε Markdown με τη γεύση markdown του GitLab χρησιμοποιώντας

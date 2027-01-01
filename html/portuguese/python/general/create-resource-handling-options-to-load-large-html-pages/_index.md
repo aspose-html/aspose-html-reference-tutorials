@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Crie opções de manipulação de recursos para carregar eficientemente arquivos

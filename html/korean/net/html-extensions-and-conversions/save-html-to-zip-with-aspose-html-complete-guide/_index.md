@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Aspose.HTML와 사용자 정의 리소스 핸들러를 사용하여 HTML을 ZIP으로 저장합니다. HTML을 ZIP으로 변환하고,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Maak snel een HTMLDocument aan vanuit een string in Python. Leer inline

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: 了解如何使用固定线程池将 HTML 转换为 PDF（Java）。本指南提供逐步代码示例，演示如何从 HTML 生成 PDF、并行处理文件，以及使用

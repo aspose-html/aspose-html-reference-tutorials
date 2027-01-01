@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Leggi rapidamente un documento HTML in Python. Scopri come analizzare

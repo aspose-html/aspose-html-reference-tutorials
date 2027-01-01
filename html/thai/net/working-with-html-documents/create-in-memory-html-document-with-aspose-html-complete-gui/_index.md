@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: สร้างเอกสาร HTML ในหน่วยความจำและแปลง HTML เป็นสตรีมโดยใช้ Aspose.HTML

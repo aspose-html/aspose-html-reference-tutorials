@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Create PDF from HTML in Python using in‑memory streams. Master html to

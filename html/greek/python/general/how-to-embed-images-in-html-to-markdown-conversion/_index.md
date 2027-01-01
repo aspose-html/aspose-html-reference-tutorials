@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Πώς να ενσωματώσετε εικόνες στη μετατροπή HTML‑σε‑Markdown χρησιμοποιώντας

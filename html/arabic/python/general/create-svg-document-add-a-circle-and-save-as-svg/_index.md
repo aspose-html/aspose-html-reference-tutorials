@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: تعلم كيفية إنشاء مستند SVG، إضافة دائرة، وحفظ ملف SVG بسرعة. صدّر الرسمة

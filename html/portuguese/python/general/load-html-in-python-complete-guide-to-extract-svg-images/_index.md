@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Carregue HTML em Python para extrair imagens SVG das suas páginas — código

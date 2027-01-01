@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Edit SVG dengan Python secara cepat. Pelajari cara memuat dokumen SVG

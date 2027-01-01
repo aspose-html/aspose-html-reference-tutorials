@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: 學習如何在使用 Python 儲存大型 HTML 檔案時限制資源深度並套用資源處理。請遵循此一步一步的指南，以獲得可靠的結果。

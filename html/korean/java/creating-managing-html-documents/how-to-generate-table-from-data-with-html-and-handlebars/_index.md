@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Handlebars를 사용하여 데이터를 기반으로 테이블을 생성하고 JSON으로 테이블을 채우는 방법을 배웁니다. 동적 HTML

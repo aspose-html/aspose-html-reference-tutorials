@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Học cách chuyển đổi HTML sang Markdown và xuất HTML dưới dạng Markdown

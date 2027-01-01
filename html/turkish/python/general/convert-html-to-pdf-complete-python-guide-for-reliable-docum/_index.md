@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Python ile HTML'yi hızlıca PDF'ye dönüştürün. Bu adım adım öğreticide

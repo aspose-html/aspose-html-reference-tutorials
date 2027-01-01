@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Python에서 SVG를 래스터화하고 CairoSVG를 사용한 간단한 스크립트로 SVG를 PNG로 변환하는 방법을 배워보세요.

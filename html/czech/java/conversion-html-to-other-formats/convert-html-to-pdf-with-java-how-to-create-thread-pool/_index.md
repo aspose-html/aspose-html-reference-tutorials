@@ -284,6 +284,6 @@ All conversions completed.
 
 ## Související tutoriály
 
-- [Převod Html na Pdf v Javě Paralelní Pevný Thread Pool Průvodce](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Převod Html na Pdf v Javě Paralelní Pevný Thread Pool Průvodce
 - [Převod Html na Pdf s Pevným Thread Poolem v Javě Krok za Krokem](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [Vytvoření Pevného Thread Poolu pro Paralelní Převod Html na Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

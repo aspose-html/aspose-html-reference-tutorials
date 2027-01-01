@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Python kullanarak HTML'den PDF oluşturun. Basit bir script ve net adımlarla

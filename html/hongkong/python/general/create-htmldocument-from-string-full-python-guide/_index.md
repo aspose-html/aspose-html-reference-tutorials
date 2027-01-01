@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: 在 Python 中快速從字串建立 HTML 文件。學習在 HTML 中使用內嵌 SVG，以 Python 方式儲存 HTML 檔案，並避免常見陷阱。

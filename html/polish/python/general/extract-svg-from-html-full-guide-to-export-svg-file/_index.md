@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Wyodrębnij SVG z HTML i wyeksportuj plik SVG z niestandardowymi opcjami

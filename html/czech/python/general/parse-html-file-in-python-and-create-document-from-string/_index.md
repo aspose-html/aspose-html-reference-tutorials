@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Analyzujte HTML soubor v Pythonu, načtěte HTML dokument ze souboru a

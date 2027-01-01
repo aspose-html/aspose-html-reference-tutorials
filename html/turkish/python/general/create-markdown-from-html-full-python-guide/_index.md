@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: HTML'den hızlıca markdown oluşturun. Python'da HTML'yi markdown'a nasıl

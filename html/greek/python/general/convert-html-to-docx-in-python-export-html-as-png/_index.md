@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Μετατρέψτε HTML σε DOCX χρησιμοποιώντας το Aspose.HTML σε Python – μάθετε

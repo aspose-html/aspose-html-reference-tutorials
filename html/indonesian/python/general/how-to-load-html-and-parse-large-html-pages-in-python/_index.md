@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Cara memuat HTML di Python sambil membatasi sumber daya dan memparsing

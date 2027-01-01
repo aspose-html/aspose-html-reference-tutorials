@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Lär dig hur du aktiverar Clear Type i .NET och sätter på jämningsläget

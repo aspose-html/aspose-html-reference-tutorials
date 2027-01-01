@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Δημιουργήστε έγγραφο PDF/A‑2b χρησιμοποιώντας το Aspose HTML for Java.

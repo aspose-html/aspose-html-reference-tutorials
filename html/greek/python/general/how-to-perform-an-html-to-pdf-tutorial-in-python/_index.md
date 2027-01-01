@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Μάθημα html σε pdf που δείχνει πώς να αποθηκεύσετε html ως pdf, να μετατρέψετε

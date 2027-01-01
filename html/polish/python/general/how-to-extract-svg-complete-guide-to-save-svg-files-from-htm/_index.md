@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Jak wyodrębnić SVG z HTML i łatwo zapisywać pliki SVG. Dowiedz się, jak

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Crea un HTMLDocument a partir de una cadena en Python rápidamente. Aprende

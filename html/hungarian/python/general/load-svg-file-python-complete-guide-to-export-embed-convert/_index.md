@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Tölts be SVG fájlt Pythonban gyorsan, és tanuld meg, hogyan exportálj

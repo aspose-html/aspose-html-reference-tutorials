@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Tạo các tùy chọn xử lý tài nguyên trong Python và học cách đặt độ sâu

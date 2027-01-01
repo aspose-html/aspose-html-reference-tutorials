@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: PythonでSVGドキュメントを作成し、SVGをファイルに保存し、短くて完全なスクリプトでSVG画像をエクスポートする方法を学びましょう。

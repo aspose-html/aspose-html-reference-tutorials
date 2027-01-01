@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: อ่านเอกสาร HTML ด้วย Python อย่างรวดเร็ว เรียนรู้วิธีแยกวิเคราะห์ไฟล์

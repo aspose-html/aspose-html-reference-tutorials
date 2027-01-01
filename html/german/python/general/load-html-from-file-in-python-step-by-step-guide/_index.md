@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Lade HTML schnell aus einer Datei in Python. Erfahre, wie man eine HTML-Datei

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Maak een PDF van HTML in Python met Aspose.HTML. Leer html‑naar‑pdf-conversie,

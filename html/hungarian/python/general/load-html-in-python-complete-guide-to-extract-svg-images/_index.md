@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: HTML betöltése Pythonban SVG képek kinyeréséhez az oldaladról – lépésről

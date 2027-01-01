@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: Learn how to create SVG document, add a circle, and save SVG file quickly.

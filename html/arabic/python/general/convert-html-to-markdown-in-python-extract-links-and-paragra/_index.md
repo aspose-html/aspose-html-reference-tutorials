@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: تحويل HTML إلى Markdown باستخدام Python، استخراج الروابط من HTML وحفظ

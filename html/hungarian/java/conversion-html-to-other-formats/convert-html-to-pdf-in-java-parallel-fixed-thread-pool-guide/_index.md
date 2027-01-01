@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Ismerje meg, hogyan konvertálhatja a HTML-t PDF-re Java-val fix szálkészlet

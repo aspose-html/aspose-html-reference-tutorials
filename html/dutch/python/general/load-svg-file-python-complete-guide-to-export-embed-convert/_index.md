@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Laad snel een SVG‑bestand in Python en leer hoe je SVG vanuit HTML exporteert,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Jak získat CSS v Javě pomocí malého příkladu. Naučte se načíst HTML dokument,

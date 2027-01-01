@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: 学习如何在 Python 中使用简单的三步脚本将 HTML 转换为 Markdown。包括转换选项和导出技巧。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: 學習如何使用簡單的 Python 程式碼建立 HTML 文件、選取元素的 CSS、修改 HTML 文字，並儲存 HTML 檔案。

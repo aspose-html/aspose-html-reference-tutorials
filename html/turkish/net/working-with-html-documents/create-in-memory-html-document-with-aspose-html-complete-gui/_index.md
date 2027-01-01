@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Aspose.HTML kullanarak C#'ta bellek içi HTML belgesi oluşturun ve HTML'yi

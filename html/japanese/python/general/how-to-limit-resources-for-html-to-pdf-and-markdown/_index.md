@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: HTML を PDF や Markdown に変換する際にリソースを制限する方法。PDF のエクスポート、HTML からのリンク抽出、リソースの深さの制御を学びましょう。

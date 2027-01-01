@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Βρείτε στοιχείο με id χρησιμοποιώντας Python για να αλλάξετε τον τίτλο

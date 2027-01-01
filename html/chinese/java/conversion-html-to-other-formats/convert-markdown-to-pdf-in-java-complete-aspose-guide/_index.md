@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 使用 Aspose.HTML 在 Java 中轻松将 Markdown 转换为 PDF。了解如何将 Markdown 保存为 PDF，以及在几步内将

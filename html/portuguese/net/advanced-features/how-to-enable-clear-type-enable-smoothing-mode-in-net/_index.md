@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Aprenda como habilitar o Clear Type no .NET e ativar o modo de suavização

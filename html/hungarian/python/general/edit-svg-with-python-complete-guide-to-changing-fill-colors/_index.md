@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Szerkessz SVG-t Python-nal gyorsan. Tanuld meg, hogyan tölts be SVG-dokumentumot

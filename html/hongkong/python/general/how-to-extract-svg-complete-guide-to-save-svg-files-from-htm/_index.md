@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: 如何從 HTML 中提取 SVG 並輕鬆儲存 SVG 檔案。學習將 HTML SVG 轉換、下載內嵌 SVG，並自動化此過程。

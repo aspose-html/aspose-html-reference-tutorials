@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Jak pobrać CSS w Javie przy użyciu małego przykładu. Dowiedz się, jak

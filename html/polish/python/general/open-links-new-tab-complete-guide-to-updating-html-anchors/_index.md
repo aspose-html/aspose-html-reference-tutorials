@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Otwieraj linki w nowej karcie przy użyciu Pythona – dowiedz się, jak

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: 學習如何使用 Python 從 HTML 檔案產生 Markdown。本一步一步的指引示範如何使用可靠的函式庫將 HTML 轉換為 Markdown。

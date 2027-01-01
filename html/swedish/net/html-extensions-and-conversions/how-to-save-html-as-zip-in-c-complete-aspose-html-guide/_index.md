@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: Hur man sparar HTML som zip med Aspose.HTML i C# – steg‑för‑steg‑guide

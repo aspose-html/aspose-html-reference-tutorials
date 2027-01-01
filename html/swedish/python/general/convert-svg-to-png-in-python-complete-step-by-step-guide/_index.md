@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Konvertera SVG till PNG i Python snabbt och enkelt. Lär dig hur du sparar

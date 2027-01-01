@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Erstelle PDF aus HTML in Python mit Aspose.HTML. Lerne die HTML‑zu‑PDF-Konvertierung,

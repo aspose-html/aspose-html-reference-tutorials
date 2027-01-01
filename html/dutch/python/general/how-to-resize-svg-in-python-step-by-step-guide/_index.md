@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Hoe je SVG snel kunt verkleinen in Python – SVG‑bestand laden met Python,

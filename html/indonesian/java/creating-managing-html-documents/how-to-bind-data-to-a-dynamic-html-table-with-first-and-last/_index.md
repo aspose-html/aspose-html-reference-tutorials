@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: cara mengikat data dalam tabel HTML dinamis – pelajari cara menghasilkan

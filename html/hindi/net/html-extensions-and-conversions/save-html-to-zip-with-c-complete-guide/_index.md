@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-01
 description: C# में जल्दी से HTML को ZIP में सहेजें – साथ ही Linux पर HTML को इमेज

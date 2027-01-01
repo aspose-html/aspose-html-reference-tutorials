@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Como analisar HTML em Python rapidamente—carregar arquivo HTML, usar

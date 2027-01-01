@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Học cách tải xuống biểu tượng bằng Python. Chúng tôi cũng sẽ hướng dẫn

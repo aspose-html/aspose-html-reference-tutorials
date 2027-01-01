@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Lär dig hur du genererar en tabell från data och fyller i tabellen från

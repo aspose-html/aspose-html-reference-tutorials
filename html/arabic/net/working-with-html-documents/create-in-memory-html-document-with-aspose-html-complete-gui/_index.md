@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: إنشاء مستند HTML في الذاكرة وتحويل HTML إلى تدفق باستخدام Aspose.HTML

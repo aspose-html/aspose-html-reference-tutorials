@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: Html을 markdown c#으로 변환하는 가이드에서는 HTML 문서를 로드하고, frontmatter를 추가한 뒤, Aspose.HTML을

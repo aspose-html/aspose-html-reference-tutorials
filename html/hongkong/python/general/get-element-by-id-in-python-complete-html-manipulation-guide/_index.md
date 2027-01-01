@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: 學習如何使用 Python 透過 ID 取得元素、更改 HTML 背景顏色、讀取 HTML 文字以及設定 HTML 屬性。一步一步的教學。

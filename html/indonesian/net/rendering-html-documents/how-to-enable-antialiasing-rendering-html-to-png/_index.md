@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Pelajari cara mengaktifkan antialiasing saat Anda merender HTML ke PNG

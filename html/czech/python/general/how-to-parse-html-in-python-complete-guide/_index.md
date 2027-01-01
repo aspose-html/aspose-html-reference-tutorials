@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Jak rychle parsovat HTML v Pythonu – načíst HTML soubor, použít CSS selektor

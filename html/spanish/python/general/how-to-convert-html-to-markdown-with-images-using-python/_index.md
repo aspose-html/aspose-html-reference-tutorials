@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Aprende a convertir HTML a markdown rápidamente, exporta HTML como markdown

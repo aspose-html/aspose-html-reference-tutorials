@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Muat HTML dari URL untuk mendapatkan ikon situs web dengan cepat. Pelajari

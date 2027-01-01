@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Wie man Funktionen beim Konvertieren von HTML zu Markdown mit Python

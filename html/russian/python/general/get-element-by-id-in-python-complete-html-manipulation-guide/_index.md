@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Узнайте, как получить элемент по id, изменить цвет фона в HTML, прочитать

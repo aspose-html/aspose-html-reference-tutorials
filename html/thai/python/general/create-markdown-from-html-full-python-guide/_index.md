@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: สร้าง markdown จาก HTML อย่างรวดเร็ว เรียนรู้วิธีแปลง HTML เป็น markdown

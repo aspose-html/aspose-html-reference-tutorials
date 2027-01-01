@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Skapa ett HTML‑dokument i Java och bädda in JavaScript för att öka en

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Создавайте PDF из HTML в Python, используя потоки в памяти. Овладейте

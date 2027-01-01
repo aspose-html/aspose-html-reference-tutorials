@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: PythonでSVGを手早く編集しよう。SVGドキュメントの読み込み方法、プログラムでSVGの塗りを変更する方法、そして数行でSVGのfill属性を設定する方法を学びます。

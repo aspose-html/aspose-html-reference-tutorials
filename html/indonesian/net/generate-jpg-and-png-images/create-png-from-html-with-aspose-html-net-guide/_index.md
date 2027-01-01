@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Buat PNG dari HTML menggunakan Aspose.HTML di .NET. Pelajari cara merender

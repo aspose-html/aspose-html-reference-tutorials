@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Ubah markdown menjadi PDF dengan mudah menggunakan Java dan Aspose.HTML.

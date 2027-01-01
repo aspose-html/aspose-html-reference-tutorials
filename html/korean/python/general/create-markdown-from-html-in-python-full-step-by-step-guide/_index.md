@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Python으로 HTML을 빠르게 마크다운으로 변환하세요. HTML을 마크다운으로 변환하는 방법, 엣지 케이스 처리, 그리고

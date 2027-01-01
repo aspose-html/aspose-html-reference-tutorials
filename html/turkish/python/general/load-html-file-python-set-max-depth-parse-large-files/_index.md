@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Python ile HTML dosyasını maksimum derinlik sınırıyla yükleyerek büyük

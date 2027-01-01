@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Aspose.HTML ve özel bir kaynak işleyicisi kullanarak HTML'yi ZIP olarak

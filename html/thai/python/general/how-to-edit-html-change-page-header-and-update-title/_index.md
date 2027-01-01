@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: วิธีแก้ไข HTML อย่างรวดเร็วโดยค้นหาองค์ประกอบด้วย id เพื่อเปลี่ยนส่วนหัวของหน้า

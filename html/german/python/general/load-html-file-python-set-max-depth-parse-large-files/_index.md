@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: HTML-Datei in Python mit einer maximalen Tiefe laden, um große HTML-Dateien

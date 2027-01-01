@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Python ile dakikalar içinde SVG'den PDF oluşturun. SVG'yi PDF'ye dönüştürmeyi

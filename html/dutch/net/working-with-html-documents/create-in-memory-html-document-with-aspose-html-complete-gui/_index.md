@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Maak een in‑memory HTML‑document en converteer HTML naar een stream met

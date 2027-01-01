@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Analizza un file HTML in Python, carica il documento HTML da un file

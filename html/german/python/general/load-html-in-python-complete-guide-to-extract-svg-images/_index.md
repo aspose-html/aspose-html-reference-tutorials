@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Lade HTML in Python, um SVG‑Bilder von deinen Seiten zu extrahieren –

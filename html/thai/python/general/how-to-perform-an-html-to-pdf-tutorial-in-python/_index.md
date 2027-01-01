@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: บทเรียนการแปลง HTML เป็น PDF แสดงวิธีบันทึก HTML เป็น PDF, แปลง HTML

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Python’da HTML’den markdown dışa aktarmayı öğrenin. Bu öğreticide HTML’yi

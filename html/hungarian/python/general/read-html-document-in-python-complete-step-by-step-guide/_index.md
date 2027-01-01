@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Olvass HTML dokumentumot Pythonban gyorsan. Tanuld meg, hogyan kell HTML

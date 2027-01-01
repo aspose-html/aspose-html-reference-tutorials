@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Leer hoe je HTML laadt in Python, een element op id krijgt en tekst uit

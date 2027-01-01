@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: C#でHTMLをPDFに変換する完全な例。HTMLをPDFとして保存する方法、C#でHTMLからPDFを作成する方法、HTMLファイルからPDFを生成する方法を学びましょう。

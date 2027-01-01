@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Python'da SaveOptions kullanarak HTML sayfalarını nasıl kırpacağınızı

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Python에서 HTML 문서를 빠르게 읽어보세요. Python으로 HTML 파일을 파싱하는 방법, 웹사이트에서 HTML을

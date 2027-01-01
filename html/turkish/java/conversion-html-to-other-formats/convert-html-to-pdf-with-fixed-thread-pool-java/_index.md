@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Java Sabit İş Parçacığı Havuzu ile HTML'yi PDF'ye dönüştürün. Java paralel

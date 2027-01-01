@@ -231,6 +231,6 @@ Lycka till med kodningen!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Konvertera HTML till Markdown Python – extrahera länkar & stycken](/html/sv/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
-- [Konvertera HTML till Markdown i Python – GitLab‑anpassad guide](/html/sv/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
+- Konvertera HTML till Markdown Python – extrahera länkar & stycken
+- Konvertera HTML till Markdown i Python – GitLab‑anpassad guide
 - [Konvertera HTML till Markdown med Python – Komplett guide](/html/sv/python/general/convert-html-to-markdown-with-python-complete-guide/)

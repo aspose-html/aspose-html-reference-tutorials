@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: تعلم كيفية تحليل HTML في بايثون، تحميل مستند HTML، استخدام محددات CSS،

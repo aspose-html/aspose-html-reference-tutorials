@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-29
 description: HTML mentése ZIP-be az Aspose.HTML használatával C#-ban. Tanulja meg,

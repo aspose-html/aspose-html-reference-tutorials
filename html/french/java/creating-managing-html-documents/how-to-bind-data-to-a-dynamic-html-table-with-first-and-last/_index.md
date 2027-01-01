@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: Comment lier des données dans un tableau HTML dynamique – apprenez à

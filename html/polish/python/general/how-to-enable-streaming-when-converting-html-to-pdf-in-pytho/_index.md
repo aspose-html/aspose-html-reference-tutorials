@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: jak włączyć strumieniowanie przy konwersji dużych plików HTML do PDF

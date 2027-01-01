@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Hướng dẫn chuyển đổi HTML sang PDF, cho thấy cách chuyển đổi HTML, tạo

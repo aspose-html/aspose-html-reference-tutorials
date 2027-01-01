@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: 从 URL 加载 HTML，快速获取网站图标。学习如何提取 favicon、获取网站 favicon URL，并在 Python 中处理边缘情况。

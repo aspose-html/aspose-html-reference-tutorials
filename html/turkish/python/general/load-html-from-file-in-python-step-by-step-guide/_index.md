@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Python’da HTML dosyasını hızlıca yükleyin. Python kullanarak HTML dosyasını

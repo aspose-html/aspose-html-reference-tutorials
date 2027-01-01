@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Как быстро редактировать HTML, находя элемент по id, чтобы изменить заголовок

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Come estrarre le icone da un file HTML usando Python. Impara a leggere

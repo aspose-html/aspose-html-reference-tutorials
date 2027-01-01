@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Open links in een nieuw tabblad met Python – leer hoe je target='_blank'

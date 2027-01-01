@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Pythonで大規模なHTMLをPDFに変換する際にストリーミングを有効にし、メモリ使用量を削減し、出力生成を高速化する方法。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Быстро создайте HTMLDocument из строки в Python. Изучите встроенный SVG

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Analysera HTML‑fil i Python, läs in HTML‑dokument från fil och skapa

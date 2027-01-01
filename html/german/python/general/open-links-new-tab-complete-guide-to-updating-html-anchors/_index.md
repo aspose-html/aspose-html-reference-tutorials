@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Öffne Links in neuem Tab mit Python – lerne, wie man target="_blank"

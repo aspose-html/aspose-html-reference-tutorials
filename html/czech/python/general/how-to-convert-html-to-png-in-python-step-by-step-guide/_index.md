@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Naučte se rychle převádět HTML na PNG. Tento tutoriál také pokrývá export

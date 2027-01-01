@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Python에서 리소스 처리 옵션을 만들고 HTML 파싱을 위한 최대 처리 깊이 설정 방법을 배워보세요. 신뢰할 수 있는 리소스

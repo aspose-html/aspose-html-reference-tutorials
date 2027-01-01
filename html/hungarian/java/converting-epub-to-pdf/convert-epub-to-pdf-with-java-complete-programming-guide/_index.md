@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Konvertálja az EPUB-ot PDF-re Java és Aspose.HTML segítségével. Tanulja

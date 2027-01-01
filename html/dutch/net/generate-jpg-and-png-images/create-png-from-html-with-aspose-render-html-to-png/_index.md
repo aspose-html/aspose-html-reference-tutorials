@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: maak png van html met Aspose HTML in C#. Leer hoe je html naar png rendert

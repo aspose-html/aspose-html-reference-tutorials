@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: HTML'yi hızlı bir şekilde PNG'ye dönüştürmeyi öğrenin. Bu öğreticide

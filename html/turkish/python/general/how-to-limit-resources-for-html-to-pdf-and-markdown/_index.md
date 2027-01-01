@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: HTML'yi PDF veya Markdown'a dönüştürürken kaynakları nasıl sınırlarsınız.

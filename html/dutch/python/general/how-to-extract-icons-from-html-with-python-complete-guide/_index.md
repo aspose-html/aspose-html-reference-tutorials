@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Hoe iconen uit een HTML‑bestand te extraheren met Python. Leer een HTML‑bestand

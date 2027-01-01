@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Tanulja meg, hogyan kell HTML-t feldolgozni Pythonban, betölteni egy

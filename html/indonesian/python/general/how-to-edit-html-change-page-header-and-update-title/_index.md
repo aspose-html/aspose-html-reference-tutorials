@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Cara mengedit HTML dengan cepat dengan menemukan elemen berdasarkan id

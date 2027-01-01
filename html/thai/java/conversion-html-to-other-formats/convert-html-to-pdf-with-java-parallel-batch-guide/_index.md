@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: แปลง HTML เป็น PDF ด้วย ExecutorService ของ Java. เรียนรู้วิธีแปลงไฟล์

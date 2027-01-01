@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Python ile SVG'yi hızlıca düzenleyin. SVG belgesini Python’da nasıl yükleyeceğinizi,

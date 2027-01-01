@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Skapa PNG från HTML med Aspose HTML i C#. Lär dig hur du renderar HTML

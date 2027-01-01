@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Erstellen Sie Optionen zur Ressourcenverwaltung, um große HTML‑Seiten‑Dateien

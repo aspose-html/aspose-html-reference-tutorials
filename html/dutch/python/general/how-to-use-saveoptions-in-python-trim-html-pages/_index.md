@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Leer hoe je SaveOptions kunt gebruiken om HTML‑pagina’s bij te snijden

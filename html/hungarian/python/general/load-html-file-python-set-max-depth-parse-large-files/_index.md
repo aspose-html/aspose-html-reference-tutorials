@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: HTML fájl betöltése Pythonban maximális mélységkorláttal a nagy HTML

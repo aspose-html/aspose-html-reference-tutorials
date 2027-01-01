@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Konvertálja a markdownot PDF-re egyszerűen Java-val az Aspose.HTML használatával.

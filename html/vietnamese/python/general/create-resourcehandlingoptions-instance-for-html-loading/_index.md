@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Tạo một thể hiện ResourceHandlingOptions để kiểm soát việc tải tài nguyên

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: HTML-t gyorsan PDF-re konvertálni Python segítségével. Tanulja meg, hogyan

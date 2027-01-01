@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Jak włączyć antyaliasing przy renderowaniu obrazu HTML w C#. Dowiedz

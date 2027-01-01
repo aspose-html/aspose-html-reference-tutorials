@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Δημιουργήστε έγγραφο HTML στη μνήμη και μετατρέψτε το HTML σε ροή χρησιμοποιώντας

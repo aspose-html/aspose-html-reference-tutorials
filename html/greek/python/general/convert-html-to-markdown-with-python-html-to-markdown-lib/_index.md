@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Μετατρέψτε το HTML σε Markdown χρησιμοποιώντας μια ελαφριά βιβλιοθήκη

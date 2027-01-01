@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Come limitare le risorse durante la conversione da HTML a PDF o Markdown.

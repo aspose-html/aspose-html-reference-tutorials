@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Python'da büyük HTML'den PDF'ye dönüşümde akışı etkinleştirerek bellek

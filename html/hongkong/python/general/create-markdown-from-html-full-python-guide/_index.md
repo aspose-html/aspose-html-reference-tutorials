@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: 快速將 HTML 轉換為 Markdown。學習如何在 Python 中將 HTML 轉換為 Markdown、將 HTML 匯出為 Markdown，並處理邊緣案例。

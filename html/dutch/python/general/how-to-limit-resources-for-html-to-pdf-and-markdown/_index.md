@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Hoe bronnen te beperken tijdens het converteren van HTML naar PDF of

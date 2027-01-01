@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: फ़िक्स्ड थ्रेड पूल जावा के साथ HTML को PDF में बदलें। जावा के समानांतर

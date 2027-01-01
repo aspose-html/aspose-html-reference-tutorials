@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: แปลง HTML เป็น Markdown และบันทึกไฟล์ Markdown ด้วยสคริปต์ Python สั้น

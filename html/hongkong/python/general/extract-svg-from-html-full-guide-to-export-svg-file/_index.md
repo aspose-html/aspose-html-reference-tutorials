@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: 從 HTML 中提取 SVG，並使用自訂的 SVG 儲存選項匯出 SVG 檔案，保持外部 CSS 完好。請依照此步驟教學操作。

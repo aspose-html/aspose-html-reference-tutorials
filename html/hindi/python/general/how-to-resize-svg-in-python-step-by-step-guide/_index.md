@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Python में SVG को जल्दी से रिसाइज़ कैसे करें – Python से SVG फ़ाइल लोड

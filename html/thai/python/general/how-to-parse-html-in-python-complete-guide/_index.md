@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: วิธีการแยกวิเคราะห์ HTML ด้วย Python อย่างรวดเร็ว—โหลดไฟล์ HTML, ใช้

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Pelajari cara menggunakan SaveOptions untuk memotong halaman HTML di

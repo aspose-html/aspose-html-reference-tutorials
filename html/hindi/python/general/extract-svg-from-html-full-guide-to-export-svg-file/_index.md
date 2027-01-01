@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: HTML से SVG निकालें और कस्टम SVG सहेजने विकल्पों के साथ SVG फ़ाइल निर्यात

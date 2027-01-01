@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Wie man HTML in Python schnell parst – HTML‑Datei laden, CSS‑Selektor

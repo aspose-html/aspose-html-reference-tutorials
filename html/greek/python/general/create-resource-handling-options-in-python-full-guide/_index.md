@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Δημιουργήστε επιλογές διαχείρισης πόρων στην Python και μάθετε πώς να

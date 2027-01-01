@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-03
 description: Konwertuj HTML na Markdown przy użyciu Pythona. Dowiedz się, jak wyodrębnić

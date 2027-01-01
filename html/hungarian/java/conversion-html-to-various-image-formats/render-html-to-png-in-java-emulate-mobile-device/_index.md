@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: HTML-t gyorsan PNG-re renderel Java-ban mobil eszköz emulálásával. Ismerje

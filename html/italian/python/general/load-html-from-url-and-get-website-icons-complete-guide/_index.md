@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Carica l'HTML da un URL per ottenere rapidamente le icone del sito web.

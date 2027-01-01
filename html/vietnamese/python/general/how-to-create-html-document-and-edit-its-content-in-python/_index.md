@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: Học cách tạo tài liệu HTML, chọn phần tử CSS, chỉnh sửa văn bản HTML

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Převést HTML na Markdown a uložit soubor Markdown pomocí krátkého Python

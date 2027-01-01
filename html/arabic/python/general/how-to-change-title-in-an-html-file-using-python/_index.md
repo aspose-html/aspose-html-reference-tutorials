@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: تعلم كيفية تغيير العنوان في ملف HTML باستخدام بايثون. يغطي هذا الدليل

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Comment activer l'anticrénelage pour le rendu d'images HTML en C#. Apprenez

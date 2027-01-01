@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: HTML を PDF に変換するチュートリアル：HTML を PDF として保存する方法、HTML を PDF に変換する方法、リソース処理オプション付きで

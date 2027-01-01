@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Hafif bir HTML'den Markdown'a dönüştürme kütüphanesi kullanarak HTML'yi

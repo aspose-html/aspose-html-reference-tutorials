@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Python을 사용하여 큰 HTML 파일을 저장할 때 리소스 깊이를 제한하고 리소스 처리를 적용하는 방법을 배우세요. 신뢰할

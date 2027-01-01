@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: Learn how to create resource handling options and how to set max handling

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Wie man Bilder in HTML‑zu‑Markdown‑Konvertierung mit Aspose.HTML für

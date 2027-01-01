@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Dowiedz się, jak ograniczyć głębokość zasobów i zastosować obsługę zasobów

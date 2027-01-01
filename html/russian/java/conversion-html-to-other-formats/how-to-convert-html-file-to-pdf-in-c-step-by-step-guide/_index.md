@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Как конвертировать HTML‑файл в PDF на C# с использованием Aspose.PDF.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Διαβάστε γρήγορα ένα έγγραφο HTML με την Python. Μάθετε πώς να αναλύετε

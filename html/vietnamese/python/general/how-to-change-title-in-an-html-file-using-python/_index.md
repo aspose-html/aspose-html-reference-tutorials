@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Học cách thay đổi tiêu đề trong tệp HTML bằng Python. Hướng dẫn này bao

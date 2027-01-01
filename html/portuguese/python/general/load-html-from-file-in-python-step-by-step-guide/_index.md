@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Carregue HTML de um arquivo em Python rapidamente. Aprenda como ler um

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Aspose.HTML kullanarak Python'da HTML'yi GitLab lezzetli markdown ile

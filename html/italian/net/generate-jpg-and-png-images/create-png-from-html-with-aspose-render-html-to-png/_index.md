@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Crea PNG da HTML usando Aspose HTML in C#. Scopri come renderizzare HTML

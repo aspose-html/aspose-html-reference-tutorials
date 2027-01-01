@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: สร้าง PDF จาก HTML ด้วย Python โดยใช้สตรีมในหน่วยความจำ. เชี่ยวชาญการแปลง

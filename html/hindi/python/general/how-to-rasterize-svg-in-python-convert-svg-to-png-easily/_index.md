@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Python में SVG को रास्टराइज़ करना सीखें और CairoSVG का उपयोग करके एक

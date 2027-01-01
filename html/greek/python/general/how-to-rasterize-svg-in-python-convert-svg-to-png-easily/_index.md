@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Μάθετε πώς να ραστεροποιείτε SVG στην Python και να μετατρέπετε SVG σε

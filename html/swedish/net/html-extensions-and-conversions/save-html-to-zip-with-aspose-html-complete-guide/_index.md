@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Spara HTML till ZIP med Aspose.HTML och en anpassad resurs‑hanterare.

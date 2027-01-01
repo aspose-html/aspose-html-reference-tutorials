@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Nhúng phông chữ vào PDF khi thực hiện chuyển đổi HTML sang PDF bằng Aspose

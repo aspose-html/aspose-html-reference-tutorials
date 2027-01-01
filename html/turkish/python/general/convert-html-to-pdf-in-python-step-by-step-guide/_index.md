@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Python’da HTML’yi PDF’ye dönüştürün, tam bir örnekle. HTML’den PDF oluşturmayı,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Aspose.HTML とカスタムリソースハンドラを使用して HTML を ZIP に保存します。HTML を ZIP に変換する方法、HTML

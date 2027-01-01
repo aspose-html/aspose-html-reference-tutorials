@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: GroupDocs.Viewer를 사용하여 Python에서 HTML을 PDF로 변환합니다. 정밀한 제어를 위한 유연한 HTML‑PDF

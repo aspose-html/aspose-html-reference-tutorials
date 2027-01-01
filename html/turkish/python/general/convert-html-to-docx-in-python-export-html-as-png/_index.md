@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Aspose.HTML'i Python'da kullanarak html'yi docx'e dönüştür – ayrıca html'yi

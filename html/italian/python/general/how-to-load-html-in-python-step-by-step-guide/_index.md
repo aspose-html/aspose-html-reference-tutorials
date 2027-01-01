@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Impara come caricare HTML in Python, ottenere un elemento per ID ed estrarre

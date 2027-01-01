@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Hur man aktiverar funktioner när man konverterar HTML till Markdown med

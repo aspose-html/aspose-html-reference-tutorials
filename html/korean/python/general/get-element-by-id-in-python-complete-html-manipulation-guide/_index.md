@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Python을 사용하여 id로 요소를 가져오고, HTML 배경색을 변경하며, HTML 텍스트를 읽고, HTML 속성을 설정하는

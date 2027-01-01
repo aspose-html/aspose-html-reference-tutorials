@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Crea markdown da HTML rapidamente. Scopri come convertire HTML in markdown

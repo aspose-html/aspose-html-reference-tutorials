@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-29
 description: บันทึก HTML เป็น ZIP ด้วย Aspose.HTML ใน C#. เรียนรู้วิธีดึงรูปภาพจาก

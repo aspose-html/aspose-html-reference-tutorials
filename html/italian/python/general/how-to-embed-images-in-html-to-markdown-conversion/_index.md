@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Come incorporare immagini nella conversione da HTML a Markdown usando

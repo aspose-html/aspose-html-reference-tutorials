@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Jak převést soubor HTML na PDF v C# pomocí Aspose.PDF. Naučte se hromadnou

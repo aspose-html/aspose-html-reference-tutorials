@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Hur man konverterar HTML‑fil till PDF i C# med Aspose.PDF. Lär dig batchkonvertering,

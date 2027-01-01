@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: HTMLリソースの読み込みを制御するために ResourceHandlingOptions インスタンスを作成します。リソースの深さを制限し、カスタムオプションで

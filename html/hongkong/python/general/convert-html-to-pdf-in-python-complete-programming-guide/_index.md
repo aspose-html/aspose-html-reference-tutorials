@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: 使用 GroupDocs.Viewer 在 Python 中將 HTML 轉換為 PDF。了解如何使用靈活的 HTML 轉 PDF 選項將

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Μάθετε πώς να δημιουργείτε πίνακα από δεδομένα και να τον γεμίζετε από

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: URL से HTML लोड करके वेबसाइट आइकॉन जल्दी प्राप्त करें। जानें कैसे फ़ैविकॉन

@@ -291,4 +291,4 @@ Als je tegen problemen aanloopt of ideeën hebt voor verdere verbeteringen—mis
 
 - [HTML naar PNG batchconversiegids](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [HTML naar WebP volledige Java‑gids met Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [HTML naar PDF in Java parallel vaste thread‑pool gids](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- HTML naar PDF in Java parallel vaste thread‑pool gids

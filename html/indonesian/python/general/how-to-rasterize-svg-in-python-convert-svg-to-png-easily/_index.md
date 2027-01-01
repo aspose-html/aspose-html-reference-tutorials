@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Pelajari cara merasterkan SVG di Python dan mengonversi SVG ke PNG dengan

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Chuyển đổi HTML sang PDF bằng ExecutorService của Java. Tìm hiểu cách

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Hoe je SVG uit HTML haalt en SVG‑bestanden moeiteloos opslaat. Leer HTML‑SVG

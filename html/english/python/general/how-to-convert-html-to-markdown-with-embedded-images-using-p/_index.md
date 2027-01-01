@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: convert HTML to markdown quickly and learn how to embed images in markdown.

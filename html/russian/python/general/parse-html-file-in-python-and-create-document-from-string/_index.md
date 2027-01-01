@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Разберите HTML‑файл в Python, загрузите HTML‑документ из файла и создайте

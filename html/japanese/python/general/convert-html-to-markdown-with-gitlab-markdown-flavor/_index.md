@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: GitLab のマークダウンフレーバーを使用して HTML を Markdown に変換します。このガイドに従って GitLab のマークダウン機能を有効にし、Python

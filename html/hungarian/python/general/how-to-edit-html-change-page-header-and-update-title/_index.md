@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Hogyan szerkeszd gyorsan a HTML-t az elem azonosítója alapján, hogy megváltoztasd

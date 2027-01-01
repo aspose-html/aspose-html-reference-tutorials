@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Python में फ़ाइल से HTML जल्दी लोड करें। Python का उपयोग करके HTML फ़ाइल

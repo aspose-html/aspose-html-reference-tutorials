@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Naucz się parsować HTML i ładować dokument HTML, jednocześnie ograniczając

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: แปลง HTML เป็น EPUB ด้วย Python อย่างรวดเร็ว เรียนรู้วิธีโหลดไฟล์ HTML

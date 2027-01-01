@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: टॉप-लेवल अवेइट का उदाहरण, जिसमें जावास्क्रिप्ट में await delay, काउंटर

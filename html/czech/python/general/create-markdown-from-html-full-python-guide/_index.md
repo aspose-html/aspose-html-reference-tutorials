@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Rychle vytvořte markdown z HTML. Naučte se, jak převést HTML na markdown

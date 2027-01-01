@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Άνοιγμα συνδέσμων σε νέα καρτέλα με Python – μάθετε πώς να προσθέσετε

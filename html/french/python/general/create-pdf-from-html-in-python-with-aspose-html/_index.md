@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Créer un PDF à partir de HTML en Python avec Aspose.HTML. Apprenez la

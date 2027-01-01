@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Konvertera HTML till EPUB i Python snabbt. Lär dig hur du laddar en HTML‑fil

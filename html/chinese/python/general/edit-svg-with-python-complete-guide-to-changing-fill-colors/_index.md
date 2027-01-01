@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: 使用 Python 快速编辑 SVG。学习如何加载 SVG 文档、以编程方式更改 SVG 填充，并仅用几行代码设置 SVG 填充属性。

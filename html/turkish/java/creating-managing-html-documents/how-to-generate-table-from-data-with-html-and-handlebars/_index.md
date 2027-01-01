@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Handelbars kullanarak veriden tablo oluşturmayı ve JSON ile tabloyu doldurmayı

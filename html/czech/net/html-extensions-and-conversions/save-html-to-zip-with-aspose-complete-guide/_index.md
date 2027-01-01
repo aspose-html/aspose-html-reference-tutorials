@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-29
 description: Uložte HTML do ZIP pomocí Aspose.HTML v C#. Naučte se, jak extrahovat

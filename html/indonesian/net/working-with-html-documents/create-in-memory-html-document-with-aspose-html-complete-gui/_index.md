@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Buat dokumen HTML dalam memori dan konversi HTML ke stream menggunakan

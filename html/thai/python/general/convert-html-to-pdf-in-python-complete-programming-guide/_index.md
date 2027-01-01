@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: แปลง HTML เป็น PDF ด้วย Python โดยใช้ GroupDocs.Viewer. เรียนรู้วิธีบันทึก

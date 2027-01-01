@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: HTML in Markdown in Python mit Aspose.HTML und GitLab‑flavored Markdown

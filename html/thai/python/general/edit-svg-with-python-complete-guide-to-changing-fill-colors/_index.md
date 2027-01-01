@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: แก้ไข SVG ด้วย Python อย่างรวดเร็ว เรียนรู้วิธีโหลดเอกสาร SVG ด้วย Python,

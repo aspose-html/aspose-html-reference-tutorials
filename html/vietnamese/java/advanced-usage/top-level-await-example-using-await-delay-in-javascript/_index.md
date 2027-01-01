@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Ví dụ top-level await hiển thị await delay trong JavaScript, lớp tăng

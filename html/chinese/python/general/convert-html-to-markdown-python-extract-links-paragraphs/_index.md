@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-03
 description: 使用 Python 将 HTML 转换为 Markdown。了解如何在一次高效的转换中从 HTML 中提取链接和段落。

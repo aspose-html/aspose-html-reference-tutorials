@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Pythonでリンクを新しいタブで開く – target="_blank" を追加する方法、リンクのターゲットを変更する方法、属性containsセレクタを使用する方法、そして修正したHTMLを手軽に保存する方法を学びましょう。

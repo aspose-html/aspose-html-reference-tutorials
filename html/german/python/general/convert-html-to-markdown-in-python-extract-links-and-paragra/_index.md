@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: HTML mit Python in Markdown konvertieren, Links aus HTML extrahieren

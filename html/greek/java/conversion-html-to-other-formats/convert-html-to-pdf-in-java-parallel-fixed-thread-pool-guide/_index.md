@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Μάθετε πώς να μετατρέπετε html σε pdf java χρησιμοποιώντας ένα σταθερό

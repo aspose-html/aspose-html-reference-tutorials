@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Chuyển đổi HTML sang Markdown bằng một thư viện HTML‑to‑Markdown nhẹ.

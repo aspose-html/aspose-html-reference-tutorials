@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Konvertera HTML till Markdown och spara Markdown‑filen med ett kort Python‑skript.

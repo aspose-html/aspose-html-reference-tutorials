@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: Узнайте, как создать HTML‑документ, выбрать элемент CSS, изменить HTML‑текст

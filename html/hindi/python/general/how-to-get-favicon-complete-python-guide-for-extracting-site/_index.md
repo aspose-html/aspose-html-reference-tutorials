@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: जानिए कैसे URL से HTML लोड करके और लिंक टैग्स से href निकालकर फ़ैविकॉन

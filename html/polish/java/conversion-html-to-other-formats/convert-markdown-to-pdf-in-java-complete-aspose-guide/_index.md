@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Łatwo konwertuj markdown na PDF w Javie przy użyciu Aspose.HTML. Dowiedz

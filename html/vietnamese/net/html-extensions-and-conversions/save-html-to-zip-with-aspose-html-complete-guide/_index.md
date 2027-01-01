@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Lưu HTML thành ZIP bằng Aspose.HTML và trình xử lý tài nguyên tùy chỉnh.

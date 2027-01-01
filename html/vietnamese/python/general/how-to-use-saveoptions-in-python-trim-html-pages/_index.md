@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Học cách sử dụng SaveOptions để cắt giảm các trang HTML trong Python.

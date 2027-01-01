@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Aspose.HTML を使用して Python で GitLab 風マークダウンに HTML を変換します。HTML をマークダウンとして保存し、簡単にエクスポートする方法をご紹介します。

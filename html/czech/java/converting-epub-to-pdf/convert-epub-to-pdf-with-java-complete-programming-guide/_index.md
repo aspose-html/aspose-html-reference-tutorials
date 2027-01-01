@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Převod EPUB na PDF pomocí Javy a Aspose.HTML. Naučte se, jak generovat

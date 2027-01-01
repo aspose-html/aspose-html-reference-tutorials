@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Как включить сглаживание при рендеринге HTML‑изображений в C#. Узнайте,

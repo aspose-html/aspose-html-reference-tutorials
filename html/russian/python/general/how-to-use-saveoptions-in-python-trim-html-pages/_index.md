@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Узнайте, как использовать SaveOptions для обрезки HTML‑страниц в Python.

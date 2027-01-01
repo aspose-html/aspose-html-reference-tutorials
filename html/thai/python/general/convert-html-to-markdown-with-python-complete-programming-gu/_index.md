@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: แปลง HTML เป็น Markdown ด้วย Python. เรียนรู้กระบวนการทำงานผ่านบรรทัดคำสั่งเพื่อแปลงหน้าเว็บเป็น

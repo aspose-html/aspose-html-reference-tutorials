@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-01
 description: HTML'yi C#'ta hızlıca zip'e kaydet – ayrıca Linux'ta HTML'yi görüntüye

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Μετατρέψτε το HTML σε Markdown και αποθηκεύστε το αρχείο Markdown με

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Převést HTML na Markdown pomocí lehké knihovny pro převod HTML na Markdown.

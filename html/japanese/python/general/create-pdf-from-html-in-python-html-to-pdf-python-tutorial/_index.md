@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Python を使用して HTML から PDF を作成します。シンプルなスクリプトと明確な手順で、HTML を PDF に迅速に変換する方法を学びましょう。

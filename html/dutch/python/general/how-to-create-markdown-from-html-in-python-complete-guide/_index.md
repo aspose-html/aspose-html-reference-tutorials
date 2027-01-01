@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Leer hoe je markdown maakt van een HTML‑bestand met Python. Deze stapsgewijze

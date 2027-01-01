@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Converti markdown in HTML usando Aspose HTML per Java. Impara come generare

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Crea un documento HTML in memoria e converti l'HTML in stream usando

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Wie man SVG in Python schnell skaliert – SVG-Datei in Python laden, SVG-Datei

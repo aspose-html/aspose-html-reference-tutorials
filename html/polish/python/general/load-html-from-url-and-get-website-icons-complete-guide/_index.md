@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Wczytaj HTML z adresu URL, aby szybko uzyskać ikony witryny. Dowiedz

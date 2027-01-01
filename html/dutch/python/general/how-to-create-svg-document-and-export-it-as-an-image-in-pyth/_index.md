@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: Leer hoe je een SVG‑document maakt in Python, SVG opslaat naar een bestand

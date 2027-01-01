@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Rychle načtěte soubor SVG v Pythonu a naučte se exportovat SVG z HTML,

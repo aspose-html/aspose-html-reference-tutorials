@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Tải nhanh tệp SVG bằng Python và học cách xuất SVG từ HTML, nhúng SVG

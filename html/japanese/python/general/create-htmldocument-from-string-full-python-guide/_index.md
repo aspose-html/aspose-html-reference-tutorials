@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Pythonで文字列からHTMLDocumentを素早く作成する。HTMLのインラインSVGを学び、PythonスタイルでHTMLファイルを保存し、一般的な落とし穴を回避する。

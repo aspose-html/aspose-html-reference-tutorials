@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Konwertuj HTML na PDF przy użyciu Fixed Thread Pool w Javie. Dowiedz

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Jak vložit obrázky při konverzi HTML‑na‑Markdown pomocí Aspose.HTML pro

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Tanulja meg, hogyan generáljon PDF-et HTML-ből egy egyszerű Java példával.

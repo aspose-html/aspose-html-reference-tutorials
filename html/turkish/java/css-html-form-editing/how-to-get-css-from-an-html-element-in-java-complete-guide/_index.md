@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 'Java’da CSS elde etme: küçük bir örnekle nasıl yapılır. HTML belgesini

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Μάθετε πώς να ενεργοποιήσετε το Clear Type στο .NET και τη λειτουργία

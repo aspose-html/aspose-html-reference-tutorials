@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Python에서 SVG 파일을 빠르게 로드하고, HTML에서 SVG를 내보내고, HTML에 SVG를 삽입하며, HTML을 SVG로

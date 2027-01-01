@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Aspose HTML का उपयोग करके HTML को PNG में रेंडर करते समय एंटी‑एलियासिंग

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: تحميل HTML من ملف في بايثون بسرعة. تعلم كيفية قراءة ملف HTML باستخدام

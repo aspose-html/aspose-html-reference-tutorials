@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Hur man får CSS i Java med ett litet exempel. Lär dig att ladda HTML‑dokument,

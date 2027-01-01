@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Python’da dizeden hızlıca HTMLDocument oluştur. HTML’de satır içi SVG

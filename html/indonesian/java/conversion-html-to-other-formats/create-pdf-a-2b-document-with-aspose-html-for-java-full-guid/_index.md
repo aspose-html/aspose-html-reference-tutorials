@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Buat dokumen PDF/A-2b menggunakan Aspose HTML untuk Java. Pelajari konversi

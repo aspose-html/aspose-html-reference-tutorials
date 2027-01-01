@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Hogyan adjunk előtagot a HTML címsoroknak Python használatával. Tanulja

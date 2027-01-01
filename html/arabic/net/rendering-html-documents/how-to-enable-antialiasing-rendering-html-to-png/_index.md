@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: تعلم كيفية تمكين تقنية التنعيم (antialiasing) عند تحويل HTML إلى PNG

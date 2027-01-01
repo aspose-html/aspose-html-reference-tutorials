@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: 使用 Python 快速建立 SVG 文件。學習儲存 SVG 檔案、產生基本 SVG 圖像，並僅用幾行程式碼匯出 SVG。

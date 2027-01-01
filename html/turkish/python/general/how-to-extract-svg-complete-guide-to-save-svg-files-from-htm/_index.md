@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: HTML'den SVG'yi nasıl çıkarıp SVG dosyalarını zahmetsizce kaydedebilirsiniz.

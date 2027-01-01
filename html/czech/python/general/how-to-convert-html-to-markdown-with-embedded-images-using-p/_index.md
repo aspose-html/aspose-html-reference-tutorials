@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Rychle převádějte HTML na markdown a naučte se, jak vkládat obrázky do

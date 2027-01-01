@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Learn how to use SaveOptions to trim HTML pages in Python. This step‑by‑step

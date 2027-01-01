@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Python으로 HTML을 Markdown으로 변환하고, HTML에서 링크를 추출하며 HTML을 Markdown으로 저장합니다.

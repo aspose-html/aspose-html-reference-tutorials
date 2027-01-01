@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: HTML fájl feldolgozása Pythonban, HTML dokumentum betöltése fájlból,

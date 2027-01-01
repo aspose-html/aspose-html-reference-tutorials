@@ -289,4 +289,4 @@ Nếu bạn gặp bất kỳ vấn đề nào hoặc có ý tưởng cải tiế
 
 - [Hướng dẫn chuyển đổi Html sang Png hàng loạt](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Hướng dẫn Java đầy đủ chuyển đổi Html sang Webp với Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [Hướng dẫn Java chuyển đổi Html sang Pdf song song với Fixed Thread Pool](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Hướng dẫn Java chuyển đổi Html sang Pdf song song với Fixed Thread Pool

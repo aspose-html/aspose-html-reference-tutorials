@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Converta HTML para Markdown com o Aspose HTML Converter em Python. Aprenda

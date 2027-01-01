@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: GitLab‑flavored 포맷터를 사용하여 HTML을 Markdown으로 변환하고 HTML을 Markdown으로 내보내는

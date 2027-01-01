@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: 在 Python 中解析 HTML 檔案，從檔案載入 HTML 文件，並以簡單、可直接執行的程式碼從字串建立 HTML 文件。

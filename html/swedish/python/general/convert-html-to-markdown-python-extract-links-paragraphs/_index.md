@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-03
 description: Konvertera HTML till Markdown med Python. Lär dig hur du extraherar länkar

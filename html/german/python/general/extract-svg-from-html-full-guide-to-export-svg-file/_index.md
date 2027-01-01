@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Extrahiere SVG aus HTML und exportiere die SVG‑Datei mit benutzerdefinierten

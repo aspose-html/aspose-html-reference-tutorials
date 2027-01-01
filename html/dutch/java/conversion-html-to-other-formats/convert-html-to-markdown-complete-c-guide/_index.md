@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: De Html naar markdown c# conversiegids laat zien hoe je een HTML-document

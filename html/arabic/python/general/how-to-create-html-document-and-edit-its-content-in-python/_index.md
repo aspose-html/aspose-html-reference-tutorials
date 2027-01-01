@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: تعلم كيفية إنشاء مستند HTML، اختيار عنصر CSS، تعديل نص HTML وحفظ ملف HTML

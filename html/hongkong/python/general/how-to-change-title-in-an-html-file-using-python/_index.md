@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: 學習如何使用 Python 更改 HTML 檔案的標題。本指南涵蓋讀取 HTML、更新 title 標籤以及儲存已修改的 HTML。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Java에서 HTML 문서를 생성하고 JavaScript를 삽입하여 카운터를 증가시킵니다. 스크립트 엔진 예제, 요소의 innerHTML

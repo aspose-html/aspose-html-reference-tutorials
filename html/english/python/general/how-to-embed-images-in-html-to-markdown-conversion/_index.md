@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: How to embed images in HTML‑to‑Markdown conversion using Aspose.HTML

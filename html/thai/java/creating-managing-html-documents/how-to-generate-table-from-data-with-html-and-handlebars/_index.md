@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: เรียนรู้วิธีสร้างตารางจากข้อมูลและเติมข้อมูลตารางจาก JSON ด้วย Handlebars

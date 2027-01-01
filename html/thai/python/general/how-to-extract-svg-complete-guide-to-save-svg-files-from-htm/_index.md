@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: วิธีดึง SVG จาก HTML และบันทึกไฟล์ SVG อย่างง่ายดาย เรียนรู้การแปลง HTML

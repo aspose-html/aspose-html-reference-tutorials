@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: Impara a creare un documento SVG, aggiungere un cerchio e salvare rapidamente

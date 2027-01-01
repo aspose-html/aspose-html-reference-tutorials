@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Cara menyematkan gambar dalam konversi HTML‑ke‑Markdown menggunakan Aspose.HTML

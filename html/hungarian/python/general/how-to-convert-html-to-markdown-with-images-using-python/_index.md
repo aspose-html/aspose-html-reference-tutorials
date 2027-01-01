@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Tanulja meg gyorsan átalakítani a HTML-t markdown formátumba, exportálja

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: Học cách tạo tài liệu SVG, thêm một vòng tròn và lưu tệp SVG nhanh chóng.

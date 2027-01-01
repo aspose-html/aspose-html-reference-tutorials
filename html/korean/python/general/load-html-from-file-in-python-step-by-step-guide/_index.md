@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Python에서 파일로부터 HTML을 빠르게 로드하세요. Python을 사용해 HTML 파일을 읽는 방법, URL에서 HTML을

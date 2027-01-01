@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: 快速在 Python 中加载 SVG 文件，并学习使用 Aspose 在 Python 中将 SVG 从 HTML 导出、在 HTML 中嵌入

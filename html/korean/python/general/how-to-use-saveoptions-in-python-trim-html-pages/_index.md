@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Python에서 SaveOptions를 사용해 HTML 페이지를 다듬는 방법을 배워보세요. 이 단계별 가이드는 HTML 문서를

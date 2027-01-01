@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Jak extrahovat ikony z HTML souboru pomocí Pythonu. Naučte se číst HTML

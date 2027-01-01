@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Tải tệp HTML bằng Python với giới hạn độ sâu tối đa để phân tích hiệu

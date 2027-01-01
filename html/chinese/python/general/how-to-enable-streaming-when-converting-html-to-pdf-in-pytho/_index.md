@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: 如何在 Python 中启用大规模 HTML 转 PDF 的流式处理，以降低内存使用并加快输出生成。

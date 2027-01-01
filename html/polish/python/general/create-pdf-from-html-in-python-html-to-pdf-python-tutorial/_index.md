@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Utwórz PDF z HTML przy użyciu Pythona. Dowiedz się, jak szybko konwertować

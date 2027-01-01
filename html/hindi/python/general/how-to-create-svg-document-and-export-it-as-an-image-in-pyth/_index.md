@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: Python में SVG दस्तावेज़ बनाना, SVG को फ़ाइल में सहेजना, और एक छोटा,

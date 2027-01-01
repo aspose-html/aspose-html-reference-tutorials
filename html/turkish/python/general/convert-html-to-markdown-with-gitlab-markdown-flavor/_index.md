@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: GitLab markdown lezzetini kullanarak HTML'yi Markdown'a dönüştürün. GitLab

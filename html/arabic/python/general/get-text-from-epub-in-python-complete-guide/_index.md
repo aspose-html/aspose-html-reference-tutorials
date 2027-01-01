@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: احصل على النص من ملفات EPUB بسرعة وتعلم كيفية قراءة ملفات EPUB، وتحويل

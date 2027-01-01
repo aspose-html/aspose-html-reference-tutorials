@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: Μάθετε πώς να δημιουργήσετε ένα έγγραφο SVG, να προσθέσετε έναν κύκλο

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Erfahren Sie, wie Sie eine Tabelle aus Daten generieren und die Tabelle

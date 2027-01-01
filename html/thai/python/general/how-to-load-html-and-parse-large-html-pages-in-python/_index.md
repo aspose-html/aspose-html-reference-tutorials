@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: วิธีโหลด HTML ใน Python พร้อมจำกัดทรัพยากรและพาร์สหน้า HTML ขนาดใหญ่อย่างมีประสิทธิภาพ

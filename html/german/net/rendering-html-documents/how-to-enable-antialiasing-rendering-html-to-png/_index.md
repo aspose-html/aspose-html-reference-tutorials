@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Erfahren Sie, wie Sie Antialiasing aktivieren, wenn Sie HTML mit Aspose HTML

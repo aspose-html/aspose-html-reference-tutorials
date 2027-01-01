@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Python का उपयोग करके HTML फ़ाइल से आइकॉन निकालने का तरीका। Python में

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: 在 Java 中使用 Aspose 轉換 HTML 為 PDF 時嵌入字型。了解 Java HTML 轉 PDF 的轉換，並符合 PDF/A‑2b

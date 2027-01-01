@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Uložte HTML do ZIP pomocí Aspose.HTML a vlastního správce zdrojů. Naučte

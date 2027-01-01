@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: كيفية تحليل HTML في بايثون بسرعة — تحميل ملف HTML، استخدام محدد CSS،

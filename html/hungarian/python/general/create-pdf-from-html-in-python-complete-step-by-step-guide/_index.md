@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Készíts PDF-et HTML‑ből Pythonban memóriában lévő adatfolyamok használatával.

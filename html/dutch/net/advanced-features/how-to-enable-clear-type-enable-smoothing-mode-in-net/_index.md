@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Leer hoe je Clear Type in .NET inschakelt en de anti‑aliasingmodus activeert

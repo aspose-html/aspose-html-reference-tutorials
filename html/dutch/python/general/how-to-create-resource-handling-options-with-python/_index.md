@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: Leer hoe je resource‑verwerkingsopties maakt en hoe je de maximale verwerkingsdiepte

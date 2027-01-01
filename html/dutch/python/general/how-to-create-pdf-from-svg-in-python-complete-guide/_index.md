@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Maak PDF van SVG met Python in enkele minuten. Leer hoe je SVG naar PDF

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: Aprende cómo crear un documento HTML, seleccionar elementos CSS, modificar

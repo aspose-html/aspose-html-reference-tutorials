@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Apprenez à analyser le HTML en Python, à charger un document HTML, à

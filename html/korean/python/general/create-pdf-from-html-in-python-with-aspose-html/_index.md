@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Aspose.HTML을 사용하여 Python에서 HTML을 PDF로 생성합니다. HTML을 PDF로 변환하는 방법을 배우고,

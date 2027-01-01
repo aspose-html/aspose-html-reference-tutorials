@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Crea opciones de manejo de recursos en Python y aprende cómo establecer

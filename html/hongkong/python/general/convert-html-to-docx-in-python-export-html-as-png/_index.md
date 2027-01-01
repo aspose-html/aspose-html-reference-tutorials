@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: 使用 Aspose.HTML 在 Python 中將 HTML 轉換為 DOCX — 同時學習如何將 HTML 匯出為 PNG，輕鬆將 HTML

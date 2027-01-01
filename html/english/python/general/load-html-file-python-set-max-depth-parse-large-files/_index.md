@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Load HTML file python with a max depth limit to efficiently parse large

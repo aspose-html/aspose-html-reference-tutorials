@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Skapa alternativ för resurshantering i Python och lär dig hur du ställer

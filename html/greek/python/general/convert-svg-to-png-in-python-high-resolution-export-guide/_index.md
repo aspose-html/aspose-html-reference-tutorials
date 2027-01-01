@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Μετατρέψτε SVG σε PNG με Python και εξάγετε το SVG ως PNG υψηλής ανάλυσης

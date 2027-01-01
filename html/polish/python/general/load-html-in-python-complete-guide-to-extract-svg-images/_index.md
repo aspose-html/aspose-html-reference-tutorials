@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Wczytaj HTML w Pythonie, aby wyodrębnić obrazy SVG ze swoich stron —

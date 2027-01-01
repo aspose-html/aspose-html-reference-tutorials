@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: 如何在动态HTML表格中绑定数据——学习如何高效生成表格行并填充名和姓字段

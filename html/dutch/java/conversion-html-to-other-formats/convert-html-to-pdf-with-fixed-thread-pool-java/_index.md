@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Converteer HTML naar PDF met een vaste threadpool in Java. Leer hoe je

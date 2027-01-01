@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Dowiedz się, jak parsować HTML w Pythonie, wczytywać dokument HTML, używać

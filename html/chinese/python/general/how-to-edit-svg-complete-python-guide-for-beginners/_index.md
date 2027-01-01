@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: 如何使用 Python 编辑 SVG 文件。学习加载 SVG、更改 SVG 填充颜色，并在几分钟内掌握 Python SVG 操作。

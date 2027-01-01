@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: Erfahren Sie, wie Sie Optionen zur Ressourcenverwaltung erstellen und

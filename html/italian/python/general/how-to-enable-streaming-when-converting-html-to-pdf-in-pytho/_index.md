@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: come abilitare lo streaming per la conversione di grandi HTML in PDF

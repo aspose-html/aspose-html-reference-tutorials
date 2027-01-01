@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: HTML 리소스 로드를 제어하기 위해 ResourceHandlingOptions 인스턴스를 생성합니다. 리소스 깊이를 제한하고

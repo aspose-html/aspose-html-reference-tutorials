@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Clear Type'ı .NET'te nasıl etkinleştireceğinizi ve daha net metin ve

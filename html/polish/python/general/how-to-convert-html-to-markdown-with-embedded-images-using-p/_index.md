@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Szybko konwertuj HTML na markdown i dowiedz się, jak osadzać obrazy w

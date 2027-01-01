@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Converteer HTML naar Markdown met Python. Leer een commandoregel‑workflow

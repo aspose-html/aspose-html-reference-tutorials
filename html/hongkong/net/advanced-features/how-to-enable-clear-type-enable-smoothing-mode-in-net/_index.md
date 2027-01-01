@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 學習如何在 .NET 中啟用 ClearType，並開啟平滑模式以呈現更銳利的文字與更平滑的圖形。跟隨本一步步指引，完整程式碼一應俱全。

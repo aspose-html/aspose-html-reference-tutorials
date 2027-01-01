@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Konversi HTML ke PDF dalam Python dengan contoh lengkap. Pelajari cara

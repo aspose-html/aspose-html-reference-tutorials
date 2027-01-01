@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: วิธีเพิ่มคำนำหน้าให้กับหัวข้อ HTML ด้วย Python เรียนรู้การเลือกหลายหัวข้อ,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Skapa ett HTML‑dokument i minnet och konvertera HTML till en ström med

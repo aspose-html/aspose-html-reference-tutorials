@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Jak upravovat SVG soubory pomocí Pythonu. Naučte se načíst SVG, změnit

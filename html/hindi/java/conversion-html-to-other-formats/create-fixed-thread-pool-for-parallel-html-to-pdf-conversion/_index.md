@@ -258,6 +258,6 @@ public class ParallelConversion {
 
 ## संबंधित ट्यूटोरियल्स
 
-- [जावा में समानांतर स्थिर थ्रेड पूल गाइड के साथ HTML को PDF में बदलें](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- जावा में समानांतर स्थिर थ्रेड पूल गाइड के साथ HTML को PDF में बदलें
 - [जावा थ्रेड पूल ट्यूटोरियल: कई HTML फ़ाइलों को PDF में बदलें](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [बैच HTML से PDF रूपांतरण के लिए स्थिर थ्रेड पूल बनाएं](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)

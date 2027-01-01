@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Cách bật các tính năng khi chuyển đổi HTML sang Markdown bằng Python.

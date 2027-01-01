@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Holen Sie schnell Text aus EPUB und lernen Sie, wie man EPUB‑Dateien

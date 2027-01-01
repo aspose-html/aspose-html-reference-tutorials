@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-01
 description: simpan html ke zip di C# dengan cepat – juga pelajari cara merender html

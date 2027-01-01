@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Vytvořte možnosti správy zdrojů pro efektivní načítání velkých souborů

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: حوّل HTML إلى EPUB في بايثون بسرعة. تعلّم كيفية تحميل ملف HTML في بايثون

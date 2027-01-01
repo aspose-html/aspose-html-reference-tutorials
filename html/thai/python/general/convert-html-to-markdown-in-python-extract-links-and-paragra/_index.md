@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: แปลง HTML เป็น Markdown ด้วย Python ดึงลิงก์จาก HTML และบันทึก HTML เป็น

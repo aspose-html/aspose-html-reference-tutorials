@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Δημιουργήστε γρήγορα έγγραφο SVG με Python. Μάθετε πώς να αποθηκεύετε

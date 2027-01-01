@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Chỉnh sửa SVG bằng Python nhanh chóng. Tìm hiểu cách tải tài liệu SVG

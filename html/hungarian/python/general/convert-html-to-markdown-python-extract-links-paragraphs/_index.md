@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-03
 description: HTML konvertálása Markdown-re Python segítségével. Tanulja meg, hogyan

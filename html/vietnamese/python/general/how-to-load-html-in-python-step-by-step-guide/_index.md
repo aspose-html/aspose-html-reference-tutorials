@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Học cách tải HTML trong Python, lấy phần tử theo id và trích xuất văn

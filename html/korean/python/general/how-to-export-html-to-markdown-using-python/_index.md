@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-09
 description: Python을 사용하여 HTML을 Markdown으로 내보내는 방법. HTML을 Markdown으로 변환하고, 링크를 포함한

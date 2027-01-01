@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Créer des options de gestion des ressources pour charger efficacement

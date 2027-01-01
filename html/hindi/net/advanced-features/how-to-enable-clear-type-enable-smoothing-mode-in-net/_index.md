@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: .NET में Clear Type को सक्षम करने और तेज़ टेक्स्ट व स्मूद ग्राफिक्स के

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Convertir du HTML en markdown rapidement et apprendre à intégrer des

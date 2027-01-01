@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Μάθετε πώς να λαμβάνετε το favicon φορτώνοντας HTML από URL και εξάγοντας

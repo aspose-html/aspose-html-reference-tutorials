@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Hitta element efter ID med Python för att ändra HTML‑titel, modifiera

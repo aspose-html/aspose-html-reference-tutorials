@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Μάθετε πώς να αλλάξετε τον τίτλο σε ένα αρχείο HTML με την Python. Αυτός

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Muat file SVG dengan Python secara cepat dan pelajari cara mengekspor

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: วิธีแก้ไขไฟล์ SVG ด้วย Python. เรียนรู้การโหลด SVG, เปลี่ยนสีเติมของ

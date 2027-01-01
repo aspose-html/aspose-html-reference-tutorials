@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Java ve Aspose.HTML kullanarak EPUB'yi PDF'ye dönüştürün. EPUB'den PDF

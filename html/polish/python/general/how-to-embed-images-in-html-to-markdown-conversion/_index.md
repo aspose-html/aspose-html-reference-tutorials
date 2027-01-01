@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Jak osadzać obrazy w konwersji HTML‑na‑Markdown przy użyciu Aspose.HTML

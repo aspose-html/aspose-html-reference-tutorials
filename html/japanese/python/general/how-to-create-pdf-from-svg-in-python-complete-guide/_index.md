@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Python を使って数分で SVG から PDF を作成。SVG を PDF に変換する方法、SVG を PDF として保存する方法、そして信頼できる

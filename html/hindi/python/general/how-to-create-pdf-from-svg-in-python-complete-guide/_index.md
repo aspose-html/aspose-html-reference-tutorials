@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Python का उपयोग करके कुछ ही मिनटों में SVG से PDF बनाएं। SVG को PDF में

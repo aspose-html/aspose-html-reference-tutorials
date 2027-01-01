@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: 学习如何在 Python 中加载 HTML，按 ID 获取元素，并从文件中提取文本。本实用教程展示了使用 BeautifulSoup 读取

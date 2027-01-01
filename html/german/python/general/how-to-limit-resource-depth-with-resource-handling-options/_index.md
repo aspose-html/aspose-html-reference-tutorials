@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Erfahren Sie, wie Sie die Ressourcentiefe begrenzen und die Ressourcenverwaltung

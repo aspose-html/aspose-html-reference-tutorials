@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: เรียนรู้วิธีดึง favicon ด้วยการโหลด HTML จาก URL และดึงค่า href จากแท็ก link

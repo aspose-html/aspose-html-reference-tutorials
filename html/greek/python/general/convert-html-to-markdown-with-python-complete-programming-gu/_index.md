@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Μετατρέψτε HTML σε Markdown χρησιμοποιώντας Python. Μάθετε μια ροή εργασίας

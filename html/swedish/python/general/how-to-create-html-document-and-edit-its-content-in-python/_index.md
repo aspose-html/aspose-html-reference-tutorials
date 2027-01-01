@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: Lär dig hur du skapar ett HTML‑dokument, väljer ett CSS‑element, modifierar

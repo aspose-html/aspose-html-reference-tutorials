@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: Html till markdown c# konverteringsguide visar hur man laddar ett HTML‑dokument,

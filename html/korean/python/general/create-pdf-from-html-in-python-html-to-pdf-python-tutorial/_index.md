@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Python을 사용하여 HTML에서 PDF 만들기. 간단한 스크립트와 명확한 단계로 HTML을 빠르게 PDF로 변환하는 방법을

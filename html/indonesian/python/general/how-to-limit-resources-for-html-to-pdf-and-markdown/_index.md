@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Cara membatasi sumber daya saat mengonversi HTML ke PDF atau Markdown.

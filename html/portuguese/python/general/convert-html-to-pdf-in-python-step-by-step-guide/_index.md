@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Converter HTML em PDF em Python com um exemplo completo. Aprenda a gerar

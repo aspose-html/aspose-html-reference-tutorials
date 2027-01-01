@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: تعلم كيفية تحليل HTML وتحميل مستند HTML مع تحديد العمق لمنع التكرار اللانهائي

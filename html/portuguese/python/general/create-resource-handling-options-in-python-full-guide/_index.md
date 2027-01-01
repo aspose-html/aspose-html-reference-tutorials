@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Crie opções de manipulação de recursos em Python e aprenda como definir

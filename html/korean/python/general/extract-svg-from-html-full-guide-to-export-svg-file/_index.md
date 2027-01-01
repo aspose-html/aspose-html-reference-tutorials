@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: HTML에서 SVG를 추출하고 사용자 지정 SVG 저장 옵션으로 SVG 파일을 내보내며 외부 CSS를 그대로 유지합니다. 단계별

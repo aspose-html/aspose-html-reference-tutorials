@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Узнайте, как получить favicon, загрузив HTML по URL и извлекая href из

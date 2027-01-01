@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: ค้นหาองค์ประกอบโดยใช้ id ด้วย Python เพื่อเปลี่ยนชื่อเรื่อง HTML, แก้ไของค์ประกอบ

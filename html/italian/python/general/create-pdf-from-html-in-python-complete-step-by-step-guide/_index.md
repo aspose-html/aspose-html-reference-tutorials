@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Crea PDF da HTML in Python usando flussi in memoria. Padroneggia la conversione

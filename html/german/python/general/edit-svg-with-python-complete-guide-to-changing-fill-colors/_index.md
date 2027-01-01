@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: SVG schnell mit Python bearbeiten. Lernen Sie, wie Sie ein SVG‑Dokument

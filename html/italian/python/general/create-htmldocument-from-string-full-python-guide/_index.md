@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Crea HTMLDocument da una stringa in Python rapidamente. Impara SVG inline

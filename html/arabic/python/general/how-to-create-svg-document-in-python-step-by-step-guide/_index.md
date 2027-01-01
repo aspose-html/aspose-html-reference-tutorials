@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: إنشاء مستند SVG في بايثون بسرعة. تعلّم كيفية إنشاء SVG، وتصدير صورة SVG،

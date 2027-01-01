@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: Aprende a crear un documento SVG, añadir un círculo y guardar el archivo

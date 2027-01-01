@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Twórz markdown z HTML szybko przy użyciu Pythona. Dowiedz się, jak konwertować

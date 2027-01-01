@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Utwórz PDF z SVG przy użyciu Pythona w kilka minut. Naucz się konwertować

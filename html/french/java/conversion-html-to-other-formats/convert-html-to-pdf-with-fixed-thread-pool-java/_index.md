@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Convertir HTML en PDF avec un pool de threads fixe en Java. Apprenez

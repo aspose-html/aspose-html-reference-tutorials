@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Laad HTML van een URL om snel website‑iconen te krijgen. Leer hoe je

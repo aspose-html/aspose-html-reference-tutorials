@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Dowiedz się, jak konwertować HTML na PDF w Javie przy użyciu fixed thread

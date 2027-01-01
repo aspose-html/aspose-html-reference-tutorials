@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: Html to markdown c# 转换指南展示如何加载 HTML 文档、添加 frontmatter，并使用 Aspose.HTML

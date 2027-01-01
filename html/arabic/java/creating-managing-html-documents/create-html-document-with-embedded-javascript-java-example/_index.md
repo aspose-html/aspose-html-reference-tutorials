@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: إنشاء مستند HTML في جافا وتضمين جافا سكريبت لزيادة عدّاد. تعلّم مثال

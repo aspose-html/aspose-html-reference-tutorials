@@ -282,6 +282,6 @@ All conversions completed.
 
 ## संबंधित ट्यूटोरियल
 
-- [जावा में समानांतर फिक्स्ड थ्रेड पूल गाइड में HTML को PDF में बदलें](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- जावा में समानांतर फिक्स्ड थ्रेड पूल गाइड में HTML को PDF में बदलें
 - [जावा में फिक्स्ड थ्रेड पूल के साथ HTML को PDF में बदलें चरण दर चरण](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [समानांतर HTML से PDF रूपांतरण के लिए फिक्स्ड थ्रेड पूल बनाएं](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

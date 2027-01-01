@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: إنشاء مستند HTML من سلسلة في بايثون بسرعة. تعلم SVG المضمن في HTML، احفظ

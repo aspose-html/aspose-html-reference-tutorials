@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Python kullanarak büyük HTML dosyalarını kaydederken kaynak derinliğini

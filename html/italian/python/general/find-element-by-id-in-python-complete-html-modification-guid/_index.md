@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Trova l'elemento per ID usando Python per cambiare il titolo HTML, modificare

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: Java’da bir mobil cihazı taklit ederek HTML’yi hızlıca PNG’ye dönüştürün.

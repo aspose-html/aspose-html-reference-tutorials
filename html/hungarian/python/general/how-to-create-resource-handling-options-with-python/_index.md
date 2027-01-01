@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: Tanulja meg, hogyan hozhat létre erőforrás‑kezelési beállításokat, és

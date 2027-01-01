@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Cambiar el texto de un elemento en un archivo HTML usando Python. Aprende

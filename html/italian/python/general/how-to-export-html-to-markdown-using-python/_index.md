@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-09
 description: Come esportare HTML in Markdown usando Python. Impara a convertire HTML

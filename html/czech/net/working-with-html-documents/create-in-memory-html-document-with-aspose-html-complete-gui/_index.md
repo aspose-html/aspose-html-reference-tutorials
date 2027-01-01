@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Vytvořte HTML dokument v paměti a převěďte HTML na stream pomocí Aspose.HTML

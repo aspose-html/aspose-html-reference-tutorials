@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Python'da hızlıca SVG belgesi oluşturun. SVG nasıl oluşturulur, SVG görüntüsü

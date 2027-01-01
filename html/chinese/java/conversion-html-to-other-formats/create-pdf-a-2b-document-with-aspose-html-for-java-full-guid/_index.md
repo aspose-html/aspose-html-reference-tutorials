@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 使用 Aspose HTML for Java 创建 PDF/A‑2b 文档。了解如何在几分钟内一步步将 HTML 转换为符合标准的 PDF/A‑2b。

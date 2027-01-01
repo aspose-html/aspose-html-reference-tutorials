@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Crea opzioni di gestione delle risorse per caricare in modo efficiente

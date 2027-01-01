@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: Naučte se, jak vytvořit SVG dokument v Pythonu, uložit SVG do souboru

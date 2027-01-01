@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: บทแนะนำการแปลง HTML เป็น PDF ที่แสดงวิธีการแปลง HTML, สร้าง PDF จาก HTML,

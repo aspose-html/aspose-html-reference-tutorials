@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Узнайте, как создавать markdown из HTML в Python с помощью простого трёхшагового

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: PythonでIDで要素を検索し、HTMLのタイトルを変更、HTML要素を修正、そしてHTMLファイルを書き出す方法を素早く学ぶ。ステップバイステップで学習。

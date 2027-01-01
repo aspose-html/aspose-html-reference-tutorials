@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: JavaでHTMLドキュメントを作成し、カウンタをインクリメントするJavaScriptを埋め込む。スクリプトエンジンの例を学び、要素のinnerHTMLを取得するなど、さらに多くのことを学べます。

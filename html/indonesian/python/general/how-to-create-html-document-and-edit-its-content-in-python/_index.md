@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: Pelajari cara membuat dokumen HTML, memilih elemen CSS, memodifikasi

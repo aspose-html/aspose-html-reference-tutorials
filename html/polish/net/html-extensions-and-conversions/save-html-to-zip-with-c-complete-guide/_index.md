@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-01
 description: zapisz HTML do zip w C# szybko – dowiedz się także, jak renderować HTML

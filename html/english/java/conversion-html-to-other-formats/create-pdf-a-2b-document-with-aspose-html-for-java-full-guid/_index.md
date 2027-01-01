@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Create PDF/A-2b document using Aspose HTML for Java. Learn step‑by‑step

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-29
 description: Save HTML to ZIP using Aspose.HTML in C#. Learn how to extract images

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: jak svázat data v dynamické HTML tabulce – naučte se efektivně generovat

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-09
 description: Python kullanarak HTML'yi Markdown'a nasıl dışa aktarılır. HTML'yi Markdown'a

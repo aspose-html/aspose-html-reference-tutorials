@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Skapa resurshanteringsalternativ för att effektivt ladda stora HTML‑sidfiler

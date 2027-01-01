@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-29
 description: 使用 Aspose.HTML 在 C# 中將 HTML 儲存為 ZIP。了解如何從 HTML 中提取圖片並高效地將 HTML 轉換為 ZIP。

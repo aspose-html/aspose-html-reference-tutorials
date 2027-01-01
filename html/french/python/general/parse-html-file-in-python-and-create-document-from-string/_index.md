@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Analyser un fichier HTML en Python, charger un document HTML depuis un

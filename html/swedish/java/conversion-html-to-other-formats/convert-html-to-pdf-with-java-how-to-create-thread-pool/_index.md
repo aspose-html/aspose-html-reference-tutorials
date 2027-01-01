@@ -284,6 +284,6 @@ All conversions completed.
 
 ## Relaterade handledningar
 
-- [Konvertera Html Till Pdf I Java Parallell Fast Trådpool Guide](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Konvertera Html Till Pdf I Java Parallell Fast Trådpool Guide
 - [Konvertera Html Till Pdf Med Fast Trådpool Java Steg För Steg](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [Skapa Fast Trådpool För Parallell Html Till Pdf Konvertering](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

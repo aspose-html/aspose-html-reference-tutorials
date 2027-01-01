@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Jak extrahovat SVG z HTML a snadno uložit SVG soubory. Naučte se převádět

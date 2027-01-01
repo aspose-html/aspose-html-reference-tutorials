@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: HTML konvertálása Markdown formátumba az Aspose.HTML segítségével Pythonban.

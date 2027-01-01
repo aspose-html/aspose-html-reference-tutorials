@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Python을 사용하여 HTML 파일에서 마크다운을 만드는 방법을 배워보세요. 이 단계별 가이드는 신뢰할 수 있는 라이브러리를

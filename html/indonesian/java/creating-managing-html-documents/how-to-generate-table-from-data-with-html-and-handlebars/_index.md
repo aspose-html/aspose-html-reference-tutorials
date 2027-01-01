@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Pelajari cara membuat tabel dari data dan mengisi tabel dari JSON menggunakan

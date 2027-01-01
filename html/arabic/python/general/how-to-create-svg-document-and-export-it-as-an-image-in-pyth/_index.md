@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: تعلم كيفية إنشاء مستند SVG في بايثون، حفظ SVG إلى ملف، وتصدير صورة SVG

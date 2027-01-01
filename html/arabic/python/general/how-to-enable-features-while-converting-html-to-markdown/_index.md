@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: كيفية تفعيل الميزات أثناء تحويل HTML إلى Markdown باستخدام بايثون. تعلم

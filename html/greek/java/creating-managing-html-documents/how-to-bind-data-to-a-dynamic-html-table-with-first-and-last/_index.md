@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: πώς να δεσμεύσετε δεδομένα σε έναν δυναμικό πίνακα HTML – μάθετε πώς

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: HTML'den SVG çıkarın ve dış CSS'i bozulmadan tutarak özel SVG kaydetme

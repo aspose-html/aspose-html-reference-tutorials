@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Apprenez à convertir rapidement du HTML en PNG. Ce tutoriel couvre également

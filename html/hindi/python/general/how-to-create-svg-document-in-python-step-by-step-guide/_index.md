@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Python में जल्दी SVG दस्तावेज़ बनाएं। सीखें कैसे SVG बनाएं, SVG छवि निर्यात

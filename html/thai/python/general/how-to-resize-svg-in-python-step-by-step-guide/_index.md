@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: วิธีปรับขนาด SVG ใน Python อย่างรวดเร็ว – โหลดไฟล์ SVG ด้วย Python, แก้ไขไฟล์

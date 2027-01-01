@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Hogyan szerkessz SVG fájlokat Python segítségével. Tanuld meg betölteni

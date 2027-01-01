@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: เรียนรู้วิธีส่งออก markdown จาก HTML ด้วย Python การสอนนี้ครอบคลุมการแปลง

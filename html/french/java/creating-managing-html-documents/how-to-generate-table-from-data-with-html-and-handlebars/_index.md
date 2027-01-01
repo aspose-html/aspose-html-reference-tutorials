@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Apprenez à générer un tableau à partir de données et à le remplir à partir

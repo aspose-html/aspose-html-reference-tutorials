@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Tanulja meg, hogyan menthet SVG-t HTML‑ből, konvertálhat HTML‑t SVG‑re,

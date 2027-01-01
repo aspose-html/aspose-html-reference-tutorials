@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Příklad top‑level await ukazující await delay v JavaScriptu, třídu pro

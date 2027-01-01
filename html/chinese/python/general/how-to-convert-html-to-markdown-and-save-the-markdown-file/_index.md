@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: 使用简短的 Python 脚本将 HTML 转换为 Markdown 并保存为 Markdown 文件。学习使用内置转换选项将 HTML

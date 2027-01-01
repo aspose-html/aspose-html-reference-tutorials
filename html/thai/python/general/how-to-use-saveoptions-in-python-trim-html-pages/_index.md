@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: เรียนรู้วิธีใช้ SaveOptions เพื่อตัดแต่งหน้า HTML ใน Python คู่มือแบบขั้นตอนนี้ยังอธิบายวิธีโหลดเอกสาร

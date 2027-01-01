@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Apprenez à récupérer le favicon en chargeant le HTML depuis une URL et

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Converta HTML para Markdown usando Python. Aprenda um fluxo de trabalho

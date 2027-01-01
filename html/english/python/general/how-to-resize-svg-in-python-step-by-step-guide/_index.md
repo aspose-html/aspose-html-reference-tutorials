@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: How to resize SVG in Python quickly – load SVG file Python, edit SVG

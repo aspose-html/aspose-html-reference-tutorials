@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 使用固定執行緒池的 Java 將 HTML 轉換為 PDF。學習如何透過 Java 平行檔案處理，批次高效轉換 HTML 檔案，並正確關閉

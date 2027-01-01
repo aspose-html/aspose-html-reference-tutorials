@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Hogyan engedélyezzünk funkciókat HTML‑ról Markdown‑re konvertáláskor

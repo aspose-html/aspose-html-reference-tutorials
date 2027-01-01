@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Aprende a limitar la profundidad de los recursos y a aplicar el manejo

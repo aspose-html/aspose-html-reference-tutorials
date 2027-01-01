@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Bewerk SVG snel met Python. Leer hoe je een SVG-document laadt met Python,

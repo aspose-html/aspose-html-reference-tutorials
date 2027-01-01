@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Tanulja meg, hogyan szerezze meg a favicon-t úgy, hogy betölti a HTML-t

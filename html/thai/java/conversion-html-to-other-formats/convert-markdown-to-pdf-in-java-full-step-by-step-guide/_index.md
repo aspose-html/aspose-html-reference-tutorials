@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: แปลง markdown เป็น PDF ด้วย Java. เรียนรู้วิธีสร้าง PDF จาก markdown

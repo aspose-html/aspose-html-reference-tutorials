@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Cree opciones de manejo de recursos para cargar eficientemente archivos

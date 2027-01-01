@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: 学习如何使用 Python 下载图标。我们还将在同一个教程中介绍如何提取 favicon、使用 Python 读取 HTML 文档以及写入二进制文件。

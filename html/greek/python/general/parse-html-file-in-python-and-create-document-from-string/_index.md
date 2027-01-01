@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Αναλύστε αρχείο HTML στην Python, φορτώστε το έγγραφο HTML από αρχείο

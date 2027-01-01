@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: C# ile HTML'yi PDF'ye dönüştürün, tam bir örnekle. HTML'yi PDF olarak

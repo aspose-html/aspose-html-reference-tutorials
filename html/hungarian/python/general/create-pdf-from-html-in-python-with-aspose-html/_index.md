@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: PDF létrehozása HTML-ből Pythonban az Aspose.HTML használatával. Ismerje

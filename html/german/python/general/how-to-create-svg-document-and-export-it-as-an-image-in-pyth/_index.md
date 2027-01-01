@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: Lernen Sie, wie man ein SVG-Dokument in Python erstellt, das SVG in einer

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: 學習如何在 Python 中解析 HTML、載入 HTML 文件、使用 CSS 選擇器，並快速提取 HTML 中的超連結。

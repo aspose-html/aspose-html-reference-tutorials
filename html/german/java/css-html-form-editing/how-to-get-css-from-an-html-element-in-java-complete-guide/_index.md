@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Wie man CSS in Java mit einem kleinen Beispiel abruft. Lernen Sie, ein

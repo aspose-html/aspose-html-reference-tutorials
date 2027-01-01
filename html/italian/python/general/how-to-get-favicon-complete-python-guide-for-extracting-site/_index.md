@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Scopri come ottenere il favicon caricando l'HTML da un URL ed estraendo

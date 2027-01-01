@@ -168,4 +168,4 @@ See [link](https://example.com)
 
 - [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/hi/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [HTML को Markdown में बदलें – पूर्ण C# गाइड](/html/hi/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- HTML को Markdown में बदलें – पूर्ण C# गाइड

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Chuyển đổi HTML sang Markdown bằng Python. Tìm hiểu quy trình làm việc

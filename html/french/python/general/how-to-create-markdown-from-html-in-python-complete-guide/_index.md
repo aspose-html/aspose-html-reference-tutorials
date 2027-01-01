@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Apprenez à créer du markdown à partir d’un fichier HTML en utilisant

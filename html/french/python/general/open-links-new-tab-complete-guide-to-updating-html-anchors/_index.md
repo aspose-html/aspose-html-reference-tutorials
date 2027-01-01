@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Ouvrir les liens dans un nouvel onglet avec Python – apprenez comment

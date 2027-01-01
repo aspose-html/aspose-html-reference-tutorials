@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Převod HTML na PDF pomocí ExecutorService v Javě. Naučte se, jak dávkově

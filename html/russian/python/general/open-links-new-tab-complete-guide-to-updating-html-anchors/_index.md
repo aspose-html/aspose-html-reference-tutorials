@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Открывайте ссылки в новой вкладке с помощью Python — узнайте, как добавить

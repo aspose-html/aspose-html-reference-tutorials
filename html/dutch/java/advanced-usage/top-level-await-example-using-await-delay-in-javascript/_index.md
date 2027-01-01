@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Top-level await‑voorbeeld dat await‑delay in JavaScript, een increment‑tellerklasse

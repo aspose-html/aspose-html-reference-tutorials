@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: EPUB'tan hızlıca metin alın ve EPUB dosyalarını nasıl okuyacağınızı,

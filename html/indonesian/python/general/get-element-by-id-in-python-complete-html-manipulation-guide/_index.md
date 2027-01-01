@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Pelajari cara mendapatkan elemen berdasarkan ID, mengubah warna latar

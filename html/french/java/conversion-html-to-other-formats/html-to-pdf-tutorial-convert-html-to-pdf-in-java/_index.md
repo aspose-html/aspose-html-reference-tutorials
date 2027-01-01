@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Apprenez à générer un PDF à partir de HTML en utilisant un exemple Java

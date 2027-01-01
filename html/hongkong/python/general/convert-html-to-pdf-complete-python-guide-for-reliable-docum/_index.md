@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: 使用 Python 快速將 HTML 轉換為 PDF。於本一步一步教學中學習如何轉換 HTML、限制巢狀深度，並防止無限迴圈。

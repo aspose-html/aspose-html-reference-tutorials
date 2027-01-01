@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Hogyan ágyazzunk be képeket a HTML‑ról Markdownra konvertálás során az

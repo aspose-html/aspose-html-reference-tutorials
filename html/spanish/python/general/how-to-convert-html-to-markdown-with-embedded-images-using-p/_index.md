@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Convierte HTML a Markdown rápidamente y aprende cómo incrustar imágenes

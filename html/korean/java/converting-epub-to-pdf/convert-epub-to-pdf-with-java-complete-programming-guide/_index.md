@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Java와 Aspose.HTML을 사용하여 EPUB을 PDF로 변환합니다. EPUB에서 PDF를 생성하는 방법, 명령줄 변환을

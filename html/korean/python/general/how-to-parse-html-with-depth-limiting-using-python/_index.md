@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Python에서 무한 재귀를 방지하기 위해 깊이를 제한하면서 HTML을 파싱하고 HTML 문서를 로드하는 방법을 배우세요.

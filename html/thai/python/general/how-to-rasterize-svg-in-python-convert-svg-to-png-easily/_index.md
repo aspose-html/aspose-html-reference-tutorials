@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: เรียนรู้วิธีแปลง SVG เป็นภาพราสเตอร์ใน Python และแปลง SVG เป็น PNG ด้วยสคริปต์ง่าย

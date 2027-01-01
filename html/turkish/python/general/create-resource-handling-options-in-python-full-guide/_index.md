@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Python'da kaynak işleme seçenekleri oluşturun ve HTML ayrıştırması için

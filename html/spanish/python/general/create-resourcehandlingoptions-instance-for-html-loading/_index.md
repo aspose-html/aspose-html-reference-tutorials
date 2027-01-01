@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Crea una instancia de ResourceHandlingOptions para controlar la carga

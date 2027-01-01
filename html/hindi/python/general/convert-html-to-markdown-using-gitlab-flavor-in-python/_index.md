@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-05
 description: Python का उपयोग करके GitLab मार्कडाउन फ़्लेवर के साथ HTML को मार्कडाउन

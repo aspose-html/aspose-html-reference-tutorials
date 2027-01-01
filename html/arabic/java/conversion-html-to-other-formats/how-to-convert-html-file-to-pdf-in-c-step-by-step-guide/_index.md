@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: كيفية تحويل ملف HTML إلى PDF في C# باستخدام Aspose.PDF. تعلم التحويل

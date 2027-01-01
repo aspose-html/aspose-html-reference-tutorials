@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Az SVG kinyerése HTML-ből és SVG-fájl exportálása egyedi SVG-mentési

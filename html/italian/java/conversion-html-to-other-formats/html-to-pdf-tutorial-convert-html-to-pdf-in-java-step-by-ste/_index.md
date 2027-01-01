@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Tutorial HTML a PDF che mostra come convertire HTML, generare PDF da

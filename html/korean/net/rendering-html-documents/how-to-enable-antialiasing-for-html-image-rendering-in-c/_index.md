@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: C#에서 HTML 이미지 렌더링에 안티앨리어싱을 적용하는 방법. Aspose.HTML를 사용한 고품질 이미지 렌더링을 배우고

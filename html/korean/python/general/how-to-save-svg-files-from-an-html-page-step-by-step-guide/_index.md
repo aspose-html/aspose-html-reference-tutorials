@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: 간결한 파이썬 스크립트를 사용하여 HTML에서 SVG를 저장하고, HTML을 SVG로 변환하며, 웹 페이지에서 SVG를 추출하는

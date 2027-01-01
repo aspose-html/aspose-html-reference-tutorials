@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: تحويل HTML إلى PDF باستخدام ExecutorService في Java. تعلم كيفية تحويل

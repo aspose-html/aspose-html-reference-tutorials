@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Aspose HTML Dönüştürücü ile Python’da HTML’yi Markdown’a dönüştürün.

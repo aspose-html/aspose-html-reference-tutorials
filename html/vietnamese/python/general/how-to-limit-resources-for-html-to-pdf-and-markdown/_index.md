@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Cách giới hạn tài nguyên khi chuyển đổi HTML sang PDF hoặc Markdown.

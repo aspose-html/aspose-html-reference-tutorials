@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Jak ograniczyć zasoby podczas konwertowania HTML na PDF lub Markdown.

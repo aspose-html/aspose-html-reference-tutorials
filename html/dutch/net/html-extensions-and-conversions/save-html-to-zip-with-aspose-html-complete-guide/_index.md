@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: HTML opslaan in ZIP met Aspose.HTML en een aangepaste resourcehandler.

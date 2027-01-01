@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Tạo tài liệu HTML trong bộ nhớ và chuyển đổi HTML thành luồng bằng Aspose.HTML

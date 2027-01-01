@@ -232,6 +232,6 @@ Boldog kódolást!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása Markdown-re Pythonban – linkek és bekezdések kinyerése](/html/hu/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
-- [HTML konvertálása Markdown-re Pythonban – GitLab ízesített útmutató](/html/hu/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
+- HTML konvertálása Markdown-re Pythonban – linkek és bekezdések kinyerése
+- HTML konvertálása Markdown-re Pythonban – GitLab ízesített útmutató
 - [HTML konvertálása Markdown-re Pythonban – Teljes útmutató](/html/hu/python/general/convert-html-to-markdown-with-python-complete-guide/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Быстро загружайте HTML из файла в Python. Узнайте, как читать HTML‑файл

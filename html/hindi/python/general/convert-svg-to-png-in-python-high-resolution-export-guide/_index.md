@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Python के साथ SVG को PNG में बदलें और सरल कोड का उपयोग करके SVG को उच्च‑रिज़ॉल्यूशन

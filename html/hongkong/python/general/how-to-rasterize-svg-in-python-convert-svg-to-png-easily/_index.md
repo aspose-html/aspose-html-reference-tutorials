@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: 學習如何在 Python 中光柵化 SVG，並使用 CairoSVG 的簡單腳本將 SVG 轉換為 PNG。只需幾秒鐘即可將 SVG 儲存為

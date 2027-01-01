@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: PythonでHTMLをPDFに変換する完全な例。HTMLからPDFを生成し、HTMLをPDFとして保存し、一般的なエッジケースを処理する方法を学びましょう。

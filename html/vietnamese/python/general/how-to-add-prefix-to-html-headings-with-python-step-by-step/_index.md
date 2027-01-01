@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Cách thêm tiền tố vào các tiêu đề HTML bằng Python. Học cách chọn nhiều

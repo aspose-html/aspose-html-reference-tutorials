@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Dowiedz się, jak generować PDF z HTML przy użyciu prostego przykładu

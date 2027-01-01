@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: HTMLをMarkdownに素早く変換し、Markdownで画像を埋め込む方法を学びましょう。このガイドでは、Pythonを使用したHTMLからMarkdownへの変換をフルコード付きで解説します。

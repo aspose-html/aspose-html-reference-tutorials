@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Загружайте HTML по URL, чтобы быстро получать иконки сайта. Узнайте,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: تحميل ملف HTML باستخدام بايثون مع حد أقصى للعمق لتفسير ملفات HTML الكبيرة

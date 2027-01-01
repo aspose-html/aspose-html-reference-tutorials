@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Lär dig att snabbt konvertera HTML till markdown, exportera HTML som

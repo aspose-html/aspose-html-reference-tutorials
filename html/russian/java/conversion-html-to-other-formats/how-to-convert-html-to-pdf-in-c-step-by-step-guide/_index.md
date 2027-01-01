@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Преобразуйте HTML в PDF на C# с полным примером. Узнайте, как сохранить

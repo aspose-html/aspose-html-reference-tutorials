@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Python का उपयोग करके आइकॉन डाउनलोड करना सीखें। हम यह भी कवर करेंगे कि

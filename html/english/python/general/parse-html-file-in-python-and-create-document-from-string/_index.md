@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Parse HTML file in Python, load HTML document from file, and create HTML

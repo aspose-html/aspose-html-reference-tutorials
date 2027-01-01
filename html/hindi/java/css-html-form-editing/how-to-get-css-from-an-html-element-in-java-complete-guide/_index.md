@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: जावा में CSS प्राप्त करने का एक छोटा उदाहरण। HTML दस्तावेज़ लोड करना,

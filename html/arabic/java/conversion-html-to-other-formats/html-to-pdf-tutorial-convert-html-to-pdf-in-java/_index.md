@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: تعلم كيفية إنشاء ملف PDF من HTML باستخدام مثال Java بسيط. يوضح لك هذا

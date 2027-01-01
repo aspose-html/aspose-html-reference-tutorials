@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Exemplo de top‑level await mostrando await delay JavaScript, classe de

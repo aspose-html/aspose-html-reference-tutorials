@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Lär dig hur du får favicon genom att ladda HTML från URL och extrahera

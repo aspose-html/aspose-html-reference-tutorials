@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Aspose.HTML を使って Java でマークダウンを簡単に PDF に変換できます。数ステップでマークダウンを PDF として保存する方法や、HTML

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Abrir enlaces en una nueva pestaña usando Python – aprende cómo agregar

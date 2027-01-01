@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Dowiedz się, jak używać SaveOptions do przycinania stron HTML w Pythonie.

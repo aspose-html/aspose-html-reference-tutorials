@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: リソースを制限しながらPythonでHTMLを読み込み、大きなHTMLページを効率的に解析する方法。

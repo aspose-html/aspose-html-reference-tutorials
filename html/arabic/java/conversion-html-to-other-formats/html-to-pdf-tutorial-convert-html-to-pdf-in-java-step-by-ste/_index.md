@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: دليل تحويل HTML إلى PDF يوضح كيفية تحويل HTML، إنشاء PDF من HTML، وإنشاء

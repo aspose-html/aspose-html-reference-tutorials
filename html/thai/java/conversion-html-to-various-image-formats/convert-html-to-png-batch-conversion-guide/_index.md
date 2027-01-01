@@ -286,4 +286,4 @@ A: เอกสาร API อย่างเป็นทางการของ
 
 - [คู่มือการแปลง Html เป็น Png แบบชุด](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [คู่มือ Java ครบชุดการแปลง Html เป็น Webp ด้วย Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [คู่มือการแปลง Html เป็น Pdf ใน Java แบบขนานด้วย Fixed Thread Pool](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- คู่มือการแปลง Html เป็น Pdf ใน Java แบบขนานด้วย Fixed Thread Pool

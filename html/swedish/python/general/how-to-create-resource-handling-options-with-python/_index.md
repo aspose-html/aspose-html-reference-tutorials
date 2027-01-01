@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: Lär dig hur du skapar alternativ för resurshantering och hur du ställer

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Python'da SVG'yi rasterleştirmeyi ve CairoSVG kullanarak basit bir betikle

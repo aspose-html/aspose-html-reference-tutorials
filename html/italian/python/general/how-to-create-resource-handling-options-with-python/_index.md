@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: Scopri come creare opzioni di gestione delle risorse e come impostare

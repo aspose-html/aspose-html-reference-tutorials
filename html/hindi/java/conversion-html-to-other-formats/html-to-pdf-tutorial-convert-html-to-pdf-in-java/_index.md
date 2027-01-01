@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: एक सरल जावा उदाहरण का उपयोग करके HTML से PDF कैसे बनाएं, सीखें। यह HTML

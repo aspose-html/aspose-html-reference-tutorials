@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: HTML PDF-re konvertálása C#-ban teljes példával. Tanulja meg, hogyan

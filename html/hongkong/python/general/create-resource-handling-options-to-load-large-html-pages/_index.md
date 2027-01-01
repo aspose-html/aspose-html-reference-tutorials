@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: 建立資源處理選項，以高效載入大型 HTML 頁面檔案，同時控制深度與記憶體使用。

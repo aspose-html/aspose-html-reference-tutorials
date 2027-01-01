@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Buat markdown dari HTML dengan cepat. Pelajari cara mengonversi HTML

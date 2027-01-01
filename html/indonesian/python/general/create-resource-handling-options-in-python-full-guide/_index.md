@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Buat opsi penanganan sumber daya di Python dan pelajari cara mengatur

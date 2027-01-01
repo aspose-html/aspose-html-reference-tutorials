@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: How to limit resources while converting HTML to PDF or Markdown. Learn

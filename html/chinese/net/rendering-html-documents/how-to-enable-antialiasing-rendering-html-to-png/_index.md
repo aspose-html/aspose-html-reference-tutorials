@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: 了解如何在使用 Aspose HTML 将 HTML 渲染为 PNG 时启用抗锯齿。本指南还涵盖将 HTML 转换为图像以及将 HTML

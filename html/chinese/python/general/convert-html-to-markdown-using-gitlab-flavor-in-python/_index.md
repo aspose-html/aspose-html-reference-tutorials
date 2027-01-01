@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-05
 description: 使用 Python 将 HTML 转换为 GitLab Markdown 风格的 Markdown。了解如何将 HTML 保存为 Markdown，并在三个清晰的步骤中将

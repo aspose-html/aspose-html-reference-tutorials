@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Convert markdown to pdf easily with Java using Aspose.HTML. Learn how

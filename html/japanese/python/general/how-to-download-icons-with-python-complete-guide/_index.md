@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Python を使ってアイコンをダウンロードする方法を学びます。単一のチュートリアルで、favicon の取得方法、Python で HTML

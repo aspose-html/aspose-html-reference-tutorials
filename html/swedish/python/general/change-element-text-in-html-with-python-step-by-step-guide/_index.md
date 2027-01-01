@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Ändra elementtext i en HTML‑fil med Python. Lär dig hur du laddar HTML‑filen,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Python을 사용하여 HTML 파일의 제목을 변경하는 방법을 배웁니다. 이 가이드는 HTML을 읽고, title 태그를 업데이트하며,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Python を使って HTML を Markdown に変換します。コマンドラインのワークフローを学び、ウェブページを Markdown

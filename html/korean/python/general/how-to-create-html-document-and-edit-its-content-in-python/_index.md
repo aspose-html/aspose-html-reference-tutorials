@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: 간단한 파이썬 스크립트를 사용하여 HTML 문서를 만들고, 요소의 CSS를 선택하고, HTML 텍스트를 수정하며, HTML

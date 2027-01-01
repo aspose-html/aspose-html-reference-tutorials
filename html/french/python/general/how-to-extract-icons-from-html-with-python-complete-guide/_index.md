@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Comment extraire les icônes d’un fichier HTML avec Python. Apprenez à

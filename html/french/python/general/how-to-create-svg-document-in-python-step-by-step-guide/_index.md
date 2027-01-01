@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Créez rapidement un document SVG en Python. Apprenez à créer un SVG,

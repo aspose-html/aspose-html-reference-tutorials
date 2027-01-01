@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Naučte se, jak generovat PDF z HTML pomocí jednoduchého příkladu v Javě.

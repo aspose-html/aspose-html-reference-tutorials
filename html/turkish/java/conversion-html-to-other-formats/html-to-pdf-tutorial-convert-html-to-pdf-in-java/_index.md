@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Basit bir Java örneği kullanarak HTML'den PDF oluşturmayı öğrenin. Bu

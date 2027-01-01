@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Leer hoe u antialiasing inschakelt bij het renderen van HTML naar PNG

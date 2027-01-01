@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: Tanulja meg, hogyan hozhat létre SVG-dokumentumot Pythonban, hogyan mentheti

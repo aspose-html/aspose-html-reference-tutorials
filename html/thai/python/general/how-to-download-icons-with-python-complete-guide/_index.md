@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: เรียนรู้วิธีดาวน์โหลดไอคอนด้วย Python เราจะครอบคลุมวิธีดึง favicon, อ่านเอกสาร

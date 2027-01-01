@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: تعلّم كيفية إنشاء ماركداون من HTML في بايثون باستخدام سكريبت بسيط من

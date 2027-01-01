@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Aspose.HTML for Python का उपयोग करके HTML‑to‑Markdown रूपांतरण में छवियों

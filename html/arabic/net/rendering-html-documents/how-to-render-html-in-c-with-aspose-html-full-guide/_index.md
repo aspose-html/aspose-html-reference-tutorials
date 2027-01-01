@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: كيفية عرض HTML في C# باستخدام Aspose.Html. تعلّم معالجة HTML وCSS، حفظ

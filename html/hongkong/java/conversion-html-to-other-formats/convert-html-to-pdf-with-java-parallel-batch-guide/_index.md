@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: 使用 Java 的 ExecutorService 將 HTML 轉換為 PDF。了解如何批次轉換 HTML 檔案、將 HTML 文件儲存為

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: como habilitar streaming para conversão de HTML grande para PDF em Python,

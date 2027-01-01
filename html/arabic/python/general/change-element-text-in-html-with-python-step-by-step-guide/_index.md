@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: تغيير نص العنصر في ملف HTML باستخدام بايثون. تعلم كيفية تحميل ملف HTML،

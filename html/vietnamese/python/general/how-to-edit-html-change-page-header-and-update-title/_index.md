@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Cách chỉnh sửa HTML nhanh chóng bằng cách tìm phần tử theo id để thay

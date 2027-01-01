@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Parsuj plik HTML w Pythonie, wczytaj dokument HTML z pliku i utwórz dokument

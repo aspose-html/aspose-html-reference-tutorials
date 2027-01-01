@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Získejte text z EPUB rychle a naučte se, jak číst soubory EPUB, převádět

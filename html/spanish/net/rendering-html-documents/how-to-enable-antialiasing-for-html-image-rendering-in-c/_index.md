@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Cómo habilitar el antialiasing para la renderización de imágenes HTML

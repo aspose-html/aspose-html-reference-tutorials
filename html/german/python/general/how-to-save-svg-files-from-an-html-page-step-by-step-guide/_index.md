@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Erfahren Sie, wie Sie SVG aus HTML speichern, HTML in SVG konvertieren

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Lär dig att rasterisera SVG i Python och konvertera SVG till PNG med

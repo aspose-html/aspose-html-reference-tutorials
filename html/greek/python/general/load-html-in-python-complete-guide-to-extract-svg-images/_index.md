@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Φορτώστε HTML στην Python για να εξάγετε εικόνες SVG από τις σελίδες

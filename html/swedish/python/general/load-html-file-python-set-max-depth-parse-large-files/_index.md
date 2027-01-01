@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Läs in HTML‑fil i Python med en maxdjupgräns för att effektivt parsra

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: كيفية إضافة بادئة إلى عناوين HTML باستخدام بايثون. تعلم اختيار عناوين

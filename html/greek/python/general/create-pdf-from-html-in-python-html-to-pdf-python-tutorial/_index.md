@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Δημιουργήστε PDF από HTML χρησιμοποιώντας Python. Μάθετε πώς να μετατρέψετε

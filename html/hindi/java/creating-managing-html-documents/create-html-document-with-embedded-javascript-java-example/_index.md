@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: जावा में HTML दस्तावेज़ बनाएं और काउंटर को बढ़ाने के लिए जावास्क्रिप्ट

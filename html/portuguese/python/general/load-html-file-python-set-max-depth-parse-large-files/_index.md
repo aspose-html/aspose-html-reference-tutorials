@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Carregue um arquivo HTML em Python com um limite máximo de profundidade

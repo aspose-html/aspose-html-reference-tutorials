@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Converteer HTML naar Markdown en sla het Markdown‑bestand op met een

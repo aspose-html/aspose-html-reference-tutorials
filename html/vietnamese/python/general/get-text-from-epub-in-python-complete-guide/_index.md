@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Nhanh chóng lấy văn bản từ EPUB và học cách đọc tệp EPUB, chuyển EPUB

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Wie man HTML in Python lädt, dabei Ressourcen begrenzt und große HTML‑Seiten

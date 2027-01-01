@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: 學習如何使用 Handlebars 從資料生成表格並從 JSON 填充表格。一步一步的指南，教你在動態 HTML 表格中重複表格列。

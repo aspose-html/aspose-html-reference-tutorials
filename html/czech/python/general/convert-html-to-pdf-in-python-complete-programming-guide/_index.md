@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Převod HTML do PDF v Pythonu pomocí GroupDocs.Viewer. Zjistěte, jak uložit

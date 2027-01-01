@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: Renderize HTML em PNG em Java rapidamente emulando um dispositivo móvel.

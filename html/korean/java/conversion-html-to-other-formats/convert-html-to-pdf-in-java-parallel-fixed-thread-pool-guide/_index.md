@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: 고정 스레드 풀을 사용하여 Java에서 HTML을 PDF로 변환하는 방법을 배웁니다. 이 가이드는 HTML에서 PDF를 생성하고,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Lär dig hur du begränsar resursdjupet och tillämpar resurshantering när

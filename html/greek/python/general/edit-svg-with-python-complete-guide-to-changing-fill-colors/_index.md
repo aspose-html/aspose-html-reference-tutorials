@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Επεξεργαστείτε SVG με Python γρήγορα. Μάθετε πώς να φορτώνετε ένα έγγραφο

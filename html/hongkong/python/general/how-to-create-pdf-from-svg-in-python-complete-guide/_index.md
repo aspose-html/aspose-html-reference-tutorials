@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: 使用 Python 於數分鐘內將 SVG 轉換為 PDF。學習如何將 SVG 轉換為 PDF、將 SVG 儲存為 PDF，並使用可靠的 SVG

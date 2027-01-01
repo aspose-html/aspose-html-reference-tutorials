@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: como vincular dados em uma tabela HTML dinâmica – aprenda a gerar linhas

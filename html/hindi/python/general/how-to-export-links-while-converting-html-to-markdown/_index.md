@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: HTML से लिंक निर्यात करने और उन्हें पैराग्राफ सहित एक मार्कडाउन फ़ाइल

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-01
 description: save html to zip in C# quickly – also learn render html to image on Linux,

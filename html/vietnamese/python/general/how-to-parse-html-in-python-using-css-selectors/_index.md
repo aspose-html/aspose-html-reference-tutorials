@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Tìm hiểu cách phân tích HTML bằng Python, tải tài liệu HTML, sử dụng

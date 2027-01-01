@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: تعلم كيفية تحويل html إلى pdf java باستخدام fixed thread pool. يوضح هذا

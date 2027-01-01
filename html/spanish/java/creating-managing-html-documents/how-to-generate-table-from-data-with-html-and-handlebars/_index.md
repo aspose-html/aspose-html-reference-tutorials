@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Aprende a generar una tabla a partir de datos y a rellenarla con JSON

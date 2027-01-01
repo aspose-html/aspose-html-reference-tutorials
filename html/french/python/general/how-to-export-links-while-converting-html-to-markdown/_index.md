@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Comment exporter les liens depuis le HTML et les convertir en fichier

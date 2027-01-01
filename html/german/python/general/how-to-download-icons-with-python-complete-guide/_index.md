@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Lerne, wie du Icons mit Python herunterlädst. Wir behandeln außerdem,

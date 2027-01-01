@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Узнайте, как загружать HTML в Python, получать элемент по id и извлекать

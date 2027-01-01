@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: PythonでSVGを素早くPNGに変換する。SVGファイルの読み込み方法、PythonのSVGコンバータの使い方、信頼できるコードでSVGをPNGとして保存する方法を学びましょう。

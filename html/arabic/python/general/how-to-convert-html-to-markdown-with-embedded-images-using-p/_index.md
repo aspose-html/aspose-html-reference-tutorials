@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: حوّل HTML إلى markdown بسرعة وتعلم كيفية تضمين الصور في markdown. يشرح

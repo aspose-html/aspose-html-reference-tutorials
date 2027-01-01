@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Criar PDF a partir de HTML em Python usando streams em memória. Domine

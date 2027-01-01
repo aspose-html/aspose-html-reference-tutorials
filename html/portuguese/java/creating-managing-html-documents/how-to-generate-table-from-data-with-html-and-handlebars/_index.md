@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Aprenda a gerar tabelas a partir de dados e a preencher tabelas a partir

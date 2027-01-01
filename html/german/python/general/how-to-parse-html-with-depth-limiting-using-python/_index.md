@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Lernen Sie, wie Sie HTML parsen und ein HTML-Dokument laden, während

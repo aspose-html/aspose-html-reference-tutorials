@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Szybko konwertuj HTML na PDF przy użyciu Pythona. Dowiedz się, jak konwertować

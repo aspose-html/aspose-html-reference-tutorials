@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Python에서 메모리 스트림을 사용해 HTML을 PDF로 생성합니다. HTML을 PDF로 변환하는 파이썬 기술을 마스터하고,

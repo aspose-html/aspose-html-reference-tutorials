@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Dowiedz się, jak włączyć Clear Type w .NET i włączyć tryb wygładzania,

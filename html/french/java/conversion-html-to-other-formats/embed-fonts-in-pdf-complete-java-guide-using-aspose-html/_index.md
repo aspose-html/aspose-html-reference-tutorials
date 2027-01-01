@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Intégrez les polices dans le PDF lors de la conversion Aspose de HTML

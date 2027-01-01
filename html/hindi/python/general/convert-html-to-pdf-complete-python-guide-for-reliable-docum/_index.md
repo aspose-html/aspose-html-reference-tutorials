@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Python के साथ HTML को जल्दी PDF में बदलें। इस चरण‑दर‑चरण ट्यूटोरियल में

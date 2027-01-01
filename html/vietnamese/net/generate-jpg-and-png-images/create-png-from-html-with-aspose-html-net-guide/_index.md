@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Tạo PNG từ HTML bằng Aspose.HTML trong .NET. Tìm hiểu cách chuyển đổi

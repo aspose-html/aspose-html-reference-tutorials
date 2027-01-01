@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Converteer HTML naar PDF in Python met een volledig voorbeeld. Leer PDF

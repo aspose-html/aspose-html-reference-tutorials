@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Utwórz PNG z HTML przy użyciu Aspose.HTML w .NET. Dowiedz się, jak renderować

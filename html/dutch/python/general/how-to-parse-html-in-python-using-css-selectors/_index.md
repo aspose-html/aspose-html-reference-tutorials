@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Leer hoe je HTML in Python kunt parseren, een HTML‑document kunt laden,

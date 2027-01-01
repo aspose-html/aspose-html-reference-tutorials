@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Μάθετε πώς να εξάγετε markdown από HTML σε Python. Αυτό το σεμινάριο

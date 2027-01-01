@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: Html to markdown c# 変換ガイドでは、HTML ドキュメントの読み込み、frontmatter の追加、そして .NET

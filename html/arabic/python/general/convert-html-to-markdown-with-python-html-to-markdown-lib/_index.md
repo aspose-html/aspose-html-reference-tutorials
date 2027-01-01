@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: حوّل HTML إلى Markdown باستخدام مكتبة خفيفة الوزن لتحويل HTML إلى Markdown.

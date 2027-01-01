@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-09
 description: Jak exportovat HTML do Markdownu pomocí Pythonu. Naučte se převádět HTML

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Naucz się, jak pobierać ikony przy użyciu Pythona. Omówimy także, jak

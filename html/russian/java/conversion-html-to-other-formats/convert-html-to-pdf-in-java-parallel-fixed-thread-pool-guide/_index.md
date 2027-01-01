@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Узнайте, как конвертировать html в pdf java, используя fixed thread pool.

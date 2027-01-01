@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Python में एक सरल तीन‑स्टेप स्क्रिप्ट के साथ HTML से मार्कडाउन बनाना

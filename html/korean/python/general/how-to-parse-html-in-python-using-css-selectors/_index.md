@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Python에서 HTML을 파싱하는 방법을 배우고, HTML 문서를 로드하며, CSS 선택자를 사용하고, HTML에서 하이퍼링크를

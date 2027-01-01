@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Bädda in teckensnitt i PDF när du använder Aspose för att konvertera

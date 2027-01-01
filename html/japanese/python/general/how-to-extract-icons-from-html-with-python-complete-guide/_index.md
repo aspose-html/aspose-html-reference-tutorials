@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Python を使用して HTML ファイルからアイコンを抽出する方法。Python で HTML ファイルを読み込み、HTML ドキュメントを解析し、href

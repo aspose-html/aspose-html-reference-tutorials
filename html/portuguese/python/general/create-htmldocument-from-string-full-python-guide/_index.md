@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Crie HTMLDocument a partir de uma string em Python rapidamente. Aprenda

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: كيفية تعديل ملفات SVG باستخدام بايثون. تعلم كيفية تحميل SVG، تغيير لون

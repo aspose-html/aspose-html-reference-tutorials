@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: Dowiedz się, jak stworzyć dokument SVG, dodać koło i szybko zapisać plik

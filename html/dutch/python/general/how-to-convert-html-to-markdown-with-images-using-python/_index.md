@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Leer HTML snel naar markdown converteren, exporteer HTML als markdown

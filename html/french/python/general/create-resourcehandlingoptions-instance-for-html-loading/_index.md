@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Créez une instance de ResourceHandlingOptions pour contrôler le chargement

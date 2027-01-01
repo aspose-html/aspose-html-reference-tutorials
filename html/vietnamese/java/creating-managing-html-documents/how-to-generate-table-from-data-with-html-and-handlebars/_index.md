@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Học cách tạo bảng từ dữ liệu và điền dữ liệu vào bảng từ JSON bằng Handlebars.

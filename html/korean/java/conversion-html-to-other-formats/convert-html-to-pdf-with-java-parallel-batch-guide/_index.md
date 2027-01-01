@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Java의 ExecutorService를 사용해 HTML을 PDF로 변환합니다. HTML 파일을 일괄 변환하는 방법, HTML

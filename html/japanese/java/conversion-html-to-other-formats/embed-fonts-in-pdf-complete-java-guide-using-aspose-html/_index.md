@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: JavaでAsposeを使用してHTMLをPDFに変換する際に、PDFにフォントを埋め込む。PDF/A‑2b準拠とフォント埋め込みを備えたJavaのHTMLからPDFへの変換を学びましょう。

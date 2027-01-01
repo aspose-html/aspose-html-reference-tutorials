@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Chargez le HTML depuis une URL pour obtenir rapidement les icônes d’un

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Naučte se, jak omezit hloubku zdrojů a použít jejich zpracování při ukládání

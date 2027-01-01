@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Lernen Sie, wie Sie SVG in Python rasterisieren und SVG mit einem einfachen

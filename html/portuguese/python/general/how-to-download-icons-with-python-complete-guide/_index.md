@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Aprenda como baixar ícones usando Python. Também abordaremos como extrair

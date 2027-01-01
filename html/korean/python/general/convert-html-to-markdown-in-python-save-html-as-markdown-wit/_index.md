@@ -163,4 +163,4 @@ From here you can:
 
 - [Java용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/ko/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML를 사용한 .NET에서 HTML을 Markdown으로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [HTML을 Markdown으로 변환 – 완전한 C# 가이드](/html/ko/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- HTML을 Markdown으로 변환 – 완전한 C# 가이드

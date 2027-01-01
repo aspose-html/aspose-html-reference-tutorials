@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: เรียนรู้วิธีดึงองค์ประกอบด้วย id, เปลี่ยนสีพื้นหลังของ HTML, อ่านข้อความ

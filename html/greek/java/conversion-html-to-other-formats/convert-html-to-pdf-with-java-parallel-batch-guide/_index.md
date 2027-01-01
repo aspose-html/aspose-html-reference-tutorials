@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Μετατρέψτε HTML σε PDF χρησιμοποιώντας το ExecutorService της Java. Μάθετε

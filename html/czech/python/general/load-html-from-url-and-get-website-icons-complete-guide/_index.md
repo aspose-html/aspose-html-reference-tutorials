@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Načtěte HTML z URL a rychle získávejte ikony webových stránek. Naučte

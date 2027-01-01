@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Leer hoe je een element op id kunt ophalen, de achtergrondkleur in HTML

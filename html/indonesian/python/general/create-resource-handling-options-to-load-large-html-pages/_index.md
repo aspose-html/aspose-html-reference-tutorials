@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Buat opsi penanganan sumber daya untuk memuat file halaman HTML besar

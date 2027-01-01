@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Aspose.HTML for Python を使用した HTML から Markdown への変換で画像を埋め込む方法。埋め込みリソース付きで

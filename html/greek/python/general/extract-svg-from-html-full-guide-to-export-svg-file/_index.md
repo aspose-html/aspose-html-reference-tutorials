@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Εξάγετε το SVG από το HTML και εξαγάγετε το αρχείο SVG με προσαρμοσμένες

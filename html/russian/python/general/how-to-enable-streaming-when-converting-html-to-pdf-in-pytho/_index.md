@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: как включить потоковую обработку при конвертации большого HTML в PDF

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: HTML에서 SVG를 추출하고 SVG 파일을 손쉽게 저장하는 방법. HTML SVG 변환, 인라인 SVG 다운로드, 그리고

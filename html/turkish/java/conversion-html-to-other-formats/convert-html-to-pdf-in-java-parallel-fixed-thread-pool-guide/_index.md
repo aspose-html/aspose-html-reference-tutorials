@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: HTML'yi Java ile fixed thread pool kullanarak PDF'ye nasıl dönüştüreceğinizi

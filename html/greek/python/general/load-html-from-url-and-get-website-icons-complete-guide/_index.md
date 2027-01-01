@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Φορτώστε HTML από URL για να λάβετε γρήγορα τα εικονίδια ιστοτόπων. Μάθετε

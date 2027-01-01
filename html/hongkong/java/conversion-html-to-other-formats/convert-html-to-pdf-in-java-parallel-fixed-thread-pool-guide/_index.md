@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: 了解如何使用 fixed thread pool 進行 Java HTML 轉 PDF。此指南提供逐步程式碼示例，說明如何從 HTML 產生

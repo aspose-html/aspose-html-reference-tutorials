@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Python में SVG को PNG में तेज़ और आसानी से बदलें। सीखें कि SVG को PNG

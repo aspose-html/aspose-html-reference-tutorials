@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: HTML-bestand laden in Python met een maximale dieptebeperking om efficiënt

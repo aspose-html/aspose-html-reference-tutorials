@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Chuyển đổi SVG sang PNG bằng Python và xuất SVG dưới dạng PNG độ phân

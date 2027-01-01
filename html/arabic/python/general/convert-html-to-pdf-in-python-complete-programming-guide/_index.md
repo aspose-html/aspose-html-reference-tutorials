@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: تحويل HTML إلى PDF في بايثون باستخدام GroupDocs.Viewer. تعلّم كيفية حفظ

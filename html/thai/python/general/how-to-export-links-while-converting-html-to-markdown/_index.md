@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: วิธีส่งออกลิงก์จาก HTML และแปลงเป็นไฟล์ markdown รวมถึงย่อหน้า คู่มือขั้นตอนต่อขั้นตอนสำหรับการแปลง

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Python에서 SVG 문서를 빠르게 만들기. SVG를 생성하고, SVG 이미지를 내보내며, 명확하고 실행 가능한 예제로 SVG

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: 使用 Python 将 SVG 转换为 PNG，并使用简洁代码将 SVG 导出为高分辨率 PNG。学习一步一步的光栅化，以获得清晰的效果。

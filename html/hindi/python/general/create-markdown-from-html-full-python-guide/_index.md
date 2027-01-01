@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: HTML से जल्दी मार्कडाउन बनाएं। Python में HTML को मार्कडाउन में कैसे

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: シンプルなPythonスクリプトを使って、HTMLを素早くMarkdownに変換し、HTMLをMarkdownとしてエクスポートしながら画像をそのまま保持する方法を学びましょう。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Vytvořte PNG z HTML pomocí Aspose.HTML v .NET. Naučte se, jak renderovat

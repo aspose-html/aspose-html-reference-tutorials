@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Java를 사용하여 마크다운을 PDF로 변환합니다. 간단한 라이브러리로 마크다운에서 PDF를 생성하는 방법을 배우고, 몇 분

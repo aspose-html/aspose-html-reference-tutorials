@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: PythonでSVGをラスタライズし、CairoSVGを使用したシンプルなスクリプトでSVGをPNGに変換する方法を学びましょう。数秒でSVGをPNGとして保存できます。

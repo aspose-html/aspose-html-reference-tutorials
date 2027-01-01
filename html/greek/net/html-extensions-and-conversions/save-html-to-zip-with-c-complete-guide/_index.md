@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-01
 description: Αποθήκευση HTML σε zip σε C# γρήγορα – μάθετε επίσης πώς να αποδίδετε

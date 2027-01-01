@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Tạo tài liệu HTML trong Java và nhúng JavaScript để tăng một bộ đếm.

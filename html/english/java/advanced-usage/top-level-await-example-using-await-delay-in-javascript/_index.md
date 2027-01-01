@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Explore how to build a top‑level await example that demonstrates await‑delay in JavaScript, an increment‑counter class, and public class fields, with a live demo.

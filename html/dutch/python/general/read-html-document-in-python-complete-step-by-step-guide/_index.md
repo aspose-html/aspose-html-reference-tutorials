@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Lees HTML‑documenten snel in Python. Leer hoe je een HTML‑bestand parseert

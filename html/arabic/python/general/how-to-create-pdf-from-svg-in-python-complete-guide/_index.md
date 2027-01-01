@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: أنشئ ملف PDF من SVG باستخدام بايثون في دقائق. تعلّم تحويل SVG إلى PDF،

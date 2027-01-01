@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: html till pdf-handledning som visar hur man konverterar html, genererar

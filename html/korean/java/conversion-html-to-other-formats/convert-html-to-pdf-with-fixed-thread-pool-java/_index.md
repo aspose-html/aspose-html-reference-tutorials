@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Fixed Thread Pool Java를 사용하여 HTML을 PDF로 변환합니다. Java 병렬 파일 처리를 활용하고 ExecutorService를

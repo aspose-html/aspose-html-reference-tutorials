@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Konwertuj markdown na PDF przy użyciu Javy. Dowiedz się, jak generować

@@ -258,6 +258,6 @@ public class ParallelConversion {
 
 ## 相關教學
 
-- [在 Java 中使用平行固定執行緒池將 HTML 轉換為 PDF 教學](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- 在 Java 中使用平行固定執行緒池將 HTML 轉換為 PDF 教學
 - [Java 執行緒池教學：將多個 HTML 檔案轉換為 PDF](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [為批次 HTML 轉 PDF 建立固定執行緒池](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)

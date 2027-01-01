@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: HTML 转 PDF 教程，展示如何将 HTML 保存为 PDF、将 HTML 转换为 PDF，以及在资源处理选项下导出 HTML 为 PDF。

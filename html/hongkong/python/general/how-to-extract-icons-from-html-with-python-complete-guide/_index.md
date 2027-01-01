@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: 如何使用 Python 從 HTML 檔案中提取圖示。學習如何讀取 HTML 檔案、解析 HTML 文件，並提取 href 屬性以取得 favicon

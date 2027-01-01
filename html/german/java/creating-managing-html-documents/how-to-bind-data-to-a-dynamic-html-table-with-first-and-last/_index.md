@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: Wie man Daten in einer dynamischen HTML‑Tabelle bindet – lerne, wie man

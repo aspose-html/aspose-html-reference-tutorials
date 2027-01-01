@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: 如何在将 HTML 转换为 PDF 或 Markdown 时限制资源。学习导出 PDF、从 HTML 中提取链接以及控制资源深度。

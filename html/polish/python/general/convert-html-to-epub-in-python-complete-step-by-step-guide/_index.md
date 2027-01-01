@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Szybko konwertuj HTML na EPUB w Pythonie. Dowiedz się, jak wczytać plik

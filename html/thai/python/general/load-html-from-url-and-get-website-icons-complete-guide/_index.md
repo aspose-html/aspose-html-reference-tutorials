@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: โหลด HTML จาก URL เพื่อดึงไอคอนเว็บไซต์อย่างรวดเร็ว เรียนรู้วิธีการแยก

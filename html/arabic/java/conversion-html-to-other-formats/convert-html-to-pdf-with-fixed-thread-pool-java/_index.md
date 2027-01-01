@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: تحويل HTML إلى PDF باستخدام مجموعة خيوط ثابتة في Java. تعلّم كيفية تحويل

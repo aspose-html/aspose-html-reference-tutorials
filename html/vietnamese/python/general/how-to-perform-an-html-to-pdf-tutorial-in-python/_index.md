@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Hướng dẫn html sang pdf, chỉ cách lưu html thành pdf, chuyển đổi html

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Cara mem-parsing HTML di Python dengan cepat—memuat file HTML, menggunakan

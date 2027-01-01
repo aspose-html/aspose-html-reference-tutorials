@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Load html from file in Python quickly. Learn how to read html file using

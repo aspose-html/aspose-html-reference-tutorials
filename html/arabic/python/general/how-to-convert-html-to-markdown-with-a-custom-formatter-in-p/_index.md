@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: تعلم كيفية تحويل HTML إلى Markdown وتصدير HTML كـ Markdown باستخدام مُنسق

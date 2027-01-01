@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: كيفية تمكين البث لتحويل HTML كبير إلى PDF في بايثون، مما يقلل من استهلاك

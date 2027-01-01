@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Wczytaj plik HTML w Pythonie z maksymalnym limitem głębokości, aby efektywnie

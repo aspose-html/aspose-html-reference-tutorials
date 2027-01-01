@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Python ile SVG'yi PNG'ye dönüştürün ve basit kod kullanarak SVG'yi yüksek

@@ -257,6 +257,6 @@ public class ParallelConversion {
 
 ## Powiązane samouczki
 
-- [Konwertuj HTML do PDF w Javie przy użyciu równoległej stałej puli wątków – przewodnik](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Konwertuj HTML do PDF w Javie przy użyciu równoległej stałej puli wątków – przewodnik
 - [Samouczek puli wątków w Javie – konwersja wielu plików HTML do PDF](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Utwórz stałą pulę wątków do wsadowej konwersji HTML do PDF](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)

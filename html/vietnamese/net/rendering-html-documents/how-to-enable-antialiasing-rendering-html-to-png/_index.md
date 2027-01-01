@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Tìm hiểu cách bật khử răng cưa khi bạn chuyển đổi HTML sang PNG bằng

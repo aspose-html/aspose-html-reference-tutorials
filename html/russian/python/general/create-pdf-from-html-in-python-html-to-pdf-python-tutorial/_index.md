@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Создайте PDF из HTML с помощью Python. Узнайте, как быстро преобразовать

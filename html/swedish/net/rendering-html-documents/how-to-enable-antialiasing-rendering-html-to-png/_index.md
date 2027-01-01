@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Lär dig hur du aktiverar kantutjämning när du renderar HTML till PNG

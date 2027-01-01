@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Come modificare i file SVG usando Python. Impara a caricare SVG, cambiare

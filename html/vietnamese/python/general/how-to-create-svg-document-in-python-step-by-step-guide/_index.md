@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Tạo tài liệu SVG trong Python nhanh chóng. Học cách tạo SVG, xuất hình

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-05
 description: Converteer HTML naar Markdown met de GitLab‑markdownvariant met Python.

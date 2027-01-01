@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Cómo agregar un prefijo a los encabezados HTML usando Python. Aprende

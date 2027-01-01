@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Simpan HTML ke ZIP menggunakan Aspose.HTML dan handler sumber daya khusus.

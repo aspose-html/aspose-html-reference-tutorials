@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Jednoduše převádějte markdown na PDF pomocí Javy a Aspose.HTML. Naučte

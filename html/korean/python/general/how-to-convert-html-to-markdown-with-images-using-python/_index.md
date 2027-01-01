@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: 간단한 파이썬 스크립트를 사용해 HTML을 빠르게 마크다운으로 변환하고, HTML을 마크다운으로 내보내며 이미지도 그대로 유지하는

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Incorpore fontes em PDF ao executar a conversão de HTML para PDF com

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Leer hoe je een favicon kunt ophalen door HTML van een URL te laden en

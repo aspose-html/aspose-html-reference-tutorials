@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: Hướng dẫn chuyển đổi Html to markdown c# cho thấy cách tải tài liệu HTML,

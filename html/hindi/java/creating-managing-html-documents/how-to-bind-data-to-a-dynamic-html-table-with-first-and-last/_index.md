@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: डायनेमिक HTML टेबल में डेटा को बाइंड कैसे करें – टेबल की पंक्तियों को

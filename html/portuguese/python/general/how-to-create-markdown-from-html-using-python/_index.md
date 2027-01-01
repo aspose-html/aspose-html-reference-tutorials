@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Aprenda como criar markdown a partir de HTML em Python com um script

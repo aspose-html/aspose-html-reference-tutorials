@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: ฝังฟอนต์ใน PDF ระหว่างการแปลง HTML เป็น PDF ด้วย Aspose ใน Java. เรียนรู้การแปลง

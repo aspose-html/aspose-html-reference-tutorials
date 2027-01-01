@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: La guía de conversión Html to markdown c# muestra cómo cargar un documento

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Pelajari cara membuat markdown dari HTML di Python dengan skrip tiga

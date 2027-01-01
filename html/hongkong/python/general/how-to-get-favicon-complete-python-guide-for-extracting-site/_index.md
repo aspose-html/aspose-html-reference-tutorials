@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: 學習如何透過從 URL 載入 HTML 並從 link 標籤中提取 href 來取得 favicon。一步一步的 Python 程式碼，快速取得網站圖示。

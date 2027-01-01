@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Come caricare HTML in Python limitando le risorse e analizzando in modo

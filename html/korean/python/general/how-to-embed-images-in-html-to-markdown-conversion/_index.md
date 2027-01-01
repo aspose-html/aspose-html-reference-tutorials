@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Aspose.HTML for Python을 사용한 HTML‑to‑Markdown 변환에서 이미지를 삽입하는 방법. 삽입된 리소스를

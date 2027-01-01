@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: تحويل markdown إلى PDF باستخدام Java. تعلم كيفية إنشاء PDF من markdown

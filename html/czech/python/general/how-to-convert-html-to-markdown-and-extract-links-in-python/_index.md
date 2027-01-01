@@ -231,6 +231,6 @@ Nyní víte, jak **převést HTML na Markdown** v Pythonu, extrahovat odkazy z H
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod HTML na Markdown v Pythonu – extrahovat odkazy a odstavce](/html/cs/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
-- [Převod HTML na Markdown v Pythonu – průvodce ve stylu GitLab](/html/cs/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
+- Převod HTML na Markdown v Pythonu – extrahovat odkazy a odstavce
+- Převod HTML na Markdown v Pythonu – průvodce ve stylu GitLab
 - [Převod HTML na Markdown s Pythonem – kompletní průvodce](/html/cs/python/general/convert-html-to-markdown-with-python-complete-guide/)

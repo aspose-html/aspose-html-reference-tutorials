@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Converteer HTML naar Markdown in Python met Aspose.HTML en GitLab‑flavored

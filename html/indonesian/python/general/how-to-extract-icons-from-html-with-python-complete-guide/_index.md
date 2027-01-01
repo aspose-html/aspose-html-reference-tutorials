@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Cara mengekstrak ikon dari file HTML menggunakan Python. Pelajari cara

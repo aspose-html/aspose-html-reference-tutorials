@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Học cách phân tích HTML và tải tài liệu HTML đồng thời giới hạn độ sâu

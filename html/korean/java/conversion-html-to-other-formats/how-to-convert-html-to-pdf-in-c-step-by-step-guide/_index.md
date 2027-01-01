@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: C#에서 HTML을 PDF로 변환하기 - 완전한 예제와 함께. HTML을 PDF로 저장하는 방법, C#으로 HTML에서 PDF

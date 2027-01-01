@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Извлеките SVG из HTML и экспортируйте файл SVG с пользовательскими параметрами

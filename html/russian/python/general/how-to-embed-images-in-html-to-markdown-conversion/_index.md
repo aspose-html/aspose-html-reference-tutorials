@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Как внедрять изображения при преобразовании HTML‑в‑Markdown с использованием

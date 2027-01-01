@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: HTML को PDF या Markdown में बदलते समय संसाधनों को सीमित कैसे करें। PDF

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Cara mengubah ukuran SVG di Python dengan cepat – memuat file SVG dengan

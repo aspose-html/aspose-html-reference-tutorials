@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Scopri come generare PDF da HTML usando un semplice esempio Java. Questo

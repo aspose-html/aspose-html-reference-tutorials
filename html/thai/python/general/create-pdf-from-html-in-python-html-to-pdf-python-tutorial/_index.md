@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: สร้าง PDF จาก HTML ด้วย Python. เรียนรู้วิธีแปลง HTML เป็น PDF อย่างรวดเร็วด้วยสคริปต์ง่าย

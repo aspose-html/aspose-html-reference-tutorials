@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-29
 description: C#'ta Aspose.HTML kullanarak HTML'yi ZIP'e kaydedin. HTML'den resimleri

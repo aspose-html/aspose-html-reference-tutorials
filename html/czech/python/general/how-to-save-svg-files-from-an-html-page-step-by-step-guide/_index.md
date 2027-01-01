@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Naučte se, jak uložit SVG z HTML, převést HTML na SVG a extrahovat SVG

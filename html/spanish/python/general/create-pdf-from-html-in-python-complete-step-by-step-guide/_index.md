@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Crear PDF a partir de HTML en Python usando flujos en memoria. Domina

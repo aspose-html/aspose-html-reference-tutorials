@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Read HTML document in Python quickly. Learn how to parse html file python,

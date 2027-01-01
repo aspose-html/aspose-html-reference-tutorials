@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Vkládejte písma do PDF při provádění konverze HTML na PDF pomocí Aspose

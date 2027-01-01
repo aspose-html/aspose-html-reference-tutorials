@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Mengurai file HTML di Python, memuat dokumen HTML dari file, dan membuat

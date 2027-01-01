@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Rychle vytvořte SVG dokument pomocí Pythonu. Naučte se uložit SVG soubor,

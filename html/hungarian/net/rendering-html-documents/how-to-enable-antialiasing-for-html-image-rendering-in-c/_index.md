@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Hogyan engedélyezzük az antialiasingot a HTML képrendereléshez C#-ban.

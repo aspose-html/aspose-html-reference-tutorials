@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Erstelle ein HTML-Dokument in Java und bette JavaScript ein, um einen

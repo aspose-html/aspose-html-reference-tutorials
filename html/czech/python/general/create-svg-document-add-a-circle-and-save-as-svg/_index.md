@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: Naučte se, jak vytvořit SVG dokument, přidat kruh a rychle uložit SVG

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: 軽量なHTML→Markdownライブラリを使用してHTMLをMarkdownに変換します。数行のコードでMarkdownファイルやHTML出力を保存する方法を学びましょう。

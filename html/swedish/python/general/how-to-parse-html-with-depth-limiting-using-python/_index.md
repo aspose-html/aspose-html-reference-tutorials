@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Lär dig hur du parsar HTML och laddar ett HTML‑dokument samtidigt som

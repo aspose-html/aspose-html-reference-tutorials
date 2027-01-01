@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: Tanulja meg, hogyan hozzon létre HTML dokumentumot, válasszon ki elemeket

@@ -230,6 +230,6 @@ python convert_html_to_markdown.py
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ
 
-- [แปลง HTML เป็น Markdown Python – ดึงลิงก์และย่อหน้า](/html/th/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
-- [แปลง HTML เป็น Markdown ใน Python – คู่มือแบบ GitLab Flavored](/html/th/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
+- แปลง HTML เป็น Markdown Python – ดึงลิงก์และย่อหน้า
+- แปลง HTML เป็น Markdown ใน Python – คู่มือแบบ GitLab Flavored
 - [แปลง HTML เป็น Markdown ด้วย Python – คู่มือฉบับสมบูรณ์](/html/th/python/general/convert-html-to-markdown-with-python-complete-guide/)

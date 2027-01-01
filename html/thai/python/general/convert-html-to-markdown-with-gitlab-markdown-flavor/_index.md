@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: แปลง HTML เป็น Markdown ด้วยรูปแบบ Markdown ของ GitLab. ปฏิบัติตามคู่มือนี้เพื่อเปิดใช้งานฟีเจอร์

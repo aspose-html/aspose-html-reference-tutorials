@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Vytvořte PDF ze SVG pomocí Pythonu během několika minut. Naučte se převádět

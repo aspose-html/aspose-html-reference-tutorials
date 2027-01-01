@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Create in-memory HTML document and convert HTML to stream using Aspose.HTML

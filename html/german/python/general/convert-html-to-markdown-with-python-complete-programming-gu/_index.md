@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: HTML mit Python in Markdown konvertieren. Lernen Sie einen Befehlszeilen‑Workflow,

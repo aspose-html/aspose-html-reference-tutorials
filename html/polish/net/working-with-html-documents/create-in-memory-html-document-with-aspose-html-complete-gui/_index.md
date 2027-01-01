@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Utwórz dokument HTML w pamięci i przekonwertuj HTML na strumień przy

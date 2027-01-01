@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: حوّل HTML إلى PDF بسرعة باستخدام بايثون. تعلّم كيفية تحويل HTML، وتحديد

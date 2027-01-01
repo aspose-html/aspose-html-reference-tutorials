@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Převod HTML na PDF pomocí pevného thread poolu v Javě. Naučte se efektivně

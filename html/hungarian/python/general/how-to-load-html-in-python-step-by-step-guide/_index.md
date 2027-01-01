@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Tudja meg, hogyan töltsön be HTML-t Pythonban, hogyan szerezze meg az

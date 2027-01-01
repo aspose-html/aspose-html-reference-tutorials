@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: เรียนรู้วิธีสร้าง PDF จาก HTML ด้วยตัวอย่าง Java ง่าย ๆ บทเรียน HTML

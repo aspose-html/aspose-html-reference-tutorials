@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Αποθηκεύστε HTML σε ZIP χρησιμοποιώντας το Aspose.HTML και έναν προσαρμοσμένο

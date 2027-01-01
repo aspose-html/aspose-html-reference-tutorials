@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Erstellen Sie Optionen zur Ressourcenverwaltung in Python und lernen

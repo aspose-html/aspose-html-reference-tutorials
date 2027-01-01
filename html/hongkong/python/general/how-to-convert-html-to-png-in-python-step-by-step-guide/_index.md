@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: 學習如何快速將 HTML 轉換為 PNG。本教程還涵蓋將網頁匯出為 PNG 以及使用 Python 將 HTML 檔案轉換為 PNG。

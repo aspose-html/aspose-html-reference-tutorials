@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: tìm phần tử theo id bằng Python để thay đổi tiêu đề HTML, chỉnh sửa phần

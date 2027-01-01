@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: HTML को जल्दी से संपादित करने के लिए id द्वारा तत्व खोजकर पेज हेडर बदलें,

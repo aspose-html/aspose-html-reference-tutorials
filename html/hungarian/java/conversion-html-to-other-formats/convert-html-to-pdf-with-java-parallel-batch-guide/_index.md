@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: HTML konvertálása PDF-be a Java ExecutorService használatával. Tanulja

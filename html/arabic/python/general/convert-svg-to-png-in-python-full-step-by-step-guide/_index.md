@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: تحويل SVG إلى PNG في بايثون بسرعة. تعلم كيفية تحميل ملف SVG، واستخدام

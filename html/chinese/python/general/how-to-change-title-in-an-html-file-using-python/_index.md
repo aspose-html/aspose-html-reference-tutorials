@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: 学习如何使用 Python 更改 HTML 文件中的标题。本指南涵盖读取 HTML、更新标题标签以及保存修改后的 HTML。

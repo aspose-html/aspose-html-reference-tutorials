@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Exempel på top‑level await som visar await‑delay i JavaScript, en inkrementerande

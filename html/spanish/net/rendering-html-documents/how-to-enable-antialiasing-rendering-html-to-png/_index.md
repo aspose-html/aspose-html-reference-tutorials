@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Aprende cómo habilitar el antialiasing al renderizar HTML a PNG usando

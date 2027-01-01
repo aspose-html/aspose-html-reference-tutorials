@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Load HTML from URL to get website icons quickly. Learn how to extract

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Python में स्ट्रिंग से जल्दी HTMLDocument बनाएं। HTML में इनलाइन SVG

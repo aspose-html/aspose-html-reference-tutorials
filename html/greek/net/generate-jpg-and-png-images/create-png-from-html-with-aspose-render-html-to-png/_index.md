@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Δημιουργήστε PNG από HTML χρησιμοποιώντας το Aspose HTML σε C#. Μάθετε

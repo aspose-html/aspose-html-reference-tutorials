@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Konvertiere SVG zu PNG mit Python und exportiere SVG als hochauflösendes

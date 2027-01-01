@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Konversi HTML ke Markdown dengan Python, mengekstrak tautan dari HTML,

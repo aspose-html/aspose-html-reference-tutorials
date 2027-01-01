@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Scopri come abilitare Clear Type in .NET e attivare la modalità di anti‑aliasing

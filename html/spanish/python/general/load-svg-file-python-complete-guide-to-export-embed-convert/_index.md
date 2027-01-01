@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Cargar archivo SVG en Python rápidamente y aprender a exportar SVG desde

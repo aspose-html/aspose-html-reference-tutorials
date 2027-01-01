@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: SVG दस्तावेज़ बनाना, उसमें एक वृत्त जोड़ना और शीघ्रता से SVG फ़ाइल सहेजना

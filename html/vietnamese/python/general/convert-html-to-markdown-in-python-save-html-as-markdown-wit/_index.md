@@ -168,4 +168,4 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/vi/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Convert HTML to Markdown – Complete C# Guide](/html/vi/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- Convert HTML to Markdown – Complete C# Guide

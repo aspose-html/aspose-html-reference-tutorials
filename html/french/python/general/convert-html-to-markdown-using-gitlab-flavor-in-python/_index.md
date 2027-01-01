@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-05
 description: Convertir le HTML en Markdown avec le format Markdown de GitLab en utilisant

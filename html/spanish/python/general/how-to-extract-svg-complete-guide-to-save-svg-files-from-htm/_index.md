@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Cómo extraer SVG de HTML y guardar archivos SVG sin esfuerzo. Aprende

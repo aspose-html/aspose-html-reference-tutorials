@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: PythonでHTMLをMarkdownに変換し、HTMLからリンクを抽出してMarkdownとして保存します。HTMLの変換方法をステップバイステップで学びましょう。

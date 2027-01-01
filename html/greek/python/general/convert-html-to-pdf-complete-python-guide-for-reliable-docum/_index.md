@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Μετατρέψτε το HTML σε PDF γρήγορα με την Python. Μάθετε πώς να μετατρέπετε

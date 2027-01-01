@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: เรียนรู้วิธีเปิดใช้งานการทำแอนตี้เอียลิซิ่งเมื่อคุณเรนเดอร์ HTML เป็น

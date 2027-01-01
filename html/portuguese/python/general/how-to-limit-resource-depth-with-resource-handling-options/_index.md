@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Aprenda como limitar a profundidade de recursos e aplicar o tratamento

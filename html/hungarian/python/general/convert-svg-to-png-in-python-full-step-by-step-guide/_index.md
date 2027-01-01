@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Konvertálja az SVG-t PNG-re Pythonban gyorsan. Tanulja meg, hogyan töltsön

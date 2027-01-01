@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-01
 description: Spara html till zip i C# snabbt – lär dig också rendera html till bild

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: Преобразуйте HTML в Markdown, используя вариант разметки GitLab. Следуйте

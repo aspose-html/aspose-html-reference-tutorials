@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Konversi HTML ke markdown dengan cepat dan pelajari cara menyisipkan

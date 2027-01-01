@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Incorpora i caratteri nel PDF durante la conversione di Aspose da HTML

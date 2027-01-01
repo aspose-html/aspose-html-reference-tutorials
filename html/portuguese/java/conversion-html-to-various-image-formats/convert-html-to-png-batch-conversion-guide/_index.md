@@ -287,4 +287,4 @@ Se você encontrou algum problema ou tem ideias para melhorias adicionais—talv
 
 - [Guia de Conversão em Lote de Html Para Png](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Guia Completo Java de Conversão de Html Para Webp com Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [Guia de Conversão de Html Para Pdf em Java com Thread Pool Fixo Paralelo](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Guia de Conversão de Html Para Pdf em Java com Thread Pool Fixo Paralelo

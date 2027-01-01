@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: 使用 GitLab Markdown 语法将 HTML 转换为 Markdown。请按照本指南启用 GitLab Markdown 功能，并在

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Python का उपयोग करके HTML फ़ाइल में तत्व का टेक्स्ट बदलें। जानें कि HTML

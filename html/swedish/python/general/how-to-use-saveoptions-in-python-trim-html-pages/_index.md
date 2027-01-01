@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Lär dig hur du använder SaveOptions för att trimma HTML‑sidor i Python.

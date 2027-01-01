@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: วิธีบันทึก HTML เป็นไฟล์ ZIP ด้วย Aspose.HTML ใน C# – คู่มือขั้นตอนโดยละเอียดพร้อมโค้ดเต็ม

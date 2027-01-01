@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: Узнайте, как создать SVG‑документ в Python, сохранить SVG в файл и экспортировать

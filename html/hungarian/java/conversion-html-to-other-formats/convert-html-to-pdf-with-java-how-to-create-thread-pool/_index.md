@@ -286,6 +286,6 @@ All conversions completed.
 
 ## Kapcsolódó oktatóanyagok
 
-- [HTML PDF konvertálás Java-ban párhuzamos fix szálkészlettel útmutató](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- HTML PDF konvertálás Java-ban párhuzamos fix szálkészlettel útmutató
 - [HTML PDF konvertálás fix szálkészlettel Java-ban lépésről lépésre](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [Fix szálkészlet létrehozása párhuzamos HTML PDF konverzióhoz](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

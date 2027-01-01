@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Buat PDF dari HTML di Python menggunakan Aspose.HTML. Pelajari konversi

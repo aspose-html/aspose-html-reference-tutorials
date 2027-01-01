@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Naučte se, jak pomocí SaveOptions oříznout HTML stránky v Pythonu. Tento

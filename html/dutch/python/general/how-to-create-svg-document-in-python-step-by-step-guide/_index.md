@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Maak snel een SVG‑document in Python. Leer hoe je SVG maakt, een SVG‑afbeelding

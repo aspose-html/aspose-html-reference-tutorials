@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Aspose.HTML을 사용하여 Python에서 GitLab 스타일 마크다운으로 HTML을 변환합니다. HTML을 마크다운으로

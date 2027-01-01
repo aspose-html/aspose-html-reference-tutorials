@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: เรียนรู้วิธีสร้างเอกสาร HTML, เลือกองค์ประกอบ CSS, แก้ไขข้อความ HTML

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Đọc tài liệu HTML trong Python nhanh chóng. Tìm hiểu cách phân tích tệp

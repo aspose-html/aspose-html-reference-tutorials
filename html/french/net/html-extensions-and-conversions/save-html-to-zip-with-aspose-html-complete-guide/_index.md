@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Enregistrez le HTML au format ZIP à l'aide d'Aspose.HTML et d'un gestionnaire

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: حوّل HTML إلى Markdown واحفظ ملف الـ Markdown باستخدام سكريبت بايثون

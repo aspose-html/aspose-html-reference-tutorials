@@ -290,4 +290,4 @@ new ConversionJob(
 
 - [دليل التحويل الجماعي لتحويل Html إلى Png](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [دليل Java الكامل لتحويل Html إلى Webp باستخدام Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [دليل تحويل Html إلى Pdf في Java باستخدام مجموعة خيوط ثابتة متوازية](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- دليل تحويل Html إلى Pdf في Java باستخدام مجموعة خيوط ثابتة متوازية

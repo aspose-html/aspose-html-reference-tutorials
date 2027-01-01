@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Konversi EPUB ke PDF menggunakan Java dan Aspose.HTML. Pelajari cara

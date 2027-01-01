@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Cách thay đổi kích thước SVG trong Python nhanh chóng – tải tệp SVG bằng

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Scopri come limitare la profondità delle risorse e gestire le risorse

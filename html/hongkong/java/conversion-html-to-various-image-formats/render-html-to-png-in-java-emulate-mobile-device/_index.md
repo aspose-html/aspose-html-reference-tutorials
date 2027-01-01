@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: 在 Java 中快速透過模擬行動裝置將 HTML 渲染為 PNG。了解如何設定視口大小、設定使用者代理，並使用 Aspose.HTML 將

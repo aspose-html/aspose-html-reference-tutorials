@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: Lär dig hur du skapar ett SVG-dokument, lägger till en cirkel och sparar

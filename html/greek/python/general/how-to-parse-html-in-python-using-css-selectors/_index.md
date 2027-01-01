@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Μάθετε πώς να αναλύετε HTML με Python, να φορτώνετε ένα έγγραφο HTML,

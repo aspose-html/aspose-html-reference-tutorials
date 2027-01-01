@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Tạo các tùy chọn xử lý tài nguyên để tải hiệu quả các tệp trang HTML

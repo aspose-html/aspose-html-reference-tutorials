@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Rychle převádějte HTML na PDF pomocí Pythonu. Naučte se, jak převádět

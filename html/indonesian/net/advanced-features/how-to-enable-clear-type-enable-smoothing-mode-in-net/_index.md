@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Pelajari cara mengaktifkan Clear Type di .NET dan mengaktifkan mode smoothing

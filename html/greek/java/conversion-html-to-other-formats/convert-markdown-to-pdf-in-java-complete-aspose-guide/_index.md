@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Μετατρέψτε το markdown σε PDF εύκολα με Java χρησιμοποιώντας το Aspose.HTML.

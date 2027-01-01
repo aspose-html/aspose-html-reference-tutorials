@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Crie um documento HTML em Java e incorpore JavaScript para incrementar

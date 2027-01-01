@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Szybko wczytaj plik SVG w Pythonie i dowiedz się, jak eksportować SVG

@@ -261,6 +261,6 @@ public class ParallelConversion {
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [แปลง Html เป็น Pdf ใน Java ด้วย Parallel Fixed Thread Pool Guide](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- แปลง Html เป็น Pdf ใน Java ด้วย Parallel Fixed Thread Pool Guide
 - [บทแนะนำ Java Thread Pool แปลงหลายไฟล์ Html เป็น Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [สร้าง Fixed Thread Pool สำหรับการแปลง Html เป็น Pdf แบบแบช](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)

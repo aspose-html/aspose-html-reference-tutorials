@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Chuyển đổi HTML sang PDF nhanh chóng với Python. Tìm hiểu cách chuyển

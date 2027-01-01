@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: استخراج SVG من HTML وتصدير ملف SVG مع خيارات حفظ مخصصة للـ SVG، مع الحفاظ

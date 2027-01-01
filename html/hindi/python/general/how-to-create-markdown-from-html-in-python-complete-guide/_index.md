@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Python का उपयोग करके HTML फ़ाइल से मार्कडाउन बनाना सीखें। यह चरण‑दर‑चरण

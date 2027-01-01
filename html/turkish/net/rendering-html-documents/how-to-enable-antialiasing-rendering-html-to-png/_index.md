@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Aspose HTML kullanarak HTML'yi PNG'ye render ederken antialiasing'i nasıl

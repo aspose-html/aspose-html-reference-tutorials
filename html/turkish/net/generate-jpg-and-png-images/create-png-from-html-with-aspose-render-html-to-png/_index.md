@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: C#'ta Aspose HTML kullanarak HTML'den PNG oluşturun. HTML'yi PNG'ye nasıl

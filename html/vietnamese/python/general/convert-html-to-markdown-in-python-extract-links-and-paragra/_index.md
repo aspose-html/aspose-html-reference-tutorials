@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Chuyển đổi HTML sang Markdown bằng Python, trích xuất liên kết từ HTML

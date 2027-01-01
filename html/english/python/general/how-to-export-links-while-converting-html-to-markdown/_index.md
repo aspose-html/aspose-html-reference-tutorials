@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: How to export links from HTML and convert it to a markdown file, including

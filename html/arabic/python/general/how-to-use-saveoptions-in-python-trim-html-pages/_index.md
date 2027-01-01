@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: تعلم كيفية استخدام SaveOptions لتقليص صفحات HTML في بايثون. يشرح هذا

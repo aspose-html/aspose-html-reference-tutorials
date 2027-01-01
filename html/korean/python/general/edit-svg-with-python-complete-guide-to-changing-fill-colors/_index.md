@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Python으로 SVG를 빠르게 편집하세요. SVG 문서를 Python으로 로드하고, 프로그래밍 방식으로 SVG 채우기 색을

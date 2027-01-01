@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Создайте HTML‑документ в памяти и преобразуйте HTML в поток с помощью

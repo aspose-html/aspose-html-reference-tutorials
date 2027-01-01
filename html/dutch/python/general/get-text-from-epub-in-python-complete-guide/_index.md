@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Haal snel tekst uit EPUB en leer hoe je EPUB‑bestanden kunt lezen, EPUB

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Utwórz PDF z HTML w Pythonie przy użyciu Aspose.HTML. Dowiedz się, jak

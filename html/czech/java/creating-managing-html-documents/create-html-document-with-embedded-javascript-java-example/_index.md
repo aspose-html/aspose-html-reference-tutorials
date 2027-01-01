@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Vytvořte HTML dokument v Javě a vložte JavaScript pro inkrementaci čítače.

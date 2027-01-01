@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: إنشاء PDF من HTML في بايثون باستخدام Aspose.HTML. تعلم تحويل HTML إلى

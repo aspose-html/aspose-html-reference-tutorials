@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Vytvořte možnosti správy zdrojů v Pythonu a naučte se, jak nastavit maximální

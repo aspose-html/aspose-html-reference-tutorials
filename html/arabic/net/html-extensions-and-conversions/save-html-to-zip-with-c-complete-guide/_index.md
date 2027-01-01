@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-01
 description: احفظ HTML إلى ملف ZIP في C# بسرعة – وتعلم أيضًا تحويل HTML إلى صورة على

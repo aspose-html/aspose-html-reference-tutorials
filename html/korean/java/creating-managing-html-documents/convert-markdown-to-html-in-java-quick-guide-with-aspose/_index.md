@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Aspose HTML for Java를 사용하여 마크다운을 HTML로 변환합니다. 마크다운에서 HTML을 생성하는 방법을 배우고,

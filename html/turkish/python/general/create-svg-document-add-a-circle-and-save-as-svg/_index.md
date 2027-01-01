@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: SVG belgesi oluşturmayı, bir daire eklemeyi ve SVG dosyasını hızlıca

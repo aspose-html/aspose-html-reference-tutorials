@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: シンプルなJavaの例を使って、HTMLからPDFを生成する方法を学びましょう。このHTMLからPDFへのチュートリアルでは、OpenHTMLtoPDFを使用してHTMLファイルをPDFに変換する方法を示します。

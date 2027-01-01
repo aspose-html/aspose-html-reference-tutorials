@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Maak resource‑verwerkingsopties in Python en leer hoe je de maximale

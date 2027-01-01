@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: 使用 Aspose HTML 在 C# 中將 HTML 轉換為 PNG。了解如何高效地將 HTML 渲染為 PNG 以及將 HTML 轉換為圖像。

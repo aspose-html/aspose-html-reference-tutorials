@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Jak dodać prefiks do nagłówków HTML przy użyciu Pythona. Dowiedz się,

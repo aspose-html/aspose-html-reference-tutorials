@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: Tìm hiểu cách tạo các tùy chọn xử lý tài nguyên và cách đặt độ sâu xử

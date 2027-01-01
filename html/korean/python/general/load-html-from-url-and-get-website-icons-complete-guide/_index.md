@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: URL에서 HTML을 로드하여 웹사이트 아이콘을 빠르게 가져옵니다. 파이썬으로 파비콘을 추출하고, 웹사이트 파비콘 URL을

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Betűkészletek beágyazása PDF-be az Aspose HTML‑PDF konvertálás Java‑ban

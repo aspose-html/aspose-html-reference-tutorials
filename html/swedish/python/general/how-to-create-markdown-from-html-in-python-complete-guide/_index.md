@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Lär dig hur du skapar markdown från en HTML‑fil med Python. Denna steg‑för‑steg‑guide

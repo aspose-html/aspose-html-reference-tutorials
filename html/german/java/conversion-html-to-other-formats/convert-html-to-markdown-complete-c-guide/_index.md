@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: Der Html‑zu‑Markdown‑c#‑Konvertierungsleitfaden zeigt, wie man ein HTML‑Dokument

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Pelajari cara membatasi kedalaman sumber daya dan menerapkan penanganan

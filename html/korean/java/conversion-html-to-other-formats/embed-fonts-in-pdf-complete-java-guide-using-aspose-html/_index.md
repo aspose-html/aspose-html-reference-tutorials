@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Java에서 Aspose를 사용해 HTML을 PDF로 변환하면서 PDF에 폰트를 포함시키세요. PDF/A‑2b 준수와 폰트

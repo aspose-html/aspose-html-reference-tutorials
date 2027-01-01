@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Java の ExecutorService を使用して HTML を PDF に変換します。HTML ファイルをバッチ変換する方法、HTML

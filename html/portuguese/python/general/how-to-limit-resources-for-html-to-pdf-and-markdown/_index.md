@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Como limitar recursos ao converter HTML para PDF ou Markdown. Aprenda

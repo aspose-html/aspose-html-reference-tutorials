@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Chuyển đổi HTML sang markdown nhanh chóng và học cách nhúng hình ảnh

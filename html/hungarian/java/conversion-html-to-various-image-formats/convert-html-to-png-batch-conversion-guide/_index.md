@@ -289,4 +289,4 @@ Ha bármilyen problémába ütköztél, vagy ötleteid vannak további fejleszt�
 
 - [HTML PNG-re konvertálás – Tömeges konverziós útmutató](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [HTML WebP-re konvertálás – Teljes Java útmutató az Aspose HTML-lel](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [HTML PDF-re konvertálás Java-ban – Párhuzamos fix szálkészlet útmutató](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- HTML PDF-re konvertálás Java-ban – Párhuzamos fix szálkészlet útmutató

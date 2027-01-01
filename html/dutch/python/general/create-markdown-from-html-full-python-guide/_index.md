@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Maak snel markdown van HTML. Leer hoe je HTML naar markdown converteert

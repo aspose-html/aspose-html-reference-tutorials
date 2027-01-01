@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: hogyan lehet engedélyezni a streaminget nagy HTML‑PDF konverzióhoz Pythonban,

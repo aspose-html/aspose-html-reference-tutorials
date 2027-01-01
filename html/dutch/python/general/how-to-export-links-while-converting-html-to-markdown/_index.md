@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Hoe links uit HTML te exporteren en deze om te zetten naar een markdown‑bestand,

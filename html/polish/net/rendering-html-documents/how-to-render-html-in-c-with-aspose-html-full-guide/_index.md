@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Jak renderować HTML w C# przy użyciu Aspose.Html. Dowiedz się, jak przetwarzać

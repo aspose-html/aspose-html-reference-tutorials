@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Konvertálja a HTML-t Markdown formátumba, és mentse a Markdown fájlt

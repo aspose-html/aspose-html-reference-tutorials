@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Hogyan parse-oljuk gyorsan a HTML-t Pythonban – töltsük be a HTML-fájlt,

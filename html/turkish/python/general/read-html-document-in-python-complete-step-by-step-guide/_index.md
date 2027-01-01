@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Python’da HTML belgesini hızlıca okuyun. Python ile HTML dosyasını nasıl

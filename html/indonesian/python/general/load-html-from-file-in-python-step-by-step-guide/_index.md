@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Muat HTML dari file di Python dengan cepat. Pelajari cara membaca file

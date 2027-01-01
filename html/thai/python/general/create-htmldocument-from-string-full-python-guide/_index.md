@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: สร้าง HTMLDocument จากสตริงใน Python อย่างรวดเร็ว เรียนรู้การใช้ SVG

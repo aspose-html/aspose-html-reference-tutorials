@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Python kullanarak id ile öğe bulma, HTML başlığını değiştirme, HTML öğesini

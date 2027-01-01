@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Modifica SVG con Python rapidamente. Scopri come caricare un documento

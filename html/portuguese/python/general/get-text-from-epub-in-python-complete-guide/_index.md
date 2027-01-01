@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Obtenha texto de EPUB rapidamente e aprenda como ler arquivos EPUB, converter

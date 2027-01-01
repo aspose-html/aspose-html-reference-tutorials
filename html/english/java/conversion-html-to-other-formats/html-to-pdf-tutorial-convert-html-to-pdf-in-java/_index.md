@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Learn how to generate pdf from html using a simple Java example. This

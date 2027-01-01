@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Learn how to load HTML in Python, get element by id, and extract text

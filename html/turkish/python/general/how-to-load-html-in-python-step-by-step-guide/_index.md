@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Python’da HTML nasıl yüklenir, id ile öğe nasıl alınır ve bir dosyadan

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Změňte text elementu v HTML souboru pomocí Pythonu. Naučte se, jak načíst

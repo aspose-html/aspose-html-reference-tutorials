@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Erstelle PNG aus HTML mit Aspose HTML in C#. Erfahre, wie du HTML zu

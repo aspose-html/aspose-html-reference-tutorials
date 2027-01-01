@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Leer hoe je HTML kunt parseren en een HTML‑document kunt laden, terwijl

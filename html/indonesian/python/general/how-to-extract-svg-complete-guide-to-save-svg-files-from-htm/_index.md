@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Cara mengekstrak SVG dari HTML dan menyimpan file SVG dengan mudah. Pelajari

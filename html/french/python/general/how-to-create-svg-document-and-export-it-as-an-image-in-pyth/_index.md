@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: Apprenez à créer un document SVG en Python, à enregistrer le SVG dans

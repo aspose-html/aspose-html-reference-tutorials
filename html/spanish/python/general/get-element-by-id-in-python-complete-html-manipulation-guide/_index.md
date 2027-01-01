@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Aprende cómo obtener un elemento por id, cambiar el color de fondo en

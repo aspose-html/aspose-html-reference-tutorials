@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Aspose HTML for Java를 사용하여 PDF/A‑2b 문서를 생성하십시오. HTML을 준수하는 PDF/A‑2b로

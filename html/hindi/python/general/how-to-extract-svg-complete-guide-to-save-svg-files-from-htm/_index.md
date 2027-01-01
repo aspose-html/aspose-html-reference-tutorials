@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: HTML से SVG निकालें और आसानी से SVG फ़ाइलें सहेजें। HTML SVG को बदलना,

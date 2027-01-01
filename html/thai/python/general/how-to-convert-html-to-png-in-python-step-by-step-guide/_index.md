@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: เรียนรู้วิธีแปลง HTML เป็น PNG อย่างรวดเร็ว บทเรียนนี้ยังครอบคลุมการส่งออกหน้าเว็บเป็น

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: HTML을 PNG로 빠르게 변환하는 방법을 배워보세요. 이 튜토리얼에서는 웹 페이지를 PNG로 내보내는 방법과 Python을

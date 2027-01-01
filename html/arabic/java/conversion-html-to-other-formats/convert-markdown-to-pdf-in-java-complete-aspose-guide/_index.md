@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: حوّل ملفات ماركداون إلى PDF بسهولة باستخدام Java و Aspose.HTML. تعلّم

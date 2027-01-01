@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Comment limiter les ressources lors de la conversion de HTML en PDF ou

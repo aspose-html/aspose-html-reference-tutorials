@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Apprenez à charger du HTML en Python, à obtenir un élément par son id

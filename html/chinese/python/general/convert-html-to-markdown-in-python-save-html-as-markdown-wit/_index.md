@@ -166,4 +166,4 @@ See [link](https://example.com)
 
 - [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/zh/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/zh/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [将 HTML 转换为 Markdown – 完整 C# 指南](/html/zh/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- 将 HTML 转换为 Markdown – 完整 C# 指南

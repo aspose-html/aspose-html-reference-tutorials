@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Как получить CSS в Java с помощью небольшого примера. Научитесь загружать

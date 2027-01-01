@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: 如何在 Python 中載入 HTML，同時限制資源使用並有效解析大型 HTML 頁面。

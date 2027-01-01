@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Узнайте, как включить Clear Type в .NET и активировать режим сглаживания

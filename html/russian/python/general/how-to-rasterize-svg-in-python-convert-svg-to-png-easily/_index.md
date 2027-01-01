@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Узнайте, как растеризовать SVG в Python и преобразовать SVG в PNG с помощью

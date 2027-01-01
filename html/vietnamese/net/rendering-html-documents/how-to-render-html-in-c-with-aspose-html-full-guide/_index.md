@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Cách hiển thị HTML trong C# bằng Aspose.Html. Tìm hiểu cách xử lý HTML

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: ดึง SVG จาก HTML และส่งออกไฟล์ SVG ด้วยตัวเลือกการบันทึก SVG ที่กำหนดเอง

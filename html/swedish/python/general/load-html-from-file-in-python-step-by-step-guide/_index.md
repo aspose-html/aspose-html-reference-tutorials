@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Läs in HTML från fil i Python snabbt. Lär dig hur du läser en HTML-fil

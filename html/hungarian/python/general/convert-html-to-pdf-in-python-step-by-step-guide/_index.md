@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: HTML konvertálása PDF-be Pythonban egy teljes példával. Tanulja meg,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Pelajari cara mengonversi HTML ke Markdown dan mengekspor HTML sebagai

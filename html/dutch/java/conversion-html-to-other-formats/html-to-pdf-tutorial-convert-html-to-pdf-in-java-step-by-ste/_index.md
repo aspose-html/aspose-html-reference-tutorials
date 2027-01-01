@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: HTML‑naar‑PDF‑tutorial die laat zien hoe je HTML converteert, PDF genereert

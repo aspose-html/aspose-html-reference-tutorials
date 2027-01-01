@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: HTML을 PDF로 변환하는 튜토리얼로, HTML을 변환하고 HTML에서 PDF를 생성하며 Aspose.HTML for Java를

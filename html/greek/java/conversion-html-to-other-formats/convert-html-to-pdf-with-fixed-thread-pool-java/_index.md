@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Μετατρέψτε HTML σε PDF με Fixed Thread Pool σε Java. Μάθετε πώς να μετατρέπετε

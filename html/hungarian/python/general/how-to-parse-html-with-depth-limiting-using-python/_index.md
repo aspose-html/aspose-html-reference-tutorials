@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Tanulja meg, hogyan kell HTML-t feldolgozni és HTML-dokumentumot betölteni,

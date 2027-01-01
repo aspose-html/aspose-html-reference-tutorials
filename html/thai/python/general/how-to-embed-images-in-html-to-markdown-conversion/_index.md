@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: วิธีฝังรูปภาพในการแปลง HTML‑เป็น‑Markdown ด้วย Aspose.HTML สำหรับ Python.

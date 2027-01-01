@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Jak przekonwertować plik HTML na PDF w C# przy użyciu Aspose.PDF. Dowiedz

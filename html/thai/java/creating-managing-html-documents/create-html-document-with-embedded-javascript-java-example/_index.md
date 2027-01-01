@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: สร้างเอกสาร HTML ใน Java และฝัง JavaScript เพื่อเพิ่มตัวนับ เรียนรู้ตัวอย่างเครื่องมือสคริปต์

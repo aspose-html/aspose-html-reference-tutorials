@@ -286,6 +286,6 @@ All conversions completed.
 
 ## Các hướng dẫn liên quan
 
-- [Hướng dẫn Fixed Thread Pool song song chuyển đổi Html sang Pdf trong Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Hướng dẫn Fixed Thread Pool song song chuyển đổi Html sang Pdf trong Java
 - [Chuyển đổi Html sang Pdf với Fixed Thread Pool Java từng bước](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [Tạo Fixed Thread Pool cho chuyển đổi Html sang Pdf song song](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

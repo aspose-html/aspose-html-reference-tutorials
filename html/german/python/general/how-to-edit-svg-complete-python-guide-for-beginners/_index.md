@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Wie man SVG-Dateien mit Python bearbeitet. Lernen Sie, SVG zu laden,

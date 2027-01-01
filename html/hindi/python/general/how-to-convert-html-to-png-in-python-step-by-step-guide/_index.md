@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: HTML को PNG में जल्दी कैसे बदलें सीखें। यह ट्यूटोरियल वेबपेज को PNG में

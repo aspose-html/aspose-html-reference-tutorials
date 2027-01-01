@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: PythonでHTMLをファイルから素早く読み込む。Pythonを使ってHTMLファイルを読む方法、URLからHTMLをロードする方法、文字列からHTMLDocumentを作成する方法をひとつのチュートリアルで学びましょう。

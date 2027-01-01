@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: 如何在 Python 中啟用大型 HTML 轉 PDF 的串流處理，以減少記憶體使用並加快輸出產生。

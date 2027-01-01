@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Python'da SVG dosyasını hızlıca yükleyin ve HTML'den SVG dışa aktarmayı,

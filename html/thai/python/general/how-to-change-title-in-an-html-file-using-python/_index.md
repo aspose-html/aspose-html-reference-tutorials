@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: เรียนรู้วิธีเปลี่ยนชื่อเรื่องในไฟล์ HTML ด้วย Python คู่มือนี้ครอบคลุมการอ่าน

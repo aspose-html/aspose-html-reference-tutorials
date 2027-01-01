@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: เรียนรู้วิธีสร้างเอกสาร SVG, เพิ่มวงกลม, และบันทึกไฟล์ SVG อย่างรวดเร็ว

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Πώς να προσθέσετε πρόθεμα σε επικεφαλίδες HTML χρησιμοποιώντας Python.

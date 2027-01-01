@@ -230,6 +230,6 @@ python convert_html_to_markdown.py
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供了完整的可运行代码示例和逐步解释。
 
-- [将 HTML 转换为 Markdown（Python） – 提取链接和段落](/html/zh/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
-- [将 HTML 转换为 Markdown（Python） – GitLab 风格指南](/html/zh/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
+- 将 HTML 转换为 Markdown（Python） – 提取链接和段落
+- 将 HTML 转换为 Markdown（Python） – GitLab 风格指南
 - [使用 Python 将 HTML 转换为 Markdown – 完整指南](/html/zh/python/general/convert-html-to-markdown-with-python-complete-guide/)

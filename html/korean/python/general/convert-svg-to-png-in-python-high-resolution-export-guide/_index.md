@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Python으로 SVG를 PNG로 변환하고 간단한 코드로 고해상도 PNG로 내보내세요. 선명한 결과를 위한 단계별 래스터화

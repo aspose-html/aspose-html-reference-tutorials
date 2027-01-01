@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Aspose.HTML का उपयोग करके जावा में मार्कडाउन को आसानी से PDF में बदलें।

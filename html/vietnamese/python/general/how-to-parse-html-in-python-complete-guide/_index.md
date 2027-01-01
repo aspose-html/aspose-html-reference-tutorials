@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Cách phân tích HTML trong Python nhanh chóng—tải tệp HTML, sử dụng bộ

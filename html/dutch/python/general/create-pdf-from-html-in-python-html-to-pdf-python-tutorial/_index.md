@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Maak PDF van HTML met Python. Leer hoe je HTML snel naar PDF kunt converteren

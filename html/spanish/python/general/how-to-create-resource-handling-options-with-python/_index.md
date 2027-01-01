@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: Aprende cómo crear opciones de manejo de recursos y cómo establecer la

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Szerezzen gyorsan szöveget EPUB‑ből, és tanulja meg, hogyan olvassa az

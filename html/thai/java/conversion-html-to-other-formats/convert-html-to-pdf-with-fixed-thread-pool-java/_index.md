@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: แปลง HTML เป็น PDF ด้วย Fixed Thread Pool ใน Java. เรียนรู้การแปลงไฟล์

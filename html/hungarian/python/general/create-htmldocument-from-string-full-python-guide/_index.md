@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Készíts HTMLDocument-et stringből Pythonban gyorsan. Tanulj meg inline

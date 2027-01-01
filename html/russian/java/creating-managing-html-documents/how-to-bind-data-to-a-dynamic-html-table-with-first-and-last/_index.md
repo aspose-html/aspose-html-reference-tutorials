@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: как привязывать данные в динамической HTML‑таблице — узнайте, как эффективно

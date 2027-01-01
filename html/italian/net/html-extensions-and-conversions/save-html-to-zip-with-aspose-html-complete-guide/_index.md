@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Salva HTML in ZIP usando Aspose.HTML e un gestore di risorse personalizzato.

@@ -258,6 +258,6 @@ public class ParallelConversion {
 
 ## 관련 튜토리얼
 
-- [Java 병렬 고정 스레드 풀 가이드에서 HTML을 PDF로 변환](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Java 병렬 고정 스레드 풀 가이드에서 HTML을 PDF로 변환
 - [Java 스레드 풀 튜토리얼: 여러 HTML 파일을 PDF로 변환](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [배치 HTML을 PDF로 변환하기 위한 고정 스레드 풀 만들기](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)

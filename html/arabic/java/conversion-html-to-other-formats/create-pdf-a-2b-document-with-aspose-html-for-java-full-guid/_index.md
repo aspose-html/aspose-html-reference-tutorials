@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: إنشاء مستند PDF/A-2b باستخدام Aspose HTML للـ Java. تعلّم تحويل خطوة

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Come abilitare le funzionalità durante la conversione da HTML a Markdown

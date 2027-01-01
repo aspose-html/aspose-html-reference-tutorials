@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: 使用 Java 與 Aspose.HTML 將 EPUB 轉換為 PDF。了解如何從 EPUB 產生 PDF、處理命令列轉換以及自動化數位書籍工作流程。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Konvertálja a markdownot PDF-re Java-val. Tanulja meg, hogyan generálhat

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Φορτώστε γρήγορα αρχείο SVG με Python και μάθετε πώς να εξάγετε SVG από

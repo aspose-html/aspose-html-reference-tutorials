@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Создайте HTML‑документ в Java и внедрите JavaScript для увеличения счётчика.

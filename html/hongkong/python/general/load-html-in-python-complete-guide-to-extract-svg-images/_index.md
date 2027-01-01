@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: 在 Python 中載入 HTML，從頁面提取 SVG 圖像——逐步程式碼、技巧與邊緣案例處理。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: تحويل HTML إلى Markdown باستخدام Aspose HTML Converter في بايثون. تعلّم

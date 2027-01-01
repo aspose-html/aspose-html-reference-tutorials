@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Tìm hiểu cách bật Clear Type trong .NET và kích hoạt chế độ làm mịn để

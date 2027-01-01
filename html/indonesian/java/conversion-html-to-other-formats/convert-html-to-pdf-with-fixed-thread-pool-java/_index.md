@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Konversi HTML ke PDF dengan Fixed Thread Pool Java. Pelajari cara mengonversi

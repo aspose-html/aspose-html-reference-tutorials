@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Lär dig hur du laddar HTML i Python, hämtar element efter id och extraherar

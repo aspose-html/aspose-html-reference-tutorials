@@ -285,6 +285,6 @@ All conversions completed.
 
 ## Verwandte Tutorials
 
-- [HTML in Java parallel mit festem Thread‑Pool konvertieren – Anleitung](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- HTML in Java parallel mit festem Thread‑Pool konvertieren – Anleitung
 - [HTML in PDF mit festem Thread‑Pool in Java Schritt für Schritt konvertieren](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [Festes Thread‑Pool für parallele HTML‑zu‑PDF‑Konvertierung erstellen](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

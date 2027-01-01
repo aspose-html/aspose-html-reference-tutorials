@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-29
 description: Lưu HTML thành ZIP bằng Aspose.HTML trong C#. Tìm hiểu cách trích xuất

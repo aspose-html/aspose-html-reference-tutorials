@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Tải HTML từ URL để nhanh chóng lấy biểu tượng trang web. Tìm hiểu cách

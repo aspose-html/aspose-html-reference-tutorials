@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: تعلم كيفية تحويل SVG إلى صورة نقطية في بايثون وتحويل SVG إلى PNG باستخدام

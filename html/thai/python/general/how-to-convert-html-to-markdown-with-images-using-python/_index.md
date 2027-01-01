@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: เรียนรู้วิธีแปลง HTML เป็น markdown อย่างรวดเร็ว ส่งออก HTML เป็น markdown

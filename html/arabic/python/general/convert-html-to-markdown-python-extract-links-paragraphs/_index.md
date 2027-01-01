@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-03
 description: تحويل HTML إلى Markdown باستخدام بايثون. تعلّم كيفية استخراج الروابط

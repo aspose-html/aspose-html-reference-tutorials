@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Học cách lấy phần tử theo id, thay đổi màu nền HTML, đọc văn bản HTML

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: 실시간 데모에서 await delay JavaScript, 카운터 증가 클래스, 그리고 public class fields

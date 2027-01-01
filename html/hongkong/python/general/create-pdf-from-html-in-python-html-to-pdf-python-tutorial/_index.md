@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: 使用 Python 從 HTML 產生 PDF。學習如何透過簡單腳本與清晰步驟快速將 HTML 轉換為 PDF。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: जानिए कैसे Python में HTML लोड करें, id द्वारा तत्व प्राप्त करें, और

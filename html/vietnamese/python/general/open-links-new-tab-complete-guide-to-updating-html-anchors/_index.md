@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Mở liên kết trong tab mới bằng Python – học cách thêm `target="_blank"`,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: 學習如何在 Python 中建立 SVG 文件、將 SVG 儲存至檔案，並使用簡短完整的腳本匯出 SVG 圖像。

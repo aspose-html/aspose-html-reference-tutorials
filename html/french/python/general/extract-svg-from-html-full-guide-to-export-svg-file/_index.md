@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Extraire le SVG du HTML et exporter le fichier SVG avec des options d’enregistrement

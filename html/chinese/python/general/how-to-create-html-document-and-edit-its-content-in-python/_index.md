@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: 学习如何使用简单的 Python 脚本创建 HTML 文档、选择元素 CSS、修改 HTML 文本并保存 HTML 文件。

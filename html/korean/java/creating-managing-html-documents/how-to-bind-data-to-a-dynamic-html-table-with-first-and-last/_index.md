@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: 동적 HTML 테이블에서 데이터를 바인딩하는 방법 – 테이블 행을 생성하고 이름 및 성 필드를 효율적으로 채우는 방법을 배우세요

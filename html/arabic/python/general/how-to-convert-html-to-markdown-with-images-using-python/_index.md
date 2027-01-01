@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: تعلم تحويل HTML إلى markdown بسرعة، وتصدير HTML كـ markdown مع الحفاظ

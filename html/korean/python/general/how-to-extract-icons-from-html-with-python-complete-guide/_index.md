@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Python을 사용하여 HTML 파일에서 아이콘을 추출하는 방법. Python으로 HTML 파일을 읽고, HTML 문서를 파싱하며,

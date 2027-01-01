@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Tạo tài liệu PDF/A-2b bằng Aspose HTML cho Java. Học cách chuyển đổi

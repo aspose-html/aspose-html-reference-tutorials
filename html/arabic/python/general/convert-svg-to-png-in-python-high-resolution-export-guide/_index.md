@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: حوّل SVG إلى PNG باستخدام بايثون وصدر SVG كصورة PNG عالية الدقة باستخدام

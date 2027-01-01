@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Pythonを使ってHTMLファイルの要素テキストを変更する。HTMLファイルの読み込み方法、titleタグの編集、HTMLタイトルの効率的な更新方法を学びましょう。

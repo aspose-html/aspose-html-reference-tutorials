@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: converter html para docx usando Aspose.HTML em Python – também aprenda

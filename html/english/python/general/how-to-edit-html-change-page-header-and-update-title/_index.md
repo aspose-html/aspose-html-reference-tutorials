@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: How to edit HTML quickly by finding element by id to change page header,

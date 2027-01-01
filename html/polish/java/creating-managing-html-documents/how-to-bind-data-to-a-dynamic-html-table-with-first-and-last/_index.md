@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: jak powiązać dane w dynamicznej tabeli HTML – dowiedz się, jak generować

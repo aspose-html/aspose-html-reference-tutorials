@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Laad HTML in Python om SVG‑afbeeldingen van je pagina’s te extraheren—stap‑voor‑stap

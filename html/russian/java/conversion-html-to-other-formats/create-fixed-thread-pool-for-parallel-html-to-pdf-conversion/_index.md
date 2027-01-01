@@ -260,6 +260,6 @@ public class ParallelConversion {
 
 ## Связанные руководства
 
-- [Конвертировать HTML в PDF в Java с параллельным фиксированным пулом потоков](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Конвертировать HTML в PDF в Java с параллельным фиксированным пулом потоков
 - [Учебник по пулу потоков Java: конвертация нескольких HTML‑файлов в PDF](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Создать фиксированный пул потоков для пакетной конвертации HTML в PDF](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)

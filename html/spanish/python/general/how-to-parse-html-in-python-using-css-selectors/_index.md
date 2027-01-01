@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Aprende a analizar HTML en Python, cargar un documento HTML, usar selectores

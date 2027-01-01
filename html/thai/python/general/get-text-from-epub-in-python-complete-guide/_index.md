@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: ดึงข้อความจาก EPUB อย่างรวดเร็วและเรียนรู้วิธีอ่านไฟล์ EPUB, แปลง EPUB

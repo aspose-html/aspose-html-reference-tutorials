@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Chuyển đổi HTML sang Markdown và lưu tệp Markdown bằng một đoạn script

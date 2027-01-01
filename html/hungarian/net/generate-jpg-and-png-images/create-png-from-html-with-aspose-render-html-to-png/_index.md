@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: png létrehozása html-ből az Aspose HTML segítségével C#-ban. Ismerje

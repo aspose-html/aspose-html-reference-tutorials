@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Ekstrak SVG dari HTML dan ekspor file SVG dengan opsi penyimpanan SVG

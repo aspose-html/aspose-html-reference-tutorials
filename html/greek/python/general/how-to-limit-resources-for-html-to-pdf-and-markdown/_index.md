@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Πώς να περιορίσετε τους πόρους κατά τη μετατροπή HTML σε PDF ή Markdown.

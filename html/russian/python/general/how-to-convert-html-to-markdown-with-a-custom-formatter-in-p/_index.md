@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Узнайте, как преобразовать HTML в Markdown и экспортировать HTML как

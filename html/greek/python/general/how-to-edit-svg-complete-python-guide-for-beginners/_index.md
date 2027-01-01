@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Πώς να επεξεργαστείτε αρχεία SVG χρησιμοποιώντας Python. Μάθετε πώς να

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Φόρτωση αρχείου HTML με Python με όριο μέγιστου βάθους για αποδοτική

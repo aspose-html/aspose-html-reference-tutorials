@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: كيفية تمكين تقنية التنعيم (antialiasing) لتصوير صور HTML في C#. تعلّم

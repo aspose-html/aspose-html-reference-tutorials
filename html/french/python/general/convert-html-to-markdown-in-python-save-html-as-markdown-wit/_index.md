@@ -169,4 +169,4 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Convertir du HTML en Markdown avec Aspose.HTML pour Java](/html/fr/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir du HTML en Markdown en .NET avec Aspose.HTML](/html/fr/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Convertir du HTML en Markdown – Guide complet C#](/html/fr/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- Convertir du HTML en Markdown – Guide complet C#

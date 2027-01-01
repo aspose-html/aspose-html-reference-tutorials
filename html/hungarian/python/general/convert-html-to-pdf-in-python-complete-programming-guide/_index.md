@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: HTML konvertálása PDF-re Pythonban a GroupDocs.Viewer segítségével. Tanulja

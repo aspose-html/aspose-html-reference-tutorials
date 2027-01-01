@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Узнайте, как включить сглаживание при рендеринге HTML в PNG с помощью

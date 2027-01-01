@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Tanulja meg, hogyan engedélyezheti az antialiasingot, amikor az Aspose

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: Dowiedz się, jak stworzyć dokument SVG w Pythonie, zapisać SVG do pliku

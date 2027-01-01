@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: 간단한 Java 예제를 사용하여 HTML에서 PDF를 생성하는 방법을 배워보세요. 이 HTML‑to‑PDF 튜토리얼은 OpenHTMLtoPDF를

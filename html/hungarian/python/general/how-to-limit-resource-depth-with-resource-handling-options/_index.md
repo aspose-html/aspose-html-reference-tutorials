@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Tanulja meg, hogyan korlátozhatja az erőforrás mélységét, és hogyan alkalmazhat

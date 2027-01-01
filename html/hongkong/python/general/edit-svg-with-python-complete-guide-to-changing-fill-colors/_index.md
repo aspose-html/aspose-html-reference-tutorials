@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: 快速使用 Python 編輯 SVG。了解如何在 Python 中載入 SVG 文件、以程式方式更改 SVG 填色，並僅用幾行程式碼設定

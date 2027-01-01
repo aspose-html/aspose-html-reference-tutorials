@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Cách trích xuất SVG từ HTML và lưu các tệp SVG một cách dễ dàng. Học

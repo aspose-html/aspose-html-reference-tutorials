@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: Leer hoe je een SVG‑document maakt, een cirkel toevoegt en snel een SVG‑bestand

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Python을 사용하여 HTML 헤딩에 접두사를 추가하는 방법. 여러 헤딩을 선택하고, HTML 제목을 변경하며, 수정된 HTML을

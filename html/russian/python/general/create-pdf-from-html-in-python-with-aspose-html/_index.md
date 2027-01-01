@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Создайте PDF из HTML в Python с помощью Aspose.HTML. Узнайте о конвертации

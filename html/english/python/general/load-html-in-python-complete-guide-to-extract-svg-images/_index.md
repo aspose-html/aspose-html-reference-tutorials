@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Load HTML in Python to extract SVG images from your pages—step-by-step

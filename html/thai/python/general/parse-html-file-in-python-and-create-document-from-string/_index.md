@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: แยกวิเคราะห์ไฟล์ HTML ด้วย Python, โหลดเอกสาร HTML จากไฟล์, และสร้างเอกสาร

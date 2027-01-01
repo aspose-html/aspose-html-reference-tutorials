@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Μάθετε πώς να μετατρέπετε γρήγορα το HTML σε markdown, να εξάγετε το

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Πώς να ενεργοποιήσετε λειτουργίες κατά τη μετατροπή HTML σε Markdown

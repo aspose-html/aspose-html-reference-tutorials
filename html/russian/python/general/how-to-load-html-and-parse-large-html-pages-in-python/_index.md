@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Как загрузить HTML в Python, ограничивая ресурсы и эффективно парсить

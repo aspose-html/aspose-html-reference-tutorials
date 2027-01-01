@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 使用 Java 固定线程池将 HTML 转换为 PDF。学习使用 Java 并行文件处理高效批量转换 HTML 文件，并正确关闭 ExecutorService。

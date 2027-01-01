@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Πώς να εξάγετε συνδέσμους από HTML και να τους μετατρέψετε σε αρχείο

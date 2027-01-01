@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Tìm hiểu cách chuyển đổi HTML sang PDF trong Java bằng fixed thread pool.

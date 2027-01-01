@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Python을 사용해 ID로 요소를 찾아 HTML 제목을 변경하고, HTML 요소를 수정하며, HTML 파일을 빠르게 작성합니다.

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Hur man begränsar resurser vid konvertering av HTML till PDF eller Markdown.

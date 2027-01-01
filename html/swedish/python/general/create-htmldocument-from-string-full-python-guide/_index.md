@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Skapa HTML-dokument från en sträng i Python snabbt. Lär dig inline‑SVG

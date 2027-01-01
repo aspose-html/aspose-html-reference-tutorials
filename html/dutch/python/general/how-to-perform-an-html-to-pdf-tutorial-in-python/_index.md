@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: html-naar-pdf tutorial die laat zien hoe je html als pdf opslaat, html

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Cara mengekspor tautan dari HTML dan mengonversinya menjadi file markdown,

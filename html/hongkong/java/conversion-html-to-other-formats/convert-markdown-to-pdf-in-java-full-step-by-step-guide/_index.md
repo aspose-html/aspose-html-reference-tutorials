@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: 使用 Java 將 Markdown 轉換為 PDF。學習如何使用簡易函式庫從 Markdown 產生 PDF，並在數分鐘內將 Markdown

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Tạo HTMLDocument từ chuỗi trong Python nhanh chóng. Học cách sử dụng

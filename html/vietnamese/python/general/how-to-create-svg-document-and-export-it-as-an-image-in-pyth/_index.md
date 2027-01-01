@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: Tìm hiểu cách tạo tài liệu SVG trong Python, lưu SVG vào tệp và xuất

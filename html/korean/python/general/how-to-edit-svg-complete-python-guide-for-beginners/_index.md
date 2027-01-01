@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Python을 사용하여 SVG 파일을 편집하는 방법. SVG를 로드하고, SVG 채우기 색상을 변경하며, 몇 분 안에 Python

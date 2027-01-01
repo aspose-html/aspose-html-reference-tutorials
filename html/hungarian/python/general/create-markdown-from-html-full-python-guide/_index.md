@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Készíts markdownot HTML‑ből gyorsan. Tanuld meg, hogyan konvertálj HTML‑t

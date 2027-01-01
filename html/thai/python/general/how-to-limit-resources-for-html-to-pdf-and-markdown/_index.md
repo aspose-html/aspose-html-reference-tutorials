@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: วิธีจำกัดทรัพยากรขณะแปลง HTML เป็น PDF หรือ Markdown. เรียนรู้การส่งออก

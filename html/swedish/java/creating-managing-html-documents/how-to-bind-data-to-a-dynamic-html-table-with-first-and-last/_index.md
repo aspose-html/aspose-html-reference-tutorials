@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: hur man binder data i en dynamisk HTML‑tabell – lär dig hur du genererar

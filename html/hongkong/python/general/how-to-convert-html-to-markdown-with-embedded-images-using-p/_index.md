@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: 快速將 HTML 轉換為 Markdown，並學習如何在 Markdown 中嵌入圖片。本指南逐步說明使用 Python 進行 HTML

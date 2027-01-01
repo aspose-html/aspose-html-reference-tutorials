@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: Apprenez à créer des options de gestion des ressources et à définir la

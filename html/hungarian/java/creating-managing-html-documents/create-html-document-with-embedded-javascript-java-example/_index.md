@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: HTML dokumentum létrehozása Java-ban, és JavaScript beágyazása a számláló

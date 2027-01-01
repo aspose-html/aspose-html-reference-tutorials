@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Pythonでインメモリストリームを使用してHTMLからPDFを作成します。HTMLからPDFへのPython変換、HTMLバイトからPDFへの処理をマスターし、HTMLから高速にPDFを生成します。

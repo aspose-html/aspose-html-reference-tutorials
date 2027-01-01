@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Δημιουργήστε έγγραφο HTML σε Java και ενσωματώστε JavaScript για να αυξήσετε

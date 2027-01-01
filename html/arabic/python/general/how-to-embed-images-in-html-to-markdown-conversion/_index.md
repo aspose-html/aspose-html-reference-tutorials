@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: كيفية تضمين الصور في تحويل HTML إلى Markdown باستخدام Aspose.HTML للبايثون.

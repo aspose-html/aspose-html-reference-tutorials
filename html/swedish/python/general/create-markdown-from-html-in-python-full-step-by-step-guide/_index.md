@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Skapa markdown från HTML snabbt med Python. Lär dig hur du konverterar

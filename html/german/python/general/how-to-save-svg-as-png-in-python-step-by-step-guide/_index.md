@@ -238,6 +238,6 @@ Durch das Beherrschen des **save svg as png**‑Workflows können Sie Asset‑Pi
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [SVG zu PNG in Python konvertieren – Leitfaden für hochauflösenden Export](/html/de/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
-- [SVG zu PNG in Python konvertieren – Vollständiger Schritt‑für‑Schritt‑Leitfaden](/html/de/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
+- SVG zu PNG in Python konvertieren – Leitfaden für hochauflösenden Export
+- SVG zu PNG in Python konvertieren – Vollständiger Schritt‑für‑Schritt‑Leitfaden
 - [SVG zu PNG in Python mit Aspose.HTML](/html/de/python/general/convert-svg-to-png-in-python-using-aspose-html/)

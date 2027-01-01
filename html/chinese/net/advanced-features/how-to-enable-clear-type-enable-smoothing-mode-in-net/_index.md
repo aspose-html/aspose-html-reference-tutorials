@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 了解如何在 .NET 中启用 Clear Type 并开启平滑模式，以获得更清晰的文字和更平滑的图形。请按照本分步指南查看完整代码。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: SVGドキュメントの作成方法、円の追加方法、そしてSVGファイルの迅速な保存方法を学びましょう。数行のPythonコードでグラフィックをSVGとしてエクスポートできます。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Преобразуйте HTML в PDF с помощью фиксированного пула потоков в Java.

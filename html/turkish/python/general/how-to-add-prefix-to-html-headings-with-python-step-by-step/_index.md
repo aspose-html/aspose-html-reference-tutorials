@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Python kullanarak HTML başlıklarına ön ek ekleme. Birden fazla başlığı

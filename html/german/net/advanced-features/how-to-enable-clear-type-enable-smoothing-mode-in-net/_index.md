@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Erfahren Sie, wie Sie ClearType in .NET aktivieren und den Glättungsmodus

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: Lernen Sie, wie man ein HTML‑Dokument erstellt, ein CSS‑Element auswählt,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Hoe HTML snel te bewerken door een element op id te vinden om de paginakop

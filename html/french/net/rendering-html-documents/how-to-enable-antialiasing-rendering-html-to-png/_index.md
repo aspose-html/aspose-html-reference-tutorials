@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Apprenez comment activer l'anticrénelage lors du rendu de HTML en PNG

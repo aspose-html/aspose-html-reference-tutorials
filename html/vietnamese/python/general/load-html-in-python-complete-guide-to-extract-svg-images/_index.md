@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Tải HTML trong Python để trích xuất hình ảnh SVG từ các trang của bạn

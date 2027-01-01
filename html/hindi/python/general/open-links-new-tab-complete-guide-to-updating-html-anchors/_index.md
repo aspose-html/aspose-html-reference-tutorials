@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Python का उपयोग करके लिंक को नई टैब में खोलें – सीखें कैसे target="_blank"

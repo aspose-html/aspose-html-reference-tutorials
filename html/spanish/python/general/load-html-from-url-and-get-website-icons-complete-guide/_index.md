@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Carga HTML desde una URL para obtener rápidamente los íconos del sitio

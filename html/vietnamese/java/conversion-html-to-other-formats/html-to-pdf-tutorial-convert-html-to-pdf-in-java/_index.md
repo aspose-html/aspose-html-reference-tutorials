@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Tìm hiểu cách tạo PDF từ HTML bằng một ví dụ Java đơn giản. Hướng dẫn

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Convertir le HTML en Markdown à l'aide d'une bibliothèque légère de conversion

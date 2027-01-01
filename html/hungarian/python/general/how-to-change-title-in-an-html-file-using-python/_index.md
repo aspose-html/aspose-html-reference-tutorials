@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Tanulja meg, hogyan változtassa meg a címet egy HTML-fájlban Python segítségével.

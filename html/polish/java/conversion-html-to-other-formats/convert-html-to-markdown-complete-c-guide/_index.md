@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: Przewodnik konwersji Html to markdown c# pokazuje, jak wczytać dokument

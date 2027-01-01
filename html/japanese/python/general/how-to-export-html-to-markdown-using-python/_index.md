@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-09
 description: Python を使って HTML を Markdown にエクスポートする方法。HTML から Markdown への変換を学び、リンクを含む

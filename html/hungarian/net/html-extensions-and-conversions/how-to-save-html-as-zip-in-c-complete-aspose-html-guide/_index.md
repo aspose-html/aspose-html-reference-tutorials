@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: Hogyan menthetjük el a HTML-t zip formátumban az Aspose.HTML használatával

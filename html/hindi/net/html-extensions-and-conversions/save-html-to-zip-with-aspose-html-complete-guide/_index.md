@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Aspose.HTML और एक कस्टम रिसोर्स हैंडलर का उपयोग करके HTML को ZIP में

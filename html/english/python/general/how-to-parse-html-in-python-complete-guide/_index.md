@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: How to parse HTML in Python quickly—load HTML file, use CSS selector,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Jak szybko zmienić rozmiar SVG w Pythonie – wczytać plik SVG w Pythonie,

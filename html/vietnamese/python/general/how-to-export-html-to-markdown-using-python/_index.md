@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-09
 description: Cách xuất HTML sang Markdown bằng Python. Học cách chuyển đổi HTML sang

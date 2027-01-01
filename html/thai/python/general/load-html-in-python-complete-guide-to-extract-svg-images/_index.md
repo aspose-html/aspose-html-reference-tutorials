@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: โหลด HTML ใน Python เพื่อดึงภาพ SVG จากหน้าเว็บของคุณ—โค้ดทีละขั้นตอน,

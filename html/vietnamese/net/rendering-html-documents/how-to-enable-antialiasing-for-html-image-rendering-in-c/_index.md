@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Cách bật khử răng cưa cho việc render hình ảnh HTML trong C#. Tìm hiểu

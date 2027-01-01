@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Load SVG file python quickly and learn to export SVG from HTML, embed

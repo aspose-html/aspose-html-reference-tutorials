@@ -238,6 +238,6 @@ Görüntü boyutları, SVG'nin viewBox'ını veya belirttiğiniz DPI'yi yansıt�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Python'da SVG'yi PNG'ye Dönüştür – Yüksek Çözünürlüklü Dışa Aktarım Rehberi](/html/tr/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
-- [Python'da SVG'yi PNG'ye Dönüştür – Tam Adım‑Adım Rehber](/html/tr/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
+- Python'da SVG'yi PNG'ye Dönüştür – Yüksek Çözünürlüklü Dışa Aktarım Rehberi
+- Python'da SVG'yi PNG'ye Dönüştür – Tam Adım‑Adım Rehber
 - [Python'da Aspose.HTML Kullanarak SVG'yi PNG'ye Dönüştür](/html/tr/python/general/convert-svg-to-png-in-python-using-aspose-html/)

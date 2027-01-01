@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 작은 예제를 사용하여 Java에서 CSS를 가져오는 방법. HTML 문서를 로드하고, ID로 요소를 선택하며, 요소의 style

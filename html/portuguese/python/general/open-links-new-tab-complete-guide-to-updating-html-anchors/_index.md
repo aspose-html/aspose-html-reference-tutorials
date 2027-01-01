@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Abrir links em nova aba usando Python – aprenda como adicionar target="_blank",

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: สร้าง PNG จาก HTML ด้วย Aspose.HTML ใน .NET เรียนรู้วิธีเรนเดอร์ HTML

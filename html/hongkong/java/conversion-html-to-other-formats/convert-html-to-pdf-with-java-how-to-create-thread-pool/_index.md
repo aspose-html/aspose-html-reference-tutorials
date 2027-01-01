@@ -282,6 +282,6 @@ All conversions completed.
 
 ## 相關教學
 
-- [在 Java 中使用平行固定執行緒池將 HTML 轉換為 PDF 的指南](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- 在 Java 中使用平行固定執行緒池將 HTML 轉換為 PDF 的指南
 - [使用固定執行緒池的 Java 逐步 HTML 轉 PDF 教學](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [為平行 HTML → PDF 轉換建立固定執行緒池](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

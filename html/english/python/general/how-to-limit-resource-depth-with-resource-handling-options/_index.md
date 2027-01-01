@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Learn how to limit resource depth and apply resource handling when saving

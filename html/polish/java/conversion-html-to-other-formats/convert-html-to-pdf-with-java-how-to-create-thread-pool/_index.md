@@ -286,6 +286,6 @@ All conversions completed.
 
 ## Powiązane samouczki
 
-- [Konwertuj HTML na PDF w Javie z równoległą stałą pulą wątków – przewodnik](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Konwertuj HTML na PDF w Javie z równoległą stałą pulą wątków – przewodnik
 - [Konwertuj HTML na PDF z użyciem stałej puli wątków w Javie krok po kroku](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [Utwórz stałą pulę wątków do równoległej konwersji HTML na PDF](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-06-29
 description: Zapisz HTML do ZIP przy użyciu Aspose.HTML w C#. Dowiedz się, jak wyodrębnić

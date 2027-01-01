@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: Konvertálja a HTML-t Markdown-re a GitLab markdown változat használatával.

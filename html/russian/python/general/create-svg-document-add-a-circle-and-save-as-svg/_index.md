@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: Узнайте, как быстро создать SVG‑документ, добавить круг и сохранить файл

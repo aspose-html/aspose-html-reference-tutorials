@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Tanulja meg, hogyan használja a SaveOptions-t a HTML oldalak Pythonban
