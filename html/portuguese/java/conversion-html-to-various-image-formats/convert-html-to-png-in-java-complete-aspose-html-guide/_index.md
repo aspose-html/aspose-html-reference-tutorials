@@ -242,6 +242,6 @@ Tem mais dúvidas sobre renderização de HTML em Java, ou sobre converter um ar
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Converter HTML para JPEG Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML para Imagem Java – Converter HTML para TIFF com Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [Como Converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Como Converter HTML para JPEG Usando Aspose.HTML para Java](/html/pt/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML para Imagem Java – Converter HTML para TIFF com Aspose.HTML](/html/pt/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Como Converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/pt/java/conversion-html-to-other-formats/convert-html-to-pdf/)

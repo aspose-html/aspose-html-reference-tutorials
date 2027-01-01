@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Az SVG kinyerése HTML-ből és SVG-fájl exportálása egyedi SVG-mentési
   beállításokkal, miközben a külső CSS érintetlen marad. Kövesse ezt a lépésről‑lépésre
   útmutatót.
-draft: false
 keywords:
 - extract svg from html
 - export svg file
@@ -158,6 +158,6 @@ Az alábbiakban a teljes szkript található, amely készen áll, hogy beilleszd
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [SVG dokumentum mentése Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-svg-document/)
-- [Hogyan konvertáljunk SVG-t XPS-re az Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [SVG PDF-re konvertálása Aspose.HTML for Java segítségével](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [SVG dokumentum mentése Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/save-svg-document/)
+- [Hogyan konvertáljunk SVG-t XPS-re az Aspose.HTML for Java segítségével](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [SVG PDF-re konvertálása Aspose.HTML for Java segítségével](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

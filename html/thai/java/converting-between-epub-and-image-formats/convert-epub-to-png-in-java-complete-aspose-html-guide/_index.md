@@ -212,6 +212,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [How to Convert EPUB to XPS using Aspose.HTML for Java](/html/english/java/converting-epub-to-xps/)
+- [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/th/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/th/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [How to Convert EPUB to XPS using Aspose.HTML for Java](/html/th/java/converting-epub-to-xps/)

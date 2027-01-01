@@ -246,6 +246,6 @@ Nyugodtan kísérletezz különböző családokkal, méretekkel és stíluskombi
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan kombinálj betűtípusokat programozott módon C#‑ban – Lépésről‑lépésre útmutató](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [HTML dokumentum létrehozása formázott szöveggel és exportálás PDF‑be – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [docx konvertálása png‑re – zip archívum létrehozása C# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Hogyan kombinálj betűtípusokat programozott módon C#‑ban – Lépésről‑lépésre útmutató](/html/hu/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [HTML dokumentum létrehozása formázott szöveggel és exportálás PDF‑be – Teljes útmutató](/html/hu/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [docx konvertálása png‑re – zip archívum létrehozása C# tutorial](/html/hu/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

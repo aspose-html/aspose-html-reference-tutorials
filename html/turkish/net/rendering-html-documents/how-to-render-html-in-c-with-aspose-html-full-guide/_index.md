@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: C# ile Aspose.Html kullanarak HTML nasıl render edilir. HTML ve CSS işleme,
   HTML kaydetme, HTML'yi akışa dönüştürme ve .NET'te HTML belgesi yükleme konularını
   öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -289,6 +289,6 @@ namespace HtmlRenderDemo
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Html ile HTML Kaydetme – Tam C# Kılavuzu](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Aspose'u C# içinde HTML'yi PNG'ye Render Etmek için Kullanma](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Aspose'u C# içinde HTML'yi PNG'ye Render Etmek – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.Html ile HTML Kaydetme – Tam C# Kılavuzu](/html/tr/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Aspose'u C# içinde HTML'yi PNG'ye Render Etmek için Kullanma](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Aspose'u C# içinde HTML'yi PNG'ye Render Etmek – Adım Adım Kılavuz](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

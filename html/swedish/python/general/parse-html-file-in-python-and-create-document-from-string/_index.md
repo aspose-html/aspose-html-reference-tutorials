@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Analysera HTML‑fil i Python, läs in HTML‑dokument från fil och skapa
   HTML‑dokument från en sträng med enkel, färdig‑att‑köra kod.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -269,6 +269,6 @@ def main():
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara HTML‑dokument till fil i Aspose.HTML för Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Ladda HTML‑dokument från fil i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Skapa HTML‑dokument med Aspose.HTML – Steg‑för‑steg‑guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Spara HTML‑dokument till fil i Aspose.HTML för Java](/html/sv/java/saving-html-documents/save-html-to-file/)
+- [Ladda HTML‑dokument från fil i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Skapa HTML‑dokument med Aspose.HTML – Steg‑för‑steg‑guide](/html/sv/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

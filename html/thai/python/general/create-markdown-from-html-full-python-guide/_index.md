@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: สร้าง markdown จาก HTML อย่างรวดเร็ว เรียนรู้วิธีแปลง HTML เป็น markdown
   ด้วย Python ส่งออก HTML ไปเป็น markdown และจัดการกรณีขอบเขต
-draft: false
 keywords:
 - create markdown from html
 - convert html to markdown
@@ -287,6 +287,6 @@ html = load_html(input_html).encode("utf-8", errors="ignore").decode()
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ.
 
-- [แปลง HTML เป็น Markdown ด้วย Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [แปลง HTML เป็น Markdown ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown เป็น HTML Java - แปลงด้วย Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [แปลง HTML เป็น Markdown ด้วย Aspose.HTML สำหรับ Java](/html/th/java/saving-html-documents/convert-html-to-markdown/)
+- [แปลง HTML เป็น Markdown ใน .NET ด้วย Aspose.HTML](/html/th/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown เป็น HTML Java - แปลงด้วย Aspose.HTML](/html/th/java/conversion-html-to-other-formats/convert-markdown-to-html/)

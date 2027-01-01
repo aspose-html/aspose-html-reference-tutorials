@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Python에서 HTML 파일을 파싱하고, 파일에서 HTML 문서를 로드하며, 문자열로부터 HTML 문서를 생성하는 간단하고
   바로 실행할 수 있는 코드.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -211,6 +211,6 @@ Below is a self‑contained script that demonstrates every step discussed. Save 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Java용 Aspose.HTML에서 HTML 문서를 파일로 저장](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Java용 Aspose.HTML에서 파일로부터 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML으로 HTML 문서 만들기 – 단계별 가이드](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Java용 Aspose.HTML에서 HTML 문서를 파일로 저장](/html/ko/java/saving-html-documents/save-html-to-file/)
+- [Java용 Aspose.HTML에서 파일로부터 HTML 문서 로드](/html/ko/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML으로 HTML 문서 만들기 – 단계별 가이드](/html/ko/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

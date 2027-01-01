@@ -257,6 +257,6 @@ Setiap topik tersebut menyentuh kata kunci sekunder kami—**read HTML document*
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Simpan Dokumen SVG di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Cara Mengonversi SVG ke XPS dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Render dokumen SVG ke format PNG di .NET dengan Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Simpan Dokumen SVG di Aspose.HTML untuk Java](/html/id/java/saving-html-documents/save-svg-document/)
+- [Cara Mengonversi SVG ke XPS dengan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Render dokumen SVG ke format PNG di .NET dengan Aspose.HTML](/html/id/net/rendering-html-documents/render-svg-doc-as-png/)

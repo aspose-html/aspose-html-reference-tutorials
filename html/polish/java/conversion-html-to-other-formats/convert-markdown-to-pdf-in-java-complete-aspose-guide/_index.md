@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Łatwo konwertuj markdown na PDF w Javie przy użyciu Aspose.HTML. Dowiedz
   się, jak zapisać markdown jako PDF oraz jak przekonwertować HTML na MHTML w kilku
   krokach.
-draft: false
 keywords:
 - convert markdown to pdf
 - save markdown as pdf
@@ -261,6 +261,6 @@ public class MarkdownMhtmlConverter {
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Markdown do HTML w Javie – konwersja przy użyciu Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Jak konwertować HTML do MHTML przy użyciu Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Markdown do HTML w Javie – konwersja przy użyciu Aspose.HTML](/html/pl/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML for Java](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak konwertować HTML do MHTML przy użyciu Aspose.HTML for Java](/html/pl/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

@@ -190,6 +190,6 @@ else:
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/ru/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/ru/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-pdf/)

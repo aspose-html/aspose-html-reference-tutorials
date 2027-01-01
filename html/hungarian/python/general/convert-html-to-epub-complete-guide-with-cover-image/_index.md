@@ -222,6 +222,6 @@ Boldog e‑könyv építést! 🚀
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk EPUB‑t PDF‑re Java‑val – Aspose.HTML használatával](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [EPUB konvertálása PDF‑re és képekre Aspose.HTML for Java segítségével](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Aspose HTML Java – EPUB konvertálása XPS‑re Tutorial](/html/english/java/conversion-epub-to-xps/)
+- [Hogyan konvertáljunk EPUB‑t PDF‑re Java‑val – Aspose.HTML használatával](/html/hu/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [EPUB konvertálása PDF‑re és képekre Aspose.HTML for Java segítségével](/html/hu/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Aspose HTML Java – EPUB konvertálása XPS‑re Tutorial](/html/hu/java/conversion-epub-to-xps/)

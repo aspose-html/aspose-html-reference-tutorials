@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Pelajari cara membuat tabel dari data dan mengisi tabel dari JSON menggunakan
   Handlebars. Panduan langkah demi langkah untuk mengulang baris tabel dalam tabel
   HTML dinamis.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -370,6 +370,6 @@ Silakan bereksperimen dengan bentuk JSON yang berbeda, tambahkan kolom bersyarat
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create HTML Document with Java – Fetch JSON and Generate Content](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-- [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Create HTML Document with Java – Fetch JSON and Generate Content](/html/id/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/id/java/data-handling-stream-management/)
+- [How to Load HTML in Java – Step‑by‑Step Guide](/html/id/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)

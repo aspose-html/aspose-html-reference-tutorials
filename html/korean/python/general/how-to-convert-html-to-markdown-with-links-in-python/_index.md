@@ -232,6 +232,6 @@ with open("YOUR_DIRECTORY/partial.md", "r", encoding="utf-8") as f:
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose 사용 방법 – HTML을 Markdown으로 변환하고 링크 추출하기](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
-- [링크 내보내기: Aspose.Words로 HTML을 Markdown으로 변환](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
-- [Aspose로 HTML을 Markdown으로 변환 – 완전한 Python 가이드](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
+- [Aspose 사용 방법 – HTML을 Markdown으로 변환하고 링크 추출하기](/html/ko/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
+- [링크 내보내기: Aspose.Words로 HTML을 Markdown으로 변환](/html/ko/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
+- [Aspose로 HTML을 Markdown으로 변환 – 완전한 Python 가이드](/html/ko/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)

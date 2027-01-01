@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: 學習如何使用 Python 從 HTML 檔案產生 Markdown。本一步一步的指引示範如何使用可靠的函式庫將 HTML 轉換為 Markdown。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -211,6 +211,6 @@ python markdown_from_html.py
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Convert markdown to html – Java guide with PDF output](/html/zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

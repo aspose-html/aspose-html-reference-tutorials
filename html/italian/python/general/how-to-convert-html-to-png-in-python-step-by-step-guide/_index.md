@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Scopri come convertire rapidamente HTML in PNG. Questo tutorial copre
   anche l'esportazione di pagine web in PNG e la conversione di file HTML in PNG con
   Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -292,6 +292,6 @@ Buon coding e goditi gli screenshot pixel‑perfect!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Convertire HTML in PNG – Guida Python Completa](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [Convertire HTML in PNG con Python – Guida Completa al Salvataggio in Streaming](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [Convertire SVG in PNG con Python usando Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [Convertire HTML in PNG – Guida Python Completa](/html/it/python/general/convert-html-to-png-complete-python-guide/)
+- [Convertire HTML in PNG con Python – Guida Completa al Salvataggio in Streaming](/html/it/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [Convertire SVG in PNG con Python usando Aspose.HTML](/html/it/python/general/convert-svg-to-png-in-python-using-aspose-html/)

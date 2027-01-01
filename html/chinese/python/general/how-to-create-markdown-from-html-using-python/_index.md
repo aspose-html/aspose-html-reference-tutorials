@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: 学习如何在 Python 中使用简单的三步脚本将 HTML 转换为 Markdown。包括转换选项和导出技巧。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -170,6 +170,6 @@ for html_file in source_dir.glob("*.html"):
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步使用 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/zh/java/saving-html-documents/convert-html-to-markdown/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/zh/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Convert markdown to html – Java guide with PDF output](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

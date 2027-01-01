@@ -228,6 +228,6 @@ load_options.network_options = network_opts
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.HTML for Java에서 메시지 처리 및 네트워킹](/html/english/java/message-handling-networking/)
-- [Aspose.HTML for Java에서 사용자 정의 스키마 필터 및 메시지 처리](/html/english/java/custom-schema-message-handling/)
-- [Aspose.HTML for Java에서 데이터 처리 및 스트림 관리](/html/english/java/data-handling-stream-management/)
+- [Aspose.HTML for Java에서 메시지 처리 및 네트워킹](/html/ko/java/message-handling-networking/)
+- [Aspose.HTML for Java에서 사용자 정의 스키마 필터 및 메시지 처리](/html/ko/java/custom-schema-message-handling/)
+- [Aspose.HTML for Java에서 데이터 처리 및 스트림 관리](/html/ko/java/data-handling-stream-management/)

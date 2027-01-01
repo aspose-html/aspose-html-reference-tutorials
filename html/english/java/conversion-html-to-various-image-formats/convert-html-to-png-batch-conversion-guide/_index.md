@@ -294,4 +294,4 @@ If you ran into any hiccups or have ideas for further enhancements—maybe a com
 
 - [Convert Html To Png Batch Conversion Guide](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Convert Html To Webp Complete Java Guide With Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [Convert Html To Pdf In Java Parallel Fixed Thread Pool Guide](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Convert Html To Pdf In Java Parallel Fixed Thread Pool Guide

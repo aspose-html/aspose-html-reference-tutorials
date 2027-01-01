@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Загружайте HTML по URL, чтобы быстро получать иконки сайта. Узнайте,
   как извлекать фавиконы, получать URL фавиконов сайта и обрабатывать особые случаи
   в Python.
-draft: false
 keywords:
 - load html from url
 - get website icons
@@ -197,6 +197,6 @@ for site in domains:
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Загрузка HTML‑документов из файла в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Загрузка HTML‑документов из потока в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Обработка событий загрузки документа в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Загрузка HTML‑документов из файла в Aspose.HTML для Java](/html/ru/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Загрузка HTML‑документов из потока в Aspose.HTML для Java](/html/ru/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Обработка событий загрузки документа в Aspose.HTML для Java](/html/ru/java/creating-managing-html-documents/handle-document-load-events/)

@@ -286,5 +286,5 @@ Next, you might explore:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz PDF z HTML przy użyciu Aspose.HTML – przewodnik krok po kroku](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/)
-- [Konwertuj HTML do PDF przy użyciu Aspose.HTML – pełny przewodnik krok po kroku](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Utwórz PDF z HTML przy użyciu Aspose.HTML – przewodnik krok po kroku](/html/pl/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/)
+- [Konwertuj HTML do PDF przy użyciu Aspose.HTML – pełny przewodnik krok po kroku](/html/pl/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)

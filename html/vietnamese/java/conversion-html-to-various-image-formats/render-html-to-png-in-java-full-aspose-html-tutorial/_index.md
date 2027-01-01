@@ -264,6 +264,6 @@ Mỗi mục trên đều dựa trên nền tảng chúng ta đã xây dựng, v�
 
 ## Các hướng dẫn liên quan
 
-- [HTML sang PNG Java - Chuyển đổi HTML sang PNG với Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Chuyển đổi HTML sang PNG với Aspose.HTML cho Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Chuyển đổi HTML sang PNG với Aspose.HTML Message Handlers trong Java](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML sang PNG Java - Chuyển đổi HTML sang PNG với Aspose.HTML](/html/vi/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Chuyển đổi HTML sang PNG với Aspose.HTML cho Java](/html/vi/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Chuyển đổi HTML sang PNG với Aspose.HTML Message Handlers trong Java](/html/vi/java/configuring-environment/use-message-handlers/)

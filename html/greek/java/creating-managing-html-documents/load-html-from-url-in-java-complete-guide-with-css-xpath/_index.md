@@ -271,6 +271,6 @@ XPath found 3 nodes.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Φόρτωση Εγγράφων HTML από Ροή με Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Διαχείριση Συμβάντων Φόρτωσης Εγγράφου στο Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Φόρτωση Εγγράφων HTML από Ροή με Aspose.HTML for Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML for Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Διαχείριση Συμβάντων Φόρτωσης Εγγράφου στο Aspose.HTML for Java](/html/el/java/creating-managing-html-documents/handle-document-load-events/)

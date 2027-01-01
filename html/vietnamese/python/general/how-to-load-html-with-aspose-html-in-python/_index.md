@@ -266,6 +266,6 @@ Trong tutorial này chúng tôi đã trình bày **cách tải html** bằng **A
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách phân tích HTML Java – Tải, Truy vấn & Đếm phần tử](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Cách chỉnh sửa cây tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Xử lý sự kiện tải tài liệu trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Cách phân tích HTML Java – Tải, Truy vấn & Đếm phần tử](/html/vi/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Cách chỉnh sửa cây tài liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/edit-html-document-tree/)
+- [Xử lý sự kiện tải tài liệu trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/handle-document-load-events/)

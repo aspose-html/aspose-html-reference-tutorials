@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: как включить потоковую обработку при конвертации большого HTML в PDF
   на Python, уменьшая использование памяти и ускоряя генерацию вывода
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,6 +212,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Создание фиксированного пула потоков для параллельной конвертации HTML в PDF](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-- [Как включить JavaScript в Aspose HTML – загрузка HTML и получение текста](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Создание фиксированного пула потоков для параллельной конвертации HTML в PDF](/html/ru/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
+- [Как включить JavaScript в Aspose HTML – загрузка HTML и получение текста](/html/ru/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

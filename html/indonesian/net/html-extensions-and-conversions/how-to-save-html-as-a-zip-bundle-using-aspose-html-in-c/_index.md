@@ -225,6 +225,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengompres HTML di C# – Simpan HTML ke Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Simpan HTML sebagai ZIP – Tutorial C# Lengkap](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Simpan HTML ke ZIP di C# – Contoh In‑Memory Lengkap](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Cara Mengompres HTML di C# – Simpan HTML ke Zip](/html/id/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Simpan HTML sebagai ZIP – Tutorial C# Lengkap](/html/id/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Simpan HTML ke ZIP di C# – Contoh In‑Memory Lengkap](/html/id/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

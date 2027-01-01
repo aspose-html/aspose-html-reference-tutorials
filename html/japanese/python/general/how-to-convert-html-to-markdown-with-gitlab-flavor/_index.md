@@ -235,6 +235,6 @@ print(md_file.read_text().splitlines()[:10])  # Show first 10 lines
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java向け Aspose.HTMLでHTMLをMarkdownに変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTMLを使用した.NETでHTMLをMarkdownに変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [MarkdownをHTMLに変換 – PDF出力付きJavaガイド](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Java向け Aspose.HTMLでHTMLをMarkdownに変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTMLを使用した.NETでHTMLをMarkdownに変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [MarkdownをHTMLに変換 – PDF出力付きJavaガイド](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

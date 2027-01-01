@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Come caricare HTML in Python limitando le risorse e analizzando in modo
   efficiente pagine HTML di grandi dimensioni.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -236,6 +236,6 @@ Sperimenta con queste varianti per adattare la soluzione al tuo carico di lavoro
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come configurare la gestione delle risorse HTML in Python e caricare un documento HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Carica file HTML Python – Imposta profondità massima e analizza file grandi](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [Come limitare le risorse in Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [Come configurare la gestione delle risorse HTML in Python e caricare un documento HTML](/html/it/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Carica file HTML Python – Imposta profondità massima e analizza file grandi](/html/it/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [Come limitare le risorse in Aspose.HTML Python](/html/it/python/general/how-to-limit-resources-in-aspose-html-python/)

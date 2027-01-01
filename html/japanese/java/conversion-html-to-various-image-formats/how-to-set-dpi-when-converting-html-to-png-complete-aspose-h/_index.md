@@ -242,6 +242,6 @@ Java で **Aspose HTML Converter** を使用して **HTML を PNG に変換** �
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全動作サンプルが含まれているので、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりする際に役立ちます。
 
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [How to Convert HTML to BMP with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-bmp/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [How to Convert HTML to BMP with Aspose.HTML for Java](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-bmp/)

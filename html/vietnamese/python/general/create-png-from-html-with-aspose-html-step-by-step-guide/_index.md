@@ -288,6 +288,6 @@ Nếu bạn gặp bất kỳ khó khăn nào hoặc có ý tưởng mở rộng,
 
 ## Các hướng dẫn liên quan
 
-- [Cách sử dụng Aspose để Render HTML thành PNG – Hướng dẫn từng bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Cách chuyển đổi HTML sang JPEG bằng Aspose.HTML cho Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cách sử dụng Aspose để Render HTML thành PNG – Hướng dẫn từng bước](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cách chuyển đổi HTML sang JPEG bằng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)

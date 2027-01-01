@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: 使用 Aspose.HTML 在 C# 中建立記憶體中的 HTML 文件，並將 HTML 轉換為串流。逐步程式碼與說明。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -200,6 +200,6 @@ Below is a self‑contained program you can copy‑paste into a console app. It 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [在 .NET 中使用 Aspose.HTML 的記憶體串流提供者](/html/english/net/advanced-features/memory-stream-provider/)
-- [在 .NET 中使用 Aspose.HTML 建立串流提供者](/html/english/net/advanced-features/create-stream-provider/)
-- [建立帶樣式文字的 HTML 文件並匯出為 PDF – 完整指南](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [在 .NET 中使用 Aspose.HTML 的記憶體串流提供者](/html/zh-hant/net/advanced-features/memory-stream-provider/)
+- [在 .NET 中使用 Aspose.HTML 建立串流提供者](/html/zh-hant/net/advanced-features/create-stream-provider/)
+- [建立帶樣式文字的 HTML 文件並匯出為 PDF – 完整指南](/html/zh-hant/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

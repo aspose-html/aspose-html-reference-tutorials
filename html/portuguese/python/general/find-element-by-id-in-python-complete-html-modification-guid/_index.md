@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: encontre o elemento por id usando Python para alterar o título HTML,
   modificar o elemento HTML e gravar o arquivo HTML rapidamente. Aprenda passo a passo.
-draft: false
 keywords:
 - find element by id
 - change html title
@@ -269,6 +269,6 @@ Got a twist you’d like to share? Drop a comment below, and happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Carregar Documentos HTML a partir de Arquivo no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Salvar Documento HTML em Arquivo no Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Carregamento Avançado de Arquivo para Documentos HTML no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Carregar Documentos HTML a partir de Arquivo no Aspose.HTML para Java](/html/pt/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Salvar Documento HTML em Arquivo no Aspose.HTML para Java](/html/pt/java/saving-html-documents/save-html-to-file/)
+- [Carregamento Avançado de Arquivo para Documentos HTML no Aspose.HTML para Java](/html/pt/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

@@ -247,6 +247,6 @@ Ada pertanyaan atau kasus SVG rumit yang ingin Anda bagikan? Tinggalkan komentar
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Pilih elemen berdasarkan kelas di Java – Panduan Lengkap](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Tambahkan Elemen ke Body dengan Aspose.HTML untuk Java menggunakan DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Cara Mengonversi SVG ke XPS dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Pilih elemen berdasarkan kelas di Java – Panduan Lengkap](/html/id/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Tambahkan Elemen ke Body dengan Aspose.HTML untuk Java menggunakan DOM Mutation Observer](/html/id/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Cara Mengonversi SVG ke XPS dengan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-svg-to-xps/)

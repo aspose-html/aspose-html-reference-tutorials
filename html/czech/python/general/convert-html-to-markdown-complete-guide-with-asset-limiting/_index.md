@@ -290,6 +290,6 @@ Máte další otázky? Zanechte komentář, experimentujte s hodnotami `max_hand
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown na HTML v Javě – převod s Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Převod HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Převod HTML na Markdown v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown na HTML v Javě – převod s Aspose.HTML](/html/cs/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Převod HTML na Markdown v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-markdown/)

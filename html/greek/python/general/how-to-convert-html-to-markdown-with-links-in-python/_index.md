@@ -233,6 +233,6 @@ with open("YOUR_DIRECTORY/partial.md", "r", encoding="utf-8") as f:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να χρησιμοποιήσετε το Aspose – Μετατροπή HTML σε Markdown και εξαγωγή συνδέσμων](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
-- [Πώς να εξάγετε συνδέσμους: Μετατροπή HTML σε Markdown με Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
-- [Μετατροπή HTML σε Markdown με Aspose – Πλήρης οδηγός Python](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
+- [Πώς να χρησιμοποιήσετε το Aspose – Μετατροπή HTML σε Markdown και εξαγωγή συνδέσμων](/html/el/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
+- [Πώς να εξάγετε συνδέσμους: Μετατροπή HTML σε Markdown με Aspose.Words](/html/el/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
+- [Μετατροπή HTML σε Markdown με Aspose – Πλήρης οδηγός Python](/html/el/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)

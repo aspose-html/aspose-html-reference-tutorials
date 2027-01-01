@@ -222,6 +222,6 @@ Punya skenario khusus yang belum dibahas? Tinggalkan komentar, dan mari kita sel
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Konversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Manipulasi Lengkap](/html/english/)
+- [Konversi HTML ke PDF di .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Manipulasi Lengkap](/html/id/)

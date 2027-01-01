@@ -221,6 +221,6 @@ Có câu hỏi về **how to export SVG files** trong môi trường khác, ho�
 
 ## Các hướng dẫn liên quan
 
-- [Chuyển đổi SVG sang Image trong .NET với Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Chuyển đổi SVG sang PDF trong .NET với Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Tạo và Quản lý Tài liệu SVG trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Chuyển đổi SVG sang Image trong .NET với Aspose.HTML](/html/vi/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Chuyển đổi SVG sang PDF trong .NET với Aspose.HTML](/html/vi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Tạo và Quản lý Tài liệu SVG trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/create-manage-svg-documents/)

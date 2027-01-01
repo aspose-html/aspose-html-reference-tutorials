@@ -246,6 +246,6 @@ Feel free to experiment with different families, sizes, and style combinations. 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Wie man Schriftarten programmgesteuert in C# kombiniert – Schritt‑für‑Schritt‑Anleitung](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [HTML‑Dokument mit formatiertem Text erstellen und als PDF exportieren – Vollständige Anleitung](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [docx in png konvertieren – ZIP‑Archiv erstellen C#‑Tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Wie man Schriftarten programmgesteuert in C# kombiniert – Schritt‑für‑Schritt‑Anleitung](/html/de/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [HTML‑Dokument mit formatiertem Text erstellen und als PDF exportieren – Vollständige Anleitung](/html/de/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [docx in png konvertieren – ZIP‑Archiv erstellen C#‑Tutorial](/html/de/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

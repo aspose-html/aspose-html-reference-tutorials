@@ -282,6 +282,6 @@ Probieren Sie es aus und hinterlassen Sie einen Kommentar, falls Sie auf Problem
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man HTML in C# speichert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Wie man HTML in C# zippt – HTML in ZIP speichern](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML als ZIP speichern – Vollständiges C#‑Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Wie man HTML in C# speichert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Wie man HTML in C# zippt – HTML in ZIP speichern](/html/de/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML als ZIP speichern – Vollständiges C#‑Tutorial](/html/de/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

@@ -242,6 +242,6 @@ For more details, visit [our documentation](https://example.com/docs).
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/ar/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/ar/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)

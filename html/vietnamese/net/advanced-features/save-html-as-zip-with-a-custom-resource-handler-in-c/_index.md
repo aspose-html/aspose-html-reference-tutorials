@@ -304,6 +304,6 @@ Thử nghiệm với các loại stream khác nhau, mức nén và cấu trúc t
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Lưu HTML trong C# – Hướng Dẫn Hoàn Chỉnh Sử Dụng Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Trình Xử Lý Tài Nguyên Tùy Chỉnh trong C# – Hướng Dẫn Chuyển HTML sang ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [Cách Render HTML – Hướng Dẫn Hoàn Chỉnh với Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Cách Lưu HTML trong C# – Hướng Dẫn Hoàn Chỉnh Sử Dụng Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Trình Xử Lý Tài Nguyên Tùy Chỉnh trong C# – Hướng Dẫn Chuyển HTML sang ZIP](/html/vi/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [Cách Render HTML – Hướng Dẫn Hoàn Chỉnh với Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/vi/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)

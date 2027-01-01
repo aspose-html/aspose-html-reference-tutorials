@@ -285,6 +285,6 @@ Möjligheterna är oändliga, och med Aspose.HTML har du en robust motor som sk�
 
 ## Relaterade handledningar
 
-- [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Hur man renderar HTML som PNG – Komplett C#‑guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/sv/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/sv/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hur man renderar HTML som PNG – Komplett C#‑guide](/html/sv/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

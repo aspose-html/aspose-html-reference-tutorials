@@ -209,6 +209,6 @@ for filename in os.listdir(input_dir):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية تعيين الإزاحة عند تحويل HTML إلى Markdown في Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-- [تحويل markdown إلى html – دليل Java مع مخرجات PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-- [Markdown إلى HTML Java - التحويل باستخدام Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [كيفية تعيين الإزاحة عند تحويل HTML إلى Markdown في Java](/html/ar/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [تحويل markdown إلى html – دليل Java مع مخرجات PDF](/html/ar/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Markdown إلى HTML Java - التحويل باستخدام Aspose.HTML](/html/ar/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Python ile HTML'yi Markdown'a dönüştürün, HTML'den bağlantıları çıkarın
   ve HTML'yi Markdown olarak kaydedin. HTML'yi adım adım nasıl dönüştüreceğinizi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -253,6 +253,6 @@ Happy converting!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [HTML'yi .NET'te Aspose.HTML ile Markdown'e Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Java için Aspose.HTML ile HTML'yi Markdown'e Dönüştür](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Java'da HTML'yi Markdown'e Dönüştürürken Ofset Nasıl Ayarlanır](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [HTML'yi .NET'te Aspose.HTML ile Markdown'e Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Java için Aspose.HTML ile HTML'yi Markdown'e Dönüştür](/html/tr/java/saving-html-documents/convert-html-to-markdown/)
+- [Java'da HTML'yi Markdown'e Dönüştürürken Ofset Nasıl Ayarlanır](/html/tr/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)

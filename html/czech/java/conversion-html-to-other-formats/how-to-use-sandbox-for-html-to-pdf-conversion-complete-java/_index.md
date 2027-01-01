@@ -232,6 +232,6 @@ Vyzkoušejte to, upravte viewport nebo user‑agent podle své cílové skupiny 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další API funkce a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak použít Aspose.HTML pro konfiguraci fontů při konverzi HTML‑to‑PDF v Javě](/html/english/java/configuring-environment/configure-fonts/)
-- [Vytvořit PDF z HTML – nastavit uživatelský stylový list v Aspose.HTML pro Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak použít Aspose.HTML pro konfiguraci fontů při konverzi HTML‑to‑PDF v Javě](/html/cs/java/configuring-environment/configure-fonts/)
+- [Vytvořit PDF z HTML – nastavit uživatelský stylový list v Aspose.HTML pro Java](/html/cs/java/configuring-environment/set-user-style-sheet/)
+- [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)

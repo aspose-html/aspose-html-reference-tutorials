@@ -256,6 +256,6 @@ Nyugodtan kísérletezz különböző `max_handling_depth` értékekkel, engedé
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/hu/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/hu/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

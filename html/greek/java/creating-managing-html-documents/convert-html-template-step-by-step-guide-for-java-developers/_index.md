@@ -277,6 +277,6 @@ public class HtmlTemplateConverter {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Convert HTML to String using Aspose.HTML for Java](/html/el/java/editing-html-documents/manage-inner-outer-html-properties/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Vytvořte PDF z HTML pomocí Pythonu. Naučte se, jak rychle převést HTML
   na PDF pomocí jednoduchého skriptu a jasných kroků.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,6 +219,6 @@ Klidně experimentujte, rozbíjejte věci a pak se vraťte k tomuto průvodci pr
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod HTML na PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
-- [Převod HTML na PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Vytvoření PDF z HTML – C# krok za krokem průvodce](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Převod HTML na PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/cs/)
+- [Převod HTML na PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Vytvoření PDF z HTML – C# krok za krokem průvodce](/html/cs/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

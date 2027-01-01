@@ -215,6 +215,6 @@ Thử nghiệm các biến thể này để phù hợp với yêu cầu dự án
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu HTML trong C# – Bộ xử lý tài nguyên tùy chỉnh & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [Lưu HTML thành ZIP trong C# – Ví dụ đầy đủ trong bộ nhớ](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [Cách nén ZIP HTML trong C# – Hướng dẫn chi tiết từng bước](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)
+- [Cách lưu HTML trong C# – Bộ xử lý tài nguyên tùy chỉnh & ZIP](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [Lưu HTML thành ZIP trong C# – Ví dụ đầy đủ trong bộ nhớ](/html/vi/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Cách nén ZIP HTML trong C# – Hướng dẫn chi tiết từng bước](/html/vi/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)

@@ -261,6 +261,6 @@ We’ve covered **how to enable antialiasing** in the Aspose HTML to PDF pipelin
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [แปลง HTML เป็น PDF ด้วย Aspose.HTML – คู่มือการจัดการเต็มรูปแบบ](/html/english/)
-- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่า Fonts สำหรับ HTML‑to‑PDF ด้วย Java](/html/english/java/configuring-environment/configure-fonts/)
+- [แปลง HTML เป็น PDF ด้วย Aspose.HTML – คู่มือการจัดการเต็มรูปแบบ](/html/th/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่า Fonts สำหรับ HTML‑to‑PDF ด้วย Java](/html/th/java/configuring-environment/configure-fonts/)

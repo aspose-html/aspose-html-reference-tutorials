@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: 如何在 Python 中加载 HTML，同时限制资源并高效解析大型 HTML 页面。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -234,6 +234,6 @@ H2: Installation
 
 以下教程涵盖了与本指南技术密切相关的主题，每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方式。
 
-- [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Load HTML File Python – Set Max Depth & Parse Large Files](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [How to Limit Resources in Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [How to configure HTML resource handling in Python and load an HTML document](/html/zh/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Load HTML File Python – Set Max Depth & Parse Large Files](/html/zh/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [How to Limit Resources in Aspose.HTML Python](/html/zh/python/general/how-to-limit-resources-in-aspose-html-python/)

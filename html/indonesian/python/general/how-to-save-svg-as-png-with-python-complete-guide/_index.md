@@ -244,6 +244,6 @@ Selanjutnya, jelajahi topik terkait seperti **menyimpan SVG sebagai PNG** dalam 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [svg ke png java – Mengonversi SVG ke Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Menampilkan dokumen SVG sebagai PNG di .NET dengan Aspose.HTML](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Cara Menetapkan DPI Saat Mengonversi SVG ke PNG dengan Java](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)
+- [svg ke png java – Mengonversi SVG ke Gambar dengan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Menampilkan dokumen SVG sebagai PNG di .NET dengan Aspose.HTML](/html/id/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Cara Menetapkan DPI Saat Mengonversi SVG ke PNG dengan Java](/html/id/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)

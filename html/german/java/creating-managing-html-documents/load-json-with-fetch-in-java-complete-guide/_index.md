@@ -277,6 +277,6 @@ Viel Spaß beim Coden, und hinterlassen Sie gern einen Kommentar, falls Sie auf 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Features zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man JavaScript in Java ausführt – Vollständiger Leitfaden](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Wie man HTML in Java abfragt – Vollständiges Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [HTML‑Dokumente von URL in Aspose.HTML für Java laden](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Wie man JavaScript in Java ausführt – Vollständiger Leitfaden](/html/de/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Wie man HTML in Java abfragt – Vollständiges Tutorial](/html/de/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [HTML‑Dokumente von URL in Aspose.HTML für Java laden](/html/de/java/creating-managing-html-documents/load-html-documents-from-url/)

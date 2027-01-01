@@ -297,6 +297,6 @@ Właśnie odszyfrowaliśmy **konwersję html na markdown** przy użyciu Pythona 
 
 Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
 
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/pl/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/pl/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/pl/java/conversion-html-to-other-formats/convert-markdown-to-html/)

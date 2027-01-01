@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Python में HTML फ़ाइल को पार्स करें, फ़ाइल से HTML दस्तावेज़ लोड करें,
   और सरल, तैयार‑से‑चलाने योग्य कोड के साथ स्ट्रिंग से HTML दस्तावेज़ बनाएं।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,6 +212,6 @@ def safe_load_html(path: Union[str, Path]) -> HTMLDocument:
 
 निम्नलिखित ट्यूटोरियल्स इस गाइड में प्रदर्शित तकनीकों पर आधारित निकट-संबंधित विषयों को कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण करने में मदद करेंगे।
 
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/hi/java/saving-html-documents/save-html-to-file/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/hi/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/hi/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

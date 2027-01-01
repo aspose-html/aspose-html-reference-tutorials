@@ -281,6 +281,6 @@ A: Adj meg egy alap‑URI‑t az `Open` hívásakor, például `doc.Open(html, n
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan mentse el a HTML-t C#‑ban – Teljes útmutató egyedi erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [SVG konvertálása PDF‑re .NET‑ben az Aspose.HTML‑el](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Hogyan mentse el a HTML-t C#‑ban – Teljes útmutató egyedi erőforráskezelő használatával](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [SVG konvertálása PDF‑re .NET‑ben az Aspose.HTML‑el](/html/hu/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

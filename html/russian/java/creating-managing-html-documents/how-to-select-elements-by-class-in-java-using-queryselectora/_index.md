@@ -237,6 +237,6 @@ External link: https://openai.com
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как выполнять запросы к HTML в Java — Выбирать элементы, фильтровать по атрибуту и получать текст](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [Итерация NodeList в Java — Чтение HTML и получение src изображений](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Загрузка HTML‑документов из файла в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Как выполнять запросы к HTML в Java — Выбирать элементы, фильтровать по атрибуту и получать текст](/html/ru/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [Итерация NodeList в Java — Чтение HTML и получение src изображений](/html/ru/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Загрузка HTML‑документов из файла в Aspose.HTML для Java](/html/ru/java/creating-managing-html-documents/load-html-documents-from-file/)

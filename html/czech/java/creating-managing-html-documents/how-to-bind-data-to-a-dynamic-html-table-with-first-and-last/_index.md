@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: jak svázat data v dynamické HTML tabulce – naučte se efektivně generovat
   řádky tabulky a vyplňovat pole jména a příjmení
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -310,6 +310,6 @@ Nyní už víte **jak svázat data** s **dynamickou HTML tabulkou**, generovat �
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Jak upravit HTML Document Tree v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Jak povolit JavaScript v Aspose HTML – Načíst HTML a získat text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/cs/java/editing-html-documents/add-inline-css-html-documents/)
+- [Jak upravit HTML Document Tree v Aspose.HTML pro Java](/html/cs/java/editing-html-documents/edit-html-document-tree/)
+- [Jak povolit JavaScript v Aspose HTML – Načíst HTML a získat text](/html/cs/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

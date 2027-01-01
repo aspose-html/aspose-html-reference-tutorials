@@ -208,6 +208,6 @@ A continuación, explora temas relacionados como **incrustar fuentes personaliza
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cómo usar Aspose – Conversión por lotes de HTML a PDF en Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-- [Convertir HTML a PDF con Aspose.HTML – Guía completa de manipulación](/html/english/)
+- [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cómo usar Aspose – Conversión por lotes de HTML a PDF en Java](/html/es/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Convertir HTML a PDF con Aspose.HTML – Guía completa de manipulación](/html/es/)

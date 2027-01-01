@@ -242,6 +242,6 @@ java -cp ".:path/to/aspose-html.jar" HtmlToPngDemo
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как преобразовать HTML в JPEG с помощью Aspose.HTML для Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML в изображение на Java – Преобразовать HTML в TIFF с помощью Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [Как преобразовать HTML в PDF на Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Как преобразовать HTML в JPEG с помощью Aspose.HTML для Java](/html/ru/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML в изображение на Java – Преобразовать HTML в TIFF с помощью Aspose.HTML](/html/ru/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Как преобразовать HTML в PDF на Java – используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)

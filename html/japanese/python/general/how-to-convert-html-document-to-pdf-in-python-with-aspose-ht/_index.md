@@ -228,5 +228,5 @@ pdf_options.jpeg_quality = 80  # quality range: 0‑100
 
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [convert html to pdf python – convert large html to pdf](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
-- [how to use converter – Convert HTML to PDF/A in Python](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
+- [convert html to pdf python – convert large html to pdf](/html/ja/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
+- [how to use converter – Convert HTML to PDF/A in Python](/html/ja/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)

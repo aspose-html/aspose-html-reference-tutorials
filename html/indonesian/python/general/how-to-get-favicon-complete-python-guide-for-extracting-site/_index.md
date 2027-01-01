@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Pelajari cara mendapatkan favicon dengan memuat HTML dari URL dan mengekstrak
   href dari tag link. Kode Python langkah demi langkah untuk mendapatkan ikon situs
   web dengan cepat.
-draft: false
 keywords:
 - how to get favicon
 - load html from url
@@ -272,6 +272,6 @@ Kami telah menelusuri **how to get favicon** langkah demi langkah: memuat HTML d
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Cara Mengonversi HTML ke PDF dengan Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/id/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Cara Mengonversi HTML ke PDF dengan Java – Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)

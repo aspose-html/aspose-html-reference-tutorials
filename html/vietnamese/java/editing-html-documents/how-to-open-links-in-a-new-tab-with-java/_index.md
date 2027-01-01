@@ -219,6 +219,6 @@ Hãy tự do thử nghiệm với các bộ chọn hoặc định dạng đầu 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Use CSS in Java – Load HTML, Count Links & Evaluate XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
-- [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [How to Use CSS in Java – Load HTML, Count Links & Evaluate XPath](/html/vi/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
+- [How to Parse HTML in Java – Extract Text from HTML Articles](/html/vi/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Create new html element with Java – Full Aspose.HTML Guide](/html/vi/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

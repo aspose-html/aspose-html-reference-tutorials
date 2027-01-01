@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Jak wczytać HTML w Pythonie, ograniczając zasoby i efektywnie parsować
   duże strony HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -238,6 +238,6 @@ Eksperymentuj z tymi wariantami, aby dopasować rozwiązanie do swojego obciąż
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Load HTML File Python – Set Max Depth & Parse Large Files](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [How to Limit Resources in Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [How to configure HTML resource handling in Python and load an HTML document](/html/pl/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Load HTML File Python – Set Max Depth & Parse Large Files](/html/pl/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [How to Limit Resources in Aspose.HTML Python](/html/pl/python/general/how-to-limit-resources-in-aspose-html-python/)

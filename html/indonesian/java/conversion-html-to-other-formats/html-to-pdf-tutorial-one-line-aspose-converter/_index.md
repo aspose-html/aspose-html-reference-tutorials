@@ -233,6 +233,6 @@ Selamat coding, semoga PDF Anda selalu tampak sehalus HTML Anda!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/id/java/configuring-environment/)
+- [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/id/java/message-handling-networking/web-request-execution/)

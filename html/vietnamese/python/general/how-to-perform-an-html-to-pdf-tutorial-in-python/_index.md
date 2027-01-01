@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Hướng dẫn html sang pdf, chỉ cách lưu html thành pdf, chuyển đổi html
   sang pdf và xuất html ra pdf với các tùy chọn xử lý tài nguyên.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,6 +221,6 @@ Hãy tự do thử nghiệm các tùy chọn, và để logic chuyển đổi ph
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [HTML to PDF Tutorial: Convert Web Pages to PDF with Java](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
-- [html to pdf tutorial: Convert HTML to PDF in Java in One Line](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+- [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [HTML to PDF Tutorial: Convert Web Pages to PDF with Java](/html/vi/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
+- [html to pdf tutorial: Convert HTML to PDF in Java in One Line](/html/vi/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)

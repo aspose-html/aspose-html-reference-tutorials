@@ -263,6 +263,6 @@ Experimente, ajuste o estilo, e deixe a biblioteca lidar com o trabalho pesado.
 
 ## Tutoriais Relacionados
 
-- [Converter HTML para PDF Java – Configurando o Ambiente no Aspose.HTML](/html/english/java/configuring-environment/)
-- [Como Converter HTML para PDF Java - Definir Margens de Página com Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Converter HTML para PDF em Java – Guia Passo a Passo com Configurações de Tamanho de Página](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Converter HTML para PDF Java – Configurando o Ambiente no Aspose.HTML](/html/pt/java/configuring-environment/)
+- [Como Converter HTML para PDF Java - Definir Margens de Página com Aspose.HTML](/html/pt/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Converter HTML para PDF em Java – Guia Passo a Passo com Configurações de Tamanho de Página](/html/pt/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

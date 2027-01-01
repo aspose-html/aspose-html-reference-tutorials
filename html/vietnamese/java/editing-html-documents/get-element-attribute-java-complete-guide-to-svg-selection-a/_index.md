@@ -248,6 +248,6 @@ Có câu hỏi hoặc gặp trường hợp SVG khó xử? Để lại bình lu�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [chọn phần tử theo lớp trong Java – Hướng Dẫn Toàn Diện](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Thêm Phần Tử vào Body với Aspose.HTML cho Java bằng DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Cách Chuyển Đổi SVG sang XPS với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [chọn phần tử theo lớp trong Java – Hướng Dẫn Toàn Diện](/html/vi/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Thêm Phần Tử vào Body với Aspose.HTML cho Java bằng DOM Mutation Observer](/html/vi/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Cách Chuyển Đổi SVG sang XPS với Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-svg-to-xps/)

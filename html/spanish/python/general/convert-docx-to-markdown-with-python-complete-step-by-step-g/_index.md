@@ -234,6 +234,6 @@ Ahora dispones de un método sólido y listo para producción para **convertir d
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/es/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/es/java/saving-html-documents/convert-html-to-markdown/)
+- [convert docx to png – create zip archive c# tutorial](/html/es/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

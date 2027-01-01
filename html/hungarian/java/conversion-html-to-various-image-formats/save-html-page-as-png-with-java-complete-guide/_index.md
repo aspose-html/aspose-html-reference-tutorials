@@ -235,6 +235,6 @@ Boldog kódolást, és legyenek a képernyőképeid mindig pixel‑tökéletesek
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML PNG-re Java - HTML konvertálása PNG-re az Aspose.HTML segítségével](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Hogyan konvertáljunk HTML-t JPEG-re az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Hogyan használjuk az Aspose‑t HTML PNG-re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML PNG-re Java - HTML konvertálása PNG-re az Aspose.HTML segítségével](/html/hu/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Hogyan konvertáljunk HTML-t JPEG-re az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Hogyan használjuk az Aspose‑t HTML PNG-re rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

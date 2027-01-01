@@ -224,6 +224,6 @@ Happy coding!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan szerkesszük a HTML dokumentum fát az Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Dokumentum betöltési események kezelése az Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [HTML dokumentum mentése az Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-html-document/)
+- [Hogyan szerkesszük a HTML dokumentum fát az Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/edit-html-document-tree/)
+- [Dokumentum betöltési események kezelése az Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/handle-document-load-events/)
+- [HTML dokumentum mentése az Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/save-html-document/)

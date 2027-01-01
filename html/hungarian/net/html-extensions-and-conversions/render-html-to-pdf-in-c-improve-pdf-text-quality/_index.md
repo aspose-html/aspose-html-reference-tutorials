@@ -241,6 +241,6 @@ A: Többoldalas HTML esetén a könyvtár automatikusan oldaltördel. Érdemes l
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML dokumentum létrehozása formázott szöveggel és exportálás PDF-be – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [HTML konvertálása PDF-be az Aspose.HTML segítségével – Teljes manipulációs útmutató](/html/english/)
-- [HTML PDF-be konvertálása Java-ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML dokumentum létrehozása formázott szöveggel és exportálás PDF-be – Teljes útmutató](/html/hu/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [HTML konvertálása PDF-be az Aspose.HTML segítségével – Teljes manipulációs útmutató](/html/hu/)
+- [HTML PDF-be konvertálása Java-ban – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)

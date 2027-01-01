@@ -271,6 +271,6 @@ Nyugodtan adaptálja a kódot saját projektjeihez, kísérletezzen különböz�
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hogyan konvertáljunk HTML-t MHTML-re az Aspose.HTML for Java-val](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Hogyan használjuk az Aspose‑t – HTML kötegelt konvertálása PDF-re Java‑ban](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hogyan konvertáljunk HTML-t MHTML-re az Aspose.HTML for Java-val](/html/hu/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Hogyan használjuk az Aspose‑t – HTML kötegelt konvertálása PDF-re Java‑ban](/html/hu/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

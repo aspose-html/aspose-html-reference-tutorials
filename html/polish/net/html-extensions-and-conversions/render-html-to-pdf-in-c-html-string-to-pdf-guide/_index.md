@@ -282,6 +282,6 @@ O: Podaj bazowy URI przy wywołaniu `Open`, np. `doc.Open(html, new Uri("https:/
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z krok‑po‑kroku wyjaśnieniami, pomagając Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego obsługującego zasoby](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Konwertowanie HTML do PDF w .NET z Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Konwertowanie SVG do PDF w .NET z Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego obsługującego zasoby](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Konwertowanie HTML do PDF w .NET z Aspose.HTML](/html/pl/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Konwertowanie SVG do PDF w .NET z Aspose.HTML](/html/pl/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

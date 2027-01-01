@@ -222,6 +222,6 @@ Lycka till med kodandet, och njut av det minnesvänliga sättet att **load html 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/sv/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/sv/net/html-document-manipulation/load-html-using-url/)
+- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/sv/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

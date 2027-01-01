@@ -235,6 +235,6 @@ Buon coding!
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarvi a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci alternativi nei vostri progetti.
 
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document in Aspose.HTML for Java](/html/it/java/saving-html-documents/save-html-document/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/it/java/saving-html-documents/save-html-to-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/it/java/editing-html-documents/edit-html-document-tree/)

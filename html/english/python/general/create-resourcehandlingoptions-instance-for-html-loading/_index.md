@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Create ResourceHandlingOptions instance to control HTML resource loading.
   Learn how to limit resource depth and load an HTMLDocument with custom options.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth
@@ -163,6 +163,6 @@ If you found this guide useful, feel free to share it, star the repo, or drop a 
 
 ## What Should You Learn Next?
 
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create Stream Provider in .NET with Aspose.HTML](/html/net/advanced-features/create-stream-provider/)

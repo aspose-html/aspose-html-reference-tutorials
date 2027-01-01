@@ -194,6 +194,6 @@ print("License active:", lic.is_license_set)  # Should output True
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [Aspose.HTML के साथ .NET में मीटर्ड लाइसेंस लागू करें](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML के साथ .NET में HTML टेम्प्लेट्स का उपयोग](/html/english/net/advanced-features/using-html-templates/)
-- [Aspose.HTML के साथ .NET में रिमोट सर्वर से HTML लोड करना](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Aspose.HTML के साथ .NET में मीटर्ड लाइसेंस लागू करें](/html/hi/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML के साथ .NET में HTML टेम्प्लेट्स का उपयोग](/html/hi/net/advanced-features/using-html-templates/)
+- [Aspose.HTML के साथ .NET में रिमोट सर्वर से HTML लोड करना](/html/hi/net/html-document-manipulation/load-html-using-remote-server/)

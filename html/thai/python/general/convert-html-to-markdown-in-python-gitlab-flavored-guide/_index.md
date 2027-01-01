@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: แปลง HTML เป็น Markdown ใน Python ด้วย Aspose.HTML พร้อมรองรับ Markdown
   แบบ GitLab เรียนรู้วิธีบันทึก HTML เป็น Markdown และส่งออก HTML เป็น Markdown อย่างง่ายดาย
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -185,6 +185,6 @@ for html_file in html_files:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Markdown ไปเป็น HTML Java - แปลงด้วย Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [แปลง HTML เป็น Markdown ใน Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [แปลง HTML เป็น Markdown ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown ไปเป็น HTML Java - แปลงด้วย Aspose.HTML](/html/th/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [แปลง HTML เป็น Markdown ใน Aspose.HTML for Java](/html/th/java/saving-html-documents/convert-html-to-markdown/)
+- [แปลง HTML เป็น Markdown ใน .NET ด้วย Aspose.HTML](/html/th/net/html-extensions-and-conversions/convert-html-to-markdown/)

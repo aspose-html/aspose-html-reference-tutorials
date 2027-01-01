@@ -208,6 +208,6 @@ Farklı HTML kaynakları, kodlama seçenekleri ve Aspose.HTML'in gelişmiş öze
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [how to use handler in Aspose.HTML – Load HTML, Save as ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [how to use handler in Aspose.HTML – Load HTML, Save as ZIP](/html/tr/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/tr/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

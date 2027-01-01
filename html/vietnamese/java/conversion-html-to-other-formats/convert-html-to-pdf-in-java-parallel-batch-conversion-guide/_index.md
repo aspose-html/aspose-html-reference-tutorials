@@ -214,6 +214,6 @@ Có câu hỏi về tối ưu hiệu năng hoặc thêm watermark? Để lại b
 
 Các hướng dẫn sau đây liên quan chặt chẽ và xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/vi/java/configuring-environment/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/vi/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/vi/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

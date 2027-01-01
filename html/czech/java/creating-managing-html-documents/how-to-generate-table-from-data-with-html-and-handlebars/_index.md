@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Naučte se, jak vytvořit tabulku z dat a naplnit ji z JSON pomocí Handlebars.
   Krok za krokem průvodce opakováním řádků tabulky v dynamických HTML tabulkách.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -369,6 +369,6 @@ Neváhejte experimentovat s různými tvary JSON, přidávat podmíněné sloupc
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Create HTML Document with Java – Fetch JSON and Generate Content](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-- [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Create HTML Document with Java – Fetch JSON and Generate Content](/html/cs/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/cs/java/data-handling-stream-management/)
+- [How to Load HTML in Java – Step‑by‑Step Guide](/html/cs/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)

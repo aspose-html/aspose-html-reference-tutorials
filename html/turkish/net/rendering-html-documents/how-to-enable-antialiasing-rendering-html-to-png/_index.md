@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Aspose HTML kullanarak HTML'yi PNG'ye render ederken antialiasing'i nasıl
   etkinleştireceğinizi öğrenin. Bu kılavuz ayrıca HTML'yi görüntüye dönüştürmeyi ve
   HTML'yi PNG olarak kaydetmeyi kapsar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -203,6 +203,6 @@ Aşağıda her şeyi bir araya getiren bağımsız bir konsol uygulaması bulunm
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose Kullanarak HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [.NET'te Aspose.HTML ile HTML'yi PNG Olarak Render Etme](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Aspose Kullanarak HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/tr/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [.NET'te Aspose.HTML ile HTML'yi PNG Olarak Render Etme](/html/tr/net/rendering-html-documents/render-html-as-png/)

@@ -243,6 +243,6 @@ Buon coding, e che i tuoi PDF vengano sempre renderizzati esattamente come ti as
 
 ## Tutorial correlati
 
-- [Come usare Aspose.HTML per configurare i font per HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Come impostare il timeout – Gestire il timeout di rete in Aspose.HTML per Java](/html/english/java/message-handling-networking/network-timeout/)
-- [Come convertire HTML in PDF Java – Usando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Come usare Aspose.HTML per configurare i font per HTML‑to‑PDF Java](/html/it/java/configuring-environment/configure-fonts/)
+- [Come impostare il timeout – Gestire il timeout di rete in Aspose.HTML per Java](/html/it/java/message-handling-networking/network-timeout/)
+- [Come convertire HTML in PDF Java – Usando Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)

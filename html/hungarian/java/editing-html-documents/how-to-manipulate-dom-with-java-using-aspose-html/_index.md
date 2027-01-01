@@ -251,6 +251,6 @@ Nyugodtan kísérletezz különböző DOM API-kkal, tölts be külső szkripteke
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan adjunk hozzá gyermeket Java DOM-ban – Teljes Aspose.HTML útmutató](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-- [Hogyan engedélyezzük a JavaScriptet Java-ban – Teljes Aspose.HTML útmutató](/html/english/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
-- [Hogyan szerkesszünk HTML-t az Aspose.HTML for Java segítségével](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Hogyan adjunk hozzá gyermeket Java DOM-ban – Teljes Aspose.HTML útmutató](/html/hu/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [Hogyan engedélyezzük a JavaScriptet Java-ban – Teljes Aspose.HTML útmutató](/html/hu/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
+- [Hogyan szerkesszünk HTML-t az Aspose.HTML for Java segítségével](/html/hu/java/editing-html-documents/advanced-html-document-tree-editing/)

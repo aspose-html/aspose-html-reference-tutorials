@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Comment ajouter un préfixe aux titres HTML avec Python. Apprenez à sélectionner
   plusieurs titres, à modifier les titres HTML et à enregistrer le HTML modifié efficacement.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings
@@ -245,6 +245,6 @@ Prochaines étapes ? Essayez d’ajouter des horodatages au lieu d’une balis
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment modifier le HTML avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Comment interroger le HTML en Java – Tutoriel complet](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Comment modifier le HTML avec Aspose.HTML pour Java](/html/fr/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/fr/java/editing-html-documents/add-inline-css-html-documents/)
+- [Comment interroger le HTML en Java – Tutoriel complet](/html/fr/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

@@ -314,6 +314,6 @@ Hãy thử nghiệm, điều chỉnh tên entry, hoặc thêm mã hóa — tính
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu HTML thành ZIP – Hướng dẫn C# đầy đủ](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Lưu HTML thành ZIP trong C# – Ví dụ In‑Memory đầy đủ](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [Cách lưu HTML trong C# – Hướng dẫn chi tiết sử dụng Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Lưu HTML thành ZIP – Hướng dẫn C# đầy đủ](/html/vi/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Lưu HTML thành ZIP trong C# – Ví dụ In‑Memory đầy đủ](/html/vi/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Cách lưu HTML trong C# – Hướng dẫn chi tiết sử dụng Custom Resource Handler](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

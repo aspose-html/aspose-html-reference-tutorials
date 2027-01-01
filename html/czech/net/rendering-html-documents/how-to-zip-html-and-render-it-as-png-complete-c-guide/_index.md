@@ -231,6 +231,6 @@ Máte otázky nebo zajímavý případ užití, který byste chtěli sdílet? Za
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Jak použít Aspose k vykreslení HTML do PNG – Průvodce krok za krokem](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Jak vykreslit HTML jako PNG – Kompletní průvodce v C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Jak použít Aspose k vykreslení HTML do PNG – Průvodce krok za krokem](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Jak vykreslit HTML jako PNG – Kompletní průvodce v C#](/html/cs/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

@@ -234,6 +234,6 @@ Image size: 800×600 pixels
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как рендерить HTML в PNG с Aspose – Полное руководство](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Как использовать Aspose для рендеринга HTML в PNG – Пошаговое руководство](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Рендеринг HTML как PNG в .NET с Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Как рендерить HTML в PNG с Aspose – Полное руководство](/html/ru/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Как использовать Aspose для рендеринга HTML в PNG – Пошаговое руководство](/html/ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Рендеринг HTML как PNG в .NET с Aspose.HTML](/html/ru/net/rendering-html-documents/render-html-as-png/)

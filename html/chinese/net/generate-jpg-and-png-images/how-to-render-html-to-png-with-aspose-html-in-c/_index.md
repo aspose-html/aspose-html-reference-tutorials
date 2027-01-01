@@ -266,6 +266,6 @@ imageOptions.Resolution = 300; // DPI
 
 以下教程与本指南所示技术密切相关，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [HTML to Image Tutorial – Render HTML to PNG in C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/zh/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Render HTML as PNG in .NET with Aspose.HTML](/html/zh/net/rendering-html-documents/render-html-as-png/)
+- [HTML to Image Tutorial – Render HTML to PNG in C#](/html/zh/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)

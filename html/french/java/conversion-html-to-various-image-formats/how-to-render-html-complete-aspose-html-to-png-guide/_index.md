@@ -144,6 +144,6 @@ Bon codage, et que vos captures d’écran soient toujours pixel‑parfaites !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convertir HTML en PNG avec les gestionnaires de messages Aspose.HTML en Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [Convertir HTML en PNG avec Aspose.HTML pour Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Comment convertir HTML en JPEG avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Convertir HTML en PNG avec les gestionnaires de messages Aspose.HTML en Java](/html/fr/java/configuring-environment/use-message-handlers/)
+- [Convertir HTML en PNG avec Aspose.HTML pour Java](/html/fr/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Comment convertir HTML en JPEG avec Aspose.HTML pour Java](/html/fr/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

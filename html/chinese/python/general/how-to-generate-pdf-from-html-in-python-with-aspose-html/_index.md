@@ -252,6 +252,6 @@ python convert.py
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在此基础上进一步学习。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/english/)
-- [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整分步指南](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/zh/)
+- [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整分步指南](/html/zh/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)

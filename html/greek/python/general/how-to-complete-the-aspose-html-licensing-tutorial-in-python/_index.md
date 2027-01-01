@@ -196,6 +196,6 @@ print("License active:", lic.is_license_set)  # Should output True
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα επεξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Using HTML Templates in .NET with Aspose.HTML](/html/english/net/advanced-features/using-html-templates/)
-- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/el/net/licensing-and-initialization/apply-metered-license/)
+- [Using HTML Templates in .NET with Aspose.HTML](/html/el/net/advanced-features/using-html-templates/)
+- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/el/net/html-document-manipulation/load-html-using-remote-server/)

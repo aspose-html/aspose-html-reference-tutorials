@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: تحميل HTML في بايثون لاستخراج صور SVG من صفحاتك — كود خطوة بخطوة، نصائح،
   وتعامل مع الحالات الخاصة.
-draft: false
 keywords:
 - load html python
 - extract svg images
@@ -234,6 +234,6 @@ Saved inline SVG #3 to inline_svg_3.svg
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convert SVG to Image in .NET with Aspose.HTML](/html/ar/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-svg-to-xps/)

@@ -220,6 +220,6 @@ Happy coding, and enjoy the performance gains from precise **custom resource han
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose HTML のカスタムリソースハンドラ – ストリームへ保存ガイド](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [C# で HTML を ZIP 圧縮 – HTML をロードしてカスタムハンドラを使用](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
-- [.NET で URL を使用して HTML をロード – Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
+- [Aspose HTML のカスタムリソースハンドラ – ストリームへ保存ガイド](/html/ja/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [C# で HTML を ZIP 圧縮 – HTML をロードしてカスタムハンドラを使用](/html/ja/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
+- [.NET で URL を使用して HTML をロード – Aspose.HTML](/html/ja/net/html-document-manipulation/load-html-using-url/)

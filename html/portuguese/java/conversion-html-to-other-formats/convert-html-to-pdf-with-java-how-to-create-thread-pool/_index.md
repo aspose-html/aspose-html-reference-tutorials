@@ -286,6 +286,6 @@ All conversions completed.
 
 ## Tutoriais Relacionados
 
-- [Converter Html para Pdf em Java com Pool de Threads Fixas Paralelo Guia](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Converter Html para Pdf em Java com Pool de Threads Fixas Paralelo Guia
 - [Converter Html para Pdf com Pool de Threads Fixas Java Passo a Passo](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [Criar Pool de Threads Fixas para Conversão Paralela de Html para Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

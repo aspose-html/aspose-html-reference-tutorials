@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Come abilitare l'antialiasing per il rendering di immagini HTML in C#.
   Scopri il rendering di immagini di alta qualità con Aspose.HTML e converti l'HTML
   in immagine in pochi passaggi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -229,6 +229,6 @@ class Program
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come renderizzare HTML in un'immagine con C# – Guida completa](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
-- [Tutorial HTML to Image – Renderizzare HTML in PNG con C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Come renderizzare HTML in un'immagine con C# – Guida completa](/html/it/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
+- [Tutorial HTML to Image – Renderizzare HTML in PNG con C#](/html/it/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑passo](/html/it/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

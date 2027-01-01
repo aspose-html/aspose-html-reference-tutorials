@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Chuyển đổi HTML sang markdown nhanh chóng và học cách nhúng hình ảnh
   trong markdown. Hướng dẫn này sẽ đi qua quá trình chuyển đổi HTML sang markdown
   bằng Python với mã đầy đủ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -199,6 +199,6 @@ Bằng cách thành thạo **html to markdown conversion python**, bạn hiện 
 
 Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi HTML sang Markdown trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Tạo PDF từ Markdown bằng Aspose HTML Converter (Java)](/html/english/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)
+- [Chuyển đổi HTML sang Markdown trong .NET với Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/vi/java/saving-html-documents/convert-html-to-markdown/)
+- [Tạo PDF từ Markdown bằng Aspose HTML Converter (Java)](/html/vi/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)

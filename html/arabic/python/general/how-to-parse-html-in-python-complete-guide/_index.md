@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: كيفية تحليل HTML في بايثون بسرعة — تحميل ملف HTML، استخدام محدد CSS،
   واستخراج سمات href باستخدام مثال يحتوي على XPath.
-draft: false
 keywords:
 - how to parse html
 - get href attribute
@@ -246,6 +246,6 @@ if __name__ == "__main__":
 
 ## Related Tutorials
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/ar/java/editing-html-documents/edit-html-document-tree/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/ar/java/editing-html-documents/add-inline-css-html-documents/)

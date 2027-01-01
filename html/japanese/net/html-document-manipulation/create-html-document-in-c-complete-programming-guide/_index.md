@@ -259,6 +259,6 @@ What’s next? Try swapping the inline CSS for a
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [スタイル付きテキストでHTMLドキュメントを作成しPDFへエクスポート – 完全ガイド](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [HTMLからPDFを作成 – C#ステップバイステップガイド](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/ja/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [スタイル付きテキストでHTMLドキュメントを作成しPDFへエクスポート – 完全ガイド](/html/ja/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [HTMLからPDFを作成 – C#ステップバイステップガイド](/html/ja/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

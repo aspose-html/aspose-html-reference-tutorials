@@ -262,6 +262,6 @@ N’hésitez pas à adapter le code à d’autres langages ou frameworks—la pl
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer du HTML à partir d'une chaîne en C# – Guide du gestionnaire de ressources personnalisé](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Convertir du HTML en Markdown avec Aspose.HTML pour Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Convertir du HTML en Markdown en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Créer du HTML à partir d'une chaîne en C# – Guide du gestionnaire de ressources personnalisé](/html/fr/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Convertir du HTML en Markdown avec Aspose.HTML pour Java](/html/fr/java/saving-html-documents/convert-html-to-markdown/)
+- [Convertir du HTML en Markdown en .NET avec Aspose.HTML](/html/fr/net/html-extensions-and-conversions/convert-html-to-markdown/)

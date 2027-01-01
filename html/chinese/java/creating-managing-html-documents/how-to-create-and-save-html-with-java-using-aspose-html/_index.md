@@ -204,6 +204,6 @@ public class DomManipulation {
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.HTML for Java 从代码创建 HTML 并保存](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [如何在 Aspose.HTML for Java 中保存 HTML 文档](/html/english/java/saving-html-documents/save-html-document/)
-- [使用 Java 创建新 HTML 元素 – 完整 Aspose.HTML 指南](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [使用 Aspose.HTML for Java 从代码创建 HTML 并保存](/html/zh/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [如何在 Aspose.HTML for Java 中保存 HTML 文档](/html/zh/java/saving-html-documents/save-html-document/)
+- [使用 Java 创建新 HTML 元素 – 完整 Aspose.HTML 指南](/html/zh/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

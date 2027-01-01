@@ -231,6 +231,6 @@ Có trang HTML khó tính vẫn gây lỗi? Để lại bình luận bên dướ
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/vi/java/configuring-environment/configure-fonts/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

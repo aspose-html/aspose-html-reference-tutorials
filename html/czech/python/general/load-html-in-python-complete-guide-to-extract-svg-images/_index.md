@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Načtěte HTML v Pythonu a extrahujte SVG obrázky ze svých stránek – krok
   za krokem kód, tipy a řešení okrajových případů.
-draft: false
 keywords:
 - load html python
 - extract svg images
@@ -234,6 +234,6 @@ Pokud odkomentujete blok pro stahování, externí SVG
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/cs/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convert SVG to Image in .NET with Aspose.HTML](/html/cs/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/cs/java/conversion-html-to-other-formats/convert-svg-to-xps/)

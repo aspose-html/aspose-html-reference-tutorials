@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: สร้าง HTMLDocument จากสตริงใน Python อย่างรวดเร็ว เรียนรู้การใช้ SVG
   แบบอินไลน์ใน HTML บันทึกไฟล์ HTML แบบสไตล์ Python และหลีกเลี่ยงข้อผิดพลาดทั่วไป
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -244,6 +244,6 @@ print(f"✅ HTMLDocument saved to {output_file.resolve()}")
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [บันทึก HTML Document ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [สร้างและจัดการเอกสาร SVG ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [สร้าง HTML Documents จากสตริงใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [บันทึก HTML Document ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/th/java/saving-html-documents/save-html-to-file/)
+- [สร้างและจัดการเอกสาร SVG ใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [สร้าง HTML Documents จากสตริงใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/create-html-documents-from-string/)

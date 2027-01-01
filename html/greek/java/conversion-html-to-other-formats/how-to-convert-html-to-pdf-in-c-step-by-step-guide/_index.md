@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Μετατρέψτε HTML σε PDF σε C# με ένα πλήρες παράδειγμα. Μάθετε πώς να
   αποθηκεύετε HTML ως PDF, να δημιουργείτε PDF από HTML σε C# και να παράγετε PDF
   από αρχείο HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -261,6 +261,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία PDF από HTML σε C# – Πλήρης Οδηγός Βήμα‑Βήμα](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Βήμα‑Βήμα](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/english/)
+- [Δημιουργία PDF από HTML σε C# – Πλήρης Οδηγός Βήμα‑Βήμα](/html/el/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Βήμα‑Βήμα](/html/el/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/el/)

@@ -262,6 +262,6 @@ Har du frågor eller ett knepigt scenario? Lämna en kommentar, och lycka till m
 
 ## Relaterade handledningar
 
-- [Konvertera HTML till PDF i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Konvertera EPUB till PDF i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Konvertera HTML till PDF med Aspose.HTML – Fullständig manipuleringsguide](/html/english/)
+- [Konvertera HTML till PDF i .NET med Aspose.HTML](/html/sv/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Konvertera EPUB till PDF i .NET med Aspose.HTML](/html/sv/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Konvertera HTML till PDF med Aspose.HTML – Fullständig manipuleringsguide](/html/sv/)

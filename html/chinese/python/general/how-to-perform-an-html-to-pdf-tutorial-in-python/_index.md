@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: HTML 转 PDF 教程，展示如何将 HTML 保存为 PDF、将 HTML 转换为 PDF，以及在资源处理选项下导出 HTML 为 PDF。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,6 +218,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [在 Java 中将 HTML 转换为 PDF – 设置 PDF 页面大小、分辨率并保存 HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [HTML 转 PDF 教程：使用 Java 将网页转换为 PDF](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
-- [html to pdf 教程：在 Java 中一行代码将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+- [在 Java 中将 HTML 转换为 PDF – 设置 PDF 页面大小、分辨率并保存 HTML](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [HTML 转 PDF 教程：使用 Java 将网页转换为 PDF](/html/zh/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
+- [html to pdf 教程：在 Java 中一行代码将 HTML 转换为 PDF](/html/zh/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)

@@ -228,6 +228,6 @@ foreach (var item in dataCollection)
 
 以下教學與本指南緊密相關，能進一步擴充你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或探索其他實作方式。
 
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/zh-hant/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Render HTML as PNG in .NET with Aspose.HTML](/html/zh-hant/net/rendering-html-documents/render-html-as-png/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

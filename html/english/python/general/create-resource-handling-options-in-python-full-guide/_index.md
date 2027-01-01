@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Create resource handling options in Python and learn how to set max handling
   depth for HTML parsing. Follow this step‑by‑step tutorial for reliable resource
   management.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -233,6 +233,6 @@ Got questions or a tricky page that still trips you up? Drop a comment below, an
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

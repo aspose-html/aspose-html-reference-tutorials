@@ -293,6 +293,6 @@ Tem uma pergunta ou um caso de uso interessante? Deixe um comentário abaixo —
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Converter HTML para PDF em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Criar Documento HTML com Texto Estilizado e Exportar para PDF – Guia Completo](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Converter EPUB para PDF em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Converter HTML para PDF em .NET com Aspose.HTML](/html/pt/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Criar Documento HTML com Texto Estilizado e Exportar para PDF – Guia Completo](/html/pt/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Converter EPUB para PDF em .NET com Aspose.HTML](/html/pt/net/html-extensions-and-conversions/convert-epub-to-pdf/)

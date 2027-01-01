@@ -218,6 +218,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
-- [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/swedish/java/html5-canvas-rendering/)
+- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/hi/java/configuring-environment/implement-sandboxing/)
+- [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/hi/java/message-handling-networking/web-request-execution/)
+- [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/hi/java/html5-canvas-rendering/)

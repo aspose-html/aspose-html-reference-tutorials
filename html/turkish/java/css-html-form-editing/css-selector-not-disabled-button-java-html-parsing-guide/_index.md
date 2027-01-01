@@ -181,6 +181,6 @@ Zor bir HTML yapısı mı var, çözemiyor musunuz? Yorum bırakın, birlikte so
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/tr/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/tr/java/editing-html-documents/advanced-external-css-editing/)
+- [Create html document java with internal CSS using Aspose.HTML](/html/tr/java/editing-html-documents/implement-internal-css-html-documents/)

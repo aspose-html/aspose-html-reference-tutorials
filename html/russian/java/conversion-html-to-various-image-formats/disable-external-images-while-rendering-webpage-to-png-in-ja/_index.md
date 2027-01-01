@@ -254,6 +254,6 @@ PNG image saved to: output/sandboxed.png
 
 ## Что изучать дальше?
 
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/ru/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/ru/java/editing-html-documents/advanced-external-css-editing/)

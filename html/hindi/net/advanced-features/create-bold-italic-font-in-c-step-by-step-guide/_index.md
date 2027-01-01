@@ -245,6 +245,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [C# में प्रोग्रामेटिकली फ़ॉन्ट कैसे मिलाएँ – चरण‑दर‑चरण गाइड](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [HTML दस्तावेज़ को स्टाइल्ड टेक्स्ट के साथ बनाएं और PDF में एक्सपोर्ट करें – पूर्ण गाइड](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [docx को png में बदलें – zip आर्काइव बनाएं c# ट्यूटोरियल](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [C# में प्रोग्रामेटिकली फ़ॉन्ट कैसे मिलाएँ – चरण‑दर‑चरण गाइड](/html/hi/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [HTML दस्तावेज़ को स्टाइल्ड टेक्स्ट के साथ बनाएं और PDF में एक्सपोर्ट करें – पूर्ण गाइड](/html/hi/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [docx को png में बदलें – zip आर्काइव बनाएं c# ट्यूटोरियल](/html/hi/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

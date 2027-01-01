@@ -215,6 +215,6 @@ Prova det, finjustera alternativen för ditt scenario, och låt PDF‑utdata tal
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/sv/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/sv/net/html-extensions-and-conversions/convert-html-to-pdf/)

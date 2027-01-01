@@ -214,6 +214,6 @@ In een notendop is het kernantwoord: *gebruik `Converter.convert` van Aspose.HTM
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [svg naar png java – Converteer SVG naar afbeelding met Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Hoe SVG naar XPS converteren met Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Hoe HTML naar JPEG converteren met Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [svg naar png java – Converteer SVG naar afbeelding met Aspose.HTML for Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Hoe SVG naar XPS converteren met Aspose.HTML for Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Hoe HTML naar JPEG converteren met Aspose.HTML for Java](/html/nl/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

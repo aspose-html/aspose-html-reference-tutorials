@@ -262,6 +262,6 @@ namespace WordToPngDemo
 
 ## Tutoriels associés
 
-- [Comment activer l’antialiasing lors de la conversion de DOCX en PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [convertir docx en png – créer une archive zip c# tutoriel](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Comment activer l’antialiasing lors de la conversion de DOCX en PNG/JPG](/html/fr/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [convertir docx en png – créer une archive zip c# tutoriel](/html/fr/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/fr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

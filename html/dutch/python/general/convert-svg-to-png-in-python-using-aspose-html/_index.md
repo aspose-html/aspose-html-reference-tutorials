@@ -218,6 +218,6 @@ Happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Create PNG from SVG in Java – Complete Step‑by‑Step Guide](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/nl/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Create PNG from SVG in Java – Complete Step‑by‑Step Guide](/html/nl/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)

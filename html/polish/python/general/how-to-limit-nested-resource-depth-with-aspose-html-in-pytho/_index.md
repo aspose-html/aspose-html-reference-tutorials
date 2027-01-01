@@ -198,6 +198,6 @@ Gotowy, aby dowiedzieć się więcej? Spróbuj połączyć limit głębokości z
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Niestandardowy obsługiwacz zasobów w Aspose HTML – przewodnik zapisu do strumienia](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Jak zapisać HTML w C# – kompletny przewodnik z użyciem niestandardowego obsługiwacza zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Obsługa komunikatów i sieci w Aspose.HTML dla Javy](/html/english/java/message-handling-networking/)
+- [Niestandardowy obsługiwacz zasobów w Aspose HTML – przewodnik zapisu do strumienia](/html/pl/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Jak zapisać HTML w C# – kompletny przewodnik z użyciem niestandardowego obsługiwacza zasobów](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Obsługa komunikatów i sieci w Aspose.HTML dla Javy](/html/pl/java/message-handling-networking/)

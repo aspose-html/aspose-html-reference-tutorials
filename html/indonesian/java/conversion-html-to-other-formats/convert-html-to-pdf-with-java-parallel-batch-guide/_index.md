@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Konversi HTML ke PDF menggunakan ExecutorService Java. Pelajari cara
   mengonversi file HTML secara batch, menyimpan dokumen HTML sebagai PDF, dan menghentikan
   ExecutorService dengan elegan.
-draft: false
 keywords:
 - convert html to pdf
 - save html document as pdf
@@ -200,6 +200,6 @@ Berikut seluruh program yang dapat Anda salin‑tempel ke dalam satu file `HtmlT
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengonversi HTML ke PDF dengan Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Mengonversi HTML ke PDF Java – Mengonfigurasi Lingkungan di Aspose.HTML](/html/english/java/configuring-environment/)
-- [Mengonversi HTML ke PDF di Java – Panduan Langkah‑per‑Langkah dengan Pengaturan Ukuran Halaman](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Cara Mengonversi HTML ke PDF dengan Java – Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Mengonversi HTML ke PDF Java – Mengonfigurasi Lingkungan di Aspose.HTML](/html/id/java/configuring-environment/)
+- [Mengonversi HTML ke PDF di Java – Panduan Langkah‑per‑Langkah dengan Pengaturan Ukuran Halaman](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

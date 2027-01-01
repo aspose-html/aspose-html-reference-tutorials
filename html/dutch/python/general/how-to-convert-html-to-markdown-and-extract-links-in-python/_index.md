@@ -253,6 +253,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Convert HTML to Markdown Python – extract links & paragraphs](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
-- [Convert HTML to Markdown in Python – GitLab Flavored Guide](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
-- [Convert HTML to Markdown with Python – Complete Guide](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- Convert HTML to Markdown Python – extract links & paragraphs
+- Convert HTML to Markdown in Python – GitLab Flavored Guide
+- [Convert HTML to Markdown with Python – Complete Guide](/html/nl/python/general/convert-html-to-markdown-with-python-complete-guide/)

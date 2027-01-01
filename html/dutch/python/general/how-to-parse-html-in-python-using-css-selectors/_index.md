@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Leer hoe je HTML in Python kunt parseren, een HTML‑document kunt laden,
   CSS‑selectoren kunt gebruiken en snel hyperlinks uit HTML kunt extraheren.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -209,6 +209,6 @@ Veel plezier met parseren, en voel je vrij om te experimenteren met verschillend
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML‑resource‑beheer te configureren in Python en een HTML‑document te laden](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Hoe HTML te parseren in Python – Complete gids](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [Hoe HTML te laden in Python – Stapsgewijze gids](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [Hoe HTML‑resource‑beheer te configureren in Python en een HTML‑document te laden](/html/nl/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Hoe HTML te parseren in Python – Complete gids](/html/nl/python/general/how-to-parse-html-in-python-complete-guide/)
+- [Hoe HTML te laden in Python – Stapsgewijze gids](/html/nl/python/general/how-to-load-html-in-python-step-by-step-guide/)

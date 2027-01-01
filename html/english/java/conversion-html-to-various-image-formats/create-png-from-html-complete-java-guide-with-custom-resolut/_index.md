@@ -240,6 +240,6 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/java/configuring-environment/use-message-handlers/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-svg-to-image/)

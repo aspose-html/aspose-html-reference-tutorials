@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: حوّل SVG إلى PNG في بايثون بسرعة وسهولة. تعلّم كيفية حفظ SVG كـ PNG،
   ومعالجة تحويل SVG إلى PNG، وتصدير SVG إلى PNG باستخدام سكريبت بسيط.
-draft: false
 keywords:
 - convert svg to png
 - save svg as png
@@ -294,6 +294,6 @@ def convert_svg_to_png_bytes(svg_path: str, dpi: int = 96) -> BytesIO:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [svg a png java – Convertir SVG a imagen con Aspose.HTML para Java](/html/spanish/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/ar/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg a png java – Convertir SVG a imagen con Aspose.HTML para Java](/html/ar/java/conversion-html-to-other-formats/convert-svg-to-image/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: C#에서 HTML을 PDF로 변환하기 - 완전한 예제와 함께. HTML을 PDF로 저장하는 방법, C#으로 HTML에서 PDF
   만들기, 그리고 HTML 파일에서 PDF 생성하기를 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -259,6 +259,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 HTML을 PDF로 만들기 – 완전 단계별 가이드](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [Aspose.HTML을 사용한 HTML to PDF 변환 – 전체 단계별 가이드](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Aspose.HTML을 사용한 HTML to PDF 변환 – 전체 조작 가이드](/html/english/)
+- [C#에서 HTML을 PDF로 만들기 – 완전 단계별 가이드](/html/ko/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [Aspose.HTML을 사용한 HTML to PDF 변환 – 전체 단계별 가이드](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Aspose.HTML을 사용한 HTML to PDF 변환 – 전체 조작 가이드](/html/ko/)

@@ -177,6 +177,6 @@ Miłego kodowania!
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Renderowanie w wysokiej rozdzielczości w Javie – przechwytywanie zrzutów ekranu stron internetowych z niestandardowym user‑agentem](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [Jak załadować HTML, ustawić DPI urządzenia i odczytać kolor tła](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Utwórz plik HTML w Javie i skonfiguruj usługę sieciową (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Renderowanie w wysokiej rozdzielczości w Javie – przechwytywanie zrzutów ekranu stron internetowych z niestandardowym user‑agentem](/html/pl/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [Jak załadować HTML, ustawić DPI urządzenia i odczytać kolor tła](/html/pl/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Utwórz plik HTML w Javie i skonfiguruj usługę sieciową (Aspose.HTML)](/html/pl/java/configuring-environment/setup-network-service/)

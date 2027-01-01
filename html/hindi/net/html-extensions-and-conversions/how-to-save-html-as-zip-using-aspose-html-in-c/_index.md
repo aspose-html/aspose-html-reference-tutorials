@@ -240,6 +240,6 @@ public override Stream HandleResource(ResourceInfo info)
 
 निम्नलिखित ट्यूटोरियल निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
-- [Aspose.HTML में हैंडलर का उपयोग कैसे करें – HTML लोड करें, ZIP के रूप में सहेजें](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-- [C# में HTML को ZIP करें – Aspose.HTML के साथ वेबपेज को ZIP में निर्यात करें](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
-- [C# में HTML सहेजें – कस्टम रिसोर्स हैंडलर्स और ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [Aspose.HTML में हैंडलर का उपयोग कैसे करें – HTML लोड करें, ZIP के रूप में सहेजें](/html/hi/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [C# में HTML को ZIP करें – Aspose.HTML के साथ वेबपेज को ZIP में निर्यात करें](/html/hi/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
+- [C# में HTML सहेजें – कस्टम रिसोर्स हैंडलर्स और ZIP](/html/hi/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)

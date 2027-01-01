@@ -245,6 +245,6 @@ Có thêm câu hỏi về việc chuyển đổi các cấu trúc HTML phức t�
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/vi/java/saving-html-documents/convert-html-to-markdown/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/vi/java/conversion-html-to-other-formats/convert-markdown-to-html/)

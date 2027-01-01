@@ -276,6 +276,6 @@ To sedno **how to convert html** w czysty, powtarzalny sposób. Od tego punktu m
 
 ## Powiązane samouczki
 
-- [Konwertuj HTML do Markdown w Aspose.HTML dla Javy](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Konwertuj HTML do Markdown w .NET z Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown do HTML Java – Konwertuj przy użyciu Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Konwertuj HTML do Markdown w Aspose.HTML dla Javy](/html/pl/java/saving-html-documents/convert-html-to-markdown/)
+- [Konwertuj HTML do Markdown w .NET z Aspose.HTML](/html/pl/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown do HTML Java – Konwertuj przy użyciu Aspose.HTML](/html/pl/java/conversion-html-to-other-formats/convert-markdown-to-html/)

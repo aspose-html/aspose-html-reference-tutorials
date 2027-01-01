@@ -227,6 +227,6 @@ python convert_html_to_markdown.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى Markdown Python – استخراج الروابط والفقرات](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
-- [تحويل HTML إلى Markdown في Python – دليل بنكهة GitLab](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
-- [تحويل HTML إلى Markdown مع Python – دليل كامل](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- تحويل HTML إلى Markdown Python – استخراج الروابط والفقرات
+- تحويل HTML إلى Markdown في Python – دليل بنكهة GitLab
+- [تحويل HTML إلى Markdown مع Python – دليل كامل](/html/ar/python/general/convert-html-to-markdown-with-python-complete-guide/)

@@ -269,6 +269,6 @@ Opening `result.html` shows the fully merged page:
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [วิธีแปลง HTML เป็น MHTML ด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [วิธีใช้ Aspose – แปลง HTML เป็น PDF เป็นชุดใน Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [วิธีแปลง HTML เป็น MHTML ด้วย Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [วิธีใช้ Aspose – แปลง HTML เป็น PDF เป็นชุดใน Java](/html/th/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

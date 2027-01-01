@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Tanulja meg, hogyan kell HTML-t feldolgozni és HTML-dokumentumot betölteni,
   miközben korlátozza a mélységet az örökös rekurzió elkerülése érdekében Pythonban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -211,6 +211,6 @@ Az útmutató követésével most már tudja, hogyan kell **how to parse html** 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API-funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [how to query html in Java – load HTML, CSS selector, and extract headings](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [How to Parse HTML Java – Load, Query & Count Elements](/html/hu/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [how to query html in Java – load HTML, CSS selector, and extract headings](/html/hu/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/hu/java/editing-html-documents/edit-html-document-tree/)

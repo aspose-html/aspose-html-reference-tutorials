@@ -289,6 +289,6 @@ DPI 設定や部分レンダリング、PNG を直接 Web API のレスポンス
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/ja/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Create PNG from HTML – Full C# Rendering Guide](/html/ja/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: HTMLからリンクをエクスポートし、段落を含むMarkdownファイルに変換する方法。HTMLからMarkdownへの変換ステップバイステップガイド。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -238,6 +238,6 @@ Visit [our site](https://example.com) for more info.
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [HTML を Markdown に変換する際のオフセット設定方法（Java）](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-- [Markdown から HTML への変換（Java） - Aspose.HTML を使用](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [HTML を Markdown に変換 – 完全 C# ガイド](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- [HTML を Markdown に変換する際のオフセット設定方法（Java）](/html/ja/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Markdown から HTML への変換（Java） - Aspose.HTML を使用](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML を Markdown に変換 – 完全 C# ガイド](/html/ja/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)

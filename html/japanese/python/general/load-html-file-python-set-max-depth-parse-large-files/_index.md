@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: PythonでHTMLファイルを読み込み、最大深さ制限を設定して大規模なHTMLファイルを効率的に解析する。ResourceHandlingOptions
   とストリーミングパースを使用したステップバイステップガイド。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,6 +219,6 @@ class HTMLDocument:
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/ja/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/ja/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/ja/java/saving-html-documents/save-html-to-file/)

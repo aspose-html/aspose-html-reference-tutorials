@@ -286,6 +286,6 @@ Selanjutnya, jelajahi topik terkait seperti **HTMLDocument loading** dengan opsi
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/id/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/id/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

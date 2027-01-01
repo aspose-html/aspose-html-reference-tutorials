@@ -263,6 +263,6 @@ Probieren Sie es aus, passen Sie die Benennungslogik an Ihre Asset‑Pipeline an
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [SVG‑Dokument in Aspose.HTML für Java speichern](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg zu png java – SVG in Bild konvertieren mit Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [SVG in PDF konvertieren in .NET mit Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [SVG‑Dokument in Aspose.HTML für Java speichern](/html/de/java/saving-html-documents/save-svg-document/)
+- [svg zu png java – SVG in Bild konvertieren mit Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [SVG in PDF konvertieren in .NET mit Aspose.HTML](/html/de/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

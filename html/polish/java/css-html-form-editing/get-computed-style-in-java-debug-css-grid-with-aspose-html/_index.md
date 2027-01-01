@@ -267,6 +267,6 @@ Szczęśliwego debugowania i niech Twoje siatki zawsze będą wyrównane!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Jak edytować drzewo dokumentu HTML w Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Jak edytować CSS – Zaawansowana edycja zewnętrznego CSS w Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML for Java](/html/pl/java/editing-html-documents/add-inline-css-html-documents/)
+- [Jak edytować drzewo dokumentu HTML w Aspose.HTML for Java](/html/pl/java/editing-html-documents/edit-html-document-tree/)
+- [Jak edytować CSS – Zaawansowana edycja zewnętrznego CSS w Aspose.HTML for Java](/html/pl/java/editing-html-documents/advanced-external-css-editing/)

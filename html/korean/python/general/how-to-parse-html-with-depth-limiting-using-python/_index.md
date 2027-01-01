@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Python에서 무한 재귀를 방지하기 위해 깊이를 제한하면서 HTML을 파싱하고 HTML 문서를 로드하는 방법을 배우세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -211,6 +211,6 @@ python parse_report.py
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [HTML Java 파싱 방법 – 로드, 쿼리 및 요소 카운트](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Java에서 HTML 쿼리 방법 – HTML 로드, CSS 선택자, 헤딩 추출](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
-- [Aspose.HTML for Java에서 HTML 문서 트리 편집 방법](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [HTML Java 파싱 방법 – 로드, 쿼리 및 요소 카운트](/html/ko/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Java에서 HTML 쿼리 방법 – HTML 로드, CSS 선택자, 헤딩 추출](/html/ko/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
+- [Aspose.HTML for Java에서 HTML 문서 트리 편집 방법](/html/ko/java/editing-html-documents/edit-html-document-tree/)

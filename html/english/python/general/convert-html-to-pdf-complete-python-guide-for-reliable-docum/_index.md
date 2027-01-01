@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: convert html to pdf quickly with Python. Learn how to convert html, limit
   nesting depth, and prevent infinite loops in this step‑by‑step tutorial.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -280,6 +280,6 @@ Open `big.pdf` with
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/net/html-extensions-and-conversions/convert-html-to-pdf/)

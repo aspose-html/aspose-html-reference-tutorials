@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: HTML에서 링크를 추출하고 단락을 포함하여 마크다운 파일로 변환하는 방법. HTML을 마크다운으로 변환하는 단계별 가이드.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -239,6 +239,6 @@ Visit [our site](https://example.com) for more info.
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 동작 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Convert HTML to Markdown – Complete C# Guide](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- [How to Set Offset When Converting HTML to Markdown in Java](/html/ko/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/ko/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert HTML to Markdown – Complete C# Guide](/html/ko/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)

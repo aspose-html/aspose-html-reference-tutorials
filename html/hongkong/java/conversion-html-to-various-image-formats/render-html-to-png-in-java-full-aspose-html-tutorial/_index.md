@@ -262,6 +262,6 @@ A: 完全可以。sandbox 完全在記憶體中運作，不需要 GUI。
 
 ## 相關教學
 
-- [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/zh-hant/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Convert HTML to PNG with Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/zh-hant/java/configuring-environment/use-message-handlers/)

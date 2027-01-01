@@ -1,11 +1,11 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Ismerje meg, hogyan konvertálhatja a HTML-t PDF-re Java-val fix szálkészlet
   használatával. Ez az útmutató lépésről‑lépésre bemutatja a kódot a HTML-ből PDF
   generálásához, a fájlok párhuzamos feldolgozásához, és a teljesítmény optimalizálásához
   az Aspose.HTML segítségével.
-draft: false
 keywords:
 - html to pdf java
 - fixed thread pool java

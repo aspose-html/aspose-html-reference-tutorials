@@ -171,6 +171,6 @@ public class DomManipulation {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [สร้าง html element ใหม่ด้วย Java – คู่มือเต็ม Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-- [ต่อ child ไปยัง body ใน Java – บทเรียนเต็ม Aspose.HTML](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
-- [ต่อ Element ไปยัง Body ด้วย Aspose.HTML for Java โดยใช้ DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [สร้าง html element ใหม่ด้วย Java – คู่มือเต็ม Aspose.HTML](/html/th/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [ต่อ child ไปยัง body ใน Java – บทเรียนเต็ม Aspose.HTML](/html/th/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
+- [ต่อ Element ไปยัง Body ด้วย Aspose.HTML for Java โดยใช้ DOM Mutation Observer](/html/th/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

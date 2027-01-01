@@ -254,6 +254,6 @@ Van egy nehézkes HTML részlet, ami nem úgy renderelődik, ahogy vártad? Hagy
 
 ## Kapcsolódó útmutatók
 
-- [HTML konvertálása Markdown-re .NET-ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [HTML konvertálása Markdown-re Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown konvertálása HTML-re Java - Konvertálás az Aspose.HTML segítségével](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML konvertálása Markdown-re .NET-ben az Aspose.HTML segítségével](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [HTML konvertálása Markdown-re Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown konvertálása HTML-re Java - Konvertálás az Aspose.HTML segítségével](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)

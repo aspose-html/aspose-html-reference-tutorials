@@ -232,6 +232,6 @@ Ahora sabes cómo **cambiar el color de fondo con javascript** cargando un archi
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Obtener estilo computado Java – Extraer color de fondo de HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-- [Cómo cargar HTML, establecer DPI del dispositivo y leer color de fondo](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Generar HTML desde JavaScript en Java – Guía completa paso a paso](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
+- [Obtener estilo computado Java – Extraer color de fondo de HTML](/html/es/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [Cómo cargar HTML, establecer DPI del dispositivo y leer color de fondo](/html/es/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Generar HTML desde JavaScript en Java – Guía completa paso a paso](/html/es/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)

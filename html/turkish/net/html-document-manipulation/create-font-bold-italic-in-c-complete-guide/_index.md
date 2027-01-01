@@ -175,6 +175,6 @@ Sırada ne var? `Font` familyasını değiştirin, `WebFontStyle.Underline` ile 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [C#'ta Programatik Olarak Fontları Birleştirme – Adım Adım Kılavuz](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [HTML'den PDF Oluşturma – Aspose.HTML for Java'da Kullanıcı Stil Sayfası Ayarlama](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Java'da EPUB'yi PDF'ye Dönüştürürken Font Gömme](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [C#'ta Programatik Olarak Fontları Birleştirme – Adım Adım Kılavuz](/html/tr/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [HTML'den PDF Oluşturma – Aspose.HTML for Java'da Kullanıcı Stil Sayfası Ayarlama](/html/tr/java/configuring-environment/set-user-style-sheet/)
+- [Java'da EPUB'yi PDF'ye Dönüştürürken Font Gömme](/html/tr/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

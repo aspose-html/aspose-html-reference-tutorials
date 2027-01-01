@@ -260,6 +260,6 @@ Ada pertanyaan atau kasus penggunaan yang membuat Anda terjebak? Tinggalkan kome
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Cara Mengompres HTML dalam C# – Simpan HTML ke Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Simpan Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cara Mengompres HTML dalam C# – Simpan HTML ke Zip](/html/id/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Simpan Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/saving-html-documents/save-html-document/)

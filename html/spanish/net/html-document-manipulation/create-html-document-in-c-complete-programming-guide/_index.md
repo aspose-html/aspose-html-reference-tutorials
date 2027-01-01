@@ -263,6 +263,6 @@ Acabamos de **create html document** en C#, **load html string**, usar **get ele
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear HTML a partir de una cadena en C# – Guía de manejador de recursos personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Crear documento HTML con texto con estilo y exportar a PDF – Guía completa](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Crear PDF a partir de HTML – Guía paso a paso en C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Crear HTML a partir de una cadena en C# – Guía de manejador de recursos personalizado](/html/es/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Crear documento HTML con texto con estilo y exportar a PDF – Guía completa](/html/es/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Crear PDF a partir de HTML – Guía paso a paso en C#](/html/es/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

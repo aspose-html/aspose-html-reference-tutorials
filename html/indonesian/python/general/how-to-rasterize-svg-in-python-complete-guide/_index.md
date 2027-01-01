@@ -261,6 +261,6 @@ Jika Anda mengalami kendala atau memiliki ide untuk ekstensi, tinggalkan komenta
 
 ## Tutorial Terkait
 
-- [Cara Mengonversi SVG ke Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Render Dokumen SVG sebagai PNG di .NET dengan Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Mengonversi SVG ke PDF di .NET dengan Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Cara Mengonversi SVG ke Gambar dengan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Render Dokumen SVG sebagai PNG di .NET dengan Aspose.HTML](/html/id/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Mengonversi SVG ke PDF di .NET dengan Aspose.HTML](/html/id/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

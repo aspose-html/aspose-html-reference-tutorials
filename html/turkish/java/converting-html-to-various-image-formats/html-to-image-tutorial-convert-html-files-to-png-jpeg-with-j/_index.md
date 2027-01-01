@@ -235,6 +235,6 @@ Sayılar HTML içeriğinize bağlı olarak değişecektir, ancak yüksek DPI PNG
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları ele alıyor. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içeriyor; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Convert HTML to PNG with Aspose.HTML for Java](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)

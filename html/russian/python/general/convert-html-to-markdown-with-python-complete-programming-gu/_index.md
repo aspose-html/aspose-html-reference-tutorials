@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Преобразуйте HTML в Markdown с помощью Python. Узнайте, как использовать
   командную строку для преобразования веб‑страницы в Markdown и автоматизации документации.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -241,5 +241,5 @@ Happy converting!
 
 Следующие уроки охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Преобразование HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Преобразование HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Преобразование HTML в Markdown в Aspose.HTML для Java](/html/ru/java/saving-html-documents/convert-html-to-markdown/)
+- [Преобразование HTML в Markdown в .NET с Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-markdown/)

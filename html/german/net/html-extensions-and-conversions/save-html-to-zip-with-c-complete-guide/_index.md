@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-01
 description: HTML schnell in C# in ein ZIP speichern – lerne außerdem, HTML unter
   Linux in ein Bild zu rendern, HTML als ZIP zu speichern und ein Dokument im Speicher
   zu speichern – alles in einem Tutorial.
-draft: false
 keywords:
 - save html to zip
 - render html to image

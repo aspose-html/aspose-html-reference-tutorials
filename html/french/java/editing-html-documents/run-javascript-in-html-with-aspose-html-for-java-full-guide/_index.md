@@ -224,6 +224,6 @@ Des questions ou envie de partager votre propre cas d’utilisation ? Laissez 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Query HTML in Java – Complete Tutorial](/html/fr/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/fr/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/fr/java/editing-html-documents/add-inline-css-html-documents/)

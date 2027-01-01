@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Cómo editar archivos SVG usando Python. Aprende a cargar SVG, cambiar
   el color de relleno del SVG y dominar la manipulación de SVG con Python en minutos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -272,6 +272,6 @@ Hemos cubierto **cómo editar SVG** usando Python desde cero: cargar el archivo,
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funcionalidades adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/es/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/es/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/es/net/rendering-html-documents/render-svg-doc-as-png/)

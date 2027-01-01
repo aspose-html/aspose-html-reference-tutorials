@@ -285,6 +285,6 @@ java -cp ".;path/to/aspose-html.jar" ComputedStyleExample
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ  
 
-- [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)  
-- [วิธีแก้ไข CSS - การแก้ไข External CSS ขั้นสูงด้วย Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)  
-- [สร้าง html document java ด้วย Internal CSS โดยใช้ Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML for Java](/html/th/java/editing-html-documents/add-inline-css-html-documents/)  
+- [วิธีแก้ไข CSS - การแก้ไข External CSS ขั้นสูงด้วย Aspose.HTML for Java](/html/th/java/editing-html-documents/advanced-external-css-editing/)  
+- [สร้าง html document java ด้วย Internal CSS โดยใช้ Aspose.HTML](/html/th/java/editing-html-documents/implement-internal-css-html-documents/)

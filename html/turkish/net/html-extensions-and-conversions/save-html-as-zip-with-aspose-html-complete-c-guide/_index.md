@@ -333,6 +333,6 @@ Sonraki adımlar? Büyük resimler için `MemoryStream` yerine `FileStream` kull
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaştırabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Save HTML as ZIP – Complete C# Tutorial](/html/tr/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/tr/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

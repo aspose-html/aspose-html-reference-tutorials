@@ -243,6 +243,6 @@ elements = [document.get_element_by_id(i) for i in ids if document.get_element_b
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [เพิ่มองค์ประกอบลงใน Body ด้วย Aspose.HTML สำหรับ Java โดยใช้ DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [วิธีแปลง HTML เป็น JPEG ด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [เพิ่มองค์ประกอบลงใน Body ด้วย Aspose.HTML สำหรับ Java โดยใช้ DOM Mutation Observer](/html/th/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [วิธีแปลง HTML เป็น JPEG ด้วย Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

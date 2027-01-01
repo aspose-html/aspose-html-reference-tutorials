@@ -218,6 +218,6 @@ Fetched 8 external resources (max depth = 3).
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [HTMLのレンダリング方法 – カスタムリソースハンドラ付き完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Aspose.HTML を使用した .NET の URL から HTML をロードする方法](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Aspose.HTML を使用した .NET のリモートサーバーから HTML をロードする方法](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [HTMLのレンダリング方法 – カスタムリソースハンドラ付き完全ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Aspose.HTML を使用した .NET の URL から HTML をロードする方法](/html/ja/net/html-document-manipulation/load-html-using-url/)
+- [Aspose.HTML を使用した .NET のリモートサーバーから HTML をロードする方法](/html/ja/net/html-document-manipulation/load-html-using-remote-server/)

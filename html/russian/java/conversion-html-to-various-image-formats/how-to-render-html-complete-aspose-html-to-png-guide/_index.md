@@ -144,6 +144,6 @@ public class LargePageToPng {
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/ru/java/configuring-environment/use-message-handlers/)
+- [Convert HTML to PNG with Aspose.HTML for Java](/html/ru/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/ru/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

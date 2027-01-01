@@ -177,6 +177,6 @@ public class SandboxDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [العرض بدقة DPI عالية في Java – التقاط لقطات شاشة للويب مع وكيل مستخدم مخصص](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [كيفية تحميل HTML، تعيين DPI للجهاز وقراءة لون الخلفية](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [إنشاء ملف HTML في Java وإعداد خدمة الشبكة (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [العرض بدقة DPI عالية في Java – التقاط لقطات شاشة للويب مع وكيل مستخدم مخصص](/html/ar/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [كيفية تحميل HTML، تعيين DPI للجهاز وقراءة لون الخلفية](/html/ar/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [إنشاء ملف HTML في Java وإعداد خدمة الشبكة (Aspose.HTML)](/html/ar/java/configuring-environment/setup-network-service/)

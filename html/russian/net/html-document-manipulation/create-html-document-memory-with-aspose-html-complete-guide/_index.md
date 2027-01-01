@@ -190,6 +190,6 @@ Generated HTML:
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Create Stream Provider in .NET with Aspose.HTML](/html/ru/net/advanced-features/create-stream-provider/)
+- [Memory Stream Provider in .NET with Aspose.HTML](/html/ru/net/advanced-features/memory-stream-provider/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/ru/java/creating-managing-html-documents/load-html-documents-from-stream/)

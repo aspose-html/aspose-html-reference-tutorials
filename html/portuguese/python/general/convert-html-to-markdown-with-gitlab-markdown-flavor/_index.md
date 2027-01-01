@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: Converter HTML para Markdown usando o sabor de markdown do GitLab. Siga
   este guia para habilitar os recursos de markdown do GitLab e converter um arquivo
   HTML em Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -245,6 +245,6 @@ Em seguida, explore tópicos relacionados, como **automatizar linting de Markdow
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Converter HTML para Markdown em Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Converter HTML para Markdown em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown para HTML Java - Converter com Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Converter HTML para Markdown em Aspose.HTML para Java](/html/pt/java/saving-html-documents/convert-html-to-markdown/)
+- [Converter HTML para Markdown em .NET com Aspose.HTML](/html/pt/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown para HTML Java - Converter com Aspose.HTML](/html/pt/java/conversion-html-to-other-formats/convert-markdown-to-html/)

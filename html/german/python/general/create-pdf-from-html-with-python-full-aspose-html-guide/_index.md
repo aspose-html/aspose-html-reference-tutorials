@@ -275,6 +275,6 @@ Probieren Sie es aus, brechen Sie es und verbessern Sie es anschließend – es 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/de/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/de/java/configuring-environment/configure-fonts/)
+- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/de/java/configuring-environment/set-user-style-sheet/)

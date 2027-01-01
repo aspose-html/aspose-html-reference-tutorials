@@ -227,6 +227,6 @@ Hãy thử nghiệm với các giá trị độ sâu khác nhau và chia sẻ k�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/vi/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/vi/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/vi/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

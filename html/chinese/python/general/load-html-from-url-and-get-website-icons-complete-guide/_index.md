@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: 从 URL 加载 HTML，快速获取网站图标。学习如何提取 favicon、获取网站 favicon URL，并在 Python 中处理边缘情况。
-draft: false
 keywords:
 - load html from url
 - get website icons
@@ -194,6 +194,6 @@ for site in domains:
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供完整可运行的代码示例和逐步解释。
 
-- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [在 Aspose.HTML for Java 中从流加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [在 Aspose.HTML for Java 中处理文档加载事件](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/zh/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [在 Aspose.HTML for Java 中从流加载 HTML 文档](/html/zh/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [在 Aspose.HTML for Java 中处理文档加载事件](/html/zh/java/creating-managing-html-documents/handle-document-load-events/)

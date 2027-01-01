@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Python के साथ HTML फ़ाइल में शीर्षक कैसे बदलें, सीखें। यह गाइड HTML पढ़ने,
   शीर्षक टैग को अपडेट करने और संशोधित HTML को सहेजने को कवर करता है।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -247,6 +247,6 @@ python change_title.py
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [Aspose.Html के साथ HTML कैसे सहेजें – पूर्ण C# गाइड](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [C# में HTML कैसे सहेजें – कस्टम रिसोर्स हैंडलर का उपयोग करके पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML को PNG में रेंडर कैसे करें – पूर्ण चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [Aspose.Html के साथ HTML कैसे सहेजें – पूर्ण C# गाइड](/html/hi/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [C# में HTML कैसे सहेजें – कस्टम रिसोर्स हैंडलर का उपयोग करके पूर्ण गाइड](/html/hi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML को PNG में रेंडर कैसे करें – पूर्ण चरण‑दर‑चरण गाइड](/html/hi/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)

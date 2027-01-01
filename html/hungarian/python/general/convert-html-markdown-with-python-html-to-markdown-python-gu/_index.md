@@ -234,6 +234,6 @@ Készen állsz a dokumentáció automatizálására? Próbáld meg egy egész HT
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása Markdown-re Aspose.HTML Java-hoz](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML konvertálása Markdown-re .NET-ben az Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown HTML-re Java - Konvertálás Aspose.HTML segítségével](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML konvertálása Markdown-re Aspose.HTML Java-hoz](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML konvertálása Markdown-re .NET-ben az Aspose.HTML használatával](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown HTML-re Java - Konvertálás Aspose.HTML segítségével](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)

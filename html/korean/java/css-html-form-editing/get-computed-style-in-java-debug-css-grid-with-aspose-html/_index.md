@@ -267,6 +267,6 @@ A: Aspose.HTML 은 파일 시스템이나 네트워크 위치에서 접근 가�
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하여 보다 깊이 있는 API 활용법과 대체 구현 방식을 소개합니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있어 여러분의 프로젝트에 바로 적용할 수 있습니다.
 
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/ko/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/ko/java/editing-html-documents/edit-html-document-tree/)
+- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/ko/java/editing-html-documents/advanced-external-css-editing/)

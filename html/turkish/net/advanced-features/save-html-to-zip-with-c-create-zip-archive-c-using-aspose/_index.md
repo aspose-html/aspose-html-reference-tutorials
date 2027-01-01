@@ -310,6 +310,6 @@ Bir deneyin, giriş adlandırmasını ayarlayın ya da şifreleme ekleyin—bir 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [HTML'yi ZIP olarak kaydet – Tam C# Öğreticisi](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [HTML'yi ZIP'e C# ile Kaydet – Tam Bellek İçi Örnek](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [C# ile HTML'yi Kaydetme – Özel Kaynak Handler Kullanarak Tam Rehber](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML'yi ZIP olarak kaydet – Tam C# Öğreticisi](/html/tr/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [HTML'yi ZIP'e C# ile Kaydet – Tam Bellek İçi Örnek](/html/tr/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [C# ile HTML'yi Kaydetme – Özel Kaynak Handler Kullanarak Tam Rehber](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

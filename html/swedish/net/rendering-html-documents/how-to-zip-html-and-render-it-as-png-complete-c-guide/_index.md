@@ -227,6 +227,6 @@ Har du frågor eller ett coolt användningsfall du vill dela? Lägg en kommentar
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man zippar HTML i C# – Spara HTML till Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Hur man renderar HTML som PNG – Komplett C#‑guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hur man zippar HTML i C# – Spara HTML till Zip](/html/sv/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/sv/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hur man renderar HTML som PNG – Komplett C#‑guide](/html/sv/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

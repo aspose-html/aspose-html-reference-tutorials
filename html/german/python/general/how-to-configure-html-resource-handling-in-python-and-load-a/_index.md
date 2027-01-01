@@ -186,6 +186,6 @@ Viel Spaß beim Programmieren!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man HTML rendert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [HTML‑Dokument mit Aspose.HTML erstellen – Schritt‑für‑Schritt‑Leitfaden](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen‑Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Wie man HTML rendert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/de/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [HTML‑Dokument mit Aspose.HTML erstellen – Schritt‑für‑Schritt‑Leitfaden](/html/de/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen‑Handler](/html/de/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

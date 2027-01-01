@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: GroupDocs.Viewer を使用して Python で HTML を PDF に変換します。柔軟な HTML から PDF へのオプションで正確に制御しながら、HTML
   を PDF として保存する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -195,6 +195,6 @@ A: GroupDocs.Viewer は静的 HTML をレンダリングするだけで、JavaSc
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML を PDF に変換（Java） – Aspose.HTML の環境設定](/html/english/java/configuring-environment/)
-- [HTML を PDF に変換 – Aspose.HTML for Java の Web リクエスト実行](/html/english/java/message-handling-networking/web-request-execution/)
+- [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML を PDF に変換（Java） – Aspose.HTML の環境設定](/html/ja/java/configuring-environment/)
+- [HTML を PDF に変換 – Aspose.HTML for Java の Web リクエスト実行](/html/ja/java/message-handling-networking/web-request-execution/)

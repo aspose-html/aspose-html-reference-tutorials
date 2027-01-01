@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Python’da HTML’yi PDF’ye dönüştürün, tam bir örnekle. HTML’den PDF oluşturmayı,
   HTML’yi PDF olarak kaydetmeyi ve yaygın kenar durumlarını ele almayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -241,6 +241,6 @@ OPTIONS = {
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML'yi PDF'ye Dönüştürme .NET'te Aspose.HTML ile](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML'yi PDF'ye Dönüştürme .NET'te Aspose.HTML ile](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/tr/java/advanced-usage/css-extensions-adding-title-page-number/)

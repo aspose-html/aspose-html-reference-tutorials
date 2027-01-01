@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Aprende cómo obtener el favicon cargando HTML desde una URL y extrayendo
   el href de las etiquetas <link>. Código Python paso a paso para obtener los íconos
   de sitios web rápidamente.
-draft: false
 keywords:
 - how to get favicon
 - load html from url
@@ -272,6 +272,6 @@ Hemos recorrido **how to get favicon** paso a paso: cargar HTML desde una URL,
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/es/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/es/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -243,6 +243,6 @@ HTML’yi Java’da render etme ya da HTML dosyasını diğer formatlarda görü
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

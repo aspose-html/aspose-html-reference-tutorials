@@ -248,6 +248,6 @@ A: Rozhodně. Sandbox běží čistě v paměti; žádné GUI není potřeba.
 
 ## Související tutoriály
 
-- [HTML do PNG v Javě – Převod HTML na PNG pomocí Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Převod HTML na PNG pomocí Aspose.HTML pro Javu](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Převod HTML na PNG s pomocí Aspose.HTML Message Handlers v Javě](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML do PNG v Javě – Převod HTML na PNG pomocí Aspose.HTML](/html/cs/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Převod HTML na PNG pomocí Aspose.HTML pro Javu](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Převod HTML na PNG s pomocí Aspose.HTML Message Handlers v Javě](/html/cs/java/configuring-environment/use-message-handlers/)

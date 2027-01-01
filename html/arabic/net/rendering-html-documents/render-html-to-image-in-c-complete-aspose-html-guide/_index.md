@@ -233,6 +233,6 @@ htmlDoc.RenderTo(imageDevice);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [كيفية تصوير HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [تصوير HTML كـ PNG في .NET باستخدام Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [كيفية تصوير HTML إلى PNG باستخدام Aspose – دليل كامل](/html/ar/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [تصوير HTML كـ PNG في .NET باستخدام Aspose.HTML](/html/ar/net/rendering-html-documents/render-html-as-png/)

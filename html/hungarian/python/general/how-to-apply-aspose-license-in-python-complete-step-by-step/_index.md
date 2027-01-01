@@ -267,6 +267,6 @@ Nyugodtan kísérletezz különböző mappaszerkezetekkel, környezeti változó
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak ehhez a témához, és a bemutatott technikákra építenek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/hu/net/licensing-and-initialization/apply-metered-license/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/hu/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

@@ -220,6 +220,6 @@ verify_pdf("monthly_report.pdf")
 
 ## 다음에 배울 내용은?
 
-- [Aspose.HTML을 사용한 .NET에서 HTML을 PDF로 변환하기](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML을 PDF로 변환하는 Java – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML을 사용한 HTML to PDF 변환 – 전체 조작 가이드](/html/english/)
+- [Aspose.HTML을 사용한 .NET에서 HTML을 PDF로 변환하기](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML을 PDF로 변환하는 Java – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML을 사용한 HTML to PDF 변환 – 전체 조작 가이드](/html/ko/)

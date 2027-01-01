@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: 使用 Python 內存串流從 HTML 建立 PDF。精通 HTML 轉 PDF 的 Python 轉換、HTML 位元組轉 PDF 處理，並快速從
   HTML 產生 PDF。
-draft: false
 keywords:
 - create pdf from html
 - html to pdf python
@@ -219,6 +219,6 @@ print(f"✅ PDF saved to {output_path}")
 
 以下教學涵蓋與本指南緊密相關的主題，建立在所示技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
-- [從 HTML 建立 PDF – C# 逐步指南](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/zh-hant/)
+- [從 HTML 建立 PDF – C# 逐步指南](/html/zh-hant/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)

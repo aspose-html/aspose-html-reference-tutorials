@@ -197,6 +197,6 @@ Converted: book2.epub → book2.pdf
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/ar/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/ar/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/ar/java/conversion-epub-to-image-and-pdf/)

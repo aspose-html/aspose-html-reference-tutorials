@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Nhanh chóng lấy văn bản từ EPUB và học cách đọc tệp EPUB, chuyển EPUB
   sang văn bản, và trích xuất các chương bằng Python.
-draft: false
 keywords:
 - get text from epub
 - convert epub to text
@@ -252,6 +252,6 @@ Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu g
 
 Các hướng dẫn sau đây liên quan chặt chẽ và xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [Convert EPUB to Images Using Aspose HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/vi/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [Convert EPUB to Images Using Aspose HTML for Java](/html/vi/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/vi/java/conversion-epub-to-image-and-pdf/)

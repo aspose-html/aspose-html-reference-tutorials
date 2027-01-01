@@ -213,6 +213,6 @@ namespace HtmlToPngDemo
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方案。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose 将 HTML 渲染为 PNG – 分步指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [如何使用 Aspose 完整指南渲染 HTML 为 PNG](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [如何将 HTML 渲染为 PNG – 完整 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [如何使用 Aspose 将 HTML 渲染为 PNG – 分步指南](/html/zh/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何使用 Aspose 完整指南渲染 HTML 为 PNG](/html/zh/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [如何将 HTML 渲染为 PNG – 完整 C# 指南](/html/zh/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

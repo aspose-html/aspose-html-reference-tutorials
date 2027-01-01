@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: เรียนรู้วิธีสร้างตัวเลือกการจัดการทรัพยากรและวิธีตั้งค่าความลึกสูงสุดของการจัดการสำหรับการบันทึก
   Markdown ใน Python ตามคู่มือแบบทีละขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -176,6 +176,6 @@ viewer.set_logging(True)  # Enable detailed logs
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณเอง
 
-- [วิธีบันทึก HTML ใน C# – คู่มือฉบับสมบูรณ์โดยใช้ตัวจัดการทรัพยากรแบบกำหนดเอง](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [วิธีบีบอัด HTML ใน C# – บทเรียนตัวจัดการทรัพยากรแบบกำหนดเอง](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
-- [วิธีสร้างตัวจัดการสคีมาที่กำหนดเองด้วย Aspose.HTML สำหรับ Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
+- [วิธีบันทึก HTML ใน C# – คู่มือฉบับสมบูรณ์โดยใช้ตัวจัดการทรัพยากรแบบกำหนดเอง](/html/th/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [วิธีบีบอัด HTML ใน C# – บทเรียนตัวจัดการทรัพยากรแบบกำหนดเอง](/html/th/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
+- [วิธีสร้างตัวจัดการสคีมาที่กำหนดเองด้วย Aspose.HTML สำหรับ Java](/html/th/java/custom-schema-message-handling/custom-schema-message-handler/)

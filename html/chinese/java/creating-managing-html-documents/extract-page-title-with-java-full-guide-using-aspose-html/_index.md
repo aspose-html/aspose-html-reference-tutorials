@@ -231,6 +231,6 @@ String description = doc.querySelector("meta[name='description']").getAttribute(
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索项目中的替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [从 URL 加载 HTML 文档（Aspose.HTML for Java）](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [处理 Aspose.HTML for Java 中的文档加载事件](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [在 Java 中创建 HTML 沙箱 – 步骤指南](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [从 URL 加载 HTML 文档（Aspose.HTML for Java）](/html/zh/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [处理 Aspose.HTML for Java 中的文档加载事件](/html/zh/java/creating-managing-html-documents/handle-document-load-events/)
+- [在 Java 中创建 HTML 沙箱 – 步骤指南](/html/zh/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

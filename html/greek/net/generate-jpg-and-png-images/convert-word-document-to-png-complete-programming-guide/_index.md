@@ -218,6 +218,6 @@ YOUR_DIRECTORY/page_3_antialiased.png
 
 ## Σχετικές Εκπαιδεύσεις
 
-- [μετατροπή docx σε png – δημιουργία αρχείου zip c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [Πώς να ενεργοποιήσετε την Antialiasing κατά τη μετατροπή DOCX σε PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG – Οδηγός βήμα‑βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [μετατροπή docx σε png – δημιουργία αρχείου zip c# tutorial](/html/el/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Πώς να ενεργοποιήσετε την Antialiasing κατά τη μετατροπή DOCX σε PNG/JPG](/html/el/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG – Οδηγός βήμα‑βήμα](/html/el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

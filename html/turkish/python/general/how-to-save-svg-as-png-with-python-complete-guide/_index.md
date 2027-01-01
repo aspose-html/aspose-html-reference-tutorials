@@ -242,6 +242,6 @@ Sonraki adımda, toplu modda **SVG'yi PNG olarak kaydetme**, **CairoSVG** gibi a
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [svg to png java – Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Aspose.HTML ile .NET'te SVG belgesini PNG olarak sunma](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Java ile SVG'yi PNG'ye Dönüştürürken DPI Nasıl Ayarlanır](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)
+- [svg to png java – Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştür](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Aspose.HTML ile .NET'te SVG belgesini PNG olarak sunma](/html/tr/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Java ile SVG'yi PNG'ye Dönüştürürken DPI Nasıl Ayarlanır](/html/tr/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)

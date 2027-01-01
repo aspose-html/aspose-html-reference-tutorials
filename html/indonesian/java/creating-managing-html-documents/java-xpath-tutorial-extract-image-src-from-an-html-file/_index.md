@@ -198,6 +198,6 @@ Selamat berkoding!
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Muat Dokumen HTML Java – Panduan Lengkap dengan XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Iterasi NodeList Java – Baca HTML & Dapatkan src Gambar](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Cara Menggunakan XPath di Java – Baca HTML dan Ekstrak Teks](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [Muat Dokumen HTML Java – Panduan Lengkap dengan XPath & CSS](/html/id/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Iterasi NodeList Java – Baca HTML & Dapatkan src Gambar](/html/id/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Cara Menggunakan XPath di Java – Baca HTML dan Ekstrak Teks](/html/id/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

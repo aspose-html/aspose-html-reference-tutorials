@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Ouvrir les liens dans un nouvel onglet avec Python – apprenez comment
   ajouter target="_blank", modifier la cible du lien, utiliser le sélecteur d’attribut
   contenant, et enregistrer le HTML modifié sans effort.
-draft: false
 keywords:
 - open links new tab
 - add target blank
@@ -262,5 +262,5 @@ N'hésitez pas à laisser un commentaire si vous rencontrez des problèmes, ou �
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment modifier le HTML avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Comment modifier le HTML avec Aspose.HTML pour Java](/html/fr/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/fr/java/editing-html-documents/add-inline-css-html-documents/)

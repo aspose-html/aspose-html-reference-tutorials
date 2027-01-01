@@ -238,6 +238,6 @@ Dengan mengikuti tutorial ini, Anda kini tahu cara **mengonversi HTML ke PDF**, 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [convert html to pdf – Comprehensive Aspose.HTML Tutorials](/html/english/java/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/id/)
+- [convert html to pdf – Comprehensive Aspose.HTML Tutorials](/html/id/java/)

@@ -270,6 +270,6 @@ Att köra programmet skriver ut något i stil med:
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera HTML till PDF i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Generera krypterad PDF med PdfDevice i .NET med Aspose.HTML](/html/english/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
-- [Konvertera EPUB till PDF i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Konvertera HTML till PDF i .NET med Aspose.HTML](/html/sv/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Generera krypterad PDF med PdfDevice i .NET med Aspose.HTML](/html/sv/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
+- [Konvertera EPUB till PDF i .NET med Aspose.HTML](/html/sv/net/html-extensions-and-conversions/convert-epub-to-pdf/)

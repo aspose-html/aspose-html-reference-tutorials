@@ -253,6 +253,6 @@ Result after JS: Hello from JavaScript!
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как выполнять запросы к HTML в Java – Полное руководство](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Как редактировать дерево HTML‑документа в Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Как редактировать HTML с помощью Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Как выполнять запросы к HTML в Java – Полное руководство](/html/ru/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Как редактировать дерево HTML‑документа в Aspose.HTML for Java](/html/ru/java/editing-html-documents/edit-html-document-tree/)
+- [Как редактировать HTML с помощью Aspose.HTML for Java](/html/ru/java/editing-html-documents/advanced-html-document-tree-editing/)

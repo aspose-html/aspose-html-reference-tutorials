@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Konvertera HTML till Markdown i Python med Aspose.HTML och GitLab‑smaksatt
   markdown. Lär dig hur du sparar HTML som markdown och exporterar HTML som markdown
   utan ansträngning.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -209,6 +209,6 @@ MD_OUTPUT = "YOUR_DIRECTORY/sample.md"      # <-- change
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Markdown till HTML Java – Konvertera med Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Konvertera HTML till Markdown i Aspose.HTML för Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Konvertera HTML till Markdown i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown till HTML Java – Konvertera med Aspose.HTML](/html/sv/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Konvertera HTML till Markdown i Aspose.HTML för Java](/html/sv/java/saving-html-documents/convert-html-to-markdown/)
+- [Konvertera HTML till Markdown i .NET med Aspose.HTML](/html/sv/net/html-extensions-and-conversions/convert-html-to-markdown/)

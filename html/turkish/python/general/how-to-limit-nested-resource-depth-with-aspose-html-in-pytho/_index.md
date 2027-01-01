@@ -201,6 +201,6 @@ Daha fazlasını keşfetmeye hazır mısınız? Derinlik sınırını `max_resou
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar içeren tam çalışan kod örnekleri sunar; böylece ek API özelliklerini ustalaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose HTML'de Özel Kaynak İşleyicisi – Akışa Kaydetme Kılavuzu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [C#'ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyicisi Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Aspose.HTML'de Java için Mesaj İşleme ve Ağ Yönetimi](/html/english/java/message-handling-networking/)
+- [Aspose HTML'de Özel Kaynak İşleyicisi – Akışa Kaydetme Kılavuzu](/html/tr/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [C#'ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyicisi Kullanarak Tam Kılavuz](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Aspose.HTML'de Java için Mesaj İşleme ve Ağ Yönetimi](/html/tr/java/message-handling-networking/)

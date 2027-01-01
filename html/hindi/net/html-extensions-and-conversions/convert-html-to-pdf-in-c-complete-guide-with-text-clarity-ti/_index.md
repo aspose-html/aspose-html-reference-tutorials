@@ -260,6 +260,6 @@ class Program
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लेनेशन है, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकते हैं।
 
-- [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML के साथ .NET में EPUB को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML के साथ .NET में EPUB को PDF में बदलें](/html/hi/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

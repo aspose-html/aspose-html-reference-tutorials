@@ -291,6 +291,6 @@ XPath found 3 nodes.
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные реализации в своих проектах.
 
-- [Загрузка HTML‑документов из потока с Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Загрузка HTML‑документов из файла в Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Обработка событий загрузки документа в Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Загрузка HTML‑документов из потока с Aspose.HTML for Java](/html/ru/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Загрузка HTML‑документов из файла в Aspose.HTML for Java](/html/ru/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Обработка событий загрузки документа в Aspose.HTML for Java](/html/ru/java/creating-managing-html-documents/handle-document-load-events/)

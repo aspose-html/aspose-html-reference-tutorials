@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Utwórz instancję ResourceHandlingOptions, aby kontrolować ładowanie zasobów
   HTML. Dowiedz się, jak ograniczyć głębokość zasobów i wczytać HTMLDocument z własnymi
   opcjami.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth
@@ -164,6 +164,6 @@ Jeśli ten przewodnik był dla Ciebie przydatny, śmiało podziel się nim, daj 
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Utwórz HTML z łańcucha w C# – Przewodnik po własnym obsługiwaniu zasobów](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego obsługiwacza zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Utwórz dostawcę strumieni w .NET z Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
+- [Utwórz HTML z łańcucha w C# – Przewodnik po własnym obsługiwaniu zasobów](/html/pl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego obsługiwacza zasobów](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Utwórz dostawcę strumieni w .NET z Aspose.HTML](/html/pl/net/advanced-features/create-stream-provider/)

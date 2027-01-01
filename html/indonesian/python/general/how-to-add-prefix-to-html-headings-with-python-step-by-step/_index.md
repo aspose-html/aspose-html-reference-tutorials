@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Cara menambahkan awalan pada heading HTML menggunakan Python. Pelajari
   cara memilih beberapa heading, mengubah judul HTML, dan menyimpan HTML yang telah
   dimodifikasi secara efisien.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings
@@ -263,6 +263,6 @@ Langkah selanjutnya? Coba tambahkan timestamp alih-alih tag statis, atau hasilka
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/id/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/id/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Query HTML in Java – Complete Tutorial](/html/id/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

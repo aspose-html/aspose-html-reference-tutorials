@@ -208,6 +208,6 @@ Give it a spin, tweak the viewport, play with DPI, and you’ll quickly see why 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Convert HTML to PNG with Aspose.HTML for Java](/html/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/java/configuring-environment/use-message-handlers/)
+- [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)

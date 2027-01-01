@@ -214,5 +214,5 @@ Boldog kódolást, és élvezd a tiszta, hivatkozás‑gazdag Markdown fájlokat
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Markdown HTML-re Java - Konvertálás az Aspose.HTML segítségével](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Markdown PDF-re konvertálása Java‑ban – Teljes útmutató](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
+- [Markdown HTML-re Java - Konvertálás az Aspose.HTML segítségével](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Markdown PDF-re konvertálása Java‑ban – Teljes útmutató](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)

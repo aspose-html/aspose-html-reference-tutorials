@@ -224,6 +224,6 @@ Haben Sie weitere Fragen oder ein kniffliges DOCX, das Sie nicht konvertieren k�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Festlegen von Aspose HTML‑Speicheroptionen für die EPUB‑zu‑XPS‑Konvertierung](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
-- [HTML in Markdown konvertieren mit Aspose.HTML für Java](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML in Markdown konvertieren mit Aspose.HTML für .NET](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Festlegen von Aspose HTML‑Speicheroptionen für die EPUB‑zu‑XPS‑Konvertierung](/html/de/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
+- [HTML in Markdown konvertieren mit Aspose.HTML für Java](/html/de/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML in Markdown konvertieren mit Aspose.HTML für .NET](/html/de/net/html-extensions-and-conversions/convert-html-to-markdown/)

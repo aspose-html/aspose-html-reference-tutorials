@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Lär dig hur du parsar HTML i Python, laddar ett HTML-dokument, använder
   CSS‑väljare och snabbt extraherar hyperlänkar från HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -209,6 +209,6 @@ Lycklig parsing, och känn dig fri att experimentera med olika selectorer för a
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konfigurerar HTML‑resurshantering i Python och laddar ett HTML‑dokument](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Hur man parsar HTML i Python – Komplett guide](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [Hur man laddar HTML i Python – Steg‑för‑steg‑guide](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [Hur man konfigurerar HTML‑resurshantering i Python och laddar ett HTML‑dokument](/html/sv/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Hur man parsar HTML i Python – Komplett guide](/html/sv/python/general/how-to-parse-html-in-python-complete-guide/)
+- [Hur man laddar HTML i Python – Steg‑för‑steg‑guide](/html/sv/python/general/how-to-load-html-in-python-step-by-step-guide/)

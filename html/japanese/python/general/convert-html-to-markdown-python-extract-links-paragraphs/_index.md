@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-03
 description: Python を使って HTML を Markdown に変換します。HTML からリンクを抽出し、段落を抽出する方法を、1 回の効率的な変換で学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -161,6 +161,6 @@ md_options.features = link_only_features
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックをカバーしています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)

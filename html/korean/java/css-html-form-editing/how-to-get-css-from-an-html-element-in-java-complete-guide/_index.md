@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 작은 예제를 사용하여 Java에서 CSS를 가져오는 방법. HTML 문서를 로드하고, ID로 요소를 선택하며, 요소의 style
   속성을 가져오고, 계산된 스타일을 조회하는 방법을 배웁니다.
-draft: false
 keywords:
 - how to get css
 - select element by id
@@ -198,6 +198,6 @@ public class CssInspector {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 작업 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [Java에서 클래스별 요소 선택 – 완전 가이드](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [CSS 추가 방법 – Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 추가](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [CSS 편집 방법 - Aspose.HTML for Java를 사용한 고급 외부 CSS 편집](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Java에서 클래스별 요소 선택 – 완전 가이드](/html/ko/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [CSS 추가 방법 – Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 추가](/html/ko/java/editing-html-documents/add-inline-css-html-documents/)
+- [CSS 편집 방법 - Aspose.HTML for Java를 사용한 고급 외부 CSS 편집](/html/ko/java/editing-html-documents/advanced-external-css-editing/)

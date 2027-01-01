@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Aprende a generar una tabla a partir de datos y a rellenarla con JSON
   usando Handlebars. Guía paso a paso para repetir filas de tabla en tablas HTML dinámicas.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -370,6 +370,6 @@ Siéntete libre de experimentar con diferentes estructuras JSON, añadir columna
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear documento HTML con Java – Obtener JSON y generar contenido](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Manejo de datos y gestión de flujos en Aspose.HTML para Java](/html/english/java/data-handling-stream-management/)
-- [Cómo cargar HTML en Java – Guía paso a paso](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Crear documento HTML con Java – Obtener JSON y generar contenido](/html/es/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Manejo de datos y gestión de flujos en Aspose.HTML para Java](/html/es/java/data-handling-stream-management/)
+- [Cómo cargar HTML en Java – Guía paso a paso](/html/es/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)

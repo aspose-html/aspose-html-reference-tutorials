@@ -185,6 +185,6 @@ Generated HTML:
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本指南演示的技巧之上。每个资源都提供完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 .NET 中使用 Aspose.HTML 创建流提供程序](/html/english/net/advanced-features/create-stream-provider/)
-- [在 .NET 中使用 Aspose.HTML 的内存流提供程序](/html/english/net/advanced-features/memory-stream-provider/)
-- [使用 Aspose.HTML for Java 从流加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [在 .NET 中使用 Aspose.HTML 创建流提供程序](/html/zh/net/advanced-features/create-stream-provider/)
+- [在 .NET 中使用 Aspose.HTML 的内存流提供程序](/html/zh/net/advanced-features/memory-stream-provider/)
+- [使用 Aspose.HTML for Java 从流加载 HTML 文档](/html/zh/java/creating-managing-html-documents/load-html-documents-from-stream/)

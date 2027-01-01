@@ -263,6 +263,6 @@ public class ParallelConversion {
 
 ## Related Tutorials
 
-- [Convert Html To Pdf In Java Parallel Fixed Thread Pool Guide](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Convert Html To Pdf In Java Parallel Fixed Thread Pool Guide
 - [Java Thread Pool Tutorial Convert Multiple Html Files To Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Create Fixed Thread Pool For Batch Html To Pdf Conversion](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)

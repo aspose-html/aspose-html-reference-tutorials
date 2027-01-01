@@ -224,6 +224,6 @@ python html_to_pdf.py
 
 以下教學與本指南所示技巧密切相關，能幫助你在專案中進一步掌握 API 功能與其他實作方式。每個資源都提供完整的程式碼範例與逐步說明。
 
-- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
-- [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [從 HTML 建立 PDF – C# 步驟說明指南](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/zh-hant/)
+- [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [從 HTML 建立 PDF – C# 步驟說明指南](/html/zh-hant/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

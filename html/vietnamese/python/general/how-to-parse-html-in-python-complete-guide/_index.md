@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Cách phân tích HTML trong Python nhanh chóng—tải tệp HTML, sử dụng bộ
   chọn CSS và trích xuất các thuộc tính href bằng ví dụ XPath chứa.
-draft: false
 keywords:
 - how to parse html
 - get href attribute
@@ -244,6 +244,6 @@ Chúc bạn parsing vui vẻ, và nhớ—khi bạn đã nắm vững những ki
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Tải Tài Liệu HTML từ Tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Tải Tài Liệu HTML từ Tệp trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/edit-html-document-tree/)
+- [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/add-inline-css-html-documents/)

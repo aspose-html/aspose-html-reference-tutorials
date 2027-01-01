@@ -271,6 +271,6 @@ Abre `output.pdf` con cualquier visor y verás el renderizado en vivo de `https:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Generate Encrypted PDF by PdfDevice in .NET with Aspose.HTML](/html/english/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
-- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/es/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Generate Encrypted PDF by PdfDevice in .NET with Aspose.HTML](/html/es/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
+- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/es/net/html-extensions-and-conversions/convert-epub-to-pdf/)

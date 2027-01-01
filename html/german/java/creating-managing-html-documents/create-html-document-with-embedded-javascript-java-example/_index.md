@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Erstelle ein HTML-Dokument in Java und bette JavaScript ein, um einen
   Zähler zu erhöhen. Lerne ein Beispiel für eine Skript‑Engine, hole das innerHTML
   eines Elements und mehr.
-draft: false
 keywords:
 - create html document
 - embed javascript html
@@ -309,6 +309,6 @@ public class HtmlJsDemo {
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Leere HTML-Dokumente in Aspose.HTML für Java erstellen](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [HTML-Dokumente aus String in Aspose.HTML für Java erstellen](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [HTML-Dokument in Aspose.HTML für Java speichern](/html/english/java/saving-html-documents/save-html-document/)
+- [Leere HTML-Dokumente in Aspose.HTML für Java erstellen](/html/de/java/creating-managing-html-documents/create-empty-html-documents/)
+- [HTML-Dokumente aus String in Aspose.HTML für Java erstellen](/html/de/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [HTML-Dokument in Aspose.HTML für Java speichern](/html/de/java/saving-html-documents/save-html-document/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: GitLab मार्कडाउन फ़्लेवर का उपयोग करके HTML को मार्कडाउन में बदलें। GitLab
   मार्कडाउन सुविधाओं को सक्षम करने और Python में एक HTML फ़ाइल को बदलने के लिए इस
   गाइड का पालन करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -247,6 +247,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करेंगे।
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/hi/java/saving-html-documents/convert-html-to-markdown/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/hi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/hi/java/conversion-html-to-other-formats/convert-markdown-to-html/)

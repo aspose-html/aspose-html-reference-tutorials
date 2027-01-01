@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Aspose.Html을 사용하여 C#에서 HTML을 렌더링하는 방법. HTML 및 CSS를 처리하고, HTML을 저장하며,
   HTML을 스트림으로 변환하고, .NET에서 HTML 문서를 로드하는 방법을 배웁니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -286,6 +286,6 @@ namespace HtmlRenderDemo
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Html을 사용하여 HTML 저장하기 – 완전한 C# 가이드](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Aspose를 사용해 C#에서 HTML을 PNG로 렌더링하기](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Aspose를 사용해 HTML을 PNG로 렌더링하기 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.Html을 사용하여 HTML 저장하기 – 완전한 C# 가이드](/html/ko/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Aspose를 사용해 C#에서 HTML을 PNG로 렌더링하기](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Aspose를 사용해 HTML을 PNG로 렌더링하기 – 단계별 가이드](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

@@ -199,6 +199,6 @@ Jste připraveni prozkoumat více? Vyzkoušejte kombinaci limitu hloubky s `max_
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vlastní manipulátor zdrojů v Aspose HTML – průvodce ukládáním do streamu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Jak uložit HTML v C# – kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Zpracování zpráv a síťování v Aspose.HTML pro Java](/html/english/java/message-handling-networking/)
+- [Vlastní manipulátor zdrojů v Aspose HTML – průvodce ukládáním do streamu](/html/cs/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Jak uložit HTML v C# – kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Zpracování zpráv a síťování v Aspose.HTML pro Java](/html/cs/java/message-handling-networking/)

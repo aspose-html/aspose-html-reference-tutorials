@@ -264,6 +264,6 @@ pdfOptions.setPdfStandard(PdfStandard.PDF_A_1B);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML لـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [تحويل HTML إلى PDF في Java – دليل خطوة بخطوة مع إعدادات حجم الصفحة](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF في Java](/html/english/java/configuring-environment/configure-fonts/)
+- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML لـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [تحويل HTML إلى PDF في Java – دليل خطوة بخطوة مع إعدادات حجم الصفحة](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF في Java](/html/ar/java/configuring-environment/configure-fonts/)

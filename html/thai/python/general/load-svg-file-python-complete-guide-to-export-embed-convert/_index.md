@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: โหลดไฟล์ SVG ด้วย Python อย่างรวดเร็วและเรียนรู้วิธีส่งออก SVG จาก HTML,
   ฝัง SVG ใน HTML, แปลง HTML เป็น SVG, และแปลง SVG เป็น PNG ด้วย Aspose ใน Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -232,6 +232,6 @@ Resized PNG saved.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [แปลง SVG เป็น Image ใน .NET ด้วย Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [แปลง SVG เป็น XPS ใน .NET ด้วย Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
+- [แปลง SVG เป็น Image ใน .NET ด้วย Aspose.HTML](/html/th/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/th/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [แปลง SVG เป็น XPS ใน .NET ด้วย Aspose.HTML](/html/th/net/canvas-and-image-manipulation/convert-svg-to-xps/)

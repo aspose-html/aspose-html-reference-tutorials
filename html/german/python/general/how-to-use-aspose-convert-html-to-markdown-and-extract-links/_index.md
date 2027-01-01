@@ -252,6 +252,6 @@ Das war’s – keine externen Parser, kein Regex‑Gymnastik, nur eine zuverlä
 
 **Was kommt als Nächstes?** Sie könnten erkunden:
 
-- [HTML in Markdown in .NET mit Aspose.HTML konvertieren](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Wie man HTML in PDF in Java konvertiert – mit Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Wie man HTML zu PNG mit Aspose rendert – Komplettanleitung](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML in Markdown in .NET mit Aspose.HTML konvertieren](/html/de/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Wie man HTML in PDF in Java konvertiert – mit Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Wie man HTML zu PNG mit Aspose rendert – Komplettanleitung](/html/de/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

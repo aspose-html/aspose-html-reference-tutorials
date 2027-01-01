@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Wie man Funktionen beim Konvertieren von HTML zu Markdown mit Python
   aktiviert. Lernen Sie, ein HTML‑Dokument zu konvertieren und HTML als Markdown mit
   präziser Funktionssteuerung zu speichern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -206,6 +206,6 @@ Fühlen Sie sich frei, mit verschiedenen Funktions‑Sets zu experimentieren und
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML zu Markdown konvertieren in Aspose.HTML für Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown zu HTML Java – Konvertieren mit Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Wie man JavaScript in Aspose HTML aktiviert – HTML laden & Text erhalten](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [HTML zu Markdown konvertieren in Aspose.HTML für Java](/html/de/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown zu HTML Java – Konvertieren mit Aspose.HTML](/html/de/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Wie man JavaScript in Aspose HTML aktiviert – HTML laden & Text erhalten](/html/de/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

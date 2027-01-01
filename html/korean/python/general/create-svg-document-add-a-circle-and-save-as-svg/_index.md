@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: SVG 문서를 만드는 방법, 원을 추가하는 방법, 그리고 SVG 파일을 빠르게 저장하는 방법을 배워보세요. 몇 줄의 파이썬
   코드로 그래픽을 SVG로 내보낼 수 있습니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -196,6 +196,6 @@ Happy coding, and may your vectors always stay crisp!
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Java용 Aspose.HTML에서 SVG 문서 저장](/html/english/java/saving-html-documents/save-svg-document/)
-- [Java용 Aspose.HTML에서 SVG 문서 만들기 및 관리](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [svg to png java – Aspose.HTML for Java로 SVG를 이미지로 변환](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Java용 Aspose.HTML에서 SVG 문서 저장](/html/ko/java/saving-html-documents/save-svg-document/)
+- [Java용 Aspose.HTML에서 SVG 문서 만들기 및 관리](/html/ko/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [svg to png java – Aspose.HTML for Java로 SVG를 이미지로 변환](/html/ko/java/conversion-html-to-other-formats/convert-svg-to-image/)

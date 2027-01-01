@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Convierte HTML a PDF en Python usando GroupDocs.Viewer. Aprende cómo
   guardar HTML como PDF con opciones flexibles de HTML a PDF para un control preciso.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -197,6 +197,6 @@ Ahora dispones de un método completo y listo para producción para **convertir 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/es/java/configuring-environment/)
+- [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/es/java/message-handling-networking/web-request-execution/)

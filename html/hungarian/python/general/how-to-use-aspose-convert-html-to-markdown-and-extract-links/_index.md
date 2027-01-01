@@ -263,6 +263,6 @@ Van kérdésed egy konkrét szélhelyzettel kapcsolatban? Írj egy megjegyzést 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása Markdown‑ra .NET‑ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [HTML konvertálása PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML renderelése PNG‑re Aspose‑szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML konvertálása Markdown‑ra .NET‑ben az Aspose.HTML segítségével](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [HTML konvertálása PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML renderelése PNG‑re Aspose‑szal – Teljes útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

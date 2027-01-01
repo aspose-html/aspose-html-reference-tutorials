@@ -259,6 +259,6 @@ Depth limit applied: 3
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ.
 
-- [การจัดการข้อความและเครือข่ายใน Aspose.HTML สำหรับ Java](/html/english/java/message-handling-networking/)
-- [วิธีเพิ่ม Handler ด้วย Aspose.HTML สำหรับ Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [การจัดการข้อมูลและการจัดการสตรีมใน Aspose.HTML สำหรับ Java](/html/english/java/data-handling-stream-management/)
+- [การจัดการข้อความและเครือข่ายใน Aspose.HTML สำหรับ Java](/html/th/java/message-handling-networking/)
+- [วิธีเพิ่ม Handler ด้วย Aspose.HTML สำหรับ Java](/html/th/java/message-handling-networking/custom-message-handler/)
+- [การจัดการข้อมูลและการจัดการสตรีมใน Aspose.HTML สำหรับ Java](/html/th/java/data-handling-stream-management/)

@@ -226,6 +226,6 @@ load_options.network_options = network_opts
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方案：
 
-- [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-- [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
+- [Message Handling and Networking in Aspose.HTML for Java](/html/zh/java/message-handling-networking/)
+- [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/zh/java/custom-schema-message-handling/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/zh/java/data-handling-stream-management/)

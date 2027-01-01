@@ -267,6 +267,6 @@ Todos estos se basan en los conceptos centrales cubiertos aquí: **load html doc
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cómo editar el árbol del documento HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Cómo editar CSS - Edición avanzada de CSS externo con Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cómo editar el árbol del documento HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/edit-html-document-tree/)
+- [Cómo editar CSS - Edición avanzada de CSS externo con Aspose.HTML para Java](/html/es/java/editing-html-documents/advanced-external-css-editing/)

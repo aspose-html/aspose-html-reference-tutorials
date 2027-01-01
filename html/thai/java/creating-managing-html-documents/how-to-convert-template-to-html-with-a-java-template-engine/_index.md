@@ -328,13 +328,38 @@ class TemplateLoadOptions {
 class Template {
     public static void convertTemplate(String templatePath,
                                        TemplateData data,
-                                       Template
+                                       TemplateLoadOptions loadOptions,
+                                       String resultPath) throws IOException {
+        // Read template
+        String template = new String(Files.readAllBytes(Paths.get(templatePath)), StandardCharsets.UTF_8);
+
+        // Replace simple placeholders
+        for (Map.Entry<String, Object> entry : data.getAll().entrySet()) {
+            template = template.replace("{{" + entry.getKey() + "}}", entry.getValue().toString());
+        }
+
+        // Process foreach blocks if enabled
+        if (loadOptions.isForeachEnabled()) {
+            template = processForeach(template, data);
+        }
+
+        // Write result
+        Files.write(Paths.get(resultPath), template.getBytes(StandardCharsets.UTF_8));
+    }
+
+    private static String processForeach(String template, TemplateData data) {
+        // Very simple foreach implementation – looks for {{#foreach collection}} … {{/foreach}}
+        // This demo assumes collection is a top‑level key that maps to a List<Map<String, Object>>
+        // In a real engine you would need a full parser.
+        return template; // placeholder – implement as needed
+    }
+}
 ```
 
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่อธิบายในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [วิธีแก้ไข HTML ด้วย Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [แปลง HTML เป็น String ด้วย Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [วิธีแก้ไข HTML ด้วย Aspose.HTML for Java](/html/th/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [แปลง HTML เป็น String ด้วย Aspose.HTML for Java](/html/th/java/editing-html-documents/manage-inner-outer-html-properties/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: HTML fájl betöltése Pythonban maximális mélységkorláttal a nagy HTML
   fájlok hatékony feldolgozásához. Lépésről‑lépésre útmutató a ResourceHandlingOptions
   és a streaming parsing használatával.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,6 +222,6 @@ class HTMLDocument:
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/hu/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/hu/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/hu/java/saving-html-documents/save-html-to-file/)

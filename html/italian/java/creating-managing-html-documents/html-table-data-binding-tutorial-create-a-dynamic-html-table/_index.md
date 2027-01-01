@@ -269,6 +269,6 @@ Sentiti libero di adattare il pattern ad altre strutture dati, sperimentare colo
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Unire HTML con Json in .NET con Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
-- [Unire HTML con XML in .NET con Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
-- [Come modificare l'albero del documento HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Unire HTML con Json in .NET con Aspose.HTML](/html/it/net/html-document-manipulation/merge-html-with-json/)
+- [Unire HTML con XML in .NET con Aspose.HTML](/html/it/net/html-document-manipulation/merge-html-with-xml/)
+- [Come modificare l'albero del documento HTML in Aspose.HTML per Java](/html/it/java/editing-html-documents/edit-html-document-tree/)

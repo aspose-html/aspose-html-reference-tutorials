@@ -288,6 +288,6 @@ if __name__ == "__main__":
 
 ## 関連チュートリアル
 
-- [Aspose.HTML を使用した HTML から PDF への変換 – 完全操作ガイド](/html/english/)
-- [Java で HTML を PDF に変換する方法 – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [.NET で Aspose.HTML を使用して HTML を PDF に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML を使用した HTML から PDF への変換 – 完全操作ガイド](/html/ja/)
+- [Java で HTML を PDF に変換する方法 – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [.NET で Aspose.HTML を使用して HTML を PDF に変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf/)

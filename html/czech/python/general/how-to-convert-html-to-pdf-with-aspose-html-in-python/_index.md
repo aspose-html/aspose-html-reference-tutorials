@@ -191,6 +191,6 @@ Prozkoumání těchto oblastí rozšiřuje vaše znalosti workflow **html to pdf
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod HTML na PDF pomocí Aspose.HTML – Kompletní krok‑za‑krokem průvodce](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Převod HTML na PDF pomocí Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
-- [Převod HTML na PDF v .NET pomocí Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Převod HTML na PDF pomocí Aspose.HTML – Kompletní krok‑za‑krokem průvodce](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Převod HTML na PDF pomocí Aspose.HTML – Kompletní průvodce manipulací](/html/cs/)
+- [Převod HTML na PDF v .NET pomocí Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf/)

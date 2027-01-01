@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Python を使って id で要素を取得し、HTML の背景色を変更し、HTML テキストを読み取り、HTML 属性を設定する方法を学びましょう。ステップバイステップのチュートリアルです。
-draft: false
 keywords:
 - get element by id
 - change background colour html
@@ -270,6 +270,6 @@ if __name__ == "__main__":
 
 ## What Should You Learn Next?
 
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/ja/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Query HTML in Java – Complete Tutorial](/html/ja/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)

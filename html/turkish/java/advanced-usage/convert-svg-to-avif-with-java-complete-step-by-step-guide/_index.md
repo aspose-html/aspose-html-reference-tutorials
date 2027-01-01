@@ -265,6 +265,6 @@ Herhangi bir sorunla karşılaşırsanız veya akıllı bir optimizasyon keşfed
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [svg to png java – Aspose.HTML for Java ile SVG'yi Görsele Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Aspose.HTML for Java ile SVG'yi XPS'e Nasıl Dönüştürülür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [html'yi webp'ye Dönüştür – Aspose.HTML ile Tam Java Kılavuzu](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
+- [svg to png java – Aspose.HTML for Java ile SVG'yi Görsele Dönüştür](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Aspose.HTML for Java ile SVG'yi XPS'e Nasıl Dönüştürülür](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [html'yi webp'ye Dönüştür – Aspose.HTML ile Tam Java Kılavuzu](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)

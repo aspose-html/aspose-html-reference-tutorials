@@ -202,6 +202,6 @@ Có câu hỏi nào khác hoặc trang nào vẫn làm tràn bộ nhớ? Hãy đ
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-- [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
-- [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
+- [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/vi/java/message-handling-networking/network-timeout/)
+- [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/vi/java/configuring-environment/configure-runtime-service/)
+- [How to Set Charset in Aspose.HTML for Java](/html/vi/java/configuring-environment/set-character-set/)

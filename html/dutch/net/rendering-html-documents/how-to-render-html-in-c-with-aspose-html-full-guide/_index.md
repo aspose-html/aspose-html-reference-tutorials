@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Hoe HTML te renderen in C# met Aspose.Html. Leer HTML en CSS te verwerken,
   HTML op te slaan, HTML naar een stream te converteren en een HTML-document te laden
   in .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -288,6 +288,6 @@ namespace HtmlRenderDemo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML opslaan met Aspose.Html – Complete C#‑gids](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Hoe Aspose gebruiken om HTML naar PNG te renderen in C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Hoe Aspose gebruiken om HTML naar PNG te renderen – Stapsgewijze gids](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hoe HTML opslaan met Aspose.Html – Complete C#‑gids](/html/nl/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Hoe Aspose gebruiken om HTML naar PNG te renderen in C#](/html/nl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Hoe Aspose gebruiken om HTML naar PNG te renderen – Stapsgewijze gids](/html/nl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

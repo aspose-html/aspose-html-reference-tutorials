@@ -198,6 +198,6 @@ Känn dig fri att experimentera med styling, lägga till sidhuvuden/sidfötter e
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/sv/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/sv/java/advanced-usage/css-extensions-adding-title-page-number/)

@@ -247,6 +247,6 @@ Second rect width: 200
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [select element by class in Java – Complete How‑To Guide](/html/ar/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/ar/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-svg-to-xps/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: C#'ta HTML görüntü işleme için antialiasing nasıl etkinleştirilir? Aspose.HTML
   ile yüksek kaliteli görüntü işleme öğrenin ve birkaç adımda HTML'yi görüntüye dönüştürün.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -171,6 +171,6 @@ Aşağıda, yeni bir console‑app projesine kopyalayıp hemen çalıştırabile
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C# ile html'yi bir görüntüye render etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
-- [HTML'den Görüntü Öğreticisi – C# ile HTML'yi PNG'ye render et](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Aspose'u Kullanarak HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [C# ile html'yi bir görüntüye render etme – Tam Kılavuz](/html/tr/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
+- [HTML'den Görüntü Öğreticisi – C# ile HTML'yi PNG'ye render et](/html/tr/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Aspose'u Kullanarak HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

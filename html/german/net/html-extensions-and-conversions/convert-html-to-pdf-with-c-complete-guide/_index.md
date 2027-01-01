@@ -245,6 +245,6 @@ Was kommt als Nächstes? Versuchen Sie folgendes hinzuzufügen:
 
 ## Verwandte Tutorials
 
-- [HTML zu PDF in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [EPUB zu PDF in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [SVG zu PDF in .NET mit Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [HTML zu PDF in .NET mit Aspose.HTML](/html/de/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [EPUB zu PDF in .NET mit Aspose.HTML](/html/de/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [SVG zu PDF in .NET mit Aspose.HTML](/html/de/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

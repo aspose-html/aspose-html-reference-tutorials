@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: HTMLリソースの読み込みを制御するために ResourceHandlingOptions インスタンスを作成します。リソースの深さを制限し、カスタムオプションで
   HTMLDocument をロードする方法を学びましょう。
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth
@@ -162,6 +162,6 @@ if __name__ == "__main__":
 
 ## What Should You Learn Next?
 
-- [C# で文字列から HTML を作成 – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [.NET でストリームプロバイダーを作成 – Aspose.HTML を使用](/html/english/net/advanced-features/create-stream-provider/)
+- [C# で文字列から HTML を作成 – カスタムリソースハンドラガイド](/html/ja/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [.NET でストリームプロバイダーを作成 – Aspose.HTML を使用](/html/ja/net/advanced-features/create-stream-provider/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: วิธีแปลงไฟล์ HTML เป็น PDF ใน C# ด้วย Aspose.PDF เรียนรู้การแปลงเป็นชุด
   ตัวเลือก PDF และสร้าง PDF จากเอกสาร HTML พร้อมตัวอย่างโค้ดที่ชัดเจน
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -303,6 +303,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณเอง.
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/th/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/th/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Convert SVG to PDF in .NET with Aspose.HTML](/html/th/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

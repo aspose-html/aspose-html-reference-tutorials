@@ -171,6 +171,6 @@ public class DomManipulation {
 
 تغطي الدروس التالية مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن شيفرات عمل كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء عنصر HTML جديد باستخدام جافا – دليل Aspose.HTML الكامل](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-- [إرفاق عنصر فرعي إلى الجسم في جافا – درس Aspose.HTML الكامل](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
-- [إرفاق عنصر إلى الجسم باستخدام Aspose.HTML for Java مع مراقب تعديل DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [إنشاء عنصر HTML جديد باستخدام جافا – دليل Aspose.HTML الكامل](/html/ar/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [إرفاق عنصر فرعي إلى الجسم في جافا – درس Aspose.HTML الكامل](/html/ar/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
+- [إرفاق عنصر إلى الجسم باستخدام Aspose.HTML for Java مع مراقب تعديل DOM](/html/ar/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

@@ -222,6 +222,6 @@ Got questions about **how to export SVG files** in a different environment, or n
 
 ## Kapcsolódó oktatóanyagok
 
-- [SVG konvertálása képpé .NET-ben az Aspose.HTML segítségével](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [SVG konvertálása PDF-re .NET-ben az Aspose.HTML segítségével](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [SVG dokumentumok létrehozása és kezelése Aspose.HTML Java-ban](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [SVG konvertálása képpé .NET-ben az Aspose.HTML segítségével](/html/hu/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [SVG konvertálása PDF-re .NET-ben az Aspose.HTML segítségével](/html/hu/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [SVG dokumentumok létrehozása és kezelése Aspose.HTML Java-ban](/html/hu/java/creating-managing-html-documents/create-manage-svg-documents/)

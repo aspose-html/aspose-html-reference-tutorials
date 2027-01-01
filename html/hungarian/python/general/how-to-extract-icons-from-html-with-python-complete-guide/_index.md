@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Hogyan lehet ikonokat kinyerni egy HTML-fájlból Python segítségével.
   Tanulja meg, hogyan olvasson be HTML-fájlt Pythonban, hogyan elemezze a HTML-dokumentumot,
   és hogyan nyerje ki a href attribútumot a favicon URL-ek megszerzéséhez.
-draft: false
 keywords:
 - how to extract icons
 - read html file python
@@ -237,6 +237,6 @@ Nyugodtan kísérletezz, és ha bármilyen furcsasággal találkozol, hagyj egy 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan kérdezzünk le HTML‑t Java‑ban – Teljes útmutató](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Hogyan szerkesszük a HTML‑dokumentum fát Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [HTML‑dokumentum mentése fájlba Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Hogyan kérdezzünk le HTML‑t Java‑ban – Teljes útmutató](/html/hu/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Hogyan szerkesszük a HTML‑dokumentum fát Aspose.HTML for Java‑ban](/html/hu/java/editing-html-documents/edit-html-document-tree/)
+- [HTML‑dokumentum mentése fájlba Aspose.HTML for Java‑ban](/html/hu/java/saving-html-documents/save-html-to-file/)

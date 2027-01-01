@@ -333,6 +333,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณเอง.
 
-- [บันทึก HTML เป็น ZIP – คู่มือ C# ฉบับสมบูรณ์](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [บันทึก HTML ไปเป็น ZIP ใน C# – ตัวอย่าง In‑Memory ฉบับสมบูรณ์](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [บันทึก HTML เป็น ZIP – คู่มือ C# ฉบับสมบูรณ์](/html/th/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/th/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [บันทึก HTML ไปเป็น ZIP ใน C# – ตัวอย่าง In‑Memory ฉบับสมบูรณ์](/html/th/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

@@ -255,6 +255,6 @@ Acabamos de recorrer **cómo exportar html** a un archivo Markdown ordenado usan
 
 ## ¿Qué Deberías Aprender Después?
 
-- [Convertir HTML a Markdown en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Convertir HTML a Markdown en Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Cómo Convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convertir HTML a Markdown en .NET con Aspose.HTML](/html/es/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Convertir HTML a Markdown en Aspose.HTML para Java](/html/es/java/saving-html-documents/convert-html-to-markdown/)
+- [Cómo Convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)

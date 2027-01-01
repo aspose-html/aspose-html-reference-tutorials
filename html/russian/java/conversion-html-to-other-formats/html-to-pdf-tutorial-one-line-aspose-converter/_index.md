@@ -236,6 +236,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/ru/java/configuring-environment/)
+- [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/ru/java/message-handling-networking/web-request-execution/)

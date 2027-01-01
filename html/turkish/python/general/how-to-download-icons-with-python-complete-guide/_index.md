@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Python kullanarak simgeleri nasıl indireceğinizi öğrenin. Tek bir öğreticide
   ayrıca favicon nasıl çıkarılır, HTML belgesi Python ile nasıl okunur ve ikili dosya
   Python ile nasıl yazılır konularını da ele alacağız.
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon
@@ -236,6 +236,6 @@ Sorularınız mı var ya da ilginç bir kullanım senaryosu paylaşmak mı istiy
 
 ## What Should You Learn Next?
 
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/tr/java/editing-html-documents/edit-html-document-tree/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

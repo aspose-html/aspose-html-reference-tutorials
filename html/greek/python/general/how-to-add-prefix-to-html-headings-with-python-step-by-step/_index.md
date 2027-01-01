@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Πώς να προσθέσετε πρόθεμα σε επικεφαλίδες HTML χρησιμοποιώντας Python.
   Μάθετε πώς να επιλέγετε πολλαπλές επικεφαλίδες, να αλλάζετε τους τίτλους HTML και
   να αποθηκεύετε το τροποποιημένο HTML αποδοτικά.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings
@@ -262,6 +262,6 @@ for html_path in source_dir.glob("*.html"):
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/el/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/el/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Query HTML in Java – Complete Tutorial](/html/el/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

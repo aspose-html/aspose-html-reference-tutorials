@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: Renderize HTML em PNG em Java rapidamente emulando um dispositivo móvel.
   Aprenda como definir o tamanho da viewport, definir o user agent e converter HTML
   em imagem com Aspose.HTML.
-draft: false
 keywords:
 - render html to png
 - convert html to image

@@ -221,6 +221,6 @@ Selamat coding, dan nikmati peningkatan performa dari **penanganan sumber daya k
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/id/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/id/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/id/net/html-document-manipulation/load-html-using-url/)

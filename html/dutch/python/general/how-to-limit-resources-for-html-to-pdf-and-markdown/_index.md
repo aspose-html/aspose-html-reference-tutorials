@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Hoe bronnen te beperken tijdens het converteren van HTML naar PDF of
   Markdown. Leer PDF te exporteren, links uit HTML te extraheren en de diepte van
   bronnen te beheren.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -180,6 +180,6 @@ Verken vervolgens geavanceerde functies zoals **custom CSS injection**, **waterm
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML naar PDF te converteren Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hoe Aspose.HTML te gebruiken om lettertypen te configureren voor HTML‑naar‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Hoe HTML naar MHTML te converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Hoe HTML naar PDF te converteren Java – Met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hoe Aspose.HTML te gebruiken om lettertypen te configureren voor HTML‑naar‑PDF Java](/html/nl/java/configuring-environment/configure-fonts/)
+- [Hoe HTML naar MHTML te converteren met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

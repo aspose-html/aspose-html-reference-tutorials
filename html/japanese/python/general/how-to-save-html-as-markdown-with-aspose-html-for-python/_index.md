@@ -250,6 +250,6 @@ for script in doc.select_nodes("//script"):
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するテーマを深く掘り下げたものです。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、追加の API 機能を習得したり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET 用 Aspose.HTML で HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Java で Markdown を HTML に変換 – Aspose.HTML を使用](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java で HTML を Markdown に変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET 用 Aspose.HTML で HTML を Markdown に変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Java で Markdown を HTML に変換 – Aspose.HTML を使用](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)

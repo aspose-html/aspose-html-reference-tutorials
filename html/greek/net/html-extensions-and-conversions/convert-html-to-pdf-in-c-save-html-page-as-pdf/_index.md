@@ -251,6 +251,6 @@ class Program
 
 ## Σχετικά Μαθήματα
 
-- [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Μετατροπή EPUB σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/english/)
+- [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/el/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Μετατροπή EPUB σε PDF σε .NET με Aspose.HTML](/html/el/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/el/)

@@ -218,6 +218,6 @@ Nyní víte, jak převést SVG na PNG v Pythonu pomocí Aspose.HTML. Tutoriál p
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [svg to png java – Převod SVG na obrázek pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Create PNG from SVG in Java – Kompletní průvodce krok za krokem](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
+- [svg to png java – Převod SVG na obrázek pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/cs/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Create PNG from SVG in Java – Kompletní průvodce krok za krokem](/html/cs/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)

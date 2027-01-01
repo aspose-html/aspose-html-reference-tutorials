@@ -257,6 +257,6 @@ Tiếp theo? Hãy thử thay thế CSS nội tuyến bằng một
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, hoạt động kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo HTML từ Chuỗi trong C# – Hướng dẫn Trình xử lý Tài nguyên Tùy chỉnh](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Tạo Tài liệu HTML với Văn bản Định dạng và Xuất ra PDF – Hướng dẫn Toàn diện](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Tạo PDF từ HTML – Hướng dẫn C# Từng Bước](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Tạo HTML từ Chuỗi trong C# – Hướng dẫn Trình xử lý Tài nguyên Tùy chỉnh](/html/vi/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Tạo Tài liệu HTML với Văn bản Định dạng và Xuất ra PDF – Hướng dẫn Toàn diện](/html/vi/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Tạo PDF từ HTML – Hướng dẫn C# Từng Bước](/html/vi/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

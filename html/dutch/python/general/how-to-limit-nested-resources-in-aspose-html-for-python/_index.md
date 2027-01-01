@@ -227,6 +227,6 @@ Voel je vrij om met verschillende diepte‑waarden te experimenteren en deel je 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Aangepaste resource‑handler in Aspose HTML – Opslaan naar stream‑gids](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Hoe JavaScript te sandboxen – Complete Aspose.HTML‑gids](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [HTML renderen naar PDF met Aspose.HTML – Stapsgewijze gids](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Aangepaste resource‑handler in Aspose HTML – Opslaan naar stream‑gids](/html/nl/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Hoe JavaScript te sandboxen – Complete Aspose.HTML‑gids](/html/nl/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [HTML renderen naar PDF met Aspose.HTML – Stapsgewijze gids](/html/nl/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

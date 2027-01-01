@@ -175,6 +175,6 @@ Nyugodtan módosítsd a példát, illeszd be egy nagyobb web‑generálási foly
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan kombináljunk betűtípusokat programozott módon C#‑ban – Lépésről‑lépésre útmutató](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML‑ben Java‑hoz](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Hogyan ágyazzunk be betűtípust EPUB‑ból PDF‑be Java‑ban](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Hogyan kombináljunk betűtípusokat programozott módon C#‑ban – Lépésről‑lépésre útmutató](/html/hu/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML‑ben Java‑hoz](/html/hu/java/configuring-environment/set-user-style-sheet/)
+- [Hogyan ágyazzunk be betűtípust EPUB‑ból PDF‑be Java‑ban](/html/hu/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

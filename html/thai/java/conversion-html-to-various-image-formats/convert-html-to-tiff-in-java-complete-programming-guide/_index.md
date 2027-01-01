@@ -170,6 +170,6 @@ Aspose.HTML จะ resolve URL แบบ relative ตามไดเรกทอ
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [svg to png java – แปลง SVG เป็นภาพด้วย Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [แปลง EPUB เป็นภาพด้วย Aspose.HTML for Java – ตั้งค่าขนาดหน้ากำหนดเอง](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-- [แปลง EPUB เป็น TIFF คุณภาพสูงด้วย Aspose.HTML for Java](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
+- [svg to png java – แปลง SVG เป็นภาพด้วย Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [แปลง EPUB เป็นภาพด้วย Aspose.HTML for Java – ตั้งค่าขนาดหน้ากำหนดเอง](/html/th/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [แปลง EPUB เป็น TIFF คุณภาพสูงด้วย Aspose.HTML for Java](/html/th/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)

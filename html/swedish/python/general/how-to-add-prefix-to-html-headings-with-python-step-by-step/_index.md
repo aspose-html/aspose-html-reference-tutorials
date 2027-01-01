@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Hur man lägger till ett prefix till HTML‑rubriker med Python. Lär dig
   att välja flera rubriker, ändra HTML‑titlar och spara den modifierade HTML‑koden
   effektivt.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings
@@ -262,6 +262,6 @@ Nästa steg? Prova att lägga till tidsstämplar istället för en statisk tagg,
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/sv/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/sv/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Query HTML in Java – Complete Tutorial](/html/sv/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

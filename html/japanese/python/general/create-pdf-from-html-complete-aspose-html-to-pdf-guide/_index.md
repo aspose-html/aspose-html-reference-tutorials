@@ -263,6 +263,6 @@ python full_example.py
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java を使用して HTML から PDF を作成 – サンドボックス](/html/english/java/configuring-environment/implement-sandboxing/)
-- [HTML から PDF を作成 – Aspose.HTML for Java でユーザースタイルシートを設定](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java を使用して HTML から PDF を作成 – サンドボックス](/html/ja/java/configuring-environment/implement-sandboxing/)
+- [HTML から PDF を作成 – Aspose.HTML for Java でユーザースタイルシートを設定](/html/ja/java/configuring-environment/set-user-style-sheet/)

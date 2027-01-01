@@ -243,6 +243,6 @@ Chúc lập trình vui vẻ, và mong các PDF của bạn luôn hiển thị ch
 
 ## Hướng dẫn liên quan
 
-- [Cách sử dụng Aspose.HTML để cấu hình phông chữ cho HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Cách đặt Timeout – Quản lý thời gian chờ mạng trong Aspose.HTML cho Java](/html/english/java/message-handling-networking/network-timeout/)
-- [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cách sử dụng Aspose.HTML để cấu hình phông chữ cho HTML‑to‑PDF Java](/html/vi/java/configuring-environment/configure-fonts/)
+- [Cách đặt Timeout – Quản lý thời gian chờ mạng trong Aspose.HTML cho Java](/html/vi/java/message-handling-networking/network-timeout/)
+- [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)

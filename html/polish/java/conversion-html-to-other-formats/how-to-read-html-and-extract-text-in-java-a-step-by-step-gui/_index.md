@@ -300,6 +300,6 @@ Konsola wyświetla zarówno proste wyodrębnienie, jak i szczegółowe
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać XPath w Javie – Czytaj HTML i wyodrębniaj tekst](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-- [Jak parsować HTML w Javie – Wyodrębniaj tekst z artykułów HTML](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Wyodrębnianie tekstu z HTML w Javie – Kompletny przewodnik krok po kroku](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
+- [Jak używać XPath w Javie – Czytaj HTML i wyodrębniaj tekst](/html/pl/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [Jak parsować HTML w Javie – Wyodrębniaj tekst z artykułów HTML](/html/pl/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Wyodrębnianie tekstu z HTML w Javie – Kompletny przewodnik krok po kroku](/html/pl/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)

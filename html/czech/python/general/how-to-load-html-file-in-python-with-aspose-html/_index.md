@@ -190,6 +190,6 @@ Dále prozkoumejte pokročilá témata, jako je stylování CSS během konverze 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
-- [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/cs/)
+- [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)

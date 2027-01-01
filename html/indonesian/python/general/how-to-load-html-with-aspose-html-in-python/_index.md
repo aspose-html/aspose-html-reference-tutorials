@@ -266,6 +266,6 @@ Dalam tutorial ini kami membahas **cara memuat html** menggunakan **Aspose.HTML 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [How to Parse HTML Java – Load, Query & Count Elements](/html/id/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/id/java/editing-html-documents/edit-html-document-tree/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/id/java/creating-managing-html-documents/handle-document-load-events/)

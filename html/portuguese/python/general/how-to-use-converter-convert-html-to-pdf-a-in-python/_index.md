@@ -221,6 +221,6 @@ Essa linha mostra como é fácil **convert web page pdf/a** sem baixar a página
 
 Agora que você dominou o básico, pode explorar:
 
-- [Converter HTML para PDF com Aspose.HTML – Guia Completo de Manipulação](/html/english/)
-- [Como Converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Como Usar Aspose.HTML para Configurar Fontes para HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Converter HTML para PDF com Aspose.HTML – Guia Completo de Manipulação](/html/pt/)
+- [Como Converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/pt/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Como Usar Aspose.HTML para Configurar Fontes para HTML‑to‑PDF Java](/html/pt/java/configuring-environment/configure-fonts/)

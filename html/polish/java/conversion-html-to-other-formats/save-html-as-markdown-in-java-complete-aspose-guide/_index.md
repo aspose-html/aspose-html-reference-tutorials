@@ -262,6 +262,6 @@ Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz, sforkuj p
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Markdown do HTML Java — konwersja przy użyciu Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Konwertuj HTML do Markdown w .NET przy użyciu Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Konwertuj HTML na Markdown w Aspose.HTML dla Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown do HTML Java — konwersja przy użyciu Aspose.HTML](/html/pl/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Konwertuj HTML do Markdown w .NET przy użyciu Aspose.HTML](/html/pl/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Konwertuj HTML na Markdown w Aspose.HTML dla Java](/html/pl/java/saving-html-documents/convert-html-to-markdown/)

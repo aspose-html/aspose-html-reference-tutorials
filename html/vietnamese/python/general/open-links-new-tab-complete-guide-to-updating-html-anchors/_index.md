@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Mở liên kết trong tab mới bằng Python – học cách thêm `target="_blank"`,
   thay đổi mục tiêu liên kết, sử dụng bộ chọn chứa thuộc tính, và lưu HTML đã chỉnh
   sửa một cách dễ dàng.
-draft: false
 keywords:
 - open links new tab
 - add target blank
@@ -259,5 +259,5 @@ Bạn cứ thoải mái để lại bình luận nếu gặp bất kỳ vấn đ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Chỉnh Sửa HTML Bằng Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cách Chỉnh Sửa HTML Bằng Aspose.HTML cho Java](/html/vi/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/add-inline-css-html-documents/)

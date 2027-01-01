@@ -257,6 +257,6 @@ Sırada ne? Satır içi CSS'i başka bir şeyle değiştirmeyi deneyin.
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#’ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Rehberi](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Stil Verilmiş Metinle HTML Belgesi Oluşturma ve PDF’ye Dışa Aktarma – Tam Rehber](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [HTML’den PDF Oluşturma – C# Adım Adım Rehberi](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [C#’ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Rehberi](/html/tr/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Stil Verilmiş Metinle HTML Belgesi Oluşturma ve PDF’ye Dışa Aktarma – Tam Rehber](/html/tr/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [HTML’den PDF Oluşturma – C# Adım Adım Rehberi](/html/tr/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

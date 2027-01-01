@@ -212,6 +212,6 @@ foreach (var htmlFile in Directory.GetFiles(inputFolder, "*.html"))
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML から画像へのチュートリアル – C# で HTML を PNG にレンダリング](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Aspose.Html で HTML から PNG を作成する – ステップバイステップガイド](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
+- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML から画像へのチュートリアル – C# で HTML を PNG にレンダリング](/html/ja/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Aspose.Html で HTML から PNG を作成する – ステップバイステップガイド](/html/ja/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)

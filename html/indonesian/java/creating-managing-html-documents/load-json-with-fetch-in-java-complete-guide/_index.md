@@ -277,6 +277,6 @@ Selamat coding, dan jangan ragu meninggalkan komentar jika Anda menemui kendala!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [How to Run JavaScript in Java – Complete Guide](/html/id/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [How to Query HTML in Java – Complete Tutorial](/html/id/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Load HTML Documents from URL in Aspose.HTML for Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-url/)

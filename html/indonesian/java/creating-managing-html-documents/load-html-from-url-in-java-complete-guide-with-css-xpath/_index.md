@@ -291,6 +291,6 @@ Silakan sesuaikan selector‑selectornya
 
 Tutorial berikut mencakup topik‑topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/id/java/creating-managing-html-documents/handle-document-load-events/)

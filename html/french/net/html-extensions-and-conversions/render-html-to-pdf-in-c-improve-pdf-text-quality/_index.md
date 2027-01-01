@@ -241,6 +241,6 @@ R : Pour le HTML multi‑pages, la bibliothèque pagine automatiquement. Cepen
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un document HTML avec texte stylisé et l’exporter en PDF – Guide complet](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Convertir HTML en PDF avec Aspose.HTML – Guide complet de manipulation](/html/english/)
-- [Comment convertir HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Créer un document HTML avec texte stylisé et l’exporter en PDF – Guide complet](/html/fr/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Convertir HTML en PDF avec Aspose.HTML – Guide complet de manipulation](/html/fr/)
+- [Comment convertir HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

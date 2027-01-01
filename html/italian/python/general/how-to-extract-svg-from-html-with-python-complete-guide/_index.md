@@ -258,6 +258,6 @@ Ognuno di questi argomenti tocca le nostre parole chiave secondarie—**read HTM
 
 ## Cosa dovresti imparare dopo?
 
-- [Salva documento SVG in Aspose.HTML per Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Come convertire SVG in XPS con Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Renderizzare un documento SVG in formato PNG in .NET con Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Salva documento SVG in Aspose.HTML per Java](/html/it/java/saving-html-documents/save-svg-document/)
+- [Come convertire SVG in XPS con Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Renderizzare un documento SVG in formato PNG in .NET con Aspose.HTML](/html/it/net/rendering-html-documents/render-svg-doc-as-png/)

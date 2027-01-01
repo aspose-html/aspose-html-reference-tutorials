@@ -229,6 +229,6 @@ Fühlen Sie sich frei, mit anderen Rendering‑Optionen zu experimentieren, wie 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man HTML zu PNG mit Aspose rendert – Vollständige Anleitung](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Wie man HTML zu PNG rendert – Vollständige Schritt‑für‑Schritt‑Anleitung](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-- [Wie man DPI beim Konvertieren von HTML zu PNG festlegt – Vollständige Anleitung](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
+- [Wie man HTML zu PNG mit Aspose rendert – Vollständige Anleitung](/html/de/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Wie man HTML zu PNG rendert – Vollständige Schritt‑für‑Schritt‑Anleitung](/html/de/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [Wie man DPI beim Konvertieren von HTML zu PNG festlegt – Vollständige Anleitung](/html/de/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)

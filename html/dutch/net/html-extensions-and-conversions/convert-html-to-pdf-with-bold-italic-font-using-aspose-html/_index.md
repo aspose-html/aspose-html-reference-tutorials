@@ -228,6 +228,6 @@ Vanaf hier kun je extra aanpassingen verkennen—zoals aangepaste lettertypen in
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML naar PDF converteren in Java – Complete gids met lettertype‑insluiting](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [HTML naar PDF converteren in Java – PDF-pagina‑grootte, resolutie instellen en HTML opslaan](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [Hoe Aspose te gebruiken – HTML batch‑converteren naar PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [HTML naar PDF converteren in Java – Complete gids met lettertype‑insluiting](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [HTML naar PDF converteren in Java – PDF-pagina‑grootte, resolutie instellen en HTML opslaan](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [Hoe Aspose te gebruiken – HTML batch‑converteren naar PDF in Java](/html/nl/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Pelajari cara merasterkan SVG di Python dan mengonversi SVG ke PNG dengan
   skrip sederhana menggunakan CairoSVG. Simpan SVG sebagai PNG dalam hitungan detik.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,6 +222,6 @@ Menjalankan `python svg_to_png
 
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to Rasterize SVG in Python – Complete Guide](/html/english/python/general/how-to-rasterize-svg-in-python-complete-guide/)
-- [Convert SVG to PNG in Python – High‑Resolution Export Guide](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
-- [Create SVG Document in Python – Convert SVG to PNG Guide](/html/english/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)
+- [How to Rasterize SVG in Python – Complete Guide](/html/id/python/general/how-to-rasterize-svg-in-python-complete-guide/)
+- [Convert SVG to PNG in Python – High‑Resolution Export Guide](/html/id/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
+- [Create SVG Document in Python – Convert SVG to PNG Guide](/html/id/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)

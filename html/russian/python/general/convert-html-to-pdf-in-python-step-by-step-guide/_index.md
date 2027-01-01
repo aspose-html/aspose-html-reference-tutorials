@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Конвертировать HTML в PDF на Python с полным примером. Узнайте, как генерировать
   PDF из HTML, сохранять HTML как PDF и обрабатывать типичные граничные случаи.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -241,6 +241,6 @@ OPTIONS = {
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы реализации в собственных проектах.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/ru/java/advanced-usage/css-extensions-adding-title-page-number/)

@@ -252,6 +252,6 @@ HTML이 다르면, 출력은 선택자와 일치하는 실제 링크와 단락�
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.HTML for Java에서 URL로 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Aspose.HTML for Java에서 스트림으로 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Aspose.HTML for Java에서 파일로 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for Java에서 URL로 HTML 문서 로드](/html/ko/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Aspose.HTML for Java에서 스트림으로 HTML 문서 로드](/html/ko/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Aspose.HTML for Java에서 파일로 HTML 문서 로드](/html/ko/java/creating-managing-html-documents/load-html-documents-from-file/)

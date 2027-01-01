@@ -210,6 +210,6 @@ All conversions completed successfully.
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索项目中的替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/zh/java/configuring-environment/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/zh/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/zh/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

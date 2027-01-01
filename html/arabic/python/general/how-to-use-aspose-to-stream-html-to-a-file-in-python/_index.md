@@ -185,6 +185,6 @@ Streaming complete: YOUR_DIRECTORY/input.html → YOUR_DIRECTORY/output.html
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Enable Streaming in Aspose HTML for Python – Complete Guide](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
-- [How to Use SaveOptions in Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
-- [how to load license in Aspose.HTML Python – Complete Step‑by‑Step Guide](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [How to Enable Streaming in Aspose HTML for Python – Complete Guide](/html/ar/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
+- [How to Use SaveOptions in Aspose.HTML (Python)](/html/ar/python/general/how-to-use-saveoptions-in-aspose-html-python/)
+- [how to load license in Aspose.HTML Python – Complete Step‑by‑Step Guide](/html/ar/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)

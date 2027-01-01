@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Utwórz dokument PDF/A‑2b przy użyciu Aspose HTML for Java. Dowiedz się,
   jak krok po kroku konwertować HTML na zgodny PDF/A‑2b w ciągu kilku minut.
-draft: false
 keywords:
 - create pdf/a-2b document
 - aspose html for java
@@ -236,6 +236,6 @@ public class HtmlToPdfA2b {
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z instrukcjami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Utwórz PDF z HTML – ustaw arkusz stylów użytkownika w Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Utwórz PDF z HTML przy użyciu Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
+- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML for Java](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Utwórz PDF z HTML – ustaw arkusz stylów użytkownika w Aspose.HTML for Java](/html/pl/java/configuring-environment/set-user-style-sheet/)
+- [Utwórz PDF z HTML przy użyciu Aspose.HTML for Java – Sandbox](/html/pl/java/configuring-environment/implement-sandboxing/)

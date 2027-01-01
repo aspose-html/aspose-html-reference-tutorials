@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Abrir enlaces en una nueva pestaña usando Python – aprende cómo agregar
   target="_blank", cambiar el objetivo del enlace, usar el selector de atributo contiene
   y guardar el HTML modificado sin esfuerzo.
-draft: false
 keywords:
 - open links new tab
 - add target blank
@@ -260,5 +260,5 @@ No dudes en dejar un comentario si encuentras alguna anomalía, o compartir cóm
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo editar HTML usando Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cómo editar HTML usando Aspose.HTML para Java](/html/es/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/add-inline-css-html-documents/)

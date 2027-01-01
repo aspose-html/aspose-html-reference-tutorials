@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: Μάθετε πώς να δημιουργήσετε ένα έγγραφο SVG, να προσθέσετε έναν κύκλο
   και να αποθηκεύσετε γρήγορα το αρχείο SVG. Εξάγετε το γραφικό ως SVG με λίγες γραμμές
   κώδικα Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -197,6 +197,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση Εγγράφου SVG στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Δημιουργία και Διαχείριση Εγγράφων SVG στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [svg σε png java – Μετατροπή SVG σε Εικόνα με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Αποθήκευση Εγγράφου SVG στο Aspose.HTML για Java](/html/el/java/saving-html-documents/save-svg-document/)
+- [Δημιουργία και Διαχείριση Εγγράφων SVG στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [svg σε png java – Μετατροπή SVG σε Εικόνα με Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-image/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Быстро загружайте HTML из файла в Python. Узнайте, как читать HTML‑файл
   с помощью Python, загружать HTML по URL и создавать htmldocument из строки в одном
   руководстве.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -198,6 +198,6 @@ print("String heading:", string_doc.find("h2").text)
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Load HTML Documents from URL in Aspose.HTML for Java](/html/ru/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/ru/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/ru/java/saving-html-documents/save-html-to-file/)

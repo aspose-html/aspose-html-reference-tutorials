@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Tanulja meg, hogyan konvertálhatja gyorsan a HTML-t PNG-re. Ez az útmutató
   a weboldal PNG-be exportálását és a HTML-fájl PNG-re konvertálását Python segítségével
   is bemutatja.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -292,6 +292,6 @@ Boldog kódolást, és élvezd a pixel‑tökéletes képernyőképeket!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása PNG-re – Teljes Python útmutató](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [HTML konvertálása PNG-re Pythonban – Teljes Streaming mentés útmutató](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [SVG konvertálása PNG-re Pythonban az Aspose.HTML használatával](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [HTML konvertálása PNG-re – Teljes Python útmutató](/html/hu/python/general/convert-html-to-png-complete-python-guide/)
+- [HTML konvertálása PNG-re Pythonban – Teljes Streaming mentés útmutató](/html/hu/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [SVG konvertálása PNG-re Pythonban az Aspose.HTML használatával](/html/hu/python/general/convert-svg-to-png-in-python-using-aspose-html/)

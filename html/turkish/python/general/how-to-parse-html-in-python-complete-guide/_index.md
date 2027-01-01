@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Python’da HTML’i hızlıca nasıl ayrıştırılır—HTML dosyasını yükle, CSS
   seçicisini kullan ve bir XPath contains örneğiyle href özniteliklerini çıkar.
-draft: false
 keywords:
 - how to parse html
 - get href attribute
@@ -245,6 +245,6 @@ Keyifli ayrıştırmalar, ve unutmayın—bu temelleri öğrendikten sonra HTML 
 
 ## İlgili Öğreticiler
 
-- [Aspose.HTML for Java’da Dosyadan HTML Belgelerini Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for Java’da HTML Belge Ağacını Düzenleme](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java’da HTML Belgelerine CSS – Satır İçi CSS Ekleme](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Aspose.HTML for Java’da Dosyadan HTML Belgelerini Yükleme](/html/tr/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for Java’da HTML Belge Ağacını Düzenleme](/html/tr/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java’da HTML Belgelerine CSS – Satır İçi CSS Ekleme](/html/tr/java/editing-html-documents/add-inline-css-html-documents/)

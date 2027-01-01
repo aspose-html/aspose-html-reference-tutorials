@@ -236,6 +236,6 @@ R : Non. Les ressources en ligne font partie du HTML original et sont toujours
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Comment ajouter un gestionnaire avec Aspose.HTML pour Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Gestion des données et des flux dans Aspose.HTML pour Java](/html/english/java/data-handling-stream-management/)
+- [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/fr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Comment ajouter un gestionnaire avec Aspose.HTML pour Java](/html/fr/java/message-handling-networking/custom-message-handler/)
+- [Gestion des données et des flux dans Aspose.HTML pour Java](/html/fr/java/data-handling-stream-management/)

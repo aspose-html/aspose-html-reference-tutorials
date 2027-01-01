@@ -233,6 +233,6 @@ Có câu hỏi hoặc muốn chia sẻ một mẹo thông minh? Để lại bìn
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển Đổi HTML Sang PDF Java – Cấu Hình Môi Trường trong Aspose.HTML](/html/english/java/configuring-environment/)
-- [Tạo PDF từ HTML – Đặt Bảng Kiểu Người Dùng trong Aspose.HTML cho Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Đặt Kích Thước Trang PDF - Chuyển Đổi HTML Sang PDF trong Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Chuyển Đổi HTML Sang PDF Java – Cấu Hình Môi Trường trong Aspose.HTML](/html/vi/java/configuring-environment/)
+- [Tạo PDF từ HTML – Đặt Bảng Kiểu Người Dùng trong Aspose.HTML cho Java](/html/vi/java/configuring-environment/set-user-style-sheet/)
+- [Đặt Kích Thước Trang PDF - Chuyển Đổi HTML Sang PDF trong Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

@@ -230,5 +230,5 @@ Bu öğreticiyi izleyerek Aspose.HTML kullanarak **HTML'yi Python'da PDF olarak 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [convert html to pdf python – büyük html'yi pdf'e dönüştür](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
-- [converter'ı nasıl kullanılır – HTML'yi PDF/A'ya Python'da dönüştür](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
+- [convert html to pdf python – büyük html'yi pdf'e dönüştür](/html/tr/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
+- [converter'ı nasıl kullanılır – HTML'yi PDF/A'ya Python'da dönüştür](/html/tr/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)

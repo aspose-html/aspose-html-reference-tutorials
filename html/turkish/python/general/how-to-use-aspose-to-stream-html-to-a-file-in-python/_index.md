@@ -189,6 +189,6 @@ Sonraki adım olarak, **stream html output**'u bulut depolamaya yönlendirme, ak
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, adım‑adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose HTML for Python’da Akışı Nasıl Etkinleştirirsiniz – Tam Kılavuz](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
-- [Aspose.HTML (Python) içinde SaveOptions Nasıl Kullanılır](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
-- [Aspose.HTML Python’da Lisans Nasıl Yüklenir – Tam Adım‑Adım Kılavuz](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Aspose HTML for Python’da Akışı Nasıl Etkinleştirirsiniz – Tam Kılavuz](/html/tr/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
+- [Aspose.HTML (Python) içinde SaveOptions Nasıl Kullanılır](/html/tr/python/general/how-to-use-saveoptions-in-aspose-html-python/)
+- [Aspose.HTML Python’da Lisans Nasıl Yüklenir – Tam Adım‑Adım Kılavuz](/html/tr/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)

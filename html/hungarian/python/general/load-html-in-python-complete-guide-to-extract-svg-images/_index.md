@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: HTML betöltése Pythonban SVG képek kinyeréséhez az oldaladról – lépésről
   lépésre kód, tippek és szélsőséges esetek kezelése.
-draft: false
 keywords:
 - load html python
 - extract svg images
@@ -234,6 +234,6 @@ Ha kinyitod a letöltési blokkot, a külső SVG
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [svg png java – SVG kép konvertálása Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [SVG konvertálása képpé .NET-ben az Aspose.HTML használatával](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Hogyan konvertáljuk az SVG-t XPS-re az Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [svg png java – SVG kép konvertálása Aspose.HTML for Java segítségével](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [SVG konvertálása képpé .NET-ben az Aspose.HTML használatával](/html/hu/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Hogyan konvertáljuk az SVG-t XPS-re az Aspose.HTML for Java segítségével](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-xps/)

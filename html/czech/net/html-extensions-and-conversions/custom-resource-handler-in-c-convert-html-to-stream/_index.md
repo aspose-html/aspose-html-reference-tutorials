@@ -246,6 +246,6 @@ Soubor `output.html` bude obsahovat původní markup; externí CSS a obrázek by
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního Resource Handleru](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Vytvořit HTML ze stringu v C# – Průvodce vlastním Resource Handlerem](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
+- [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního Resource Handleru](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Vytvořit HTML ze stringu v C# – Průvodce vlastním Resource Handlerem](/html/cs/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/cs/)

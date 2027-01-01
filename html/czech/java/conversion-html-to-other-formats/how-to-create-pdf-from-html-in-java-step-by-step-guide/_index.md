@@ -290,6 +290,6 @@ Odtud můžete zkoumat pokročilá témata, jako je **convert html to pdf** s vl
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Vytvořit PDF z HTML v Javě – Kompletní průvodce krok za krokem](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [html to pdf tutoriál: Převést HTML na PDF v Javě jedním řádkem](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+- [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Vytvořit PDF z HTML v Javě – Kompletní průvodce krok za krokem](/html/cs/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [html to pdf tutoriál: Převést HTML na PDF v Javě jedním řádkem](/html/cs/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Top-Level‑Await‑Beispiel, das await‑Delay in JavaScript, eine Inkrement‑Zähler‑Klasse
   und öffentliche Klassenfelder in JavaScript in einer Live‑Demo zeigt.
-draft: false
 keywords:
 - top level await example
 - await delay javascript

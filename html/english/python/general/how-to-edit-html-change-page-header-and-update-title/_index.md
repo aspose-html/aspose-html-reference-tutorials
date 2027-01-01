@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: How to edit HTML quickly by finding element by id to change page header,
   update HTML title, and change HTML text. Follow this step‑by‑step guide.
-draft: false
 keywords:
 - how to edit html
 - change page header
@@ -286,6 +286,6 @@ Give it a spin, tweak the parameters, and let the automation do the heavy liftin
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/java/editing-html-documents/edit-html-document-tree/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/java/editing-html-documents/add-inline-css-html-documents/)

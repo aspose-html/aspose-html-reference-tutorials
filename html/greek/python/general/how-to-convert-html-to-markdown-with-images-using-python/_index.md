@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Μάθετε πώς να μετατρέπετε γρήγορα το HTML σε markdown, να εξάγετε το
   HTML ως markdown και να διατηρείτε τις εικόνες ανέπαφες με ένα απλό script Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,6 +218,6 @@ Conversion complete! Markdown saved to: YOUR_DIRECTORY/page.md
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή HTML σε Markdown με Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Μετατροπή HTML σε Markdown με .NET και Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Μετατροπή HTML σε Markdown με Aspose.HTML για Java](/html/el/java/saving-html-documents/convert-html-to-markdown/)
+- [Μετατροπή HTML σε Markdown με .NET και Aspose.HTML](/html/el/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/el/java/conversion-html-to-other-formats/convert-markdown-to-html/)

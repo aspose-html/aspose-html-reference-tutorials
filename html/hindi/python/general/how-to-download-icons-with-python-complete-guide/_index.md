@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Python का उपयोग करके आइकॉन डाउनलोड करना सीखें। हम यह भी कवर करेंगे कि
   कैसे फ़ैविकॉन निकालें, Python में HTML दस्तावेज़ पढ़ें, और एक ही ट्यूटोरियल में
   Python में बाइनरी फ़ाइल लिखें।
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon
@@ -236,6 +236,6 @@ for index, href in enumerate(icon_hrefs):
 
 ## What Should You Learn Next?
 
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/hi/java/editing-html-documents/edit-html-document-tree/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/hi/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

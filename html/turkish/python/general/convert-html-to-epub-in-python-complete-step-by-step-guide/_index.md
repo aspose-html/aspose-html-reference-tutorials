@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Python’da HTML’yi hızlıca EPUB’a dönüştürün. Python’da HTML dosyasını
   nasıl yükleyeceğinizi ve basit kütüphanelerle HTML’yi MHTML’ye nasıl dönüştüreceğinizi
   öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -288,6 +288,6 @@ Aşağıda her şeyi birleştiren, çalıştırmaya hazır tam betik yer alıyor
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [How to Convert EPUB to Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/tr/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/tr/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [How to Convert EPUB to Images with Aspose.HTML for Java](/html/tr/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

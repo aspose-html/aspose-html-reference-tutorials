@@ -218,6 +218,6 @@ Boldog kódolást!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tovább építik a jelen útmutatóban bemutatott technikákat. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF létrehozása HTML‑ből az Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [HTML konvertálása PDF‑be – Webkérés végrehajtása az Aspose.HTML for Java‑ban](/html/english/java/message-handling-networking/web-request-execution/)
-- [HTML5 és Canvas renderelés Aspose.HTML for Java‑val](/html/swedish/java/html5-canvas-rendering/)
+- [PDF létrehozása HTML‑ből az Aspose.HTML for Java – Sandbox](/html/hu/java/configuring-environment/implement-sandboxing/)
+- [HTML konvertálása PDF‑be – Webkérés végrehajtása az Aspose.HTML for Java‑ban](/html/hu/java/message-handling-networking/web-request-execution/)
+- [HTML5 és Canvas renderelés Aspose.HTML for Java‑val](/html/hu/java/html5-canvas-rendering/)

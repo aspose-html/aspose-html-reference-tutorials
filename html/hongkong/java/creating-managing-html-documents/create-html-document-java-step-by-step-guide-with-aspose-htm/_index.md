@@ -240,6 +240,6 @@ public class BuildHtmlDocument {
 
 ## 相關教學
 
-- [在 Aspose.HTML for Java 中將 HTML 文件儲存為檔案](/html/english/java/saving-html-documents/save-html-to-file/)
-- [在 Aspose.HTML for Java 中儲存 HTML 文件](/html/english/java/saving-html-documents/save-html-document/)
-- [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [在 Aspose.HTML for Java 中將 HTML 文件儲存為檔案](/html/zh-hant/java/saving-html-documents/save-html-to-file/)
+- [在 Aspose.HTML for Java 中儲存 HTML 文件](/html/zh-hant/java/saving-html-documents/save-html-document/)
+- [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/zh-hant/java/editing-html-documents/edit-html-document-tree/)

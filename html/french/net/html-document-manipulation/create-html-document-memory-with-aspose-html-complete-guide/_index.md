@@ -192,6 +192,6 @@ Des questions ou un cas d’utilisation intéressant à partager ? Laissez un 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code fonctionnels complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un fournisseur de flux dans .NET avec Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Fournisseur de flux mémoire dans .NET avec Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Charger des documents HTML depuis un flux avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Créer un fournisseur de flux dans .NET avec Aspose.HTML](/html/fr/net/advanced-features/create-stream-provider/)
+- [Fournisseur de flux mémoire dans .NET avec Aspose.HTML](/html/fr/net/advanced-features/memory-stream-provider/)
+- [Charger des documents HTML depuis un flux avec Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/load-html-documents-from-stream/)

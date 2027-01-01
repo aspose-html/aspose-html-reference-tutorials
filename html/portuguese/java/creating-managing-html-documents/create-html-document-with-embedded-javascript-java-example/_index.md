@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Crie um documento HTML em Java e incorpore JavaScript para incrementar
   um contador. Aprenda um exemplo de motor de script, obtenha o innerHTML do elemento
   e muito mais.
-draft: false
 keywords:
 - create html document
 - embed javascript html
@@ -299,6 +299,6 @@ public class HtmlJsDemo {
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar documentos HTML vazios no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Criar documentos HTML a partir de String no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Salvar documento HTML no Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Criar documentos HTML vazios no Aspose.HTML para Java](/html/pt/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Criar documentos HTML a partir de String no Aspose.HTML para Java](/html/pt/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Salvar documento HTML no Aspose.HTML para Java](/html/pt/java/saving-html-documents/save-html-document/)

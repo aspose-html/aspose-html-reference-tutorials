@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: HTML-zu-PDF‑Tutorial, das zeigt, wie man HTML konvertiert, PDF aus HTML
   erzeugt und programmgesteuert PDF mit Aspose.HTML für Java erstellt.
-draft: false
 keywords:
 - html to pdf tutorial
 - how to convert html
@@ -274,6 +274,6 @@ import com.aspose.html.saving.HtmlLoadOptions;
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/de/java/configuring-environment/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/de/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/de/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)

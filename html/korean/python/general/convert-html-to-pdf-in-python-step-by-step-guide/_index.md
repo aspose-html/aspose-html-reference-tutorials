@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Python으로 HTML을 PDF로 변환하기 (전체 예제 포함). HTML에서 PDF를 생성하고, HTML을 PDF로 저장하며,
   일반적인 예외 상황을 처리하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,6 +240,6 @@ OPTIONS = {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/ko/java/advanced-usage/css-extensions-adding-title-page-number/)

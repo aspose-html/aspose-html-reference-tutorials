@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Leer hoe je SaveOptions kunt gebruiken om HTML‑pagina’s bij te snijden
   in Python. Deze stapsgewijze gids legt ook uit hoe je een HTML‑document laadt en
   efficiënt geneste bronnen verwijdert.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document
@@ -225,6 +225,6 @@ Probeer het, experimenteer met verschillende `max_handling_depth`‑waarden, en 
 
 ## Gerelateerde tutorials
 
-- [Hoe HTML opslaan in C# – Complete gids met een aangepaste resource‑handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Hoe HTML renderen als PNG – Complete C#‑gids](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Hoe HTML zippen in C# – HTML opslaan in zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Hoe HTML opslaan in C# – Complete gids met een aangepaste resource‑handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Hoe HTML renderen als PNG – Complete C#‑gids](/html/nl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hoe HTML zippen in C# – HTML opslaan in zip](/html/nl/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Pelajari cara memuat HTML di Python, mendapatkan elemen berdasarkan ID,
   dan mengekstrak teks dari sebuah file. Tutorial praktis ini menunjukkan cara membaca
   file HTML dengan BeautifulSoup.
-draft: false
 keywords:
 - how to load html
 - how to get element
@@ -223,6 +223,6 @@ Selamat coding! Jika Anda menemui kendala atau memiliki kasus penggunaan menarik
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/id/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/id/java/editing-html-documents/advanced-html-document-tree-editing/)

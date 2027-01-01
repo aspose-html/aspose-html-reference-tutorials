@@ -254,6 +254,6 @@ Buradan, web servisleri için **convert HTML to PDF Python** gibi ilgili konular
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.HTML ile HTML'yi PDF'ye Dönüştür – Tam Manipülasyon Kılavuzu](/html/english/)
-- [Aspose.HTML ile HTML'yi PDF'ye Dönüştür – Tam Adım‑Adım Kılavuz](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [HTML'yi PDF'ye Java ile Dönüştürme – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML ile HTML'yi PDF'ye Dönüştür – Tam Manipülasyon Kılavuzu](/html/tr/)
+- [Aspose.HTML ile HTML'yi PDF'ye Dönüştür – Tam Adım‑Adım Kılavuz](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [HTML'yi PDF'ye Java ile Dönüştürme – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

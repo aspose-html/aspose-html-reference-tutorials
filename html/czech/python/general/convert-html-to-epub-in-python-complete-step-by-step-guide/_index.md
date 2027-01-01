@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Rychle převádějte HTML do EPUB v Pythonu. Naučte se, jak načíst HTML
   soubor v Pythonu a také převést HTML na MHTML pomocí jednoduchých knihoven.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -287,6 +287,6 @@ Níže je kompletní připravený skript, který kombinuje vše. Uložte jej jak
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak převést HTML na MHTML pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Jak převést EPUB na PDF pomocí Javy – s použitím Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [Jak převést EPUB na obrázky pomocí Aspose.HTML pro Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Jak převést HTML na MHTML pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Jak převést EPUB na PDF pomocí Javy – s použitím Aspose.HTML](/html/cs/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [Jak převést EPUB na obrázky pomocí Aspose.HTML pro Java](/html/cs/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

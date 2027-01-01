@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Πώς να εξάγετε εικονίδια από ένα αρχείο HTML χρησιμοποιώντας Python.
   Μάθετε πώς να διαβάζετε αρχείο HTML με Python, να αναλύετε το έγγραφο HTML και να
   εξάγετε το χαρακτηριστικό href για να λάβετε τις διευθύνσεις URL των favicon.
-draft: false
 keywords:
 - how to extract icons
 - read html file python
@@ -241,6 +241,6 @@ Favicon URL: https://example.com/assets/apple-touch-icon.png
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση στα δικά σας projects.
 
-- [Πώς να Αναζητήσετε HTML σε Java – Πλήρης Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Πώς να Επεξεργαστείτε το Δέντρο Εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Αποθήκευση Εγγράφου HTML σε Αρχείο στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Πώς να Αναζητήσετε HTML σε Java – Πλήρης Tutorial](/html/el/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Πώς να Επεξεργαστείτε το Δέντρο Εγγράφου HTML στο Aspose.HTML για Java](/html/el/java/editing-html-documents/edit-html-document-tree/)
+- [Αποθήκευση Εγγράφου HTML σε Αρχείο στο Aspose.HTML για Java](/html/el/java/saving-html-documents/save-html-to-file/)

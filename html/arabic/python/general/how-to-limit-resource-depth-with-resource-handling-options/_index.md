@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: تعلم كيفية تحديد عمق الموارد وتطبيق معالجة الموارد عند حفظ ملفات HTML
   الكبيرة باستخدام بايثون. اتبع هذا الدليل خطوة بخطوة للحصول على نتائج موثوقة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -181,6 +181,6 @@ else:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-- [Create resource handling options and load an HTML document in Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
-- [How to Save HTML with Controlled Depth – Step‑by‑Step Python Guide](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
+- [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/ar/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Create resource handling options and load an HTML document in Python](/html/ar/python/general/create-resource-handling-options-and-load-an-html-document-i/)
+- [How to Save HTML with Controlled Depth – Step‑by‑Step Python Guide](/html/ar/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)

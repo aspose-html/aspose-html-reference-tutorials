@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Naučte se, jak vytvořit markdown z HTML souboru pomocí Pythonu. Tento
   krok‑za‑krokem průvodce ukazuje, jak převést HTML na markdown pomocí spolehlivé
   knihovny.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -214,6 +214,6 @@ Nyní víte **how to create markdown** ze zdroje HTML pomocí Pythonu. Průvodce
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/cs/java/saving-html-documents/convert-html-to-markdown/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Convert markdown to html – Java guide with PDF output](/html/cs/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

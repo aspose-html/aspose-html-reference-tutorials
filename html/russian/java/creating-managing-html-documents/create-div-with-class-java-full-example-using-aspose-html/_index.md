@@ -280,6 +280,6 @@ private static Element buildCard(HTMLDocument doc, String title, String body) {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создание пустых HTML‑документов в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Как добавить CSS – встроенный CSS в HTML‑документы в Aspose.HTML для Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Добавление элемента в body с Aspose.HTML для Java с использованием наблюдателя DOM‑мутций](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Создание пустых HTML‑документов в Aspose.HTML для Java](/html/ru/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Как добавить CSS – встроенный CSS в HTML‑документы в Aspose.HTML для Java](/html/ru/java/editing-html-documents/add-inline-css-html-documents/)
+- [Добавление элемента в body с Aspose.HTML для Java с использованием наблюдателя DOM‑мутций](/html/ru/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

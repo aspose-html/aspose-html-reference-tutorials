@@ -288,5 +288,5 @@ A következő lépésként érdemes lehet:
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Create PDF from HTML with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/)
-- [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Create PDF from HTML with Aspose.HTML – Step‑by‑Step Guide](/html/hu/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/)
+- [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)

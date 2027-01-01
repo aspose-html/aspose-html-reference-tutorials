@@ -269,6 +269,6 @@ Ha kérdésed van, írd meg a megjegyzésekben, vagy forkold a szkriptet a GitHu
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása PDF‑re Aspose.HTML‑vel – Teljes manipulációs útmutató](/html/english/)
-- [HTML konvertálása PDF‑re Java‑ban – Környezet beállítása Aspose.HTML‑ben](/html/english/java/configuring-environment/)
-- [HTML konvertálása PDF‑re .NET‑ben Aspose.HTML‑vel](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML konvertálása PDF‑re Aspose.HTML‑vel – Teljes manipulációs útmutató](/html/hu/)
+- [HTML konvertálása PDF‑re Java‑ban – Környezet beállítása Aspose.HTML‑ben](/html/hu/java/configuring-environment/)
+- [HTML konvertálása PDF‑re .NET‑ben Aspose.HTML‑vel](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)

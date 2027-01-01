@@ -220,6 +220,6 @@ A continuación, prueba a experimentar con los parámetros opcionales de redimen
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/es/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/es/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/es/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)

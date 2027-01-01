@@ -245,5 +245,5 @@ Bon codage, et n’hésitez pas à laisser un commentaire si vous rencontrez le 
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Gestion des messages et mise en réseau dans Aspose.HTML pour Java](/html/english/java/message-handling-networking/)
-- [Gestion des données et du flux dans Aspose.HTML pour Java](/html/english/java/data-handling-stream-management/)
+- [Gestion des messages et mise en réseau dans Aspose.HTML pour Java](/html/fr/java/message-handling-networking/)
+- [Gestion des données et du flux dans Aspose.HTML pour Java](/html/fr/java/data-handling-stream-management/)

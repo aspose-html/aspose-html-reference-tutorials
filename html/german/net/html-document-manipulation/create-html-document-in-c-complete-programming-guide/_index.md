@@ -263,6 +263,6 @@ Was kommt als Nächstes? Versuchen Sie, das Inline‑CSS durch ein
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen-Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [HTML-Dokument mit formatiertem Text erstellen und nach PDF exportieren – Vollständiger Leitfaden](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [PDF aus HTML erstellen – C# Schritt‑für‑Schritt‑Leitfaden](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen-Handler](/html/de/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [HTML-Dokument mit formatiertem Text erstellen und nach PDF exportieren – Vollständiger Leitfaden](/html/de/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [PDF aus HTML erstellen – C# Schritt‑für‑Schritt‑Leitfaden](/html/de/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

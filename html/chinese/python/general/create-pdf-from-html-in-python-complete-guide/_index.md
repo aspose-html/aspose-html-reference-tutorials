@@ -272,6 +272,6 @@ html_doc.base_uri = "file:///YOUR_DIRECTORY/"
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现方式：
 
-- [将 HTML 转换为 PDF – Aspose.HTML 完整操作指南](/html/english/)  
-- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)  
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [将 HTML 转换为 PDF – Aspose.HTML 完整操作指南](/html/zh/)  
+- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PDF](/html/zh/net/html-extensions-and-conversions/convert-html-to-pdf/)  
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)

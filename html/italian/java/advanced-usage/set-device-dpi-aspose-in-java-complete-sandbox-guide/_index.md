@@ -198,6 +198,6 @@ Se incontri problemi, lascia un commento qui sotto o consulta la documentazione 
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
+- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/it/java/configuring-environment/implement-sandboxing/)
+- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/it/java/configuring-environment/set-user-style-sheet/)
+- [How to Set Charset in Aspose.HTML for Java](/html/it/java/configuring-environment/set-character-set/)

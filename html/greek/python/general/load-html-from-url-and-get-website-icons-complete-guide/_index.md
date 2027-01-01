@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Φορτώστε HTML από URL για να λάβετε γρήγορα τα εικονίδια ιστοτόπων. Μάθετε
   πώς να εξάγετε favicons, να ανακτήσετε τις διευθύνσεις URL των favicons των ιστοτόπων
   και να διαχειριστείτε περιπτώσεις άκρων σε Python.
-draft: false
 keywords:
 - load html from url
 - get website icons
@@ -198,6 +198,6 @@ for site in domains:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/el/java/creating-managing-html-documents/handle-document-load-events/)

@@ -226,6 +226,6 @@ Van kérdésed vagy szeretnéd megosztani a saját felhasználási eseted? Hagyj
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és felfedezni alternatív megvalósítási megközelítéseket saját projektjeidben.
 
-- [HTML lekérdezése Java-ban – Teljes útmutató](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [HTML szerkesztése Aspose.HTML for Java használatával](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [CSS hozzáadása – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [HTML lekérdezése Java-ban – Teljes útmutató](/html/hu/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [HTML szerkesztése Aspose.HTML for Java használatával](/html/hu/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [CSS hozzáadása – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/add-inline-css-html-documents/)

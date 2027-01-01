@@ -243,6 +243,6 @@ Second rect width: 200
 
 ## अगला आप क्या सीखें?
 
-- [Java में क्लास द्वारा तत्व चयन – पूर्ण How‑To गाइड](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Aspose.HTML for Java के साथ DOM Mutation Observer का उपयोग करके बॉडी में तत्व जोड़ें](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Aspose.HTML for Java के साथ SVG को XPS में कैसे कनवर्ट करें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Java में क्लास द्वारा तत्व चयन – पूर्ण How‑To गाइड](/html/hi/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Aspose.HTML for Java के साथ DOM Mutation Observer का उपयोग करके बॉडी में तत्व जोड़ें](/html/hi/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Aspose.HTML for Java के साथ SVG को XPS में कैसे कनवर्ट करें](/html/hi/java/conversion-html-to-other-formats/convert-svg-to-xps/)

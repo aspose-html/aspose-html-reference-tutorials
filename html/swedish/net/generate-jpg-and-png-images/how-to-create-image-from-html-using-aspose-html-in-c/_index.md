@@ -212,6 +212,6 @@ Känn dig fri att experimentera med alternativen, och låt Aspose.HTML:s flexibi
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML till Bild‑handledning – Rendera HTML till PNG i C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Skapa PNG från HTML med Aspose.Html – Steg‑för‑steg‑guide](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
+- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/sv/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML till Bild‑handledning – Rendera HTML till PNG i C#](/html/sv/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Skapa PNG från HTML med Aspose.Html – Steg‑för‑steg‑guide](/html/sv/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)

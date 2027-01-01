@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: เรียนรู้วิธีแยกวิเคราะห์ HTML และโหลดเอกสาร HTML โดยจำกัดความลึกเพื่อป้องกันการทำซ้ำแบบไม่มีที่สิ้นสุดใน
   Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -211,6 +211,6 @@ python parse_report.py
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [how to query html in Java – load HTML, CSS selector, and extract headings](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [How to Parse HTML Java – Load, Query & Count Elements](/html/th/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [how to query html in Java – load HTML, CSS selector, and extract headings](/html/th/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/th/java/editing-html-documents/edit-html-document-tree/)

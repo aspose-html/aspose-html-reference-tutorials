@@ -226,6 +226,6 @@ Vous avez d’autres questions sur Aspose.HTML, la conformité PDF/A ou l’opti
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment convertir HTML en PDF Java - Définir les marges de page avec Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Comment utiliser Aspose.HTML pour configurer les polices pour HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Créer un PDF à partir de HTML – Définir la feuille de style utilisateur dans Aspose.HTML pour Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Comment convertir HTML en PDF Java - Définir les marges de page avec Aspose.HTML](/html/fr/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Comment utiliser Aspose.HTML pour configurer les polices pour HTML‑to‑PDF Java](/html/fr/java/configuring-environment/configure-fonts/)
+- [Créer un PDF à partir de HTML – Définir la feuille de style utilisateur dans Aspose.HTML pour Java](/html/fr/java/configuring-environment/set-user-style-sheet/)

@@ -283,4 +283,4 @@ A: आधिकारिक Aspose.HTML for Java API दस्तावेज़
 ## संबंधित ट्यूटोरियल
 - [HTML को PNG में बदलने का बैच रूपांतरण गाइड](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Aspose Html के साथ HTML को WebP में बदलने की पूरी Java गाइड](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [Java में समानांतर फिक्स्ड थ्रेड पूल के साथ HTML को PDF में बदलने की गाइड](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Java में समानांतर फिक्स्ड थ्रेड पूल के साथ HTML को PDF में बदलने की गाइड

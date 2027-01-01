@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Aspose HTML을 사용하여 HTML을 PNG로 렌더링할 때 안티앨리어싱을 활성화하는 방법을 배웁니다. 이 가이드는 HTML을
   이미지로 변환하고 HTML을 PNG로 저장하는 방법도 다룹니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -200,6 +200,6 @@ public static void SaveHtmlAsPng(string html, string outputPath, bool antialias 
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose를 사용하여 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose와 함께 HTML을 PNG로 렌더링 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Aspose.HTML을 사용하여 .NET에서 HTML을 PNG로 렌더링](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Aspose를 사용하여 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose와 함께 HTML을 PNG로 렌더링 – 완전 가이드](/html/ko/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose.HTML을 사용하여 .NET에서 HTML을 PNG로 렌더링](/html/ko/net/rendering-html-documents/render-html-as-png/)

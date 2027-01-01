@@ -176,6 +176,6 @@ Generated HTML:
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण करने में मदद करेंगे।
 
-- [Aspose.HTML के साथ .NET में स्ट्रीम प्रोवाइडर बनाएं](/html/english/net/advanced-features/create-stream-provider/)
-- [.NET में Aspose.HTML के साथ मेमोरी स्ट्रीम प्रोवाइडर](/html/english/net/advanced-features/memory-stream-provider/)
-- [Aspose.HTML for Java के साथ स्ट्रीम से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Aspose.HTML के साथ .NET में स्ट्रीम प्रोवाइडर बनाएं](/html/hi/net/advanced-features/create-stream-provider/)
+- [.NET में Aspose.HTML के साथ मेमोरी स्ट्रीम प्रोवाइडर](/html/hi/net/advanced-features/memory-stream-provider/)
+- [Aspose.HTML for Java के साथ स्ट्रीम से HTML दस्तावेज़ लोड करें](/html/hi/java/creating-managing-html-documents/load-html-documents-from-stream/)

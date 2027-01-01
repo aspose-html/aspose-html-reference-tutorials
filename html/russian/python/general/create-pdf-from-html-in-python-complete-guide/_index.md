@@ -275,6 +275,6 @@ html_doc.base_uri = "file:///YOUR_DIRECTORY/"
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Преобразовать HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/english/)
-- [Преобразовать HTML в PDF в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Как преобразовать HTML в PDF на Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Преобразовать HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/ru/)
+- [Преобразовать HTML в PDF в .NET с Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Как преобразовать HTML в PDF на Java – используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)

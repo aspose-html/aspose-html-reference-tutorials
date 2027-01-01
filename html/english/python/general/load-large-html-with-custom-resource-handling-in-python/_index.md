@@ -222,6 +222,6 @@ Happy coding, and enjoy the performance gains from precise **custom resource han
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)

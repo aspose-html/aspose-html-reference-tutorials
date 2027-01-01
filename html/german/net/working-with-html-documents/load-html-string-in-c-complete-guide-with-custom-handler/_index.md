@@ -320,6 +320,6 @@ Fühlen Sie sich frei, mit verschiedenen Speicherstrategien zu experimentieren, 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man HTML in C# speichert – Vollständige Anleitung mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen‑Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Wie man HTML in C# zippt – HTML in Zip speichern](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Wie man HTML in C# speichert – Vollständige Anleitung mit benutzerdefiniertem Ressourcen‑Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen‑Handler](/html/de/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Wie man HTML in C# zippt – HTML in Zip speichern](/html/de/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

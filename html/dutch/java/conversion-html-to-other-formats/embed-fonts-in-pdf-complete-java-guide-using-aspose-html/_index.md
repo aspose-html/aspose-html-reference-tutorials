@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Lettertypen insluiten in PDF tijdens het uitvoeren van Aspose HTML‑naar‑PDF
   conversie in Java. Leer Java HTML‑naar‑PDF conversie met PDF/A‑2b‑compliance en
   het insluiten van lettertypen.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf
@@ -218,6 +218,6 @@ Dezelfde **aspose convert html to pdf**‑logica geldt; lettertypen blijven inge
 
 ## Gerelateerde Tutorials
 
-- [Hoe Aspose.HTML te gebruiken om lettertypen te configureren voor HTML‑naar‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Hoe HTML naar PDF te converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hoe lettertypen in te sluiten bij het converteren van EPUB naar PDF in Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Hoe Aspose.HTML te gebruiken om lettertypen te configureren voor HTML‑naar‑PDF Java](/html/nl/java/configuring-environment/configure-fonts/)
+- [Hoe HTML naar PDF te converteren in Java – Met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hoe lettertypen in te sluiten bij het converteren van EPUB naar PDF in Java](/html/nl/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

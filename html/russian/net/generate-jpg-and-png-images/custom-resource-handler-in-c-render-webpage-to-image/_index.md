@@ -235,6 +235,6 @@ Feel free to drop a comment if you hit a snag or discover a clever tweak. Happy 
 
 ## Похожие руководства
 
-- [Как сохранить HTML в C# – Полное руководство с использованием Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Создание HTML из строки в C# – Руководство по Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Как отрендерить HTML в PNG – Полное руководство C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Как сохранить HTML в C# – Полное руководство с использованием Custom Resource Handler](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Создание HTML из строки в C# – Руководство по Custom Resource Handler](/html/ru/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Как отрендерить HTML в PNG – Полное руководство C#](/html/ru/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

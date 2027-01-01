@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: Απόδοση HTML σε PNG σε Java γρήγορα προσομοιώνοντας μια κινητή συσκευή.
   Μάθετε πώς να ορίσετε το μέγεθος του viewport, να ορίσετε το user agent και να μετατρέψετε
   το HTML σε εικόνα με το Aspose.HTML.
-draft: false
 keywords:
 - render html to png
 - convert html to image

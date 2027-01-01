@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: 使用 GitLab Markdown 風格將 HTML 轉換為 Markdown。請遵循本指南以啟用 GitLab Markdown 功能，並在
   Python 中將 HTML 檔案轉換為 Markdown。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -244,6 +244,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南技術緊密相關的主題，並以相同的技巧為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [在 .NET 中使用 Aspose.HTML 將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown 轉 HTML（Java）— 使用 Aspose.HTML 轉換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [在 .NET 中使用 Aspose.HTML 將 HTML 轉換為 Markdown](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown 轉 HTML（Java）— 使用 Aspose.HTML 轉換](/html/zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-html/)

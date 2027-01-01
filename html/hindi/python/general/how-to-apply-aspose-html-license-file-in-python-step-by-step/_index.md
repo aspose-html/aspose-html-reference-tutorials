@@ -220,6 +220,6 @@ def apply_license_from_bytes(lic_bytes: bytes) -> None:
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
 
-- [Aspose.HTML के साथ .NET में मीटर लाइसेंस लागू करें](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML का उपयोग करके .NET में मीटर लाइसेंस लागू करना](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [.NET में Aspose.HTML के साथ मीटर लाइसेंस का उपयोग करें](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML के साथ .NET में मीटर लाइसेंस लागू करें](/html/hi/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML का उपयोग करके .NET में मीटर लाइसेंस लागू करना](/html/hi/net/licensing-and-initialization/apply-metered-license/)
+- [.NET में Aspose.HTML के साथ मीटर लाइसेंस का उपयोग करें](/html/hi/net/licensing-and-initialization/apply-metered-license/)

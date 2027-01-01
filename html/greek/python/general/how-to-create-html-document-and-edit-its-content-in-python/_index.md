@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: Μάθετε πώς να δημιουργήσετε έγγραφο HTML, να επιλέξετε στοιχείο CSS,
   να τροποποιήσετε το κείμενο HTML και να αποθηκεύσετε το αρχείο HTML χρησιμοποιώντας
   ένα απλό script Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -230,6 +230,6 @@ output_path = "/home/user/updated.html"  # Linux/macOS
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/el/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/el/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document in Aspose.HTML for Java](/html/el/java/saving-html-documents/save-html-document/)

@@ -200,6 +200,6 @@ Puedes ampliar esta base ajustando `PdfConversionOptions`, inyectando CSS o incl
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Markdown a HTML Java - Convertir con Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cómo usar Aspose.HTML para configurar fuentes para HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Markdown a HTML Java - Convertir con Aspose.HTML](/html/es/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cómo usar Aspose.HTML para configurar fuentes para HTML‑to‑PDF Java](/html/es/java/configuring-environment/configure-fonts/)

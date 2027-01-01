@@ -213,6 +213,6 @@ foreach (var htmlFile in Directory.GetFiles(inputFolder, "*.html"))
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματολογίες που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να εξοικειωθείτε με πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG – Οδηγός βήμα‑βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Tutorial HTML σε Εικόνα – Απόδοση HTML σε PNG σε C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Δημιουργία PNG από HTML με Aspose.Html – Οδηγός βήμα‑βήμα](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
+- [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG – Οδηγός βήμα‑βήμα](/html/el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Tutorial HTML σε Εικόνα – Απόδοση HTML σε PNG σε C#](/html/el/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Δημιουργία PNG από HTML με Aspose.Html – Οδηγός βήμα‑βήμα](/html/el/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)

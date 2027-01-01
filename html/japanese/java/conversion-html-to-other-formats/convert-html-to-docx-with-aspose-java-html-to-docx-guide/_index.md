@@ -196,6 +196,6 @@ Aspose の Java ライブラリを使用して **convert html to docx** する�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML を MHTML に変換する方法（Java） – Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [HTML を JPEG に変換する方法（Java） – Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML を MHTML に変換する方法（Java） – Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [HTML を JPEG に変換する方法（Java） – Aspose.HTML for Java](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

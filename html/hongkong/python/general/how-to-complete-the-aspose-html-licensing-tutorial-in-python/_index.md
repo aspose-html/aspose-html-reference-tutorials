@@ -188,6 +188,6 @@ print("License active:", lic.is_license_set)  # Should output True
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [在 .NET 中使用 Aspose.HTML HTML 範本](/html/english/net/advanced-features/using-html-templates/)
-- [在 .NET 中使用遠端伺服器載入 HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/zh-hant/net/licensing-and-initialization/apply-metered-license/)
+- [在 .NET 中使用 Aspose.HTML HTML 範本](/html/zh-hant/net/advanced-features/using-html-templates/)
+- [在 .NET 中使用遠端伺服器載入 HTML](/html/zh-hant/net/html-document-manipulation/load-html-using-remote-server/)

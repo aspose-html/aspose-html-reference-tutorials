@@ -210,6 +210,6 @@ doc = HTMLDocument(stream)
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 Java 中將 HTML 轉換為 PDF – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose.HTML 為 Java 的 HTML‑to‑PDF 設定字型](/html/english/java/configuring-environment/configure-fonts/)
-- [在 Java 中將 HTML 轉換為 PDF – 含頁面尺寸設定的逐步指南](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [如何在 Java 中將 HTML 轉換為 PDF – 使用 Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML 為 Java 的 HTML‑to‑PDF 設定字型](/html/zh-hant/java/configuring-environment/configure-fonts/)
+- [在 Java 中將 HTML 轉換為 PDF – 含頁面尺寸設定的逐步指南](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

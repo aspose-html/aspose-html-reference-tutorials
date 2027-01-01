@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Mengurai file HTML di Python, memuat dokumen HTML dari file, dan membuat
   dokumen HTML dari string dengan kode sederhana yang siap dijalankan.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,6 +212,6 @@ Berikut adalah skrip mandiri yang mendemonstrasikan setiap langkah yang dibahas.
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/id/java/saving-html-documents/save-html-to-file/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/id/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

@@ -235,6 +235,6 @@ with open("YOUR_DIRECTORY/partial.md", "r", encoding="utf-8") as f:
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लेनैशन शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [How to Use Aspose – Convert HTML to Markdown and Extract Links](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
-- [How to Export Links: Convert HTML to Markdown with Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
-- [Convert HTML to Markdown with Aspose – Complete Python Guide](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
+- [How to Use Aspose – Convert HTML to Markdown and Extract Links](/html/hi/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
+- [How to Export Links: Convert HTML to Markdown with Aspose.Words](/html/hi/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
+- [Convert HTML to Markdown with Aspose – Complete Python Guide](/html/hi/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)

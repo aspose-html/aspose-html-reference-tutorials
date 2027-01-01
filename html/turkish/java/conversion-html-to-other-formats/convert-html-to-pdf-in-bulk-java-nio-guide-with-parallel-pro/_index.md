@@ -331,5 +331,5 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 ## İlgili Eğitimler
 
 - [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML'de Ortamı Yapılandırma](/html/java/configuring-environment/)
-- [Java'da Paralel Sabit İş Parçacığı Havuzu Rehberi ile HTML'yi PDF'ye Dönüştürme](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Java'da Paralel Sabit İş Parçacığı Havuzu Rehberi ile HTML'yi PDF'ye Dönüştürme
 - [Paralel HTML'den PDF'ye Dönüşüm İçin Sabit İş Parçacığı Havuzu Oluşturma](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

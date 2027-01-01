@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Converti markdown in HTML usando Aspose HTML per Java. Impara come generare
   HTML da markdown, padroneggia le tecniche Java per la conversione da markdown a
   HTML e scopri come convertire markdown in modo efficiente.
-draft: false
 keywords:
 - convert markdown to html
 - generate html from markdown

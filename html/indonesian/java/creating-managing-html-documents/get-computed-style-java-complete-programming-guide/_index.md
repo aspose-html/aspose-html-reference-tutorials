@@ -224,6 +224,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Menangani Event Muat Dokumen di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Menyimpan Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/editing-html-documents/edit-html-document-tree/)
+- [Menangani Event Muat Dokumen di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/handle-document-load-events/)
+- [Menyimpan Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/saving-html-documents/save-html-document/)

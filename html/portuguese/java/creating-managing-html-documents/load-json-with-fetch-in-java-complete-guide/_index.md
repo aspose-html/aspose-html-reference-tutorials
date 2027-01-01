@@ -278,6 +278,6 @@ Feliz codificação, e sinta‑se à vontade para deixar um comentário se encon
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui código completo e exemplos passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Executar JavaScript em Java – Guia Completo](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Como Consultar HTML em Java – Tutorial Completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Carregar Documentos HTML a partir de URL no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Como Executar JavaScript em Java – Guia Completo](/html/pt/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Como Consultar HTML em Java – Tutorial Completo](/html/pt/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Carregar Documentos HTML a partir de URL no Aspose.HTML para Java](/html/pt/java/creating-managing-html-documents/load-html-documents-from-url/)

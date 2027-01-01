@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Jak renderować HTML w C# przy użyciu Aspose.Html. Dowiedz się, jak przetwarzać
   HTML i CSS, zapisywać HTML, konwertować HTML na strumień oraz ładować dokument HTML
   w .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -286,6 +286,6 @@ namespace HtmlRenderDemo
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać HTML przy użyciu Aspose.Html – Kompletny przewodnik C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Jak używać Aspose do renderowania HTML do PNG w C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Jak używać Aspose do renderowania HTML do PNG – Przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Jak zapisać HTML przy użyciu Aspose.Html – Kompletny przewodnik C#](/html/pl/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Jak używać Aspose do renderowania HTML do PNG w C#](/html/pl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Jak używać Aspose do renderowania HTML do PNG – Przewodnik krok po kroku](/html/pl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

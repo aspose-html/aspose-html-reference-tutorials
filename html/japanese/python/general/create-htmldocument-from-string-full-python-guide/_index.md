@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Pythonで文字列からHTMLDocumentを素早く作成する。HTMLのインラインSVGを学び、PythonスタイルでHTMLファイルを保存し、一般的な落とし穴を回避する。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,6 +240,6 @@ print(f"✅ HTMLDocument saved to {output_file.resolve()}")
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを扱っています。各リソースは、ステップバイステップの解説付きの完全な動作コード例を含み、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java 用 Aspose.HTML で HTML ドキュメントをファイルに保存](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Java 用 Aspose.HTML で SVG ドキュメントを作成・管理](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Java 用 Aspose.HTML で文字列から HTML ドキュメントを作成](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Java 用 Aspose.HTML で HTML ドキュメントをファイルに保存](/html/ja/java/saving-html-documents/save-html-to-file/)
+- [Java 用 Aspose.HTML で SVG ドキュメントを作成・管理](/html/ja/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Java 用 Aspose.HTML で文字列から HTML ドキュメントを作成](/html/ja/java/creating-managing-html-documents/create-html-documents-from-string/)

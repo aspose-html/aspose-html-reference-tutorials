@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: EPUBからテキストをすばやく取得し、EPUBファイルの読み取り方法、EPUBをテキストに変換する方法、そしてPythonを使って章を抽出する方法を学びましょう。
-draft: false
 keywords:
 - get text from epub
 - convert epub to text
@@ -249,6 +249,6 @@ Python を使って **EPUBからテキストを取得** する方法が分かり
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [Convert EPUB to Images Using Aspose HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/ja/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [Convert EPUB to Images Using Aspose HTML for Java](/html/ja/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/ja/java/conversion-epub-to-image-and-pdf/)

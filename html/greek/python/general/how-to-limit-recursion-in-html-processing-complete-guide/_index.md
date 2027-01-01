@@ -244,5 +244,5 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικό θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να συμπιέσετε HTML σε C# – Αποθήκευση HTML σε Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Πώς να αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Πώς να συμπιέσετε HTML σε C# – Αποθήκευση HTML σε Zip](/html/el/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Πώς να αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/el/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

@@ -261,6 +261,6 @@ Bu, Python’da bir markdown dosyasından “**how to get h1**” ve **print hea
 
 ## İlgili Öğreticiler
 
-- [Markdown to HTML Java - Aspose.HTML ile Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Aspose.HTML for Java kullanarak HTML'yi Markdown'a dönüştür](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML for Java ile HTML'yi Markdown'a Dönüştür](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown to HTML Java - Aspose.HTML ile Dönüştür](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java kullanarak HTML'yi Markdown'a dönüştür](/html/tr/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML for Java ile HTML'yi Markdown'a Dönüştür](/html/tr/java/saving-html-documents/convert-html-to-markdown/)

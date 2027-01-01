@@ -279,6 +279,6 @@ A: Poskytněte základní URI při volání `Open`, např. `doc.Open(html, new U
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak uložit HTML v C# – Kompletní průvodce s použitím Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Převod HTML do PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Převod SVG do PDF v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Jak uložit HTML v C# – Kompletní průvodce s použitím Custom Resource Handler](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Převod HTML do PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Převod SVG do PDF v .NET s Aspose.HTML](/html/cs/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

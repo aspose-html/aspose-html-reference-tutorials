@@ -267,6 +267,6 @@ Prova det, justera alternativen efter ditt projekt, och låt de inbäddade bilde
 
 ## Relaterade handledningar
 
-- [Konvertera HTML till Markdown i Aspose.HTML för Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Konvertera HTML till Markdown i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown till HTML Java – Konvertera med Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Konvertera HTML till Markdown i Aspose.HTML för Java](/html/sv/java/saving-html-documents/convert-html-to-markdown/)
+- [Konvertera HTML till Markdown i .NET med Aspose.HTML](/html/sv/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown till HTML Java – Konvertera med Aspose.HTML](/html/sv/java/conversion-html-to-other-formats/convert-markdown-to-html/)

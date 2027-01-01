@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Узнайте, как генерировать таблицу из данных и заполнять её из JSON с
   помощью Handlebars. Пошаговое руководство по повторяющимся строкам таблицы в динамических
   HTML‑таблицах.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -371,6 +371,6 @@ fetch('/api/persons')
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Create HTML Document with Java – Fetch JSON and Generate Content](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-- [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Create HTML Document with Java – Fetch JSON and Generate Content](/html/ru/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/ru/java/data-handling-stream-management/)
+- [How to Load HTML in Java – Step‑by‑Step Guide](/html/ru/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)

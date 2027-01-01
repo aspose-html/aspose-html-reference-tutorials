@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Конвертируйте SVG в PNG в Python быстро и легко. Узнайте, как сохранить
   SVG как PNG, выполнить преобразование SVG в PNG и экспортировать SVG в PNG с помощью
   простого скрипта.
-draft: false
 keywords:
 - convert svg to png
 - save svg as png
@@ -296,6 +296,6 @@ def convert_svg_to_png_bytes(svg_path: str, dpi: int = 96) -> BytesIO:
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [svg to png java – Конвертировать SVG в изображение с Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Отобразить SVG‑документ как PNG в .NET с Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [svg a png java – Преобразовать SVG в изображение с Aspose.HTML для Java](/html/spanish/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [svg to png java – Конвертировать SVG в изображение с Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Отобразить SVG‑документ как PNG в .NET с Aspose.HTML](/html/ru/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg a png java – Преобразовать SVG в изображение с Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-svg-to-image/)

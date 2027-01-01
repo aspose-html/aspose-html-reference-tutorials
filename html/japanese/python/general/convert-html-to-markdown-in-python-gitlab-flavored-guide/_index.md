@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Aspose.HTML を使用して Python で GitLab 風マークダウンに HTML を変換します。HTML をマークダウンとして保存し、簡単にエクスポートする方法をご紹介します。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -188,6 +188,6 @@ for html_file in html_files:
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックをカバーしています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Markdown から HTML への変換（Java） - Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET で Aspose.HTML を使用して HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown から HTML への変換（Java） - Aspose.HTML で変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java で HTML を Markdown に変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET で Aspose.HTML を使用して HTML を Markdown に変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)

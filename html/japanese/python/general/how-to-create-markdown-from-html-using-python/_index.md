@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: シンプルな3ステップのスクリプトで、Pythonを使ってHTMLからMarkdownを作成する方法を学びましょう。変換オプションやエクスポートのコツも含まれています。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -168,6 +168,6 @@ Feel free to experiment with the secondary options—**HTMLを変換する方法
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Java向け Aspose.HTMLでHTMLをMarkdownに変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NETでAspose.HTMLを使用してHTMLをMarkdownに変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [MarkdownをHTMLに変換 – PDF出力付きJavaガイド](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Java向け Aspose.HTMLでHTMLをMarkdownに変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [.NETでAspose.HTMLを使用してHTMLをMarkdownに変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [MarkdownをHTMLに変換 – PDF出力付きJavaガイド](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

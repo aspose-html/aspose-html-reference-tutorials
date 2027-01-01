@@ -295,6 +295,6 @@ Keyifli kodlamalar, PDF'leriniz her zaman kusursuz render olsun!
 
 ## İlgili Öğreticiler
 
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML'yi JPEG'e Dönüştürme Aspose.HTML for Java ile](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Tam Manipülasyon Kılavuzu](/html/english/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML'yi JPEG'e Dönüştürme Aspose.HTML for Java ile](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Tam Manipülasyon Kılavuzu](/html/tr/)

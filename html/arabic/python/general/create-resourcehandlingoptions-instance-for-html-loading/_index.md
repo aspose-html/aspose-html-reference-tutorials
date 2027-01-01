@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: إنشاء كائن ResourceHandlingOptions للتحكم في تحميل موارد HTML. تعلّم
   كيفية تحديد عمق الموارد وتحميل HTMLDocument باستخدام خيارات مخصصة.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth
@@ -162,6 +162,6 @@ if __name__ == "__main__":
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [إنشاء HTML من سلسلة في C# – دليل معالج الموارد المخصص](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [إنشاء مزود تدفق في .NET باستخدام Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
+- [إنشاء HTML من سلسلة في C# – دليل معالج الموارد المخصص](/html/ar/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/ar/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [إنشاء مزود تدفق في .NET باستخدام Aspose.HTML](/html/ar/net/advanced-features/create-stream-provider/)

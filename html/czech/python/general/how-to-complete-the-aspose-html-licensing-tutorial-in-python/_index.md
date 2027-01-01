@@ -191,6 +191,6 @@ Dodržením těchto kroků odstraníte evaluační omezení a odemknete kompletn
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Použít měřenou licenci v .NET s Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Používání HTML šablon v .NET s Aspose.HTML](/html/english/net/advanced-features/using-html-templates/)
-- [Načíst HTML ze vzdáleného serveru v .NET s Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Použít měřenou licenci v .NET s Aspose.HTML](/html/cs/net/licensing-and-initialization/apply-metered-license/)
+- [Používání HTML šablon v .NET s Aspose.HTML](/html/cs/net/advanced-features/using-html-templates/)
+- [Načíst HTML ze vzdáleného serveru v .NET s Aspose.HTML](/html/cs/net/html-document-manipulation/load-html-using-remote-server/)

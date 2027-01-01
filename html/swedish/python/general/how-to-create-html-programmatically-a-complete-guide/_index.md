@@ -191,6 +191,6 @@ Lycka till med kodandet!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar HTML och lägger till CSS‑stilelement – steg‑för‑steg‑guide](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
-- [Hur man lägger till CSS – Inline‑CSS till HTML‑dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Hur man lägger till barn i Java DOM – komplett Aspose.HTML‑guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [Hur man skapar HTML och lägger till CSS‑stilelement – steg‑för‑steg‑guide](/html/sv/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
+- [Hur man lägger till CSS – Inline‑CSS till HTML‑dokument i Aspose.HTML för Java](/html/sv/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hur man lägger till barn i Java DOM – komplett Aspose.HTML‑guide](/html/sv/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)

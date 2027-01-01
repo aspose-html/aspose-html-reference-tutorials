@@ -210,6 +210,6 @@ python convert_html_to_pdf.py
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.HTMLでHTMLをPDFに変換 – 完全操作ガイド](/html/english/)
-- [Aspose.HTMLでHTMLをPDFに変換 – 完全ステップバイステップガイド](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [HTMLをPDFに変換 – 包括的なAspose.HTMLチュートリアル](/html/english/java/)
+- [Aspose.HTMLでHTMLをPDFに変換 – 完全操作ガイド](/html/ja/)
+- [Aspose.HTMLでHTMLをPDFに変換 – 完全ステップバイステップガイド](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [HTMLをPDFに変換 – 包括的なAspose.HTMLチュートリアル](/html/ja/java/)

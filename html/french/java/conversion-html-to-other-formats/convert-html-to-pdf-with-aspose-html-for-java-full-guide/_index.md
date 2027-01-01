@@ -251,6 +251,6 @@ Prêt pour l’étape suivante ? Essayez d’ajouter des en‑têtes et pieds�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convertir HTML en PDF Java – Configurer l'environnement dans Aspose.HTML](/html/english/java/configuring-environment/)
-- [Créer un PDF à partir de HTML – Définir une feuille de style utilisateur dans Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Comment convertir HTML en PDF Java – Utiliser Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convertir HTML en PDF Java – Configurer l'environnement dans Aspose.HTML](/html/fr/java/configuring-environment/)
+- [Créer un PDF à partir de HTML – Définir une feuille de style utilisateur dans Aspose.HTML for Java](/html/fr/java/configuring-environment/set-user-style-sheet/)
+- [Comment convertir HTML en PDF Java – Utiliser Aspose.HTML for Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

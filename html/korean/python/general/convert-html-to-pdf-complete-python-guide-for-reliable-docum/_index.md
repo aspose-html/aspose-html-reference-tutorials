@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Python으로 HTML을 빠르게 PDF로 변환하세요. 이 단계별 튜토리얼에서 HTML 변환 방법, 중첩 깊이 제한, 무한
   루프 방지 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -279,6 +279,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로, 추가 API 기능을 마스터하고 다양한 구현 방식을 직접 프로젝트에 적용해 볼 수 있습니다.
 
-- [Aspose.HTML로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
-- [Aspose.HTML for Java를 사용한 HTML을 PDF로 변환](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML로 .NET에서 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/ko/)
+- [Aspose.HTML for Java를 사용한 HTML을 PDF로 변환](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML로 .NET에서 HTML을 PDF로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf/)

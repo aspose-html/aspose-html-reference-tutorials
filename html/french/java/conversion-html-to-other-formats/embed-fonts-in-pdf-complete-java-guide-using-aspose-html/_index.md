@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Intégrez les polices dans le PDF lors de la conversion Aspose de HTML
   en PDF en Java. Apprenez la conversion de HTML en PDF en Java avec conformité PDF/A‑2b
   et intégration des polices.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf
@@ -251,6 +251,6 @@ public class HtmlToPdfAExample {
 
 ## Tutoriels associés
 
-- [Comment utiliser Aspose.HTML pour configurer les polices pour HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Comment convertir HTML en PDF Java – En utilisant Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Comment intégrer des polices lors de la conversion d’EPUB en PDF en Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Comment utiliser Aspose.HTML pour configurer les polices pour HTML‑to‑PDF Java](/html/fr/java/configuring-environment/configure-fonts/)
+- [Comment convertir HTML en PDF Java – En utilisant Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Comment intégrer des polices lors de la conversion d’EPUB en PDF en Java](/html/fr/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

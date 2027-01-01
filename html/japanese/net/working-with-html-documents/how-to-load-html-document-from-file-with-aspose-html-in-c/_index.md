@@ -219,6 +219,6 @@ class MemoryResourceHandler : ResourceHandler
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.HTML を使用した .NET でリモートサーバーから HTML をロードする](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Aspose.HTML を使用した .NET で URL から HTML をロードする](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Aspose.HTML を使用した .NET でリモートサーバーから HTML をロードする](/html/ja/net/html-document-manipulation/load-html-using-remote-server/)
+- [Aspose.HTML を使用した .NET で URL から HTML をロードする](/html/ja/net/html-document-manipulation/load-html-using-url/)
+- [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

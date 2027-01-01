@@ -297,6 +297,6 @@ A: Класс `PdfSaveOptions` включает поля `encrypt` и `user_pass
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)  
-- [Создание PDF из HTML с помощью Aspose.HTML для Java – Песочница](/html/english/java/configuring-environment/implement-sandboxing/)  
-- [Конвертация HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/english/)
+- [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)  
+- [Создание PDF из HTML с помощью Aspose.HTML для Java – Песочница](/html/ru/java/configuring-environment/implement-sandboxing/)  
+- [Конвертация HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/ru/)

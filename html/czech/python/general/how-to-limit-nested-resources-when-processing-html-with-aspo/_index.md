@@ -230,6 +230,6 @@ Experimentujte s různými hodnotami hloubky a sledujte, jak se mění počet na
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-- [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
+- [Message Handling and Networking in Aspose.HTML for Java](/html/cs/java/message-handling-networking/)
+- [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/cs/java/custom-schema-message-handling/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/cs/java/data-handling-stream-management/)

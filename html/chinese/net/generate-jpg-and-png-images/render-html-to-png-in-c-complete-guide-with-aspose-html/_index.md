@@ -258,6 +258,6 @@ class Program
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并探索项目中的其他实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Render HTML as PNG in .NET with Aspose.HTML](/html/zh/net/rendering-html-documents/render-html-as-png/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/zh/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Convert HTML to PNG in .NET with Aspose.HTML](/html/zh/net/html-extensions-and-conversions/convert-html-to-png/)

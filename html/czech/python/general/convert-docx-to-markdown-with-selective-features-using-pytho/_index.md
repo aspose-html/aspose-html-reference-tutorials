@@ -207,5 +207,5 @@ Nyní máte **kompletní, end‑to‑end řešení pro convert docx to markdown*
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Markdown na HTML Java – Převod pomocí Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Převod Markdown na PDF v Java – Kompletní průvodce](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
+- [Markdown na HTML Java – Převod pomocí Aspose.HTML](/html/cs/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Převod Markdown na PDF v Java – Kompletní průvodce](/html/cs/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)

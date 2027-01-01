@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: วิธีเปิดใช้งานการแอนติอัลไลซิ่งสำหรับการเรนเดอร์ภาพ HTML ใน C# เรียนรู้การเรนเดอร์ภาพคุณภาพสูงด้วย
   Aspose.HTML และแปลง HTML เป็นภาพในไม่กี่ขั้นตอน
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -169,6 +169,6 @@ Horizontal DPI: 300, Vertical DPI: 300
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณเอง
 
-- [วิธีเรนเดอร์ html เป็นภาพด้วย C# – คู่มือเต็ม](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
-- [บทเรียน HTML เป็นภาพ – เรนเดอร์ HTML เป็น PNG ด้วย C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนต่อขั้นตอน](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [วิธีเรนเดอร์ html เป็นภาพด้วย C# – คู่มือเต็ม](/html/th/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
+- [บทเรียน HTML เป็นภาพ – เรนเดอร์ HTML เป็น PNG ด้วย C#](/html/th/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนต่อขั้นตอน](/html/th/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Học cách lấy favicon bằng cách tải HTML từ URL và trích xuất href từ
   các thẻ link. Mã Python từng bước để nhanh chóng lấy biểu tượng trang web.
-draft: false
 keywords:
 - how to get favicon
 - load html from url
@@ -272,6 +272,6 @@ Chúng tôi đã đi qua **how to get favicon** từng bước: tải HTML từ 
 
 Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Cách chỉnh sửa HTML bằng Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Cách chuyển HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Custom Resource Handler](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cách chỉnh sửa HTML bằng Aspose.HTML cho Java](/html/vi/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Cách chuyển HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)

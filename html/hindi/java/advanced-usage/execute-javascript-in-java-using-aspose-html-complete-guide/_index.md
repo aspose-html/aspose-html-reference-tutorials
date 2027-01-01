@@ -255,6 +255,6 @@ Result after JS: Hello from JavaScript!
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
-- [Java में HTML क्वेरी कैसे करें – पूर्ण ट्यूटोरियल](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Aspose.HTML for Java में HTML डॉक्यूमेंट ट्री को कैसे एडिट करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java का उपयोग करके HTML को एडिट करना](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Java में HTML क्वेरी कैसे करें – पूर्ण ट्यूटोरियल](/html/hi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Aspose.HTML for Java में HTML डॉक्यूमेंट ट्री को कैसे एडिट करें](/html/hi/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java का उपयोग करके HTML को एडिट करना](/html/hi/java/editing-html-documents/advanced-html-document-tree-editing/)

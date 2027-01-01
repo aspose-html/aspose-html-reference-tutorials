@@ -263,6 +263,6 @@ Happy coding, and feel free to experiment with different selectors and style pro
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच खोज सकें।
 
-- [Java में CSS प्राप्त करें – Aspose.HTML के साथ गणना किया गया स्टाइल प्राप्त करें](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
-- [Java में CSS पढ़ें – Aspose.HTML के साथ पूर्ण गाइड](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
-- [Java में गणना किया गया स्टाइल प्राप्त करें – HTML से बैकग्राउंड कलर निकालें](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [Java में CSS प्राप्त करें – Aspose.HTML के साथ गणना किया गया स्टाइल प्राप्त करें](/html/hi/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
+- [Java में CSS पढ़ें – Aspose.HTML के साथ पूर्ण गाइड](/html/hi/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
+- [Java में गणना किया गया स्टाइल प्राप्त करें – HTML से बैकग्राउंड कलर निकालें](/html/hi/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)

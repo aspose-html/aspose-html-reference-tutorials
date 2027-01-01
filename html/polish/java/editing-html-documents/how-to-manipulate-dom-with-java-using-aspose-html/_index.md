@@ -252,6 +252,6 @@ Od tego momentu możesz:
 
 Następujące samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak dodać dziecko w Java DOM – Kompletny przewodnik Aspose.HTML](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-- [Jak włączyć JavaScript w Javie – Kompletny przewodnik Aspose.HTML](/html/english/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
-- [Jak edytować HTML przy użyciu Aspose.HTML dla Javy](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Jak dodać dziecko w Java DOM – Kompletny przewodnik Aspose.HTML](/html/pl/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [Jak włączyć JavaScript w Javie – Kompletny przewodnik Aspose.HTML](/html/pl/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
+- [Jak edytować HTML przy użyciu Aspose.HTML dla Javy](/html/pl/java/editing-html-documents/advanced-html-document-tree-editing/)

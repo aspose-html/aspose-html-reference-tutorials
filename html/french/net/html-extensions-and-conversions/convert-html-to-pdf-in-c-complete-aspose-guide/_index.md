@@ -266,6 +266,6 @@ N’hésitez pas à expérimenter—remplacez
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convertir HTML en PDF en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Convertir EPUB en PDF en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Convertir SVG en PDF en .NET avec Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Convertir HTML en PDF en .NET avec Aspose.HTML](/html/fr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convertir EPUB en PDF en .NET avec Aspose.HTML](/html/fr/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Convertir SVG en PDF en .NET avec Aspose.HTML](/html/fr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

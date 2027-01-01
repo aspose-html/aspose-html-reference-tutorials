@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Szerezzen gyorsan szöveget EPUB‑ből, és tanulja meg, hogyan olvassa az
   EPUB fájlokat, konvertálja őket szöveggé, valamint hogyan vonja ki a fejezeteket
   Python használatával.
-draft: false
 keywords:
 - get text from epub
 - convert epub to text
@@ -253,6 +253,6 @@ Boldog kódolást, és nyugodtan hagyj kommentet, ha elakadsz!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API‑k további funkcióit, és alternatív megvalósítási megközelítéseket próbálj ki a saját projektjeidben.
 
-- [Hogyan konvertáljunk EPUB‑ot PDF‑be Java‑val – Aspose.HTML használatával](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [EPUB konvertálása képekké Aspose HTML for Java segítségével](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [EPUB konvertálása PDF‑be és képekké Aspose.HTML for Java‑val](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Hogyan konvertáljunk EPUB‑ot PDF‑be Java‑val – Aspose.HTML használatával](/html/hu/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [EPUB konvertálása képekké Aspose HTML for Java segítségével](/html/hu/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [EPUB konvertálása PDF‑be és képekké Aspose.HTML for Java‑val](/html/hu/java/conversion-epub-to-image-and-pdf/)

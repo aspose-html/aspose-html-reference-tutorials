@@ -187,6 +187,6 @@ for filename in os.listdir(input_dir):
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή HTML σε Markdown στο Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Μετατροπή HTML σε Markdown στο .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Μετατροπή markdown σε html – Οδηγός Java με έξοδο PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Μετατροπή HTML σε Markdown στο Aspose.HTML για Java](/html/el/java/saving-html-documents/convert-html-to-markdown/)
+- [Μετατροπή HTML σε Markdown στο .NET με Aspose.HTML](/html/el/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Μετατροπή markdown σε html – Οδηγός Java με έξοδο PDF](/html/el/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

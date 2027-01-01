@@ -268,6 +268,6 @@ imageOptions.Resolution = 300; // DPI
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच का अन्वेषण कर सकें।
 
-- [Aspose के साथ HTML को PNG में रेंडर करने का पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Aspose.HTML के साथ .NET में HTML को PNG के रूप में रेंडर करें](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [HTML से इमेज ट्यूटोरियल – C# में HTML को PNG में रेंडर करें](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Aspose के साथ HTML को PNG में रेंडर करने का पूर्ण गाइड](/html/hi/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose.HTML के साथ .NET में HTML को PNG के रूप में रेंडर करें](/html/hi/net/rendering-html-documents/render-html-as-png/)
+- [HTML से इमेज ट्यूटोरियल – C# में HTML को PNG में रेंडर करें](/html/hi/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)

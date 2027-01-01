@@ -176,6 +176,6 @@ Sie wissen jetzt **wie man HTML-Datei in PDF konvertiert** in Python mit Aspose.
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML in PDF mit Aspose.HTML – Vollständiger Manipulationsleitfaden](/html/english/)
-- [HTML in PDF in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Wie man HTML in PDF mit Java konvertiert – Verwendung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML in PDF mit Aspose.HTML – Vollständiger Manipulationsleitfaden](/html/de/)
+- [HTML in PDF in .NET mit Aspose.HTML](/html/de/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Wie man HTML in PDF mit Java konvertiert – Verwendung von Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)

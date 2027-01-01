@@ -245,6 +245,6 @@ Tem um trecho de HTML complicado que não consegue analisar? Deixe um comentári
 
 ## Tutoriais Relacionados
 
-- [Adicionar Elemento ao Body com Aspose.HTML para Java usando um Observador de Mutação de DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Como Converter HTML para PDF em Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Como Converter HTML para JPEG Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Adicionar Elemento ao Body com Aspose.HTML para Java usando um Observador de Mutação de DOM](/html/pt/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Como Converter HTML para PDF em Java – Usando Aspose.HTML para Java](/html/pt/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Como Converter HTML para JPEG Usando Aspose.HTML para Java](/html/pt/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

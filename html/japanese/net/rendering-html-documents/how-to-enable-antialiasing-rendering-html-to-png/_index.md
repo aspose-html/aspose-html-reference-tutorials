@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Aspose HTML を使用して HTML を PNG にレンダリングする際にアンチエイリアシングを有効にする方法を学びます。このガイドでは、HTML
   を画像に変換し、HTML を PNG として保存する方法もカバーしています。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -196,6 +196,6 @@ public static void SaveHtmlAsPng(string html, string outputPath, bool antialias 
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [.NET で Aspose.HTML を使用して HTML を PNG にレンダリングする方法](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [.NET で Aspose.HTML を使用して HTML を PNG にレンダリングする方法](/html/ja/net/rendering-html-documents/render-html-as-png/)

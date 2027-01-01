@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Konversi HTML ke EPUB dengan Python secara cepat. Pelajari cara memuat
   file HTML di Python dan juga mengonversi HTML ke MHTML menggunakan pustaka sederhana.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -273,6 +273,6 @@ Berikut adalah skrip lengkap yang siap dijalankan yang menggabungkan semuanya. S
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengonversi HTML ke MHTML dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Cara Mengonversi EPUB ke PDF dengan Java – Menggunakan Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [Cara Mengonversi EPUB ke Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Cara Mengonversi HTML ke MHTML dengan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Cara Mengonversi EPUB ke PDF dengan Java – Menggunakan Aspose.HTML](/html/id/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [Cara Mengonversi EPUB ke Gambar dengan Aspose.HTML untuk Java](/html/id/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

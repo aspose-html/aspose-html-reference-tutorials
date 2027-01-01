@@ -253,6 +253,6 @@ public class ConvertWithOptions {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε HTML σε PDF Java - Ορισμός Περιθωρίων Σελίδας με Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Μετατροπή HTML σε PDF σε Java – Οδηγός Βήμα‑βήμα με Ρυθμίσεις Μεγέθους Σελίδας](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Μετατροπή HTML σε PDF Java – Διαμόρφωση Περιβάλλοντος στο Aspose.HTML](/html/english/java/configuring-environment/)
+- [Πώς να Μετατρέψετε HTML σε PDF Java - Ορισμός Περιθωρίων Σελίδας με Aspose.HTML](/html/el/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Μετατροπή HTML σε PDF σε Java – Οδηγός Βήμα‑βήμα με Ρυθμίσεις Μεγέθους Σελίδας](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Μετατροπή HTML σε PDF Java – Διαμόρφωση Περιβάλλοντος στο Aspose.HTML](/html/el/java/configuring-environment/)

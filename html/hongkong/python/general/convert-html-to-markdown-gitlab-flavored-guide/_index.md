@@ -186,6 +186,6 @@ with open(output_path, "r", encoding="utf-8") as f:
 
 以下教學與本指南的技術緊密相關，能幫助你進一步掌握 API 功能，並在自己的專案中探索其他實作方式。
 
-- [將 HTML 轉換為 Markdown（Aspose.HTML for Java）](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [將 HTML 轉換為 Markdown（.NET 版 Aspose.HTML）](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown 轉 HTML（Java） - 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [將 HTML 轉換為 Markdown（Aspose.HTML for Java）](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [將 HTML 轉換為 Markdown（.NET 版 Aspose.HTML）](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown 轉 HTML（Java） - 使用 Aspose.HTML](/html/zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-html/)

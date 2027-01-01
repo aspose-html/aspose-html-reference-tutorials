@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Cara mendapatkan CSS di Java menggunakan contoh sederhana. Pelajari cara
   memuat dokumen HTML, memilih elemen berdasarkan ID, mengambil atribut style elemen,
   dan mengambil style yang dihitung.
-draft: false
 keywords:
 - how to get css
 - select element by id
@@ -200,6 +200,6 @@ Menggabungkan semuanya, berikut program lengkap yang siap dijalankan. Tempelkan 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [memilih elemen berdasarkan kelas di Java – Panduan Lengkap How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML dalam Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cara Mengedit CSS - Pengeditan CSS Eksternal Tingkat Lanjut dengan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [memilih elemen berdasarkan kelas di Java – Panduan Lengkap How‑To Guide](/html/id/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML dalam Aspose.HTML untuk Java](/html/id/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cara Mengedit CSS - Pengeditan CSS Eksternal Tingkat Lanjut dengan Aspose.HTML untuk Java](/html/id/java/editing-html-documents/advanced-external-css-editing/)

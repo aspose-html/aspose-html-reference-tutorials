@@ -233,6 +233,6 @@ Document title: Sample Big Page
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [كيفية إضافة معالج مع Aspose.HTML للغة Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [معالجة البيانات وإدارة التدفقات في Aspose.HTML للغة Java](/html/english/java/data-handling-stream-management/)
+- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/ar/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [كيفية إضافة معالج مع Aspose.HTML للغة Java](/html/ar/java/message-handling-networking/custom-message-handler/)
+- [معالجة البيانات وإدارة التدفقات في Aspose.HTML للغة Java](/html/ar/java/data-handling-stream-management/)

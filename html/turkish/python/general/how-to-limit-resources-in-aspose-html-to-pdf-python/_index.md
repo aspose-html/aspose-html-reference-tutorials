@@ -259,6 +259,6 @@ Sorularınız mı var ya da iş birliği yapmayan zorlu bir site mi var? Aşağ�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.HTML ile HTML'yi PDF'e Dönüştür – Tam Manipülasyon Kılavuzu](/html/english/)
-- [Java için Aspose.HTML kullanarak HTML'den PDF Oluştur – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [HTML'yi PDF'e Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML ile HTML'yi PDF'e Dönüştür – Tam Manipülasyon Kılavuzu](/html/tr/)
+- [Java için Aspose.HTML kullanarak HTML'den PDF Oluştur – Sandbox](/html/tr/java/configuring-environment/implement-sandboxing/)
+- [HTML'yi PDF'e Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

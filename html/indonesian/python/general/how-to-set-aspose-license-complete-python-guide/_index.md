@@ -189,6 +189,6 @@ Selamat coding, semoga PDF Anda tetap bebas watermark!
 
 ## Tutorial Terkait
 
-- [Terapkan Lisensi Metered di .NET dengan Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Cara Mengatur Timeout di Aspose.HTML untuk Layanan Runtime Java](/html/english/java/configuring-environment/configure-runtime-service/)
+- [Terapkan Lisensi Metered di .NET dengan Aspose.HTML](/html/id/net/licensing-and-initialization/apply-metered-license/)
+- [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/id/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cara Mengatur Timeout di Aspose.HTML untuk Layanan Runtime Java](/html/id/java/configuring-environment/configure-runtime-service/)

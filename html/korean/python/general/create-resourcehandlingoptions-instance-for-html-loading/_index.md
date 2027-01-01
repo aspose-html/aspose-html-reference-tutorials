@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: HTML 리소스 로드를 제어하기 위해 ResourceHandlingOptions 인스턴스를 생성합니다. 리소스 깊이를 제한하고
   사용자 지정 옵션으로 HTMLDocument를 로드하는 방법을 알아보세요.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth
@@ -162,6 +162,6 @@ if __name__ == "__main__":
 
 ## 다음에 배울 내용은?
 
-- [C#에서 문자열로 HTML 만들기 – 커스텀 리소스 핸들러 가이드](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [C#에서 HTML 저장하기 – 커스텀 리소스 핸들러 사용 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [.NET에서 Aspose.HTML으로 스트림 제공자 만들기](/html/english/net/advanced-features/create-stream-provider/)
+- [C#에서 문자열로 HTML 만들기 – 커스텀 리소스 핸들러 가이드](/html/ko/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [C#에서 HTML 저장하기 – 커스텀 리소스 핸들러 사용 완전 가이드](/html/ko/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [.NET에서 Aspose.HTML으로 스트림 제공자 만들기](/html/ko/net/advanced-features/create-stream-provider/)

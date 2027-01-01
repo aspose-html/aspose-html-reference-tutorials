@@ -170,6 +170,6 @@ Passen Sie den Code gern an die Bedürfnisse Ihres Projekts an und teilen Sie Ih
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/de/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Load HTML Documents from URL in Aspose.HTML for Java](/html/de/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/de/java/creating-managing-html-documents/load-html-documents-from-stream/)

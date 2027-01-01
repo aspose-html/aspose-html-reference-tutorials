@@ -298,6 +298,6 @@ Vyzkoušejte to, upravte handler tak, aby tahal obrázky z databáze, a během n
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak zabalit HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Uložit HTML jako ZIP – kompletní C# tutoriál](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Jak uložit HTML v C# – kompletní průvodce s využitím vlastního Resource Handleru](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Jak zabalit HTML v C# – Uložit HTML do ZIP](/html/cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Uložit HTML jako ZIP – kompletní C# tutoriál](/html/cs/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Jak uložit HTML v C# – kompletní průvodce s využitím vlastního Resource Handleru](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

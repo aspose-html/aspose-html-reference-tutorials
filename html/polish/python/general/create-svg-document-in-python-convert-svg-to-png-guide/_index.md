@@ -200,6 +200,6 @@ Masz dziwny SVG, z którym masz problem? Dodaj komentarz, a pomożemy rozwiąza�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz dokument SVG w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – Konwertuj SVG na obraz przy użyciu Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Renderuj dokument SVG jako PNG w .NET z Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Zapisz dokument SVG w Aspose.HTML dla Java](/html/pl/java/saving-html-documents/save-svg-document/)
+- [svg to png java – Konwertuj SVG na obraz przy użyciu Aspose.HTML dla Java](/html/pl/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Renderuj dokument SVG jako PNG w .NET z Aspose.HTML](/html/pl/net/rendering-html-documents/render-svg-doc-as-png/)

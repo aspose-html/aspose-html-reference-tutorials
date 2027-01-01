@@ -271,6 +271,6 @@ W momencie pisania, **jak włączyć streaming** jest specyficzny dla wyjścia P
 
 ## Powiązane samouczki
 
-- [Jak konwertować HTML na PDF w Javie – używając Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Javie](/html/english/java/configuring-environment/configure-fonts/)
-- [Konwertuj HTML na PDF – wykonanie żądania sieciowego w Aspose.HTML dla Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [Jak konwertować HTML na PDF w Javie – używając Aspose.HTML dla Java](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Javie](/html/pl/java/configuring-environment/configure-fonts/)
+- [Konwertuj HTML na PDF – wykonanie żądania sieciowego w Aspose.HTML dla Java](/html/pl/java/message-handling-networking/web-request-execution/)

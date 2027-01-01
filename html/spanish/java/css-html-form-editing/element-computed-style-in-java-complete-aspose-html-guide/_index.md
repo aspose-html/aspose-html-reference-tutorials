@@ -182,6 +182,6 @@ Hemos cubierto todo lo que necesitas saber sobre **element computed style** en J
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo Consultar HTML en Java – Tutorial Completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [seleccionar elemento por clase en Java – Guía Completa Paso a Paso](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Cómo Añadir CSS – CSS en línea a Documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cómo Consultar HTML en Java – Tutorial Completo](/html/es/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [seleccionar elemento por clase en Java – Guía Completa Paso a Paso](/html/es/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Cómo Añadir CSS – CSS en línea a Documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/add-inline-css-html-documents/)

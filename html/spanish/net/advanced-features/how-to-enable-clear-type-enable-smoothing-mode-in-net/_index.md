@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Aprende cómo habilitar Clear Type en .NET y activar el modo de suavizado
   para obtener texto más nítido y gráficos más suaves. Sigue esta guía paso a paso
   con el código completo.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode
@@ -207,6 +207,6 @@ A continuación tienes un fragmento de proyecto WinForms autocontenido que puede
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo habilitar Antialiasing en C# – Bordes suaves](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [Cómo habilitar Antialiasing al convertir DOCX a PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Cómo renderizar HTML como PNG – Guía completa en C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Cómo habilitar Antialiasing en C# – Bordes suaves](/html/es/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [Cómo habilitar Antialiasing al convertir DOCX a PNG/JPG](/html/es/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Cómo renderizar HTML como PNG – Guía completa en C#](/html/es/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

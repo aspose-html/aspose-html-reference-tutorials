@@ -232,6 +232,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Konversi HTML ke Markdown Python – mengekstrak tautan & paragraf](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
-- [Konversi HTML ke Markdown di Python – Panduan Bergaya GitLab](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
-- [Konversi HTML ke Markdown dengan Python – Panduan Lengkap](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- Konversi HTML ke Markdown Python – mengekstrak tautan & paragraf
+- Konversi HTML ke Markdown di Python – Panduan Bergaya GitLab
+- [Konversi HTML ke Markdown dengan Python – Panduan Lengkap](/html/id/python/general/convert-html-to-markdown-with-python-complete-guide/)

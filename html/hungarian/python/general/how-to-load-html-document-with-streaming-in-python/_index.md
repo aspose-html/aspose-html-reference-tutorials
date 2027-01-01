@@ -223,6 +223,6 @@ Boldog kódolást, és élvezd a memória‑barát módot a **load html document
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML dokumentum betöltése Java – Teljes útmutató XPath és CSS használatával](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [HTML betöltése URL segítségével .NET-ben az Aspose.HTML használatával](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Hogyan engedélyezzük a JavaScript-et az Aspose HTML-ben – HTML betöltése és szöveg lekérése](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [HTML dokumentum betöltése Java – Teljes útmutató XPath és CSS használatával](/html/hu/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [HTML betöltése URL segítségével .NET-ben az Aspose.HTML használatával](/html/hu/net/html-document-manipulation/load-html-using-url/)
+- [Hogyan engedélyezzük a JavaScript-et az Aspose HTML-ben – HTML betöltése és szöveg lekérése](/html/hu/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

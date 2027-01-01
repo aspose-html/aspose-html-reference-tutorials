@@ -279,6 +279,6 @@ namespace TextClarityDemo
 
 以下教學與本指南所示技巧緊密相關，能進一步擴展您的應用能力。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索替代實作方式。
 
-- [如何使用 Aspose 完整指南將 HTML 轉換為 PNG](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Aspose 渲染 HTML 為 PNG 的逐步教學](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [建立具樣式文字的 HTML 文件並匯出為 PDF 的完整指南](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [如何使用 Aspose 完整指南將 HTML 轉換為 PNG](/html/zh-hant/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose 渲染 HTML 為 PNG 的逐步教學](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [建立具樣式文字的 HTML 文件並匯出為 PDF 的完整指南](/html/zh-hant/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

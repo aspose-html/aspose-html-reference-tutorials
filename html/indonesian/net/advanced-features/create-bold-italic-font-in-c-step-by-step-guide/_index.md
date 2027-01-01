@@ -245,6 +245,6 @@ Silakan bereksperimen dengan berbagai keluarga, ukuran, dan kombinasi gaya. Jika
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [Buat Dokumen HTML dengan Teks Bergaya dan Ekspor ke PDF – Panduan Lengkap](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [konversi docx ke png – buat arsip zip tutorial c#](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/id/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [Buat Dokumen HTML dengan Teks Bergaya dan Ekspor ke PDF – Panduan Lengkap](/html/id/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [konversi docx ke png – buat arsip zip tutorial c#](/html/id/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

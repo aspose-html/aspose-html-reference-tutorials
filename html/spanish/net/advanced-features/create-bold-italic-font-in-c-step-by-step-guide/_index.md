@@ -245,6 +245,6 @@ Siéntete libre de experimentar con diferentes familias, tamaños y combinacione
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/es/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/es/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [convert docx to png – create zip archive c# tutorial](/html/es/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

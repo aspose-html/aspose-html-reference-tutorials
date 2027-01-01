@@ -291,4 +291,4 @@ Herhangi bir sorunla karşılaşırsanız veya daha fazla geliştirme fikriniz v
 
 - [HTML'yi PNG'ye Toplu Dönüştürme Kılavuzu](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [HTML'yi WebP'ye Dönüştürme Tam Java Kılavuzu Aspose Html ile](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [HTML'yi PDF'ye Java'da Paralel Sabit İş Parçacığı Havuzu Kılavuzu](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- HTML'yi PDF'ye Java'da Paralel Sabit İş Parçacığı Havuzu Kılavuzu

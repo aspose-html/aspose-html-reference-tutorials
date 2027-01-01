@@ -264,6 +264,6 @@ Desde aquí, siéntete libre de experimentar con tamaños de página, compresió
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos en tus propios proyectos.
 
-- [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convertir HTML a PDF en Java – Guía paso a paso con configuración de tamaño de página](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Cómo usar Aspose.HTML para configurar fuentes en HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convertir HTML a PDF en Java – Guía paso a paso con configuración de tamaño de página](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Cómo usar Aspose.HTML para configurar fuentes en HTML‑to‑PDF Java](/html/es/java/configuring-environment/configure-fonts/)

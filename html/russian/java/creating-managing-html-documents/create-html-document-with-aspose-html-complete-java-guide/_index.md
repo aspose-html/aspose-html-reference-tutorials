@@ -209,6 +209,6 @@ java -cp "path/to/aspose-html.jar;." JsExecutionExample
 
 Следующие учебные материалы охватывают тесно связанные темы, развивая техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Create html document java with internal CSS using Aspose.HTML](/html/ru/java/editing-html-documents/implement-internal-css-html-documents/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/ru/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document in Aspose.HTML for Java](/html/ru/java/saving-html-documents/save-html-document/)

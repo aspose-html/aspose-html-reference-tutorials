@@ -254,6 +254,6 @@ Boldog kódolást, és ne felejtsd el megosztani a sikertörténeteidet a hozzá
 
 ## Mit érdemes még tanulni?
 
-- [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Hogyan renderelj HTML‑t PNG‑re Aspose‑szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Hogyan szerkessz CSS‑t – Haladó külső CSS szerkesztés Aspose.HTML for Java‑val](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hogyan renderelj HTML‑t PNG‑re Aspose‑szal – Teljes útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Hogyan szerkessz CSS‑t – Haladó külső CSS szerkesztés Aspose.HTML for Java‑val](/html/hu/java/editing-html-documents/advanced-external-css-editing/)

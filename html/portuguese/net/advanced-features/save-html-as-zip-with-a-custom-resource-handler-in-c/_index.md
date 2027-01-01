@@ -306,6 +306,6 @@ Experimente diferentes tipos de stream, níveis de compressão e estruturas de p
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como salvar HTML em C# – Guia completo usando um manipulador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Manipulador de recursos personalizado em C# – Tutorial de conversão de HTML para ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [Como renderizar HTML – Guia completo com manipulador de recursos personalizado](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Como salvar HTML em C# – Guia completo usando um manipulador de recursos personalizado](/html/pt/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Manipulador de recursos personalizado em C# – Tutorial de conversão de HTML para ZIP](/html/pt/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [Como renderizar HTML – Guia completo com manipulador de recursos personalizado](/html/pt/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)

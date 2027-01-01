@@ -242,6 +242,6 @@ java -cp ".:path/to/aspose-html.jar" ParallelConversion
 
 ## دروس ذات صلة
 
-- [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF في Java](/html/english/java/configuring-environment/configure-fonts/)
-- [كيفية ضبط المهلة – إدارة مهلة الشبكة في Aspose.HTML لـ Java](/html/english/java/message-handling-networking/network-timeout/)
-- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML لـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF في Java](/html/ar/java/configuring-environment/configure-fonts/)
+- [كيفية ضبط المهلة – إدارة مهلة الشبكة في Aspose.HTML لـ Java](/html/ar/java/message-handling-networking/network-timeout/)
+- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML لـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)

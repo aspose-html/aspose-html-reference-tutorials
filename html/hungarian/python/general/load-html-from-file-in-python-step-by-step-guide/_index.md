@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: HTML betöltése fájlból Pythonban gyorsan. Tanulja meg, hogyan olvasson
   HTML fájlt Python segítségével, hogyan töltsön be HTML-t URL-ről, és hogyan hozzon
   létre htmldocument-et karakterláncból egyetlen útmutatóban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -198,6 +198,6 @@ Most már tudod, hogyan **load html from file in Python** a `HTMLDocument` oszt�
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Load HTML Documents from URL in Aspose.HTML for Java](/html/hu/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/hu/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/hu/java/saving-html-documents/save-html-to-file/)

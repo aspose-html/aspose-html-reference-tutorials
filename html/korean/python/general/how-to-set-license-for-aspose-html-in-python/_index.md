@@ -216,6 +216,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.HTML으로 .NET에서 메터드 라이선스 적용](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose.Html로 HTML 저장하기 – 완전한 C# 가이드](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Aspose.HTML으로 .NET에서 메터드 라이선스 적용](/html/ko/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.Html로 HTML 저장하기 – 완전한 C# 가이드](/html/ko/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)

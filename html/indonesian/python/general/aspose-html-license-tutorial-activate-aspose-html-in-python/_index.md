@@ -251,6 +251,6 @@ Masih ada pertanyaan tentang **Aspose.HTML licensing** atau butuh bantuan mengin
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Terapkan Lisensi Metered di .NET dengan Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Cara Mengatur Timeout di Aspose.HTML untuk Layanan Runtime Java](/html/english/java/configuring-environment/configure-runtime-service/)
-- [Buat File HTML Java & Siapkan Layanan Jaringan (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Terapkan Lisensi Metered di .NET dengan Aspose.HTML](/html/id/net/licensing-and-initialization/apply-metered-license/)
+- [Cara Mengatur Timeout di Aspose.HTML untuk Layanan Runtime Java](/html/id/java/configuring-environment/configure-runtime-service/)
+- [Buat File HTML Java & Siapkan Layanan Jaringan (Aspose.HTML)](/html/id/java/configuring-environment/setup-network-service/)

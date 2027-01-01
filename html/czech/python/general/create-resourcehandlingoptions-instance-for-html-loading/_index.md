@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Vytvořte instanci ResourceHandlingOptions pro řízení načítání HTML zdrojů.
   Naučte se, jak omezit hloubku zdrojů a načíst HTMLDocument s vlastními možnostmi.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth
@@ -163,6 +163,6 @@ Pokud se vám tento průvodce hodil, neváhejte jej sdílet, dát hvězdičku re
 
 ## Co byste se měli naučit dál?
 
-- [Vytvořit HTML ze stringu v C# – Průvodce vlastním manipulátorem zdrojů](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Vytvořit Stream Provider v .NET s Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
+- [Vytvořit HTML ze stringu v C# – Průvodce vlastním manipulátorem zdrojů](/html/cs/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Vytvořit Stream Provider v .NET s Aspose.HTML](/html/cs/net/advanced-features/create-stream-provider/)

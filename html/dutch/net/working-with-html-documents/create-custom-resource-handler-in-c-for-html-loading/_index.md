@@ -285,6 +285,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **HTMLDocument loadi
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML maken vanuit string in C# – Custom Resource Handler gids](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Custom Resource Handler in C# – HTML naar ZIP converteren tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [Hoe HTML opslaan in C# – Complete gids met een Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML maken vanuit string in C# – Custom Resource Handler gids](/html/nl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Custom Resource Handler in C# – HTML naar ZIP converteren tutorial](/html/nl/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [Hoe HTML opslaan in C# – Complete gids met een Custom Resource Handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

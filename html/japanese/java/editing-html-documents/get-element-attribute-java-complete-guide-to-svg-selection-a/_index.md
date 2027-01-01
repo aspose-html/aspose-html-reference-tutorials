@@ -310,9 +310,9 @@ Got questions or a tricky SVG case you’d like to share? Drop a comment below, 
 
 ## 次に学ぶべきことは？
 
-- [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)  
+- [select element by class in Java – Complete How‑To Guide](/html/ja/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)  
   Javaでクラスで要素を選択 – 完全ハウツーガイド
-- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)  
+- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/ja/java/advanced-usage/dom-mutation-observer-observing-node-additions/)  
   DOM Mutation Observer を使用して Aspose.HTML for Java で要素を Body に追加
-- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)  
+- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-svg-to-xps/)  
   Aspose.HTML for Java で SVG を XPS に変換する方法

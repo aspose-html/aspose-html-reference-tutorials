@@ -241,6 +241,6 @@ Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou consul
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/fr/java/editing-html-documents/edit-html-document-tree/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/fr/java/creating-managing-html-documents/handle-document-load-events/)
+- [Save SVG Document in Aspose.HTML for Java](/html/fr/java/saving-html-documents/save-svg-document/)

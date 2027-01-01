@@ -203,6 +203,6 @@ Veel plezier met coderen, en geniet van het omzetten van e‑books naar scherpe 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [EPUB naar afbeelding converteren met Aspose.HTML for Java – Aangepaste paginagrootte instellen](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-- [Hoe EPUB naar PDF converteren met Java – Met Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Hoe EPUB naar XPS converteren met Aspose.HTML for Java](/html/english/java/converting-epub-to-xps/)
+- [EPUB naar afbeelding converteren met Aspose.HTML for Java – Aangepaste paginagrootte instellen](/html/nl/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [Hoe EPUB naar PDF converteren met Java – Met Aspose.HTML](/html/nl/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Hoe EPUB naar XPS converteren met Aspose.HTML for Java](/html/nl/java/converting-epub-to-xps/)

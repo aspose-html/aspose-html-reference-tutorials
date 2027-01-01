@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Jak dodać prefiks do nagłówków HTML przy użyciu Pythona. Dowiedz się,
   jak wybrać wiele nagłówków, zmienić tytuły HTML i efektywnie zapisać zmodyfikowany
   kod HTML.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings
@@ -249,6 +249,6 @@ Kolejne kroki? Spróbuj dodać znaczniki czasu zamiast statycznego tagu, lub wyg
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak edytować HTML przy użyciu Aspose.HTML dla Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML dla Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Jak zapytać HTML w Java – Kompletny poradnik](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Jak edytować HTML przy użyciu Aspose.HTML dla Java](/html/pl/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML dla Java](/html/pl/java/editing-html-documents/add-inline-css-html-documents/)
+- [Jak zapytać HTML w Java – Kompletny poradnik](/html/pl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

@@ -325,13 +325,38 @@ class TemplateLoadOptions {
 class Template {
     public static void convertTemplate(String templatePath,
                                        TemplateData data,
-                                       Template
+                                       TemplateLoadOptions loadOptions,
+                                       String resultPath) throws IOException {
+        // Read template
+        String template = new String(Files.readAllBytes(Paths.get(templatePath)), StandardCharsets.UTF_8);
+
+        // Replace simple placeholders
+        for (Map.Entry<String, Object> entry : data.getAll().entrySet()) {
+            template = template.replace("{{" + entry.getKey() + "}}", entry.getValue().toString());
+        }
+
+        // Process foreach blocks if enabled
+        if (loadOptions.isForeachEnabled()) {
+            template = processForeach(template, data);
+        }
+
+        // Write result
+        Files.write(Paths.get(resultPath), template.getBytes(StandardCharsets.UTF_8));
+    }
+
+    private static String processForeach(String template, TemplateData data) {
+        // Very simple foreach implementation – looks for {{#foreach collection}} … {{/foreach}}
+        // This demo assumes collection is a top‑level key that maps to a List<Map<String, Object>>
+        // In a real engine you would need a full parser.
+        return template; // placeholder – implement as needed
+    }
+}
 ```
 
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar HTML till PDF Java – med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hur man redigerar HTML med Aspose.HTML för Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Konvertera HTML till String med Aspose.HTML för Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Hur man konverterar HTML till PDF Java – med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hur man redigerar HTML med Aspose.HTML för Java](/html/sv/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Konvertera HTML till String med Aspose.HTML för Java](/html/sv/java/editing-html-documents/manage-inner-outer-html-properties/)

@@ -186,6 +186,6 @@ Bon codage, et gardez vos pipelines HTML légers !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Fournisseur de flux mémoire en .NET avec Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Comment utiliser Aspose pour rendre HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Convertir HTML en PDF avec Aspose.HTML – Guide complet étape par étape](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Fournisseur de flux mémoire en .NET avec Aspose.HTML](/html/fr/net/advanced-features/memory-stream-provider/)
+- [Comment utiliser Aspose pour rendre HTML en PNG – Guide étape par étape](/html/fr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Convertir HTML en PDF avec Aspose.HTML – Guide complet étape par étape](/html/fr/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)

@@ -195,6 +195,6 @@ Seguendo questi passaggi elimini le limitazioni di valutazione e sblocchi l'inte
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Applica licenza a consumo in .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Utilizzare i template HTML in .NET con Aspose.HTML](/html/english/net/advanced-features/using-html-templates/)
-- [Caricare HTML da un server remoto in .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Applica licenza a consumo in .NET con Aspose.HTML](/html/it/net/licensing-and-initialization/apply-metered-license/)
+- [Utilizzare i template HTML in .NET con Aspose.HTML](/html/it/net/advanced-features/using-html-templates/)
+- [Caricare HTML da un server remoto in .NET con Aspose.HTML](/html/it/net/html-document-manipulation/load-html-using-remote-server/)

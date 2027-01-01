@@ -294,6 +294,6 @@ If you hit any snags, feel free to leave a comment or open an issue on the repos
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Конвертировать HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown в HTML Java — Конвертировать с помощью Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [конвертировать docx в png – создать zip‑архив c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Конвертировать HTML в Markdown в Aspose.HTML для Java](/html/ru/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown в HTML Java — Конвертировать с помощью Aspose.HTML](/html/ru/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [конвертировать docx в png – создать zip‑архив c# tutorial](/html/ru/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

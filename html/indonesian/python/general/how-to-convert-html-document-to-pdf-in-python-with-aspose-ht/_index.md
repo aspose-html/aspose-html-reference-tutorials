@@ -230,5 +230,5 @@ Dengan mengikuti tutorial ini Anda telah belajar cara **menyimpan HTML sebagai P
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [konversi html ke pdf python – konversi html besar ke pdf](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
-- [cara menggunakan converter – Konversi HTML ke PDF/A di Python](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
+- [konversi html ke pdf python – konversi html besar ke pdf](/html/id/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
+- [cara menggunakan converter – Konversi HTML ke PDF/A di Python](/html/id/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)

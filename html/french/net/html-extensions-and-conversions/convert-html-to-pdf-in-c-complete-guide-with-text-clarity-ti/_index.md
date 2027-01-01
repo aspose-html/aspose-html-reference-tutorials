@@ -261,6 +261,6 @@ Des questions sur la gestion de CSS complexes, l’intégration de polices ou la
 
 Les tutoriels suivants traitent de sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches alternatives dans vos propres projets.
 
-- [Convertir HTML en PDF en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Convertir EPUB en PDF en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Convertir SVG en PDF en .NET avec Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Convertir HTML en PDF en .NET avec Aspose.HTML](/html/fr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convertir EPUB en PDF en .NET avec Aspose.HTML](/html/fr/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Convertir SVG en PDF en .NET avec Aspose.HTML](/html/fr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

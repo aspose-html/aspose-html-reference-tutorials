@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Python을 사용해 HTML을 Markdown으로 변환합니다. 웹 페이지를 Markdown으로 변환하고 문서화를 자동화하는
   명령줄 워크플로우를 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -241,5 +241,5 @@ html_doc = HTMLDocument.from_string(response.text)
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Java용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Java용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/ko/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-markdown/)

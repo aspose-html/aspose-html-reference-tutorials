@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Tạo các tùy chọn xử lý tài nguyên để tải hiệu quả các tệp trang HTML
   lớn đồng thời kiểm soát độ sâu và việc sử dụng bộ nhớ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -180,6 +180,6 @@ Tiếp theo, hãy khám phá các kỹ thuật **phân tích tài liệu HTML** 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/vi/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/vi/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

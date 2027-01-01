@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Crie um documento HTML em memória e converta HTML para stream usando
   Aspose.HTML em C#. Código passo a passo e explicação.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -202,6 +202,6 @@ Abaixo está um programa autocontido que você pode copiar e colar em um aplicat
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Provedor de Memory Stream no .NET com Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Criar Provedor de Stream no .NET com Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Criar Documento HTML com Texto Estilizado e Exportar para PDF – Guia Completo](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Provedor de Memory Stream no .NET com Aspose.HTML](/html/pt/net/advanced-features/memory-stream-provider/)
+- [Criar Provedor de Stream no .NET com Aspose.HTML](/html/pt/net/advanced-features/create-stream-provider/)
+- [Criar Documento HTML com Texto Estilizado e Exportar para PDF – Guia Completo](/html/pt/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

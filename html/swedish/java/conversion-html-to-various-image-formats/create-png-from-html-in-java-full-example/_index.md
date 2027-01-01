@@ -235,6 +235,6 @@ Har du frågor eller stött på ett märkligt edge‑case? Lämna en kommentar n
 
 De följande handledningarna täcker nära besläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera HTML till PNG med Aspose.HTML för Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Konvertera HTML till PNG med Aspose.HTML Message Handlers i Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [svg till png java – Konvertera SVG till bild med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Konvertera HTML till PNG med Aspose.HTML för Java](/html/sv/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Konvertera HTML till PNG med Aspose.HTML Message Handlers i Java](/html/sv/java/configuring-environment/use-message-handlers/)
+- [svg till png java – Konvertera SVG till bild med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-svg-to-image/)

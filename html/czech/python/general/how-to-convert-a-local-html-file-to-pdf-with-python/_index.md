@@ -189,6 +189,6 @@ Odtud můžete zkoumat pokročilé funkce, jako je šifrování PDF, vlastní ve
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Convert HTML to PDF with Aspose.HTML – Kompletní krok‑za‑krokem průvodce](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Convert HTML to PDF with Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
-- [Convert HTML to PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Kompletní krok‑za‑krokem průvodce](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Convert HTML to PDF with Aspose.HTML – Kompletní průvodce manipulací](/html/cs/)
+- [Convert HTML to PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf/)

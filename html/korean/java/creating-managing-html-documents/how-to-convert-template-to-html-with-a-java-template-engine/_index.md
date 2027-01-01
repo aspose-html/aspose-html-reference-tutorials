@@ -324,13 +324,38 @@ class TemplateLoadOptions {
 class Template {
     public static void convertTemplate(String templatePath,
                                        TemplateData data,
-                                       Template
+                                       TemplateLoadOptions loadOptions,
+                                       String resultPath) throws IOException {
+        // Read template
+        String template = new String(Files.readAllBytes(Paths.get(templatePath)), StandardCharsets.UTF_8);
+
+        // Replace simple placeholders
+        for (Map.Entry<String, Object> entry : data.getAll().entrySet()) {
+            template = template.replace("{{" + entry.getKey() + "}}", entry.getValue().toString());
+        }
+
+        // Process foreach blocks if enabled
+        if (loadOptions.isForeachEnabled()) {
+            template = processForeach(template, data);
+        }
+
+        // Write result
+        Files.write(Paths.get(resultPath), template.getBytes(StandardCharsets.UTF_8));
+    }
+
+    private static String processForeach(String template, TemplateData data) {
+        // Very simple foreach implementation – looks for {{#foreach collection}} … {{/foreach}}
+        // This demo assumes collection is a top‑level key that maps to a List<Map<String, Object>>
+        // In a real engine you would need a full parser.
+        return template; // placeholder – implement as needed
+    }
+}
 ```
 
 ## 다음에 배울 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java를 사용하여 HTML 편집하기](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Aspose.HTML for Java를 사용하여 HTML을 문자열로 변환하기](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java를 사용하여 HTML 편집하기](/html/ko/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Aspose.HTML for Java를 사용하여 HTML을 문자열로 변환하기](/html/ko/java/editing-html-documents/manage-inner-outer-html-properties/)

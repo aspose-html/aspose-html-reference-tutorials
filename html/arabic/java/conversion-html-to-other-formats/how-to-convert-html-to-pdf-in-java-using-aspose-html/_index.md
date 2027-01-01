@@ -212,6 +212,6 @@ Converter.convert(sourceUrl, pdfOptions, destinationPath);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى PDF Java – إعداد البيئة في Aspose.HTML](/html/english/java/configuring-environment/)
-- [تحويل HTML إلى PDF في Java – دليل كامل مع تضمين الخطوط](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [كيفية تحويل HTML إلى PDF Java - ضبط هوامش الصفحة باستخدام Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [تحويل HTML إلى PDF Java – إعداد البيئة في Aspose.HTML](/html/ar/java/configuring-environment/)
+- [تحويل HTML إلى PDF في Java – دليل كامل مع تضمين الخطوط](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [كيفية تحويل HTML إلى PDF Java - ضبط هوامش الصفحة باستخدام Aspose.HTML](/html/ar/java/advanced-usage/css-extensions-adding-title-page-number/)

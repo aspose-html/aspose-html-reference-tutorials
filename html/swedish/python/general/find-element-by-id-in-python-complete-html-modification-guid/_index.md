@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Hitta element efter ID med Python för att ändra HTML‑titel, modifiera
   HTML‑element och skriva HTML‑fil snabbt i Python. Lär dig steg för steg.
-draft: false
 keywords:
 - find element by id
 - change html title
@@ -269,6 +269,6 @@ Har du ett eget knep du vill dela? Lägg en kommentar nedanför, och lycka till 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ladda HTML‑dokument från fil i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Spara HTML‑dokument till fil i Aspose.HTML för Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Avancerad filinläsning för HTML‑dokument i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Ladda HTML‑dokument från fil i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Spara HTML‑dokument till fil i Aspose.HTML för Java](/html/sv/java/saving-html-documents/save-html-to-file/)
+- [Avancerad filinläsning för HTML‑dokument i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

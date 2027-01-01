@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: 在 Java 中创建 HTML 文档并嵌入 JavaScript 以递增计数器。学习脚本引擎示例，获取元素 innerHTML 等。
-draft: false
 keywords:
 - create html document
 - embed javascript html
@@ -215,6 +215,6 @@ Final counter value: 5
 
 以下教程涵盖与本指南紧密相关的主题，基于本指南演示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [在 Aspose.HTML for Java 中创建空的 HTML 文档](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [在 Aspose.HTML for Java 中从字符串创建 HTML 文档](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [在 Aspose.HTML for Java 中保存 HTML 文档](/html/english/java/saving-html-documents/save-html-document/)
+- [在 Aspose.HTML for Java 中创建空的 HTML 文档](/html/zh/java/creating-managing-html-documents/create-empty-html-documents/)
+- [在 Aspose.HTML for Java 中从字符串创建 HTML 文档](/html/zh/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [在 Aspose.HTML for Java 中保存 HTML 文档](/html/zh/java/saving-html-documents/save-html-document/)

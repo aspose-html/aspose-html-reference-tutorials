@@ -290,4 +290,4 @@ A: 공식 Aspose.HTML for Java API 문서는 Aspose 웹사이트의 “Documenta
 
 - [HTML을 PNG로 변환 배치 변환 가이드](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Aspose Html을 사용한 HTML을 Webp로 변환 완전 Java 가이드](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [Java에서 HTML을 PDF로 변환 병렬 고정 스레드 풀 가이드](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Java에서 HTML을 PDF로 변환 병렬 고정 스레드 풀 가이드

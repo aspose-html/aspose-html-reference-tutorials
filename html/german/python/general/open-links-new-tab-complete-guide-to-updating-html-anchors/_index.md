@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Öffne Links in neuem Tab mit Python – lerne, wie man target="_blank"
   hinzufügt, das Linkziel ändert, den Attribut‑Enthält‑Selektor verwendet und das
   modifizierte HTML mühelos speichert.
-draft: false
 keywords:
 - open links new tab
 - add target blank
@@ -260,5 +260,5 @@ Hinterlassen Sie gern einen Kommentar, falls Sie auf Besonderheiten stoßen, ode
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man HTML mit Aspose.HTML für Java bearbeitet](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Wie man CSS – Inline‑CSS zu HTML‑Dokumenten in Aspose.HTML für Java hinzufügt](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Wie man HTML mit Aspose.HTML für Java bearbeitet](/html/de/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Wie man CSS – Inline‑CSS zu HTML‑Dokumenten in Aspose.HTML für Java hinzufügt](/html/de/java/editing-html-documents/add-inline-css-html-documents/)

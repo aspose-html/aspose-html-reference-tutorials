@@ -266,6 +266,6 @@ Sinta‑se à vontade para experimentar diferentes estruturas de pastas, variáv
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Aplicar Licença Medida em .NET com Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Como Usar Aspose para Renderizar HTML em PNG – Guia Passo a Passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Como Renderizar HTML em PNG com Aspose – Guia Completo](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aplicar Licença Medida em .NET com Aspose.HTML](/html/pt/net/licensing-and-initialization/apply-metered-license/)
+- [Como Usar Aspose para Renderizar HTML em PNG – Guia Passo a Passo](/html/pt/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Como Renderizar HTML em PNG com Aspose – Guia Completo](/html/pt/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

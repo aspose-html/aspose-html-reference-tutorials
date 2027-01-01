@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: 如何在動態 HTML 表格中綁定資料——學習如何有效產生表格列並填寫名與姓欄位
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -307,6 +307,6 @@ if (items.length === 0) {
 
 以下教學與本指南的技巧密切相關，提供完整的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/zh-hant/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/zh-hant/java/editing-html-documents/edit-html-document-tree/)
+- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/zh-hant/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

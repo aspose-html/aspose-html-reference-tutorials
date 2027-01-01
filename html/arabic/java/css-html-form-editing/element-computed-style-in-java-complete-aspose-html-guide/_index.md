@@ -180,6 +180,6 @@ for (String name : computedStyle) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استعلام HTML في Java – دليل كامل](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [اختيار عنصر حسب الفئة في Java – دليل شامل](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [كيفية استعلام HTML في Java – دليل كامل](/html/ar/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [اختيار عنصر حسب الفئة في Java – دليل شامل](/html/ar/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML for Java](/html/ar/java/editing-html-documents/add-inline-css-html-documents/)

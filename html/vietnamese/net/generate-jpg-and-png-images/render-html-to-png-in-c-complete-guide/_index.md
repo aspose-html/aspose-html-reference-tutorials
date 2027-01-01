@@ -324,6 +324,6 @@ Hãy tự do thử nghiệm với CSS khác nhau, canvas lớn hơn, hoặc các
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng Aspose để Render HTML sang PNG – Hướng dẫn từng bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Cách Render HTML sang PNG với Aspose – Hướng dẫn đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Chuyển đổi HTML sang PNG trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Cách sử dụng Aspose để Render HTML sang PNG – Hướng dẫn từng bước](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cách Render HTML sang PNG với Aspose – Hướng dẫn đầy đủ](/html/vi/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Chuyển đổi HTML sang PNG trong .NET với Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-html-to-png/)

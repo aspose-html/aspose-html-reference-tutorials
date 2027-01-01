@@ -212,6 +212,6 @@ Haben Sie Fragen zur Leistungsoptimierung oder zum Hinzufügen von Wasserzeichen
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML in PDF Java – Umgebung konfigurieren in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Wie man HTML in PDF Java konvertiert – Seitenränder mit Aspose.HTML festlegen](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Fixed thread pool java – Parallel HTML‑Bereinigung mit ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [HTML in PDF Java – Umgebung konfigurieren in Aspose.HTML](/html/de/java/configuring-environment/)
+- [Wie man HTML in PDF Java konvertiert – Seitenränder mit Aspose.HTML festlegen](/html/de/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Fixed thread pool java – Parallel HTML‑Bereinigung mit ExecutorService](/html/de/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

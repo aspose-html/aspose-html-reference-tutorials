@@ -267,6 +267,6 @@ Siéntete libre de experimentar—cambia el formato JPEG por PNG, ajusta la reso
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [convertir docx a png – crear archivo zip tutorial c#](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [Cómo habilitar antialiasing al convertir DOCX a PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Convertir HTML a JPEG en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
+- [convertir docx a png – crear archivo zip tutorial c#](/html/es/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Cómo habilitar antialiasing al convertir DOCX a PNG/JPG](/html/es/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Convertir HTML a JPEG en .NET con Aspose.HTML](/html/es/net/html-extensions-and-conversions/convert-html-to-jpeg/)

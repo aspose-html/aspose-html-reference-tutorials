@@ -186,6 +186,6 @@ Jeśli napotkasz problemy, zostaw komentarz poniżej lub zagłęb się w dokumen
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Javie](/html/english/java/configuring-environment/configure-fonts/)
-- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Dostosowanie rozmiaru strony PDF przy użyciu Aspose.HTML dla Javy](/html/english/java/advanced-usage/adjust-pdf-page-size/)
+- [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Javie](/html/pl/java/configuring-environment/configure-fonts/)
+- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Dostosowanie rozmiaru strony PDF przy użyciu Aspose.HTML dla Javy](/html/pl/java/advanced-usage/adjust-pdf-page-size/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Načtěte HTML z URL a rychle získávejte ikony webových stránek. Naučte
   se, jak extrahovat favikony, získávat URL favikon webových stránek a řešit okrajové
   případy v Pythonu.
-draft: false
 keywords:
 - load html from url
 - get website icons
@@ -197,6 +197,6 @@ Máte otázky ohledně okrajových případů, nebo chcete sdílet chytrý tip? 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich vlastních projektech.
 
-- [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Načtení HTML dokumentů ze streamu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Zpracování událostí načítání dokumentu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Načtení HTML dokumentů ze streamu v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Zpracování událostí načítání dokumentu v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/handle-document-load-events/)

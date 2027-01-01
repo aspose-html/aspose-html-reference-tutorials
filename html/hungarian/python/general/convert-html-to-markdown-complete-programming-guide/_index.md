@@ -268,6 +268,6 @@ Próbáld ki, finomítsd a beállításokat a projektedhez, és hagyd, hogy a be
 
 ## Kapcsolódó oktatóanyagok
 
-- [HTML konvertálása Markdownre Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML konvertálása Markdownre .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown to HTML Java – Konvertálás Aspose.HTML‑del](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML konvertálása Markdownre Aspose.HTML for Java‑ban](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML konvertálása Markdownre .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown to HTML Java – Konvertálás Aspose.HTML‑del](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)

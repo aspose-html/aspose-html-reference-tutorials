@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Hur du aktiverar kantutjämning för HTML‑bildrendering i C#. Lär dig högkvalitativ
   bildrendering med Aspose.HTML och rendera HTML till bild på några få steg.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -170,6 +170,6 @@ Nedan är det kompletta programmet som du kan kopiera in i ett nytt konsol‑app
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man renderar html till en bild med C# – Komplett guide](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
-- [HTML till Bild‑handledning – Rendera HTML till PNG i C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hur man renderar html till en bild med C# – Komplett guide](/html/sv/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
+- [HTML till Bild‑handledning – Rendera HTML till PNG i C#](/html/sv/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/sv/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

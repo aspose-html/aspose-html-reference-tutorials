@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: डेटा से टेबल बनाना और Handlebars का उपयोग करके JSON से टेबल को भरना सीखें।
   डायनेमिक HTML टेबल में पंक्तियों को दोहराने के लिए चरण‑दर‑चरण गाइड।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -368,6 +368,6 @@ fetch('/api/persons')
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [जावा के साथ HTML डॉक्यूमेंट बनाएं – JSON फ़ेच करें और कंटेंट जनरेट करें](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Aspose.HTML for Java में डेटा हैंडलिंग और स्ट्रीम मैनेजमेंट](/html/english/java/data-handling-stream-management/)
-- [जावा में HTML लोड करने का तरीका – स्टेप‑बाय‑स्टेप गाइड](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [जावा के साथ HTML डॉक्यूमेंट बनाएं – JSON फ़ेच करें और कंटेंट जनरेट करें](/html/hi/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Aspose.HTML for Java में डेटा हैंडलिंग और स्ट्रीम मैनेजमेंट](/html/hi/java/data-handling-stream-management/)
+- [जावा में HTML लोड करने का तरीका – स्टेप‑बाय‑स्टेप गाइड](/html/hi/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Pelajari cara mem-parsing HTML dengan Python, memuat dokumen HTML, menggunakan
   selector CSS, dan mengekstrak tautan dari HTML dengan cepat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -209,6 +209,6 @@ Selamat mem‑parse, dan silakan bereksperimen dengan selector yang berbeda untu
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara mengkonfigurasi penanganan sumber daya HTML di Python dan memuat dokumen HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Cara Mem-parse HTML di Python – Panduan Lengkap](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [Cara Memuat HTML di Python – Panduan Langkah‑per‑Langkah](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [Cara mengkonfigurasi penanganan sumber daya HTML di Python dan memuat dokumen HTML](/html/id/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Cara Mem-parse HTML di Python – Panduan Lengkap](/html/id/python/general/how-to-parse-html-in-python-complete-guide/)
+- [Cara Memuat HTML di Python – Panduan Langkah‑per‑Langkah](/html/id/python/general/how-to-load-html-in-python-step-by-step-guide/)

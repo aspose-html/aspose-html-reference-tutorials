@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: تعلم كيفية تحميل HTML في بايثون، والحصول على عنصر بالمعرف، واستخراج النص
   من ملف. يوضح هذا الدرس العملي قراءة ملفات HTML باستخدام BeautifulSoup.
-draft: false
 keywords:
 - how to load html
 - how to get element
@@ -221,6 +221,6 @@ Welcome to My Site
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Query HTML in Java – Complete Tutorial](/html/ar/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/ar/java/editing-html-documents/advanced-html-document-tree-editing/)

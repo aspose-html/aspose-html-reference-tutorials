@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: إنشاء PNG من HTML باستخدام Aspose HTML في C#. تعلّم كيفية تحويل HTML
   إلى PNG وتحويل HTML إلى صورة بكفاءة.
-draft: false
 keywords:
 - create png from html
 - render html to png
@@ -219,6 +219,6 @@ class Program
 
 ## دروس ذات صلة
 
-- [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [كيفية تصيير HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [تصيير HTML كـ PNG في .NET باستخدام Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [كيفية تصيير HTML إلى PNG باستخدام Aspose – دليل كامل](/html/ar/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [تصيير HTML كـ PNG في .NET باستخدام Aspose.HTML](/html/ar/net/rendering-html-documents/render-html-as-png/)

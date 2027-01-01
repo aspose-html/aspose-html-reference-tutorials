@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Lernen Sie, wie Sie das Favicon erhalten, indem Sie HTML von einer URL
   laden und das href aus Link‑Tags extrahieren. Schritt‑für‑Schritt‑Python‑Code, um
   Website‑Icons schnell zu erhalten.
-draft: false
 keywords:
 - how to get favicon
 - load html from url
@@ -275,6 +275,6 @@ Wir haben **wie man ein Favicon bekommt** Schritt für Schritt durchgearbeitet: 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/de/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)

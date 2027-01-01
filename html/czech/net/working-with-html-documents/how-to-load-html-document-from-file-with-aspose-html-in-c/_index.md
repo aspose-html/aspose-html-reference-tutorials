@@ -223,6 +223,6 @@ Příjemné programování!
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/cs/net/html-document-manipulation/load-html-using-remote-server/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/cs/net/html-document-manipulation/load-html-using-url/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

@@ -264,6 +264,6 @@ Si vous avez rencontré des difficultés ou avez des idées d’extensions, lais
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches alternatives dans vos propres projets.
 
-- [Comment convertir EPUB en PDF avec Java – Utilisation d’Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Convertir EPUB en PDF en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Comment convertir EPUB en PNG avec Aspose.HTML pour Java](/html/english/java/converting-epub-to-pdf/convert-epub-to-png/)
+- [Comment convertir EPUB en PDF avec Java – Utilisation d’Aspose.HTML](/html/fr/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Convertir EPUB en PDF en .NET avec Aspose.HTML](/html/fr/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Comment convertir EPUB en PNG avec Aspose.HTML pour Java](/html/fr/java/converting-epub-to-pdf/convert-epub-to-png/)

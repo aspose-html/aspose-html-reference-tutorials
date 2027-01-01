@@ -215,6 +215,6 @@ Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn sắc nét!
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Chuyển Đổi HTML sang PDF Java – Sử Dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cách Sử Dụng Aspose.HTML Để Cấu Hình Phông Chữ cho HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Chuyển Đổi HTML sang PDF trong Java – Hướng Dẫn Từng Bước với Cài Đặt Kích Thước Trang](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Cách Chuyển Đổi HTML sang PDF Java – Sử Dụng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cách Sử Dụng Aspose.HTML Để Cấu Hình Phông Chữ cho HTML‑to‑PDF Java](/html/vi/java/configuring-environment/configure-fonts/)
+- [Chuyển Đổi HTML sang PDF trong Java – Hướng Dẫn Từng Bước với Cài Đặt Kích Thước Trang](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

@@ -226,6 +226,6 @@ További kérdéseid vannak az Aspose.HTML‑ről, a PDF/A megfelelőségről va
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Oldalmargók beállítása az Aspose.HTML‑el](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑PDF konvertáláshoz Java‑ban](/html/english/java/configuring-environment/configure-fonts/)
-- [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML for Java‑ban](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Oldalmargók beállítása az Aspose.HTML‑el](/html/hu/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑PDF konvertáláshoz Java‑ban](/html/hu/java/configuring-environment/configure-fonts/)
+- [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML for Java‑ban](/html/hu/java/configuring-environment/set-user-style-sheet/)

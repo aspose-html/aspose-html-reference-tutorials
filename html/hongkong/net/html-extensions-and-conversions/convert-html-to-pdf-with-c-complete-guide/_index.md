@@ -243,6 +243,6 @@ class Program
 
 ## 相關教學
 
-- [使用 Aspose.HTML 於 .NET 轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [使用 Aspose.HTML 於 .NET 轉換 EPUB 為 PDF](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [使用 Aspose.HTML 於 .NET 轉換 SVG 為 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [使用 Aspose.HTML 於 .NET 轉換 HTML 為 PDF](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [使用 Aspose.HTML 於 .NET 轉換 EPUB 為 PDF](/html/zh-hant/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [使用 Aspose.HTML 於 .NET 轉換 SVG 為 PDF](/html/zh-hant/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

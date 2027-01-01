@@ -247,6 +247,6 @@ Aspose HTML license applied – ready for use.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحميل الترخيص في Aspose.HTML بايثون – دليل خطوة بخطوة كامل](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [كيفية تعيين ترخيص Aspose – دليل بايثون كامل](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [تكوين ترخيص Aspose HTML في بايثون – دليل كامل](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [كيفية تحميل الترخيص في Aspose.HTML بايثون – دليل خطوة بخطوة كامل](/html/ar/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [كيفية تعيين ترخيص Aspose – دليل بايثون كامل](/html/ar/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [تكوين ترخيص Aspose HTML في بايثون – دليل كامل](/html/ar/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

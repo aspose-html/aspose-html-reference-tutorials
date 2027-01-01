@@ -227,6 +227,6 @@ Otomatik testler, **markdown’ı pdf’e dönüştür** rutininizin güvenilir 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Markdown'tan HTML Java - Aspose.HTML ile Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [HTML'den PDF'e Java Dönüştürme – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML'yi HTML‑to‑PDF Java için Yazı Tiplerini Yapılandırmak İçin Kullanma](/html/english/java/configuring-environment/configure-fonts/)
+- [Markdown'tan HTML Java - Aspose.HTML ile Dönüştür](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML'den PDF'e Java Dönüştürme – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML'yi HTML‑to‑PDF Java için Yazı Tiplerini Yapılandırmak İçin Kullanma](/html/tr/java/configuring-environment/configure-fonts/)

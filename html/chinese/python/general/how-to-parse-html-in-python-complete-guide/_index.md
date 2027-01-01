@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: 如何快速在 Python 中解析 HTML——加载 HTML 文件，使用 CSS 选择器，并通过 XPath contains 示例提取
   href 属性。
-draft: false
 keywords:
 - how to parse html
 - get href attribute
@@ -244,6 +244,6 @@ if __name__ == "__main__":
 
 ## 相关教程
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/zh/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/zh/java/editing-html-documents/edit-html-document-tree/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/zh/java/editing-html-documents/add-inline-css-html-documents/)

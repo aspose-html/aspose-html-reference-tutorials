@@ -198,6 +198,6 @@ Feliz codificação!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [How to Use XPath in Java – Read HTML and Extract Text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/pt/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Iterate NodeList Java – Read HTML & Get Image src](/html/pt/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [How to Use XPath in Java – Read HTML and Extract Text](/html/pt/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

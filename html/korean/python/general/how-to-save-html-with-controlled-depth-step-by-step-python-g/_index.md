@@ -233,6 +233,6 @@ HTML 파일을 최신 브라우저에서 열면 원본과 정확히 동일하게
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document in Aspose.HTML for Java](/html/ko/java/saving-html-documents/save-html-document/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/ko/java/saving-html-documents/save-html-to-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/ko/java/editing-html-documents/edit-html-document-tree/)

@@ -235,6 +235,6 @@ Van kérdésed vagy szeretnél egy okos trükköt megosztani? Írj egy megjegyz�
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML PDF-re konvertálás Java – Környezet beállítása az Aspose.HTML-ben](/html/english/java/configuring-environment/)
-- [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML for Java-ban](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [PDF oldalméret beállítása – HTML PDF-re konvertálás Java‑ban](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [HTML PDF-re konvertálás Java – Környezet beállítása az Aspose.HTML-ben](/html/hu/java/configuring-environment/)
+- [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML for Java-ban](/html/hu/java/configuring-environment/set-user-style-sheet/)
+- [PDF oldalméret beállítása – HTML PDF-re konvertálás Java‑ban](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

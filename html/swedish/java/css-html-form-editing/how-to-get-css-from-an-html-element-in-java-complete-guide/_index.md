@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Hur man får CSS i Java med ett litet exempel. Lär dig att ladda HTML‑dokument,
   välja element efter ID, hämta elementets stilattribut och hämta beräknad stil.
-draft: false
 keywords:
 - how to get css
 - select element by id
@@ -198,6 +198,6 @@ Sätter vi ihop allt, så får du det kompletta, körklara programmet. Klistra i
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [välj element efter klass i Java – Komplett guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Hur man lägger till CSS – Inline‑CSS till HTML‑dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Hur man redigerar CSS – Avancerad extern CSS‑redigering med Aspose.HTML för Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [välj element efter klass i Java – Komplett guide](/html/sv/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Hur man lägger till CSS – Inline‑CSS till HTML‑dokument i Aspose.HTML för Java](/html/sv/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hur man redigerar CSS – Avancerad extern CSS‑redigering med Aspose.HTML för Java](/html/sv/java/editing-html-documents/advanced-external-css-editing/)

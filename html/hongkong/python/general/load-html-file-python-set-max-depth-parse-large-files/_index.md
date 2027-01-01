@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: 使用 Python 載入 HTML 檔案，設定最大深度限制，以高效解析大型 HTML 檔案。逐步指南，使用 ResourceHandlingOptions
   與串流解析。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -217,6 +217,6 @@ class HTMLDocument:
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [從檔案載入 HTML 文件（Aspose.HTML for Java）](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [進階檔案載入（Aspose.HTML for Java）](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-- [將 HTML 文件儲存為檔案（Aspose.HTML for Java）](/html/english/java/saving-html-documents/save-html-to-file/)
+- [從檔案載入 HTML 文件（Aspose.HTML for Java）](/html/zh-hant/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [進階檔案載入（Aspose.HTML for Java）](/html/zh-hant/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [將 HTML 文件儲存為檔案（Aspose.HTML for Java）](/html/zh-hant/java/saving-html-documents/save-html-to-file/)

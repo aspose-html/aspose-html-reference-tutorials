@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: 使用 Python 按 ID 查找元素以更改 HTML 标题，修改 HTML 元素，并快速写入 HTML 文件。一步步学习。
-draft: false
 keywords:
 - find element by id
 - change html title
@@ -264,6 +264,6 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [在 Aspose.HTML for Java 中将 HTML 文档保存到文件](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Aspose.HTML for Java 中的高级文件加载](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/zh/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [在 Aspose.HTML for Java 中将 HTML 文档保存到文件](/html/zh/java/saving-html-documents/save-html-to-file/)
+- [Aspose.HTML for Java 中的高级文件加载](/html/zh/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

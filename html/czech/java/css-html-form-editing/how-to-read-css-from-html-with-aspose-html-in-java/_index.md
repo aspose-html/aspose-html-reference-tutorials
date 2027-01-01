@@ -252,6 +252,6 @@ Odtud můžete rozšířit řešení o extrahování dalších CSS atributů, zp
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak získat CSS v Javě – Získat vypočtený styl s Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
-- [jak číst css v Javě – Kompletní průvodce s Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
-- [Získat vypočtený styl Java – Extrahovat barvu pozadí z HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [Jak získat CSS v Javě – Získat vypočtený styl s Aspose.HTML](/html/cs/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
+- [jak číst css v Javě – Kompletní průvodce s Aspose.HTML](/html/cs/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
+- [Získat vypočtený styl Java – Extrahovat barvu pozadí z HTML](/html/cs/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)

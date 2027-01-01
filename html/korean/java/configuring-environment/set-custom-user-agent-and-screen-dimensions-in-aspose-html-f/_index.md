@@ -177,6 +177,6 @@ public class SandboxDemo {
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 동작 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
-- [Java에서 고 DPI 렌더링 – 사용자 지정 User Agent로 웹페이지 스크린샷 캡처](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [HTML 로드, 디바이스 DPI 설정 및 배경 색상 읽기](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [HTML 파일 Java 생성 및 네트워크 서비스 설정 (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Java에서 고 DPI 렌더링 – 사용자 지정 User Agent로 웹페이지 스크린샷 캡처](/html/ko/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [HTML 로드, 디바이스 DPI 설정 및 배경 색상 읽기](/html/ko/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [HTML 파일 Java 생성 및 네트워크 서비스 설정 (Aspose.HTML)](/html/ko/java/configuring-environment/setup-network-service/)

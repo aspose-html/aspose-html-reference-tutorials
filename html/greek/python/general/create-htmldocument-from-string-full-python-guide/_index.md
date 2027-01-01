@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Δημιουργήστε HTMLDocument από συμβολοσειρά σε Python γρήγορα. Μάθετε
   ενσωματωμένο SVG στο HTML, αποθηκεύστε αρχείο HTML σε στυλ Python και αποφύγετε
   κοινά λάθη.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -246,6 +246,6 @@ print(f"✅ HTMLDocument saved to {output_file.resolve()}")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/el/java/saving-html-documents/save-html-to-file/)
+- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/el/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Create HTML Documents from String in Aspose.HTML for Java](/html/el/java/creating-managing-html-documents/create-html-documents-from-string/)

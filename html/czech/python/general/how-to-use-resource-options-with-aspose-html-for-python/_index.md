@@ -234,6 +234,6 @@ A: Ne. Inline zdroje jsou součástí původního HTML a jsou vždy zpracovány.
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením krok za krokem, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Jak přidat handler s Aspose.HTML pro Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Zpracování dat a správa streamů v Aspose.HTML pro Java](/html/english/java/data-handling-stream-management/)
+- [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Jak přidat handler s Aspose.HTML pro Java](/html/cs/java/message-handling-networking/custom-message-handler/)
+- [Zpracování dat a správa streamů v Aspose.HTML pro Java](/html/cs/java/data-handling-stream-management/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Aspose.HTML とカスタムリソースハンドラを使用して HTML を ZIP に保存します。HTML を ZIP に変換する方法、HTML
   を ZIP として保存する方法、HTML から ZIP を作成する方法を数ステップで学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -271,6 +271,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C#でHTMLを保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [C#でHTMLをZIPにする方法 – HTMLをZIPに保存](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTMLをZIPとして保存 – 完全C#チュートリアル](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [C#でHTMLを保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [C#でHTMLをZIPにする方法 – HTMLをZIPに保存](/html/ja/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTMLをZIPとして保存 – 完全C#チュートリアル](/html/ja/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

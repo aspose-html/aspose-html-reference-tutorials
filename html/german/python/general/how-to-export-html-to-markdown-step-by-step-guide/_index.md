@@ -255,6 +255,6 @@ Viel Spaß beim Coden, und möge Ihr Markdown immer sauber bleiben!
 
 ## Was Sie als Nächstes lernen sollten
 
-- [HTML in .NET zu Markdown konvertieren mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [HTML in Aspose.HTML für Java zu Markdown konvertieren](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Wie man HTML in PDF (Java) konvertiert – mit Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML in .NET zu Markdown konvertieren mit Aspose.HTML](/html/de/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [HTML in Aspose.HTML für Java zu Markdown konvertieren](/html/de/java/saving-html-documents/convert-html-to-markdown/)
+- [Wie man HTML in PDF (Java) konvertiert – mit Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)

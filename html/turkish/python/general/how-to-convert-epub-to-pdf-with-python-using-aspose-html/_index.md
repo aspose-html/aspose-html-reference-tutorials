@@ -198,6 +198,6 @@ Buradan, özel sayfa boyutu, PDF şifreleme veya filigran ekleme gibi ileri konu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java ile EPUB'yi PDF'ye Dönüştürme – Aspose.HTML Kullanarak](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [.NET ile Aspose.HTML kullanarak EPUB'yi PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Java için Aspose.HTML ile EPUB'yi PDF ve Görsellere Dönüştürme](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Java ile EPUB'yi PDF'ye Dönüştürme – Aspose.HTML Kullanarak](/html/tr/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [.NET ile Aspose.HTML kullanarak EPUB'yi PDF'ye Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Java için Aspose.HTML ile EPUB'yi PDF ve Görsellere Dönüştürme](/html/tr/java/conversion-epub-to-image-and-pdf/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: วิธีดึง SVG จาก HTML และบันทึกไฟล์ SVG อย่างง่ายดาย เรียนรู้การแปลง HTML
   SVG ดาวน์โหลด SVG แบบอินไลน์ และทำกระบวนการให้อัตโนมัติ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -266,6 +266,6 @@ Saved YOUR_DIRECTORY/svg_output/svg_1.svg
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณเอง
 
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [Save SVG Document in Aspose.HTML for Java](/html/th/java/saving-html-documents/save-svg-document/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/th/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

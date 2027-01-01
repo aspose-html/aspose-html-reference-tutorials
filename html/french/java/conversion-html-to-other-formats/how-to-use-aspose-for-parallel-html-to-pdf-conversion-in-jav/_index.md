@@ -244,6 +244,6 @@ Bon codage, et que vos PDF s’affichent toujours exactement comme vous le souha
 
 ## Tutoriels associés
 
-- [Comment utiliser Aspose.HTML pour configurer les polices pour HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Comment définir le délai d’attente – gérer le timeout réseau dans Aspose.HTML pour Java](/html/english/java/message-handling-networking/network-timeout/)
-- [Comment convertir HTML en PDF Java – Utiliser Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Comment utiliser Aspose.HTML pour configurer les polices pour HTML‑to‑PDF Java](/html/fr/java/configuring-environment/configure-fonts/)
+- [Comment définir le délai d’attente – gérer le timeout réseau dans Aspose.HTML pour Java](/html/fr/java/message-handling-networking/network-timeout/)
+- [Comment convertir HTML en PDF Java – Utiliser Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

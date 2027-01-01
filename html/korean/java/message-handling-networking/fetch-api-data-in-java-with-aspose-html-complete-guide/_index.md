@@ -264,6 +264,6 @@ Aspose.HTML은 자체 JavaScript 엔진을 제공하므로 Nashorn이나 GraalVM
 
 ## 관련 튜토리얼
 
-- [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
+- [How to Run JavaScript in Java – Complete Guide](/html/ko/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/ko/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/ko/java/message-handling-networking/network-timeout/)

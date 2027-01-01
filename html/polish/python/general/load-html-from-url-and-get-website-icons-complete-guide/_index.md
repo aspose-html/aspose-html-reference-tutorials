@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Wczytaj HTML z adresu URL, aby szybko uzyskać ikony witryny. Dowiedz
   się, jak wyodrębniać favikony, pobierać adresy URL favikonów witryny i obsługiwać
   przypadki brzegowe w Pythonie.
-draft: false
 keywords:
 - load html from url
 - get website icons
@@ -197,6 +197,6 @@ Masz pytania o przypadki brzegowe lub chcesz podzielić się sprytną modyfikacj
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Ładowanie dokumentów HTML z pliku w Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Ładowanie dokumentów HTML ze strumienia w Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Obsługa zdarzeń ładowania dokumentu w Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Ładowanie dokumentów HTML z pliku w Aspose.HTML for Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Ładowanie dokumentów HTML ze strumienia w Aspose.HTML for Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Obsługa zdarzeń ładowania dokumentu w Aspose.HTML for Java](/html/pl/java/creating-managing-html-documents/handle-document-load-events/)

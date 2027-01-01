@@ -230,6 +230,6 @@ C# では HTML をセクションに分割し、`AddPdfPages` を繰り返し呼
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [HTML から PDF を作成 – C# ステップバイステップガイド](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [.NET で Aspose.HTML を使用して HTML を PDF に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [スタイル付きテキストで HTML ドキュメントを作成し PDF にエクスポート – 完全ガイド](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [HTML から PDF を作成 – C# ステップバイステップガイド](/html/ja/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [.NET で Aspose.HTML を使用して HTML を PDF に変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [スタイル付きテキストで HTML ドキュメントを作成し PDF にエクスポート – 完全ガイド](/html/ja/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

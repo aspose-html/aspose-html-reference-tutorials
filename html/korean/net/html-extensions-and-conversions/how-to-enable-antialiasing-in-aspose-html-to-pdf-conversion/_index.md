@@ -261,6 +261,6 @@ class MyResourceHandler : ResourceHandler
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 완전한 동작 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.HTML으로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
-- [Java에서 HTML을 PDF로 변환 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Java에서 HTML‑to‑PDF용 폰트 설정 – Aspose.HTML 사용](/html/english/java/configuring-environment/configure-fonts/)
+- [Aspose.HTML으로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/ko/)
+- [Java에서 HTML을 PDF로 변환 – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Java에서 HTML‑to‑PDF용 폰트 설정 – Aspose.HTML 사용](/html/ko/java/configuring-environment/configure-fonts/)

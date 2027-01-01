@@ -190,6 +190,6 @@ Bu adımları izleyerek değerlendirme sınırlamalarını ortadan kaldırır ve
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.HTML ile .NET'te Ölçümlü Lisans Uygulama](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML ile .NET'te HTML Şablonları Kullanma](/html/english/net/advanced-features/using-html-templates/)
-- [Aspose.HTML ile .NET'te Uzaktan Sunucu Kullanarak HTML Yükleme](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Aspose.HTML ile .NET'te Ölçümlü Lisans Uygulama](/html/tr/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML ile .NET'te HTML Şablonları Kullanma](/html/tr/net/advanced-features/using-html-templates/)
+- [Aspose.HTML ile .NET'te Uzaktan Sunucu Kullanarak HTML Yükleme](/html/tr/net/html-document-manipulation/load-html-using-remote-server/)

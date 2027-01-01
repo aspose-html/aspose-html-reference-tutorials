@@ -297,6 +297,6 @@ File.WriteAllBytes(Path.Combine("YOUR_DIRECTORY", "sprite.png"), finalSprite);
 
 ## संबंधित ट्यूटोरियल्स
 
-- [Aspose का उपयोग करके HTML को PNG में रेंडर करने का तरीका – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose के साथ HTML को PNG में रेंडर करने का तरीका – पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [.NET में Aspose.HTML के साथ HTML को PNG के रूप में रेंडर करें](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Aspose का उपयोग करके HTML को PNG में रेंडर करने का तरीका – चरण‑दर‑चरण गाइड](/html/hi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose के साथ HTML को PNG में रेंडर करने का तरीका – पूर्ण गाइड](/html/hi/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [.NET में Aspose.HTML के साथ HTML को PNG के रूप में रेंडर करें](/html/hi/net/rendering-html-documents/render-html-as-png/)

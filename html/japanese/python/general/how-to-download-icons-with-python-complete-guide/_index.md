@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Python を使ってアイコンをダウンロードする方法を学びます。単一のチュートリアルで、favicon の取得方法、Python で HTML
   ドキュメントを読む方法、バイナリファイルを書き込む方法もカバーします。
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon
@@ -248,6 +248,6 @@ for index, href in enumerate(icon_hrefs):
 
 ## 次に学ぶべきことは？
 
-- [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Javaを使用してHTMLをPDFに変換する方法 – Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for JavaでHTMLをJPEGに変換する方法](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/ja/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Javaを使用してHTMLをPDFに変換する方法 – Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for JavaでHTMLをJPEGに変換する方法](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

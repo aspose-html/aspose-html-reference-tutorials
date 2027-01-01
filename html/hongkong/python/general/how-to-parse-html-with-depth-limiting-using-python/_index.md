@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: 學習如何解析 HTML 並載入 HTML 文件，同時限制深度以防止 Python 中的無限遞迴。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -208,6 +208,6 @@ python parse_report.py
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [how to query html in Java – load HTML, CSS selector, and extract headings](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [How to Parse HTML Java – Load, Query & Count Elements](/html/zh-hant/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [how to query html in Java – load HTML, CSS selector, and extract headings](/html/zh-hant/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/zh-hant/java/editing-html-documents/edit-html-document-tree/)

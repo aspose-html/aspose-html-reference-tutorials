@@ -258,6 +258,6 @@ verify_pdf(output_pdf)
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण होने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [Java में HTML से PDF बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [C# में HTML से PDF बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [Java के लिए HTML‑to‑PDF में फ़ॉन्ट्स कॉन्फ़िगर करने हेतु Aspose.HTML कैसे उपयोग करें](/html/english/java/configuring-environment/configure-fonts/)
+- [Java में HTML से PDF बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/html/hi/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [C# में HTML से PDF बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/html/hi/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [Java के लिए HTML‑to‑PDF में फ़ॉन्ट्स कॉन्फ़िगर करने हेतु Aspose.HTML कैसे उपयोग करें](/html/hi/java/configuring-environment/configure-fonts/)

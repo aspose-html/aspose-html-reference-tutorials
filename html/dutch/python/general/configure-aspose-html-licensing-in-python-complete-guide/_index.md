@@ -258,6 +258,6 @@ Heb je meer vragen over **Aspose.HTML‑licensering** of hulp nodig bij integrat
 
 ## Wat kun je hierna leren?
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Tutorial dan Contoh Lengkap Aspose.HTML voor .NET](/html/indonesian/net/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/nl/net/licensing-and-initialization/apply-metered-license/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/nl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Tutorial dan Contoh Lengkap Aspose.HTML voor .NET](/html/nl/net/)

@@ -239,6 +239,6 @@ Format: PNG, Size: (1500, 1500), Mode: RGBA
 
 以下教學涵蓋與本指南緊密相關的主題，建立於本教學所示的技巧之上。每個資源皆提供完整可執行的程式碼範例與步驟說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Create PNG from SVG in Java – Complete Step‑by‑Step Guide](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
-- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Create PNG from SVG in Java – Complete Step‑by‑Step Guide](/html/zh-hant/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
+- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/zh-hant/net/rendering-html-documents/render-svg-doc-as-png/)

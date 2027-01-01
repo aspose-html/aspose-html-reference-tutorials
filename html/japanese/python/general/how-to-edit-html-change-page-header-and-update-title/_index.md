@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: 要素を ID で検索してページヘッダーを変更し、HTML のタイトルを更新し、テキストを変更することで、HTML を素早く編集する方法です。ステップバイステップのガイドに従ってください。
-draft: false
 keywords:
 - how to edit html
 - change page header
@@ -284,6 +284,6 @@ python edit_html.py page.html page_updated.html --header "Updated title" --title
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/ja/java/editing-html-documents/edit-html-document-tree/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/ja/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/ja/java/editing-html-documents/add-inline-css-html-documents/)

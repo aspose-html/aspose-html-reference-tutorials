@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Jak povolit antialiasing při vykreslování HTML obrázků v C#. Naučte se
   vysokou kvalitu vykreslování obrázků pomocí Aspose.HTML a v několika krocích převést
   HTML na obrázek.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -229,6 +229,6 @@ class Program
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak renderovat HTML do obrázku v C# – Kompletní průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
-- [HTML na obrázek – Návod – Renderování HTML do PNG v C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Jak použít Aspose k renderování HTML do PNG – Krok za krokem průvodce](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Jak renderovat HTML do obrázku v C# – Kompletní průvodce](/html/cs/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
+- [HTML na obrázek – Návod – Renderování HTML do PNG v C#](/html/cs/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Jak použít Aspose k renderování HTML do PNG – Krok za krokem průvodce](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

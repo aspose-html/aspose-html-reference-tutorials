@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Keress elemet ID alapján Python segítségével, hogy megváltoztasd a HTML
   címet, módosítsd a HTML elemet, és gyorsan írd ki a HTML fájlt Pythonban. Tanulj
   lépésről‑lépésre.
-draft: false
 keywords:
 - find element by id
 - change html title
@@ -267,6 +267,6 @@ Van egy saját trükköd, amit meg szeretnél osztani? Írj egy megjegyzést al�
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási módokat felfedezhess.
 
-- [HTML dokumentumok betöltése fájlból Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [HTML dokumentum mentése fájlba Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Haladó fájlbetöltés HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [HTML dokumentumok betöltése fájlból Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [HTML dokumentum mentése fájlba Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/save-html-to-file/)
+- [Haladó fájlbetöltés HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

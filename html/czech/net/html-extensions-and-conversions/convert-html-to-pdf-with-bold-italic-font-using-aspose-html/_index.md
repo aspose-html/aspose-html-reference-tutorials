@@ -228,6 +228,6 @@ Odtud můžete zkoumat další úpravy—například vkládání vlastních font
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod HTML do PDF v Javě – Kompletní průvodce s vkládáním fontů](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [Převod HTML do PDF v Javě – Nastavení velikosti stránky PDF, rozlišení a uložení HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [Jak používat Aspose – Dávkový převod HTML do PDF v Javě](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Převod HTML do PDF v Javě – Kompletní průvodce s vkládáním fontů](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [Převod HTML do PDF v Javě – Nastavení velikosti stránky PDF, rozlišení a uložení HTML](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [Jak používat Aspose – Dávkový převod HTML do PDF v Javě](/html/cs/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

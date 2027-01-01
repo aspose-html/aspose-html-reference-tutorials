@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Lär dig hur du parsar HTML och laddar ett HTML‑dokument samtidigt som
   du begränsar djupet för att förhindra oändlig rekursion i Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,6 +212,6 @@ Genom att följa den här guiden vet du nu **hur man analyserar html** på ett s
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [how to query html in Java – load HTML, CSS selector, and extract headings](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [How to Parse HTML Java – Load, Query & Count Elements](/html/sv/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [how to query html in Java – load HTML, CSS selector, and extract headings](/html/sv/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/sv/java/editing-html-documents/edit-html-document-tree/)

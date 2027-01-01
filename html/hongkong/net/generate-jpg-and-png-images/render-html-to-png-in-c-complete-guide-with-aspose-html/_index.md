@@ -256,6 +256,6 @@ A: 在 HTML 中加入指向本機 `.ttf` 檔案的 `@font-face` 規則，或使�
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [在 .NET 中使用 Aspose.HTML 將 HTML 渲染為 PNG](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [如何渲染 HTML 為 PNG – 完整 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [在 .NET 中使用 Aspose.HTML 將 HTML 轉換為 PNG](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
+- [在 .NET 中使用 Aspose.HTML 將 HTML 渲染為 PNG](/html/zh-hant/net/rendering-html-documents/render-html-as-png/)
+- [如何渲染 HTML 為 PNG – 完整 C# 指南](/html/zh-hant/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [在 .NET 中使用 Aspose.HTML 將 HTML 轉換為 PNG](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-png/)

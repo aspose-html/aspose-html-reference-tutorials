@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Utwórz opcje obsługi zasobów w Pythonie i dowiedz się, jak ustawić maksymalną
   głębokość obsługi przy parsowaniu HTML. Skorzystaj z tego samouczka krok po kroku,
   aby zapewnić niezawodne zarządzanie zasobami.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -235,6 +235,6 @@ Masz pytania lub trudną stronę, która wciąż sprawia problemy? zostaw koment
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz HTML z łańcucha w C# – Przewodnik po niestandardowym obsługiwaniu zasobów](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem niestandardowego obsługiwacza zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Utwórz sandbox dla HTML w Java – Przewodnik krok po kroku](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Utwórz HTML z łańcucha w C# – Przewodnik po niestandardowym obsługiwaniu zasobów](/html/pl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem niestandardowego obsługiwacza zasobów](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Utwórz sandbox dla HTML w Java – Przewodnik krok po kroku](/html/pl/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

@@ -258,6 +258,6 @@ V tomto návodu jste se naučili, jak **load large HTML file** v Pythonu pomocí
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Zpracování událostí načtení dokumentu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Jak nastavit timeout – Správa síťového timeoutu v Aspose.HTML pro Java](/html/english/java/message-handling-networking/network-timeout/)
+- [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Zpracování událostí načtení dokumentu v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/handle-document-load-events/)
+- [Jak nastavit timeout – Správa síťového timeoutu v Aspose.HTML pro Java](/html/cs/java/message-handling-networking/network-timeout/)

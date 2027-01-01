@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Aprende a usar SaveOptions para recortar páginas HTML en Python. Esta
   guía paso a paso también explica cómo cargar un documento HTML y eliminar eficientemente
   recursos anidados.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document
@@ -225,6 +225,6 @@ Pruébalo, experimenta con diferentes valores de `max_handling_depth` y deja que
 
 ## Tutoriales relacionados
 
-- [Cómo guardar HTML en C# – Guía completa usando un manejador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Cómo renderizar HTML como PNG – Guía completa en C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Cómo comprimir HTML en C# – Guardar HTML en Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Cómo guardar HTML en C# – Guía completa usando un manejador de recursos personalizado](/html/es/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cómo renderizar HTML como PNG – Guía completa en C#](/html/es/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Cómo comprimir HTML en C# – Guardar HTML en Zip](/html/es/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

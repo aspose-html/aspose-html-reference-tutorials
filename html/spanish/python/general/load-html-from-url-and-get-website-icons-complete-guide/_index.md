@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Carga HTML desde una URL para obtener rápidamente los íconos del sitio
   web. Aprende cómo extraer favicons, obtener las URLs de los favicons del sitio y
   manejar casos especiales en Python.
-draft: false
 keywords:
 - load html from url
 - get website icons
@@ -195,6 +195,6 @@ Hemos recorrido una solución completa y lista para producción sobre cómo **ca
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/es/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/es/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/es/java/creating-managing-html-documents/handle-document-load-events/)

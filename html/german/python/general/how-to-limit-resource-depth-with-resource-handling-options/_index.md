@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Erfahren Sie, wie Sie die Ressourcentiefe begrenzen und die Ressourcenverwaltung
   beim Speichern großer HTML‑Dateien mit Python anwenden. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung
   für zuverlässige Ergebnisse.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -183,6 +183,6 @@ Sie haben gelernt, wie man **die Ressourcentiefe begrenzt** und **die Ressourcen
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-- [Create resource handling options and load an HTML document in Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
-- [How to Save HTML with Controlled Depth – Step‑by‑Step Python Guide](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
+- [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/de/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Create resource handling options and load an HTML document in Python](/html/de/python/general/create-resource-handling-options-and-load-an-html-document-i/)
+- [How to Save HTML with Controlled Depth – Step‑by‑Step Python Guide](/html/de/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)

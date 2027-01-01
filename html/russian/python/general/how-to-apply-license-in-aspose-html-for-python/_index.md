@@ -223,6 +223,6 @@ Running this script will:
 
 Следующие руководства охватывают тесно связанные темы, опираясь на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Применить измеряемую лицензию в .NET с Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Как использовать Aspose для рендеринга HTML в PNG – пошаговое руководство](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Как конвертировать HTML в PDF с Aspose HTML – руководство по асинхронному Java](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [Применить измеряемую лицензию в .NET с Aspose.HTML](/html/ru/net/licensing-and-initialization/apply-metered-license/)
+- [Как использовать Aspose для рендеринга HTML в PNG – пошаговое руководство](/html/ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Как конвертировать HTML в PDF с Aspose HTML – руководство по асинхронному Java](/html/ru/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Apri i link in una nuova scheda usando Python – impara come aggiungere
   target blank, modificare il target del link, utilizzare il selettore con attributo
   contains e salvare l'HTML modificato senza sforzo.
-draft: false
 keywords:
 - open links new tab
 - add target blank
@@ -262,5 +262,5 @@ Sentiti libero di lasciare un commento se incontri problemi, o condividi come ha
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/it/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/it/java/editing-html-documents/add-inline-css-html-documents/)

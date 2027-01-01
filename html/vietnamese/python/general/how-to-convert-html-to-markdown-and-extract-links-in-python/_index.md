@@ -231,6 +231,6 @@ Happy coding!
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi HTML sang Markdown Python – trích xuất liên kết & đoạn văn](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
-- [Chuyển đổi HTML sang Markdown trong Python – Hướng dẫn kiểu GitLab](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
-- [Chuyển đổi HTML sang Markdown với Python – Hướng dẫn đầy đủ](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- Chuyển đổi HTML sang Markdown Python – trích xuất liên kết & đoạn văn
+- Chuyển đổi HTML sang Markdown trong Python – Hướng dẫn kiểu GitLab
+- [Chuyển đổi HTML sang Markdown với Python – Hướng dẫn đầy đủ](/html/vi/python/general/convert-html-to-markdown-with-python-complete-guide/)

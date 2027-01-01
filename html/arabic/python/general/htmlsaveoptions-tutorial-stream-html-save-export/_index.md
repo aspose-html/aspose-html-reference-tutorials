@@ -234,6 +234,6 @@ python stream_save_example.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [حفظ HTML كملف ZIP – دليل C# كامل](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [كيفية ضغط HTML في C# – حفظ HTML إلى Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [حفظ HTML كملف ZIP – دليل C# كامل](/html/ar/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [كيفية ضغط HTML في C# – حفظ HTML إلى Zip](/html/ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/ar/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

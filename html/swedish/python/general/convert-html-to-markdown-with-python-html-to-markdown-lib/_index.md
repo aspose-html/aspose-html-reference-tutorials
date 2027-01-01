@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Konvertera HTML till Markdown med ett lättviktigt HTML‑till‑Markdown‑bibliotek.
   Lär dig hur du sparar Markdown‑filens HTML‑utdata på bara några rader.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

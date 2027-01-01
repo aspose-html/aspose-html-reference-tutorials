@@ -227,6 +227,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java で HTML を PDF に変換 – フォント埋め込み完全ガイド](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [Java で HTML を PDF に変換 – PDF ページサイズ、解像度の設定、HTML の保存](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [Aspose の使用方法 – Java で HTML をバッチ変換して PDF にする](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Java で HTML を PDF に変換 – フォント埋め込み完全ガイド](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [Java で HTML を PDF に変換 – PDF ページサイズ、解像度の設定、HTML の保存](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [Aspose の使用方法 – Java で HTML をバッチ変換して PDF にする](/html/ja/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Học cách thay đổi tiêu đề trong tệp HTML bằng Python. Hướng dẫn này bao
   gồm việc đọc HTML, cập nhật thẻ tiêu đề và lưu HTML đã chỉnh sửa.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -246,6 +246,6 @@ Tiếp theo, khám phá các chủ đề liên quan như **đọc html bằng py
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu HTML với Aspose.Html – Hướng dẫn đầy đủ C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Trình xử lý tài nguyên tùy chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Cách chuyển đổi HTML sang PNG – Hướng dẫn chi tiết từng bước](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [Cách lưu HTML với Aspose.Html – Hướng dẫn đầy đủ C#](/html/vi/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Trình xử lý tài nguyên tùy chỉnh](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cách chuyển đổi HTML sang PNG – Hướng dẫn chi tiết từng bước](/html/vi/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)

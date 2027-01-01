@@ -208,6 +208,6 @@ imgOpts.setBackgroundColor(java.awt.Color.TRANSPARENT);
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、別の実装アプローチを自プロジェクトに取り入れたりするのに役立ちます。
 
-- [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Convert HTML to PNG with Aspose.HTML for Java](/html/ja/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/ja/java/configuring-environment/use-message-handlers/)
+- [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)

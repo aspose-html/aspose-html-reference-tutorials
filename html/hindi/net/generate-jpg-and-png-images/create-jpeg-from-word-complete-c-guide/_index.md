@@ -281,6 +281,6 @@ var document = new Document("protected.docx", loadOptions);
 
 नीचे दिए गए ट्यूटोरियल्स इस गाइड में दिखाए गए तकनीकों से निकटता से जुड़े हैं और अतिरिक्त API फीचर्स को मास्टर करने तथा वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लेनेशन शामिल है।
 
-- [docx को png में बदलें – zip आर्काइव बनाएं c# ट्यूटोरियल](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [DOCX को PNG/JPG में कन्वर्ट करते समय एंटी‑एलियासिंग कैसे एनेबल करें](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Aspose.HTML के साथ .NET में HTML को JPEG में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
+- [docx को png में बदलें – zip आर्काइव बनाएं c# ट्यूटोरियल](/html/hi/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [DOCX को PNG/JPG में कन्वर्ट करते समय एंटी‑एलियासिंग कैसे एनेबल करें](/html/hi/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Aspose.HTML के साथ .NET में HTML को JPEG में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-jpeg/)

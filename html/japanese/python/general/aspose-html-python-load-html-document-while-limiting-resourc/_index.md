@@ -153,6 +153,6 @@ Number of processed resources: 4
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.HTML for JavaでファイルからHTMLドキュメントをロードする](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for JavaでURLからHTMLドキュメントをロードする](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Aspose.HTML for JavaでストリームからHTMLドキュメントをロードする](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Aspose.HTML for JavaでファイルからHTMLドキュメントをロードする](/html/ja/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for JavaでURLからHTMLドキュメントをロードする](/html/ja/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Aspose.HTML for JavaでストリームからHTMLドキュメントをロードする](/html/ja/java/creating-managing-html-documents/load-html-documents-from-stream/)

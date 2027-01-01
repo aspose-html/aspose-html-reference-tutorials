@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Konversi HTML ke PDF dalam C# dengan contoh lengkap. Pelajari cara menyimpan
   HTML sebagai PDF, membuat PDF dari HTML C#, dan menghasilkan PDF dari file HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -260,6 +260,6 @@ Silakan sesuaikan kode, coba ukuran halaman yang berbeda, atau integrasikan ke d
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create PDF from HTML in C# – Complete Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
+- [Create PDF from HTML in C# – Complete Step‑by‑Step Guide](/html/id/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/id/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/id/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Hoe links uit HTML te exporteren en deze om te zetten naar een markdown‑bestand,
   inclusief alinea’s. Stapsgewijze handleiding voor HTML‑naar‑markdown conversie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -242,6 +242,6 @@ Je ziet dat alleen de twee alinea's en de hyperlink aanwezig zijn—precies wat 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe offset in te stellen bij het converteren van HTML naar Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-- [Markdown naar HTML Java - Converteren met Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [HTML naar Markdown converteren – Complete C#‑gids](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- [Hoe offset in te stellen bij het converteren van HTML naar Markdown in Java](/html/nl/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Markdown naar HTML Java - Converteren met Aspose.HTML](/html/nl/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML naar Markdown converteren – Complete C#‑gids](/html/nl/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)

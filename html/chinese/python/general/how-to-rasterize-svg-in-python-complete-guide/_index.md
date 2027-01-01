@@ -257,6 +257,6 @@ print(f"✅ Done! SVG edited at {OUTPUT_SVG} and rasterized PNG saved at {OUTPUT
 
 ## 相关教程
 
-- [如何使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [在 .NET 中使用 Aspose.HTML 将 SVG 文档渲染为 PNG](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [在 .NET 中使用 Aspose.HTML 将 SVG 转换为 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [如何使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/zh/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [在 .NET 中使用 Aspose.HTML 将 SVG 文档渲染为 PNG](/html/zh/net/rendering-html-documents/render-svg-doc-as-png/)
+- [在 .NET 中使用 Aspose.HTML 将 SVG 转换为 PDF](/html/zh/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

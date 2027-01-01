@@ -255,6 +255,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další API funkce a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak získat CSS vlastnost v Javě – Číst barvu pozadí prvku](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
-- [jak použít getcomputedstyle v Javě – Extrahovat barvu pozadí a další CSS](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
-- [Jak číst CSS v Javě – Extrahovat vypočtené styly krok za krokem](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
+- [Jak získat CSS vlastnost v Javě – Číst barvu pozadí prvku](/html/cs/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
+- [jak použít getcomputedstyle v Javě – Extrahovat barvu pozadí a další CSS](/html/cs/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
+- [Jak číst CSS v Javě – Extrahovat vypočtené styly krok za krokem](/html/cs/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)

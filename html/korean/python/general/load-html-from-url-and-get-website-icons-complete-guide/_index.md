@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: URL에서 HTML을 로드하여 웹사이트 아이콘을 빠르게 가져옵니다. 파이썬으로 파비콘을 추출하고, 웹사이트 파비콘 URL을
   가져오며, 엣지 케이스를 처리하는 방법을 배워보세요.
-draft: false
 keywords:
 - load html from url
 - get website icons
@@ -195,6 +195,6 @@ for site in domains:
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 제공합니다. 추가 API 기능을 마스터하고 다양한 구현 방식을 탐구해 보세요.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/ko/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/ko/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/ko/java/creating-managing-html-documents/handle-document-load-events/)

@@ -258,6 +258,6 @@ A: `.lic` 파일을 교체하고 `set_license` 호출을 다시 실행하면 됩
 
 ## What Should You Learn Next?
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/ko/net/licensing-and-initialization/apply-metered-license/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/ko/net/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Impara come esportare markdown da HTML in Python. Questo tutorial copre
   la conversione da HTML a markdown, l'esportazione di HTML come markdown e la scrittura
   del file markdown con chiari esempi di codice.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -237,6 +237,6 @@ Sentiti libero di sperimentare con le opzioni e condividere i tuoi risultati su 
 
 I seguenti tutorial trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/it/java/saving-html-documents/convert-html-to-markdown/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/it/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Convert markdown to html – Java guide with PDF output](/html/it/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

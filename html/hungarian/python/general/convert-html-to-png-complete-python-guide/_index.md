@@ -190,6 +190,6 @@ Ha érdekelnek más képfájl formátumok, nézd meg a **save html as png** doku
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [HTML PNG-re Java - HTML konvertálása PNG-re Aspose.HTML használatával](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [HTML konvertálása PNG-re .NET-ben Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [HTML konvertálása JPEG-re Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML PNG-re Java - HTML konvertálása PNG-re Aspose.HTML használatával](/html/hu/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [HTML konvertálása PNG-re .NET-ben Aspose.HTML használatával](/html/hu/net/html-extensions-and-conversions/convert-html-to-png/)
+- [HTML konvertálása JPEG-re Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

@@ -213,6 +213,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как использовать Aspose для рендеринга HTML в PNG – пошаговое руководство](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Как рендерить HTML в PNG – полное руководство C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Рендеринг HTML в PNG в .NET с Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Как использовать Aspose для рендеринга HTML в PNG – пошаговое руководство](/html/ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Как рендерить HTML в PNG – полное руководство C#](/html/ru/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Рендеринг HTML в PNG в .NET с Aspose.HTML](/html/ru/net/rendering-html-documents/render-html-as-png/)

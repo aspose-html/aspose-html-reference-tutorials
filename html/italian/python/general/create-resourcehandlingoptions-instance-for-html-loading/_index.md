@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Crea un'istanza di ResourceHandlingOptions per controllare il caricamento
   delle risorse HTML. Scopri come limitare la profondità delle risorse e caricare
   un HTMLDocument con opzioni personalizzate.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth
@@ -164,6 +164,6 @@ Se hai trovato utile questa guida, sentiti libero di condividerla, mettere una s
 
 ## Cosa dovresti imparare dopo?
 
-- [Crea HTML da stringa in C# – Guida al gestore di risorse personalizzato](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Come salvare HTML in C# – Guida completa usando un gestore di risorse personalizzato](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Crea Stream Provider in .NET con Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
+- [Crea HTML da stringa in C# – Guida al gestore di risorse personalizzato](/html/it/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Come salvare HTML in C# – Guida completa usando un gestore di risorse personalizzato](/html/it/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Crea Stream Provider in .NET con Aspose.HTML](/html/it/net/advanced-features/create-stream-provider/)

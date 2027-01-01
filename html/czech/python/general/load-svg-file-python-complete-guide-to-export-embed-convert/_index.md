@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Rychle načtěte soubor SVG v Pythonu a naučte se exportovat SVG z HTML,
   vkládat SVG do HTML, převádět HTML na SVG a převádět SVG na PNG pomocí Aspose v
   Pythonu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -235,6 +235,6 @@ Máte vlastní tip, který byste chtěli sdílet, nebo jste narazili na problém
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Převod SVG na obrázek v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Převod SVG na PDF v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Převod SVG na XPS v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
+- [Převod SVG na obrázek v .NET s Aspose.HTML](/html/cs/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Převod SVG na PDF v .NET s Aspose.HTML](/html/cs/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Převod SVG na XPS v .NET s Aspose.HTML](/html/cs/net/canvas-and-image-manipulation/convert-svg-to-xps/)

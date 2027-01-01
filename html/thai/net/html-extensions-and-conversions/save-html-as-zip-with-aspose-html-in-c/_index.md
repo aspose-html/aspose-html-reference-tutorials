@@ -257,6 +257,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายแบบขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [Custom Resource Handler ใน C# – บทแนะนำแปลง HTML เป็น ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [วิธีบีบอัด HTML ใน C# – บันทึก HTML เป็น Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [บันทึก HTML เป็น ZIP – บทแนะนำ C# ฉบับสมบูรณ์](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Custom Resource Handler ใน C# – บทแนะนำแปลง HTML เป็น ZIP](/html/th/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [วิธีบีบอัด HTML ใน C# – บันทึก HTML เป็น Zip](/html/th/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [บันทึก HTML เป็น ZIP – บทแนะนำ C# ฉบับสมบูรณ์](/html/th/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

@@ -233,6 +233,6 @@ md_opts.export_notes = True
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή markdown σε html – οδηγός Java με έξοδο PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-- [Μετατροπή Markdown σε PDF σε Java – Πλήρης Οδηγός](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
-- [Μετατροπή HTML σε Markdown στο Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
+- [Μετατροπή markdown σε html – οδηγός Java με έξοδο PDF](/html/el/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Μετατροπή Markdown σε PDF σε Java – Πλήρης Οδηγός](/html/el/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
+- [Μετατροπή HTML σε Markdown στο Aspose.HTML for Java](/html/el/java/saving-html-documents/convert-html-to-markdown/)

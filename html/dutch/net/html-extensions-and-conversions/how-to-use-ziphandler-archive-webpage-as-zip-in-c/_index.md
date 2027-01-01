@@ -233,6 +233,6 @@ Veel plezier met coderen, en moge je ZIP‑archieven altijd schoon en compleet z
 
 ## Wat moet je hierna leren?
 
-- [Hoe HTML te zippen in C# – HTML opslaan als Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Hoe HTML op te slaan in C# – Complete gids met een aangepaste resource‑handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Hoe HTML te renderen als PNG – Complete C#‑gids](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hoe HTML te zippen in C# – HTML opslaan als Zip](/html/nl/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Hoe HTML op te slaan in C# – Complete gids met een aangepaste resource‑handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Hoe HTML te renderen als PNG – Complete C#‑gids](/html/nl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

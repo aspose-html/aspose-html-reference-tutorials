@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Hogyan lehet CSS-t lekérni Java-ban egy kis példával. Tanulja meg, hogyan
   töltsön be HTML-dokumentumot, válasszon elemet ID alapján, szerezze meg az elem
   stílusattribútumát, és kérje le a számított stílust.
-draft: false
 keywords:
 - how to get css
 - select element by id
@@ -200,6 +200,6 @@ Mindent összevonva, itt a teljes, azonnal futtatható program. Illeszd be egy `
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [elem kiválasztása osztály alapján Java‑ban – Teljes How‑To útmutató](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Hogyan szerkesszünk CSS‑t – Fejlett külső CSS szerkesztés Aspose.HTML for Java‑val](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [elem kiválasztása osztály alapján Java‑ban – Teljes How‑To útmutató](/html/hu/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java‑ban](/html/hu/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hogyan szerkesszünk CSS‑t – Fejlett külső CSS szerkesztés Aspose.HTML for Java‑val](/html/hu/java/editing-html-documents/advanced-external-css-editing/)

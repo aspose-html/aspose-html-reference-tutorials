@@ -251,6 +251,6 @@ Bir sonraki adıma hazır mısınız? Başlık ve altbilgi eklemeyi, font gömme
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML'de Ortamı Yapılandırma](/html/english/java/configuring-environment/)
-- [HTML'den PDF Oluşturma – Aspose.HTML for Java'da Kullanıcı Stil Sayfası Ayarlama](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML'de Ortamı Yapılandırma](/html/tr/java/configuring-environment/)
+- [HTML'den PDF Oluşturma – Aspose.HTML for Java'da Kullanıcı Stil Sayfası Ayarlama](/html/tr/java/configuring-environment/set-user-style-sheet/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

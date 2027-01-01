@@ -274,6 +274,6 @@ Có thêm câu hỏi hoặc trường hợp sử dụng thú vị? Để lại b
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [chuyển docx sang png – tạo tệp zip c# hướng dẫn](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [Cách bật Antialiasing khi chuyển DOCX sang PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Chuyển HTML sang JPEG trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
+- [chuyển docx sang png – tạo tệp zip c# hướng dẫn](/html/vi/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Cách bật Antialiasing khi chuyển DOCX sang PNG/JPG](/html/vi/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Chuyển HTML sang JPEG trong .NET với Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-html-to-jpeg/)

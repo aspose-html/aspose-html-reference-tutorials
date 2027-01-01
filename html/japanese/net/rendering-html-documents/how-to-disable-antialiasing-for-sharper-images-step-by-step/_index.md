@@ -211,6 +211,6 @@ Aspose.HTML のレンダリングで **アンチエイリアシングを無効�
 
 ## 関連チュートリアル
 
-- [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Aspose.HTML for Java を使用した HTML5 と Canvas のレンダリング](/html/english/java/html5-canvas-rendering/)
-- [Aspose.HTML for Java の使い方 - HTML5 Canvas レンダリングのマスター](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose.HTML for Java を使用した HTML5 と Canvas のレンダリング](/html/ja/java/html5-canvas-rendering/)
+- [Aspose.HTML for Java の使い方 - HTML5 Canvas レンダリングのマスター](/html/ja/java/html5-canvas-rendering/html5-canvas/)

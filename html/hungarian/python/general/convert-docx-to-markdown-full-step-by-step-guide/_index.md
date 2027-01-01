@@ -295,6 +295,6 @@ Ha bármilyen problémába ütközöl, nyugodtan hagyj megjegyzést vagy nyiss e
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása Markdownra az Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown HTML-re Java - Konvertálás az Aspose.HTML segítségével](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [docx konvertálása png-re – zip archívum létrehozása C# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [HTML konvertálása Markdownra az Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown HTML-re Java - Konvertálás az Aspose.HTML segítségével](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [docx konvertálása png-re – zip archívum létrehozása C# tutorial](/html/hu/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

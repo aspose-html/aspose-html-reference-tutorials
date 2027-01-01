@@ -255,6 +255,6 @@ Pruébalos, y verás rápidamente cuán flexible puede ser Aspose.HTML para cual
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cargar HTML usando URL en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Cargar HTML usando un servidor remoto en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Cargar documentos HTML de forma asíncrona en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
+- [Cargar HTML usando URL en .NET con Aspose.HTML](/html/es/net/html-document-manipulation/load-html-using-url/)
+- [Cargar HTML usando un servidor remoto en .NET con Aspose.HTML](/html/es/net/html-document-manipulation/load-html-using-remote-server/)
+- [Cargar documentos HTML de forma asíncrona en .NET con Aspose.HTML](/html/es/net/html-document-manipulation/load-html-doc-asynchronously/)

@@ -232,6 +232,6 @@ Document title: Sample Big Page
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 C# 中儲存 HTML – 使用自訂資源處理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [如何在 Aspose.HTML for Java 中加入處理器](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Aspose.HTML for Java 的資料處理與串流管理](/html/english/java/data-handling-stream-management/)
+- [如何在 C# 中儲存 HTML – 使用自訂資源處理器的完整指南](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [如何在 Aspose.HTML for Java 中加入處理器](/html/zh-hant/java/message-handling-networking/custom-message-handler/)
+- [Aspose.HTML for Java 的資料處理與串流管理](/html/zh-hant/java/data-handling-stream-management/)

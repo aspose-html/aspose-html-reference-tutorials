@@ -231,6 +231,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET 用 Aspose.HTML で HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown を HTML に変換（Java） - Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java で HTML を Markdown に変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET 用 Aspose.HTML で HTML を Markdown に変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown を HTML に変換（Java） - Aspose.HTML で変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -235,6 +235,6 @@ class Program
 
 ## 다음에 배울 내용은?
 
-- [Aspose.HTML을 사용한 내부 CSS가 포함된 Java HTML 문서 만들기](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [DOM Mutation Observer를 사용한 Java용 Aspose.HTML으로 Append Element to Body](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Styled Text가 포함된 HTML 문서 만들기 및 PDF로 내보내기 – 전체 가이드](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Aspose.HTML을 사용한 내부 CSS가 포함된 Java HTML 문서 만들기](/html/ko/java/editing-html-documents/implement-internal-css-html-documents/)
+- [DOM Mutation Observer를 사용한 Java용 Aspose.HTML으로 Append Element to Body](/html/ko/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Styled Text가 포함된 HTML 문서 만들기 및 PDF로 내보내기 – 전체 가이드](/html/ko/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

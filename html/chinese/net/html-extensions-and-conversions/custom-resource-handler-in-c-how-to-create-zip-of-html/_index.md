@@ -293,6 +293,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。每个资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [在 C# 中从字符串创建 HTML – 自定义资源处理程序指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [如何在 C# 中压缩 HTML – 将 HTML 保存为 ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [在 C# 中从字符串创建 HTML – 自定义资源处理程序指南](/html/zh/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [如何在 C# 中压缩 HTML – 将 HTML 保存为 ZIP](/html/zh/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

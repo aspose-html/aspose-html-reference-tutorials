@@ -233,6 +233,6 @@ Viel Spaß beim Coden, und möge Ihr PDF immer so poliert aussehen wie Ihr HTML!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man HTML zu PDF in Java konvertiert – Verwendung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML zu PDF in Java konvertieren – Umgebung in Aspose.HTML konfigurieren](/html/english/java/configuring-environment/)
-- [HTML zu PDF – Web‑Request‑Ausführung in Aspose.HTML für Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [Wie man HTML zu PDF in Java konvertiert – Verwendung von Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML zu PDF in Java konvertieren – Umgebung in Aspose.HTML konfigurieren](/html/de/java/configuring-environment/)
+- [HTML zu PDF – Web‑Request‑Ausführung in Aspose.HTML für Java](/html/de/java/message-handling-networking/web-request-execution/)

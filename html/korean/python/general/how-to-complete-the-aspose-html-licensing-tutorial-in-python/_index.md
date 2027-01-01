@@ -193,6 +193,6 @@ print("License active:", lic.is_license_set)  # Should output True
 
 다음 튜토리얼은 이 가이드에서 배운 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방법을 탐색할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.
 
-- [Aspose.HTML을 사용한 .NET에서 Metered License 적용](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML을 사용한 .NET에서 HTML 템플릿 활용](/html/english/net/advanced-features/using-html-templates/)
-- [Aspose.HTML을 사용한 .NET에서 원격 서버로부터 HTML 로드](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Aspose.HTML을 사용한 .NET에서 Metered License 적용](/html/ko/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML을 사용한 .NET에서 HTML 템플릿 활용](/html/ko/net/advanced-features/using-html-templates/)
+- [Aspose.HTML을 사용한 .NET에서 원격 서버로부터 HTML 로드](/html/ko/net/html-document-manipulation/load-html-using-remote-server/)

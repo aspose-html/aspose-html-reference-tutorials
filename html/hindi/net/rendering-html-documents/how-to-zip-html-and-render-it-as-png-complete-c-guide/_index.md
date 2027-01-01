@@ -231,6 +231,6 @@ using (var ms = new MemoryStream())
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ आज़मा सकें।
 
-- [C# में HTML को ज़िप कैसे करें – HTML को ज़िप में सहेजें](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Aspose का उपयोग करके HTML को PNG में रेंडर करना – स्टेप‑बाय‑स्टेप गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML को PNG के रूप में रेंडर करना – पूर्ण C# गाइड](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [C# में HTML को ज़िप कैसे करें – HTML को ज़िप में सहेजें](/html/hi/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Aspose का उपयोग करके HTML को PNG में रेंडर करना – स्टेप‑बाय‑स्टेप गाइड](/html/hi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML को PNG के रूप में रेंडर करना – पूर्ण C# गाइड](/html/hi/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

@@ -225,6 +225,6 @@ Máte další otázky ohledně Aspose.HTML, souladu s PDF/A nebo ladění výkon
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést HTML do PDF v Javě – nastavit okraje stránky s Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Jak použít Aspose.HTML k nastavení písem pro HTML‑to‑PDF v Javě](/html/english/java/configuring-environment/configure-fonts/)
-- [Vytvořit PDF z HTML – nastavit uživatelský stylový list v Aspose.HTML pro Javu](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Jak převést HTML do PDF v Javě – nastavit okraje stránky s Aspose.HTML](/html/cs/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Jak použít Aspose.HTML k nastavení písem pro HTML‑to‑PDF v Javě](/html/cs/java/configuring-environment/configure-fonts/)
+- [Vytvořit PDF z HTML – nastavit uživatelský stylový list v Aspose.HTML pro Javu](/html/cs/java/configuring-environment/set-user-style-sheet/)

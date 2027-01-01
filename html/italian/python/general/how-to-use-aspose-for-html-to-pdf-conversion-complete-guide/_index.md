@@ -272,6 +272,6 @@ Sentiti libero di modificare il codice, aggiungere logging o integrarlo in un se
 
 ## Tutorial correlati
 
-- [Come convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Come usare Aspose.HTML per configurare i font per HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Convertire HTML in PDF – Esecuzione di richieste web in Aspose.HTML per Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [Come convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Come usare Aspose.HTML per configurare i font per HTML‑to‑PDF Java](/html/it/java/configuring-environment/configure-fonts/)
+- [Convertire HTML in PDF – Esecuzione di richieste web in Aspose.HTML per Java](/html/it/java/message-handling-networking/web-request-execution/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Python का उपयोग करके HTML फ़ाइल से आइकॉन निकालने का तरीका। Python में
   HTML फ़ाइल पढ़ना सीखें, HTML दस्तावेज़ को पार्स करें, और href एट्रिब्यूट निकालकर
   फ़ैविकॉन URLs प्राप्त करें।
-draft: false
 keywords:
 - how to extract icons
 - read html file python
@@ -243,6 +243,6 @@ Feel free to experiment, and if you run into quirks, drop a comment below. Happy
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [How to Query HTML in Java – Complete Tutorial](/html/hi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/hi/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/hi/java/saving-html-documents/save-html-to-file/)

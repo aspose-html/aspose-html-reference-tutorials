@@ -182,6 +182,6 @@ Buona programmazione, e sentiti libero di lasciare le tue domande o varianti nei
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Interrogare HTML in Java – Tutorial Completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [selezionare elemento per classe in Java – Guida Completa](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Come Aggiungere CSS – CSS Inline ai Documenti HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Come Interrogare HTML in Java – Tutorial Completo](/html/it/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [selezionare elemento per classe in Java – Guida Completa](/html/it/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Come Aggiungere CSS – CSS Inline ai Documenti HTML in Aspose.HTML per Java](/html/it/java/editing-html-documents/add-inline-css-html-documents/)

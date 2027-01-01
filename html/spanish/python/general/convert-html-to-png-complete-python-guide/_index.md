@@ -189,6 +189,6 @@ Si tienes curiosidad por otros formatos de imagen, consulta la documentación de
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [HTML a PNG Java - Convertir HTML a PNG con Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Convertir HTML a PNG en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [Cómo Convertir HTML a JPEG Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML a PNG Java - Convertir HTML a PNG con Aspose.HTML](/html/es/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Convertir HTML a PNG en .NET con Aspose.HTML](/html/es/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Cómo Convertir HTML a JPEG Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

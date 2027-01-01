@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Αποθηκεύστε HTML σε ZIP χρησιμοποιώντας το Aspose.HTML και έναν προσαρμοσμένο
   διαχειριστή πόρων. Μάθετε πώς να μετατρέψετε HTML σε ZIP, να αποθηκεύσετε HTML ως
   ZIP και να δημιουργήσετε ZIP από HTML σε λίγα βήματα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -251,6 +251,6 @@ using (ZipArchive archive = new ZipArchive(zipToOpen, ZipArchiveMode.Update))
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός Χρήσης Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Πώς να Συμπιέσετε HTML σε C# – Αποθήκευση HTML σε Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Αποθήκευση HTML ως ZIP – Πλήρης Επίδειξη C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός Χρήσης Προσαρμοσμένου Διαχειριστή Πόρων](/html/el/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Πώς να Συμπιέσετε HTML σε C# – Αποθήκευση HTML σε Zip](/html/el/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Αποθήκευση HTML ως ZIP – Πλήρης Επίδειξη C#](/html/el/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

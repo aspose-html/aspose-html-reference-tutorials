@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Crea un HTMLDocument a partir de una cadena en Python rápidamente. Aprende
   SVG en línea en HTML, guarda el archivo HTML al estilo Python y evita los errores
   comunes.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -246,6 +246,6 @@ Desde aquí puedes explorar características más avanzadas de la **biblioteca H
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar documento HTML a archivo en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Crear y gestionar documentos SVG en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Crear documentos HTML a partir de una cadena en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Guardar documento HTML a archivo en Aspose.HTML para Java](/html/es/java/saving-html-documents/save-html-to-file/)
+- [Crear y gestionar documentos SVG en Aspose.HTML para Java](/html/es/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Crear documentos HTML a partir de una cadena en Aspose.HTML para Java](/html/es/java/creating-managing-html-documents/create-html-documents-from-string/)

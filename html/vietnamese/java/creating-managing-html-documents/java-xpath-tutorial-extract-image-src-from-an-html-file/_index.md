@@ -196,6 +196,6 @@ Chúc lập trình vui vẻ!
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tải tài liệu HTML Java – Hướng dẫn đầy đủ với XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Lặp qua NodeList Java – Đọc HTML & Lấy src hình ảnh](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Cách sử dụng XPath trong Java – Đọc HTML và Trích xuất Văn bản](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [Tải tài liệu HTML Java – Hướng dẫn đầy đủ với XPath & CSS](/html/vi/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Lặp qua NodeList Java – Đọc HTML & Lấy src hình ảnh](/html/vi/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Cách sử dụng XPath trong Java – Đọc HTML và Trích xuất Văn bản](/html/vi/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

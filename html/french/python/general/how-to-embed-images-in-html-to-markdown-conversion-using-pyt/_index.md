@@ -231,6 +231,6 @@ N'hésitez pas à adapter le code pour d'autres langages pris en charge par Aspo
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer HTML en GIF avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
-- [Comment convertir HTML en JPEG avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Comment convertir HTML en PDF Java – Utilisation d'Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Comment enregistrer HTML en GIF avec Aspose.HTML pour Java](/html/fr/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
+- [Comment convertir HTML en JPEG avec Aspose.HTML pour Java](/html/fr/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Comment convertir HTML en PDF Java – Utilisation d'Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

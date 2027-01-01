@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: Naučte se, jak vytvořit HTML dokument, vybrat CSS element, upravit HTML
   text a uložit HTML soubor pomocí jednoduchého Python skriptu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -224,6 +224,6 @@ Dále prozkoumejte související témata jako **how to edit html** pomocí XPath
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření HTML dokumentu s Aspose.HTML – krok za krokem průvodce](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Uložení HTML dokumentu v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Vytvoření HTML dokumentu s Aspose.HTML – krok za krokem průvodce](/html/cs/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/cs/java/editing-html-documents/edit-html-document-tree/)
+- [Uložení HTML dokumentu v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-html-document/)

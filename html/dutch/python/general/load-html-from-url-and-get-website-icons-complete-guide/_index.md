@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Laad HTML van een URL om snel website‑iconen te krijgen. Leer hoe je
   favicons kunt extraheren, website‑favicon‑URL’s kunt ophalen en randgevallen in
   Python kunt afhandelen.
-draft: false
 keywords:
 - load html from url
 - get website icons
@@ -197,6 +197,6 @@ Heb je vragen over randgevallen, of wil je een slimme aanpassing delen? Laat een
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML‑documenten laden vanuit bestand in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [HTML‑documenten laden vanuit stream met Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Document‑laad‑gebeurtenissen afhandelen in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [HTML‑documenten laden vanuit bestand in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [HTML‑documenten laden vanuit stream met Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Document‑laad‑gebeurtenissen afhandelen in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/handle-document-load-events/)

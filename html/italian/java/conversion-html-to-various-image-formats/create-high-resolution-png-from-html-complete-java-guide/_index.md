@@ -269,6 +269,6 @@ Abbiamo appena coperto tutto ciò di cui hai bisogno per **create high resolutio
 
 ## Tutorial correlati
 
-- [HTML to PNG Java - Converti HTML in PNG con Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑per‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Converti HTML in PNG con i gestori di messaggi Aspose.HTML in Java](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML to PNG Java - Converti HTML in PNG con Aspose.HTML](/html/it/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑per‑passo](/html/it/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Converti HTML in PNG con i gestori di messaggi Aspose.HTML in Java](/html/it/java/configuring-environment/use-message-handlers/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: كيفية تعديل ملفات SVG باستخدام بايثون. تعلم كيفية تحميل SVG، تغيير لون
   تعبئة SVG، وإتقان معالجة SVG باستخدام بايثون في دقائق.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروح خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [تحويل SVG إلى PDF باستخدام Aspose.HTML في .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [عرض مستند SVG كـ PNG باستخدام Aspose.HTML في .NET](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [تحويل SVG إلى PDF باستخدام Aspose.HTML في .NET](/html/ar/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [عرض مستند SVG كـ PNG باستخدام Aspose.HTML في .NET](/html/ar/net/rendering-html-documents/render-svg-doc-as-png/)

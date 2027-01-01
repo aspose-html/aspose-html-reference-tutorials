@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Python’da HTML dosyasını hızlıca yükleyin. Python kullanarak HTML dosyasını
   nasıl okuyacağınızı, URL’den HTML nasıl yükleneceğini ve tek bir öğreticide dizeden
   HTMLDocument nasıl oluşturulacağını öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -198,6 +198,6 @@ Artık `HTMLDocument` sınıfını kullanarak **Python’da dosyadan html yükle
 
 İlgili konuları daha derinlemesine ele alan aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanmaktadır. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [Aspose.HTML for Java’da URL’den HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Aspose.HTML for Java’da Akıştan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Aspose.HTML for Java’da HTML Belgesini Dosyaya Kaydetme](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Aspose.HTML for Java’da URL’den HTML Belgeleri Yükleme](/html/tr/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Aspose.HTML for Java’da Akıştan HTML Belgeleri Yükleme](/html/tr/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Aspose.HTML for Java’da HTML Belgesini Dosyaya Kaydetme](/html/tr/java/saving-html-documents/save-html-to-file/)

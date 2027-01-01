@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Python में फ़ाइल से HTML जल्दी लोड करें। Python का उपयोग करके HTML फ़ाइल
   पढ़ना, URL से HTML लोड करना, और स्ट्रिंग से htmldocument बनाना एक ही ट्यूटोरियल
   में सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -198,6 +198,6 @@ print("String heading:", string_doc.find("h2").text)
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑द्वारा‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करती हैं।
 
-- [Aspose.HTML for Java में URL से HTML दस्तावेज़ लोड करना](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Aspose.HTML for Java के साथ स्ट्रीम से HTML दस्तावेज़ लोड करना](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Aspose.HTML for Java में HTML दस्तावेज़ को फ़ाइल में सहेजना](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Aspose.HTML for Java में URL से HTML दस्तावेज़ लोड करना](/html/hi/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Aspose.HTML for Java के साथ स्ट्रीम से HTML दस्तावेज़ लोड करना](/html/hi/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Aspose.HTML for Java में HTML दस्तावेज़ को फ़ाइल में सहेजना](/html/hi/java/saving-html-documents/save-html-to-file/)

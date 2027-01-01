@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Быстро создайте HTMLDocument из строки в Python. Изучите встроенный SVG
   в HTML, сохраняйте HTML‑файл в стиле Python и избегайте распространённых ошибок.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -244,6 +244,6 @@ print(f"✅ HTMLDocument saved to {output_file.resolve()}")
 
 Ниже представлены руководства, охватывающие тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в собственных проектах.
 
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/ru/java/saving-html-documents/save-html-to-file/)
+- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/ru/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Create HTML Documents from String in Aspose.HTML for Java](/html/ru/java/creating-managing-html-documents/create-html-documents-from-string/)

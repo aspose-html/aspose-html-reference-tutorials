@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: كيفية تمكين تقنية التنعيم (antialiasing) لتصوير صور HTML في C#. تعلّم
   كيفية عرض الصور بجودة عالية باستخدام Aspose.HTML وتحويل HTML إلى صورة في بضع خطوات.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -169,6 +169,6 @@ Horizontal DPI: 300, Vertical DPI: 300
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصيير html إلى صورة باستخدام C# – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
-- [دروس HTML إلى صورة – تصيير HTML إلى PNG في C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [كيفية استخدام Aspose لتصiير HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [كيفية تصيير html إلى صورة باستخدام C# – دليل كامل](/html/ar/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
+- [دروس HTML إلى صورة – تصيير HTML إلى PNG في C#](/html/ar/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [كيفية استخدام Aspose لتصiير HTML إلى PNG – دليل خطوة بخطوة](/html/ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

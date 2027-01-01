@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Szybko wczytaj HTML z pliku w Pythonie. Dowiedz się, jak odczytać plik
   HTML przy użyciu Pythona, wczytać HTML z URL oraz utworzyć dokument HTML z łańcucha
   znaków w jednym samouczku.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -196,6 +196,6 @@ Teraz wiesz, jak **load html from file in Python** przy użyciu klasy `HTMLDocum
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Load HTML Documents from URL in Aspose.HTML for Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/pl/java/saving-html-documents/save-html-to-file/)

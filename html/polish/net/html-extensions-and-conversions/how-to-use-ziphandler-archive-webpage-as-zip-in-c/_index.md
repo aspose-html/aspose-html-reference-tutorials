@@ -234,6 +234,6 @@ Szczęśliwego kodowania i niech Twoje archiwa ZIP zawsze będą czyste i komple
 
 ## Co warto nauczyć się dalej?
 
-- [Jak spakować HTML w C# – Zapisz HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego obsługiwacza zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Jak renderować HTML jako PNG – Kompletny przewodnik C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Jak spakować HTML w C# – Zapisz HTML do ZIP](/html/pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego obsługiwacza zasobów](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Jak renderować HTML jako PNG – Kompletny przewodnik C#](/html/pl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

@@ -223,6 +223,6 @@ Ahora que tienes una canalización de conversión fiable, siéntete libre de exp
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
-- [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/es/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
+- [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/es/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/es/net/html-extensions-and-conversions/convert-html-to-markdown/)

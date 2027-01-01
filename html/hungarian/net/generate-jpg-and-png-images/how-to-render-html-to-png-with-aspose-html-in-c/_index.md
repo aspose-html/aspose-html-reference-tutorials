@@ -265,6 +265,6 @@ Nyugodtan kísérletezzen különböző `ImageRenderingOptions` beállításokka
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan rendereljük a HTML-t PNG-re az Aspose‑szel – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML renderelése PNG‑ként .NET‑ben az Aspose.HTML‑el](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [HTML‑t képpé konvertálás tutorial – HTML renderelése PNG‑re C#‑ban](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Hogyan rendereljük a HTML-t PNG-re az Aspose‑szel – Teljes útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML renderelése PNG‑ként .NET‑ben az Aspose.HTML‑el](/html/hu/net/rendering-html-documents/render-html-as-png/)
+- [HTML‑t képpé konvertálás tutorial – HTML renderelése PNG‑re C#‑ban](/html/hu/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)

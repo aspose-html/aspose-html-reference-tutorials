@@ -225,6 +225,6 @@ Chúc bạn lập trình vui vẻ, và tận hưởng cách **tải tài liệu 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/vi/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/vi/net/html-document-manipulation/load-html-using-url/)
+- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/vi/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

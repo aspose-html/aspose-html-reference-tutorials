@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: PythonでIDで要素を検索し、HTMLのタイトルを変更、HTML要素を修正、そしてHTMLファイルを書き出す方法を素早く学ぶ。ステップバイステップで学習。
-draft: false
 keywords:
 - find element by id
 - change html title
@@ -267,6 +267,6 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/ja/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/ja/java/saving-html-documents/save-html-to-file/)
+- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/ja/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

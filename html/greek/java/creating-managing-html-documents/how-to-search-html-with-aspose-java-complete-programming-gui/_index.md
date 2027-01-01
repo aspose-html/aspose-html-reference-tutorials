@@ -202,6 +202,6 @@ Match at node: div
 
 ## Σχετικά Μαθήματα
 
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/el/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/el/java/editing-html-documents/edit-html-document-tree/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)

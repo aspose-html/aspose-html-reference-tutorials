@@ -275,6 +275,6 @@ C#에서 **HTML을 PNG로 렌더링**하기 위해 필요한 모든 요소—커
 
 ## Related Tutorials
 
-- [HTML을 PNG로 렌더링하는 방법 – 완전 C# 가이드](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML에서 PNG 만들기 – 전체 C# 렌더링 가이드](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [HTML을 PNG로 렌더링하는 방법 – 완전 C# 가이드](/html/ko/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML에서 PNG 만들기 – 전체 C# 렌더링 가이드](/html/ko/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

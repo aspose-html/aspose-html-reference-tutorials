@@ -222,6 +222,6 @@ Conversion succeeded. PDF saved to: C:\Path\To\Your\App\output.pdf
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [创建带样式文本的 HTML 文档并导出为 PDF – 完整指南](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [在 .NET 中使用 Aspose.HTML 将 SVG 转换为 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PDF](/html/zh/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [创建带样式文本的 HTML 文档并导出为 PDF – 完整指南](/html/zh/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [在 .NET 中使用 Aspose.HTML 将 SVG 转换为 PDF](/html/zh/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

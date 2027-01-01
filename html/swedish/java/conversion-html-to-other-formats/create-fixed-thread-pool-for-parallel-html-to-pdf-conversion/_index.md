@@ -260,6 +260,6 @@ public class ParallelConversion {
 
 ## Relaterade handledningar
 
-- [Konvertera Html till Pdf i Java Parallel Fast Trådpool Guide](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Konvertera Html till Pdf i Java Parallel Fast Trådpool Guide
 - [Java Trådpool Handledning Konvertera Flera Html-filer till Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Skapa Fast Trådpool för Batch Html till Pdf Konvertering](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)

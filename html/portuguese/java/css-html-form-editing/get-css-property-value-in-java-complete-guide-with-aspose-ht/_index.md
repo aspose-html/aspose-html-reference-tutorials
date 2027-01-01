@@ -281,6 +281,6 @@ Experimente, ajuste o CSS e veja como os números mudam. Se encontrar algum prob
 
 ## O que Você Deve Aprender a Seguir?
 
-- [Como Adicionar CSS – CSS Inline a Documentos HTML no Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Como Editar CSS - Edição Avançada de CSS Externo com Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Criar documento HTML java com CSS interno usando Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Como Adicionar CSS – CSS Inline a Documentos HTML no Aspose.HTML para Java](/html/pt/java/editing-html-documents/add-inline-css-html-documents/)
+- [Como Editar CSS - Edição Avançada de CSS Externo com Aspose.HTML para Java](/html/pt/java/editing-html-documents/advanced-external-css-editing/)
+- [Criar documento HTML java com CSS interno usando Aspose.HTML](/html/pt/java/editing-html-documents/implement-internal-css-html-documents/)

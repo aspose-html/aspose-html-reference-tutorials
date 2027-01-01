@@ -185,6 +185,6 @@ Streaming complete: YOUR_DIRECTORY/input.html → YOUR_DIRECTORY/output.html
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 Aspose HTML for Python 中啟用串流 – 完整指南](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
-- [如何在 Aspose.HTML (Python) 中使用 SaveOptions](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
-- [如何在 Aspose.HTML Python 中載入授權 – 完整步驟指南](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [如何在 Aspose HTML for Python 中啟用串流 – 完整指南](/html/zh-hant/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
+- [如何在 Aspose.HTML (Python) 中使用 SaveOptions](/html/zh-hant/python/general/how-to-use-saveoptions-in-aspose-html-python/)
+- [如何在 Aspose.HTML Python 中載入授權 – 完整步驟指南](/html/zh-hant/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)

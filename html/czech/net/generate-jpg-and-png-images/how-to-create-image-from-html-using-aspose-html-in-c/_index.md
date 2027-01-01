@@ -215,6 +215,6 @@ Neváhejte experimentovat s možnostmi a nechte flexibilitu Aspose.HTML, aby pro
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak použít Aspose k renderování HTML do PNG – krok za krokem](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML na obrázek – renderování HTML do PNG v C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Vytvořit PNG z HTML s Aspose.Html – krok za krokem](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
+- [Jak použít Aspose k renderování HTML do PNG – krok za krokem](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML na obrázek – renderování HTML do PNG v C#](/html/cs/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Vytvořit PNG z HTML s Aspose.Html – krok za krokem](/html/cs/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)

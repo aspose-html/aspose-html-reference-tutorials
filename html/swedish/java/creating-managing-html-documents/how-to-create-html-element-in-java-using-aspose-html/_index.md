@@ -169,6 +169,6 @@ Nästa steg, utforska relaterade ämnen som **modifiera attribut**, **ta bort no
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa nytt HTML-element med Java – Fullständig Aspose.HTML-guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-- [Lägg till barn i body i Java – Fullständig Aspose.HTML-tutorial](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
-- [Lägg till element i body med Aspose.HTML för Java med en DOM‑mutationsobservatör](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Skapa nytt HTML-element med Java – Fullständig Aspose.HTML-guide](/html/sv/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Lägg till barn i body i Java – Fullständig Aspose.HTML-tutorial](/html/sv/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
+- [Lägg till element i body med Aspose.HTML för Java med en DOM‑mutationsobservatör](/html/sv/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

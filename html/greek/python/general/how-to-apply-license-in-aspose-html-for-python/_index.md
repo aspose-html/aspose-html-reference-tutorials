@@ -224,6 +224,6 @@ Running this script will:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικό θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εφαρμογή Μετρημένης Άδειας σε .NET με Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑Βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Πώς να Μετατρέψετε HTML σε PDF με Aspose HTML – Οδηγός Async Java](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [Εφαρμογή Μετρημένης Άδειας σε .NET με Aspose.HTML](/html/el/net/licensing-and-initialization/apply-metered-license/)
+- [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑Βήμα](/html/el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Πώς να Μετατρέψετε HTML σε PDF με Aspose HTML – Οδηγός Async Java](/html/el/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)

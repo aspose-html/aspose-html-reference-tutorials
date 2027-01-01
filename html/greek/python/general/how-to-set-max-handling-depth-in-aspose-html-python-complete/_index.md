@@ -261,6 +261,6 @@ Depth limit applied: 3
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Διαχείριση Μηνυμάτων και Δικτύωσης στο Aspose.HTML για Java](/html/english/java/message-handling-networking/)
-- [Πώς να Προσθέσετε Handler με Aspose.HTML για Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Διαχείριση Δεδομένων και Διαχείριση Ροής στο Aspose.HTML για Java](/html/english/java/data-handling-stream-management/)
+- [Διαχείριση Μηνυμάτων και Δικτύωσης στο Aspose.HTML για Java](/html/el/java/message-handling-networking/)
+- [Πώς να Προσθέσετε Handler με Aspose.HTML για Java](/html/el/java/message-handling-networking/custom-message-handler/)
+- [Διαχείριση Δεδομένων και Διαχείριση Ροής στο Aspose.HTML για Java](/html/el/java/data-handling-stream-management/)

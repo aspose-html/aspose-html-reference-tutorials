@@ -269,6 +269,6 @@ Hai una variante di questo flusso? Forse devi mantenere tabelle o blocchi di cod
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti HTML in Markdown con Aspose.HTML per Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Converti HTML in Markdown in .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown a HTML Java - Converti con Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Converti HTML in Markdown con Aspose.HTML per Java](/html/it/java/saving-html-documents/convert-html-to-markdown/)
+- [Converti HTML in Markdown in .NET con Aspose.HTML](/html/it/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown a HTML Java - Converti con Aspose.HTML](/html/it/java/conversion-html-to-other-formats/convert-markdown-to-html/)

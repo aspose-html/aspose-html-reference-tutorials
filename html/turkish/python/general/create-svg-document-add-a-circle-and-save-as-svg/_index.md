@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: SVG belgesi oluşturmayı, bir daire eklemeyi ve SVG dosyasını hızlıca
   kaydetmeyi öğrenin. Grafiği birkaç satır Python kodu ile SVG olarak dışa aktarın.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -196,6 +196,6 @@ Kodlamaktan keyif alın ve vektörleriniz her zaman net kalsın!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.HTML for Java'da SVG Belgesini Kaydet](/html/english/java/saving-html-documents/save-svg-document/)
-- [Aspose.HTML for Java'da SVG Belgeleri Oluştur ve Yönet](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [svg to png java – Aspose.HTML for Java ile SVG'yi Görsele Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Aspose.HTML for Java'da SVG Belgesini Kaydet](/html/tr/java/saving-html-documents/save-svg-document/)
+- [Aspose.HTML for Java'da SVG Belgeleri Oluştur ve Yönet](/html/tr/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [svg to png java – Aspose.HTML for Java ile SVG'yi Görsele Dönüştür](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-image/)

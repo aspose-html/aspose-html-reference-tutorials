@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Naučte se, jak získat prvek podle ID, změnit barvu pozadí v HTML, přečíst
   text v HTML a nastavit atribut HTML pomocí Pythonu. Krok za krokem tutoriál.
-draft: false
 keywords:
 - get element by id
 - change background colour html
@@ -270,6 +270,6 @@ Nyní, když ovládáte základy, zvažte následující kroky:
 
 ## Co byste se měli naučit dál?
 
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/cs/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Query HTML in Java – Complete Tutorial](/html/cs/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)

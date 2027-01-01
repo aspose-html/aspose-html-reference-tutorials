@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Comment activer le streaming pour la conversion d'HTML volumineux en
   PDF avec Python, afin de réduire l'utilisation de la mémoire et d'accélérer la génération
   du résultat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -214,6 +214,6 @@ N’hésitez pas à expérimenter avec différentes sources HTML, tailles de pag
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment convertir du HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Créer un pool de threads fixes pour la conversion parallèle HTML en PDF](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-- [Comment activer JavaScript dans Aspose HTML – Charger le HTML & obtenir le texte](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Comment convertir du HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Créer un pool de threads fixes pour la conversion parallèle HTML en PDF](/html/fr/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
+- [Comment activer JavaScript dans Aspose HTML – Charger le HTML & obtenir le texte](/html/fr/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

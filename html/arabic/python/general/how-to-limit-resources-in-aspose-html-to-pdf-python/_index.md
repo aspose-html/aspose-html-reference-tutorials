@@ -257,6 +257,6 @@ python convert.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/ar/)
+- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/ar/java/configuring-environment/implement-sandboxing/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)

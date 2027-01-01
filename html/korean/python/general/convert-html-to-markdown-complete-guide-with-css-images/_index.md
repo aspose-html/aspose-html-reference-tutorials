@@ -166,6 +166,6 @@ Converter.convert_html(doc, options, "YOUR_DIRECTORY/with_resources.md")
 
 다음 튜토리얼에서는 이번 가이드에서 다룬 기술을 기반으로 더 깊은 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 제공해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
-- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML for .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Aspose.HTML로 Java에서 Markdown을 HTML로 변환](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/ko/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML for .NET에서 HTML을 Markdown으로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Aspose.HTML로 Java에서 Markdown을 HTML로 변환](/html/ko/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -242,5 +242,5 @@ Dieses **html
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML nach PDF in Java konvertieren – Umgebung konfigurieren in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Wie man HTML nach PDF in Java konvertiert – Verwendung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML nach PDF in Java konvertieren – Umgebung konfigurieren in Aspose.HTML](/html/de/java/configuring-environment/)
+- [Wie man HTML nach PDF in Java konvertiert – Verwendung von Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)

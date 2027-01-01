@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: Lär dig hur du skapar alternativ för resurshantering och hur du ställer
   in maximalt hanteringsdjup för Markdown‑sparning i Python. Följ en steg‑för‑steg‑guide.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -177,6 +177,6 @@ Känn dig fri att anpassa kodsnuttarna till ditt eget arbetsflöde och dela dina
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man sparar HTML i C# – Komplett guide med en anpassad resurshanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Hur man zippar HTML i C# – Handledning för anpassad resurshanterare](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
-- [Hur man skapar anpassad schemahanterare med Aspose.HTML för Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
+- [Hur man sparar HTML i C# – Komplett guide med en anpassad resurshanterare](/html/sv/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Hur man zippar HTML i C# – Handledning för anpassad resurshanterare](/html/sv/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
+- [Hur man skapar anpassad schemahanterare med Aspose.HTML för Java](/html/sv/java/custom-schema-message-handling/custom-schema-message-handler/)

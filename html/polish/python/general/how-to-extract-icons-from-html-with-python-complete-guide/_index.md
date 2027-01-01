@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Jak wyodrębnić ikony z pliku HTML przy użyciu Pythona. Dowiedz się, jak
   odczytać plik HTML w Pythonie, parsować dokument HTML i wyodrębnić atrybut href,
   aby uzyskać adresy URL faviconów.
-draft: false
 keywords:
 - how to extract icons
 - read html file python
@@ -243,6 +243,6 @@ Następne kroki? Spróbuj rozbudować skrypt, aby:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapytać HTML w Javie – Kompletny samouczek](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Javy](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Zapisz dokument HTML do pliku w Aspose.HTML dla Javy](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Jak zapytać HTML w Javie – Kompletny samouczek](/html/pl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Javy](/html/pl/java/editing-html-documents/edit-html-document-tree/)
+- [Zapisz dokument HTML do pliku w Aspose.HTML dla Javy](/html/pl/java/saving-html-documents/save-html-to-file/)

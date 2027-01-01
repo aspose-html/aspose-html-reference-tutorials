@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Узнайте, как включить Clear Type в .NET и активировать режим сглаживания
   для более чёткого текста и плавной графики. Следуйте этому пошаговому руководству
   с полным кодом.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode
@@ -207,6 +207,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как включить анти‑алиас в C# — гладкие края](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [Как включить анти‑алиас при конвертации DOCX в PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Как отрендерить HTML в PNG — полное руководство C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Как включить анти‑алиас в C# — гладкие края](/html/ru/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [Как включить анти‑алиас при конвертации DOCX в PNG/JPG](/html/ru/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Как отрендерить HTML в PNG — полное руководство C#](/html/ru/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

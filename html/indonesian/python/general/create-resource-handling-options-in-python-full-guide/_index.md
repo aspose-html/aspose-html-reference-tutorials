@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Buat opsi penanganan sumber daya di Python dan pelajari cara mengatur
   kedalaman penanganan maksimum untuk parsing HTML. Ikuti tutorial langkah demi langkah
   ini untuk manajemen sumber daya yang andal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -235,6 +235,6 @@ Ada pertanyaan atau halaman rumit yang masih membuat Anda bingung? Tinggalkan ko
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat HTML dari String di C# – Panduan Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Buat sandbox untuk HTML di Java – Panduan Langkah‑per‑Langkah](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Buat HTML dari String di C# – Panduan Custom Resource Handler](/html/id/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Buat sandbox untuk HTML di Java – Panduan Langkah‑per‑Langkah](/html/id/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

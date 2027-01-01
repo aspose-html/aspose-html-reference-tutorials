@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: HTML'den bağlantıları dışa aktarma ve paragraf dahil markdown dosyasına
   dönüştürme. HTML'den markdown'a dönüşüm için adım adım kılavuz.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -242,6 +242,6 @@ Sadece iki paragraf ve hiperlinkin mevcut olduğunu görebilirsiniz—**bağlant
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Java'da HTML'yi Markdown'a Dönüştürürken Ofset Ayarlama](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-- [Markdown'tan HTML'ye Java - Aspose.HTML ile Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [HTML'yi Markdown'a Dönüştür – Tam C# Kılavuzu](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- [Java'da HTML'yi Markdown'a Dönüştürürken Ofset Ayarlama](/html/tr/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Markdown'tan HTML'ye Java - Aspose.HTML ile Dönüştürme](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML'yi Markdown'a Dönüştür – Tam C# Kılavuzu](/html/tr/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)

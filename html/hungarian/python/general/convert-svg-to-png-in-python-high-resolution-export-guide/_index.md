@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Konvertálja az SVG-t PNG-re Python segítségével, és exportálja az SVG-t
   magas felbontású PNG-be egyszerű kóddal. Tanulja meg lépésről lépésre a rasterizálást
   a tiszta eredményekért.
-draft: false
 keywords:
 - convert svg to png
 - export svg as high resolution png
@@ -240,6 +240,6 @@ Boldog raszterizálást, és nyugodtan hagyj megjegyzést, ha elakadsz! 🚀
 
 ## Kapcsolódó útmutatók
 
-- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Rendern Sie SVG-Dokumente als PNG in .NET mit Aspose.HTML](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Convertir un documento SVG en formato PNG en .NET con Aspose.HTML](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/hu/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Rendern Sie SVG-Dokumente als PNG in .NET mit Aspose.HTML](/html/hu/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Convertir un documento SVG en formato PNG en .NET con Aspose.HTML](/html/hu/net/rendering-html-documents/render-svg-doc-as-png/)

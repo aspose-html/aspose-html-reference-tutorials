@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: 使用 Aspose.HTML 和自定义资源处理程序将 HTML 保存为 ZIP。了解如何将 HTML 转换为 ZIP、将 HTML 保存为
   ZIP，以及在几步操作中从 HTML 创建 ZIP。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -249,6 +249,6 @@ using (ZipArchive archive = new ZipArchive(zipToOpen, ZipArchiveMode.Update))
 
 以下教程涵盖了与本指南密切相关的主题，帮助您进一步掌握 API 功能并探索替代实现方式。
 
-- [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [如何在 C# 中压缩 HTML – 将 HTML 保存为 Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [将 HTML 保存为 ZIP – 完整 C# 教程](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [如何在 C# 中压缩 HTML – 将 HTML 保存为 Zip](/html/zh/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [将 HTML 保存为 ZIP – 完整 C# 教程](/html/zh/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

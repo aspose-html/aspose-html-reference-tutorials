@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Создайте экземпляр ResourceHandlingOptions для управления загрузкой ресурсов
   HTML. Узнайте, как ограничить глубину ресурсов и загрузить HTMLDocument с пользовательскими
   параметрами.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth
@@ -164,6 +164,6 @@ if __name__ == "__main__":
 
 ## Что стоит изучить дальше?
 
-- [Создать HTML из строки в C# — руководство по пользовательскому обработчику ресурсов](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Как сохранить HTML в C# — полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Создать Stream Provider в .NET с Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
+- [Создать HTML из строки в C# — руководство по пользовательскому обработчику ресурсов](/html/ru/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Как сохранить HTML в C# — полное руководство с использованием пользовательского обработчика ресурсов](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Создать Stream Provider в .NET с Aspose.HTML](/html/ru/net/advanced-features/create-stream-provider/)

@@ -224,6 +224,6 @@ Hai altre domande o un DOCX ostinato che non riesci a convertire? Lascia un comm
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
-- [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/it/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
+- [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/it/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/it/net/html-extensions-and-conversions/convert-html-to-markdown/)

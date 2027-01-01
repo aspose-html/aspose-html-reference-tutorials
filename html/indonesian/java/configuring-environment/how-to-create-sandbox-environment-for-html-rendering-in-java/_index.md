@@ -190,6 +190,6 @@ Selanjutnya, jelajahi topik terkait seperti **cara mengatur viewport** secara di
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menggunakan Sandbox – Mengatur User Agent & Mendapatkan Ukuran Viewport](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-- [Cara membuat sandbox Aspose java – panduan lengkap](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
-- [Cara Menggunakan Sandbox untuk HTML ke PDF Java – Panduan Langkah‑per‑Langkah](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
+- [Cara Menggunakan Sandbox – Mengatur User Agent & Mendapatkan Ukuran Viewport](/html/id/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
+- [Cara membuat sandbox Aspose java – panduan lengkap](/html/id/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
+- [Cara Menggunakan Sandbox untuk HTML ke PDF Java – Panduan Langkah‑per‑Langkah](/html/id/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)

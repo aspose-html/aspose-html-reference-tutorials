@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Как добавить префикс к заголовкам HTML с помощью Python. Узнайте, как
   выбрать несколько заголовков, изменить названия HTML и эффективно сохранить изменённый
   HTML.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings
@@ -260,6 +260,6 @@ for html_path in source_dir.glob("*.html"):
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как редактировать HTML с помощью Aspose.HTML для Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Как добавить CSS – Inline CSS в HTML‑документы с Aspose.HTML для Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Как выполнять запросы к HTML в Java – Полный учебник](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Как редактировать HTML с помощью Aspose.HTML для Java](/html/ru/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Как добавить CSS – Inline CSS в HTML‑документы с Aspose.HTML для Java](/html/ru/java/editing-html-documents/add-inline-css-html-documents/)
+- [Как выполнять запросы к HTML в Java – Полный учебник](/html/ru/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

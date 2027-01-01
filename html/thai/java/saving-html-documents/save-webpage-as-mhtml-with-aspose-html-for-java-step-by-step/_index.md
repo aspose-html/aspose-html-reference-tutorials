@@ -237,6 +237,6 @@ Webpage saved successfully as MHTML at: output/example.mhtml
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [บันทึก HTML เป็น MHTML ใน Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-mhtml/)
-- [วิธีแปลง HTML เป็น MHTML ด้วย Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [บันทึกเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
+- [บันทึก HTML เป็น MHTML ใน Aspose.HTML for Java](/html/th/java/saving-html-documents/save-html-to-mhtml/)
+- [วิธีแปลง HTML เป็น MHTML ด้วย Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [บันทึกเอกสาร HTML ใน Aspose.HTML for Java](/html/th/java/saving-html-documents/save-html-document/)

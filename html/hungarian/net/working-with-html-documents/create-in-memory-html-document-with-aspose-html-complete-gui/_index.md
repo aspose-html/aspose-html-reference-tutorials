@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Hozzon létre memóriában tárolt HTML dokumentumot, és konvertálja az HTML-t
   stream-mé Aspose.HTML segítségével C#-ban. Lépésről‑lépésre kód és magyarázat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -253,6 +253,6 @@ namespace InMemoryHtmlDemo
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Memory Stream Provider .NET‑ben az Aspose.HTML‑el](/html/english/net/advanced-features/memory-stream-provider/)
-- [Stream Provider létrehozása .NET‑ben az Aspose.HTML‑el](/html/english/net/advanced-features/create-stream-provider/)
-- [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF‑be – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Memory Stream Provider .NET‑ben az Aspose.HTML‑el](/html/hu/net/advanced-features/memory-stream-provider/)
+- [Stream Provider létrehozása .NET‑ben az Aspose.HTML‑el](/html/hu/net/advanced-features/create-stream-provider/)
+- [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF‑be – Teljes útmutató](/html/hu/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Python'da HTML dosyasını ayrıştırın, HTML belgesini dosyadan yükleyin
   ve basit, doğrudan çalıştırılabilir kodla bir dizeden HTML belgesi oluşturun.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -269,6 +269,6 @@ def main():
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/tr/java/saving-html-documents/save-html-to-file/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/tr/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/tr/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

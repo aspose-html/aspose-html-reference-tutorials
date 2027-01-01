@@ -173,6 +173,6 @@ Buona programmazione, e che i tuoi TIFF rimangano sempre affilati!
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [svg to png java – Converti SVG in immagine con Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-- [Convert EPUB to High Quality TIFF with Aspose.HTML for Java](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
+- [svg to png java – Converti SVG in immagine con Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/it/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [Convert EPUB to High Quality TIFF with Aspose.HTML for Java](/html/it/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)

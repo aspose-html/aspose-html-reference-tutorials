@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: HTML'yi URL'den yükleyerek web sitesi simgelerini hızlıca alın. Favikonları
   nasıl çıkaracağınızı, web sitesi favikon URL'lerini nasıl alacağınızı ve Python'da
   uç durumları nasıl yöneteceğinizi öğrenin.
-draft: false
 keywords:
 - load html from url
 - get website icons
@@ -197,6 +197,6 @@ Kenar durumlarıyla ilgili sorularınız mı var, yoksa akıllı bir ayarlama pa
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.HTML for Java'da Dosyadan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for Java ile Akıştan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Aspose.HTML for Java'da Belge Yükleme Olaylarını İşleme](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Aspose.HTML for Java'da Dosyadan HTML Belgeleri Yükleme](/html/tr/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for Java ile Akıştan HTML Belgeleri Yükleme](/html/tr/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Aspose.HTML for Java'da Belge Yükleme Olaylarını İşleme](/html/tr/java/creating-managing-html-documents/handle-document-load-events/)

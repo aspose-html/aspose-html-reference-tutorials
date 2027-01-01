@@ -211,6 +211,6 @@ public static void convertStringToPdf(String htmlContent, String pdfPath) throws
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれ、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Convert HTML to PDF Java – Aspose.HTML の環境設定](/html/english/java/configuring-environment/)
-- [HTML を PDF に変換する方法（Java） - Aspose.HTML でページ余白を設定](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Java で HTML を PDF に変換 – PDF ページサイズ、解像度の設定と HTML の保存](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [Convert HTML to PDF Java – Aspose.HTML の環境設定](/html/ja/java/configuring-environment/)
+- [HTML を PDF に変換する方法（Java） - Aspose.HTML でページ余白を設定](/html/ja/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Java で HTML を PDF に変換 – PDF ページサイズ、解像度の設定と HTML の保存](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)

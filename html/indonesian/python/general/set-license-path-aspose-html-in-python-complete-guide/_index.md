@@ -185,6 +185,6 @@ Silakan bereksperimen dengan lokasi lisensi yang berbeda dan integrasikan potong
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/id/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/id/net/licensing-and-initialization/apply-metered-license/)
+- [Använd Metered License i .NET med Aspose.HTML](/html/id/net/licensing-and-initialization/apply-metered-license/)

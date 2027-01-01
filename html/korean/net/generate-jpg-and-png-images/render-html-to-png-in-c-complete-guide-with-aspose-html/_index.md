@@ -258,6 +258,6 @@ A: 로컬 `.ttf` 파일을 가리키는 `@font-face` 규칙을 HTML에 추가하
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.HTML을 사용한 .NET에서 HTML을 PNG로 렌더링](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [HTML을 PNG로 렌더링하는 방법 – 완전 C# 가이드](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Aspose.HTML으로 .NET에서 HTML을 PNG로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Aspose.HTML을 사용한 .NET에서 HTML을 PNG로 렌더링](/html/ko/net/rendering-html-documents/render-html-as-png/)
+- [HTML을 PNG로 렌더링하는 방법 – 완전 C# 가이드](/html/ko/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Aspose.HTML으로 .NET에서 HTML을 PNG로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-png/)

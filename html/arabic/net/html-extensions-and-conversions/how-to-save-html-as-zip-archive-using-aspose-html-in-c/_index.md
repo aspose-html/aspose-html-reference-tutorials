@@ -290,6 +290,6 @@ HTML successfully saved as ZIP at YOUR_DIRECTORY/output.zip
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [معالج الموارد المخصص في C# – دليل تحويل HTML إلى ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [كيفية حفظ HTML في C# – معالجات موارد مخصصة & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [كيفية ضغط HTML في C# – حفظ HTML إلى Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [معالج الموارد المخصص في C# – دليل تحويل HTML إلى ZIP](/html/ar/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [كيفية حفظ HTML في C# – معالجات موارد مخصصة & ZIP](/html/ar/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [كيفية ضغط HTML في C# – حفظ HTML إلى Zip](/html/ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

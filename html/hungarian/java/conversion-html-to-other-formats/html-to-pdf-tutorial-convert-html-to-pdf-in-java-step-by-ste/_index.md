@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: HTML‑PDF oktatóanyag, amely bemutatja, hogyan konvertálhatunk HTML‑t,
   hogyan generálhatunk PDF‑et HTML‑ből, és hogyan hozhatunk létre programozottan PDF‑et
   az Aspose.HTML for Java segítségével.
-draft: false
 keywords:
 - html to pdf tutorial
 - how to convert html
@@ -272,6 +272,6 @@ import com.aspose.html.saving.HtmlLoadOptions;
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása PDF-be Java – Környezet beállítása az Aspose.HTML-ben](/html/english/java/configuring-environment/)
-- [HTML PDF-be konvertálása Java – Oldalmargók beállítása az Aspose.HTML segítségével](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [EPUB konvertálása PDF-be Java-val – Aspose.HTML használata](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [HTML konvertálása PDF-be Java – Környezet beállítása az Aspose.HTML-ben](/html/hu/java/configuring-environment/)
+- [HTML PDF-be konvertálása Java – Oldalmargók beállítása az Aspose.HTML segítségével](/html/hu/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [EPUB konvertálása PDF-be Java-val – Aspose.HTML használata](/html/hu/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)

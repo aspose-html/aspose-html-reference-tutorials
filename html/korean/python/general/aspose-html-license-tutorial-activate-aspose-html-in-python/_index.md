@@ -249,6 +249,6 @@ License loaded successfully – Aspose.HTML is ready.
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 여러분의 프로젝트에 적용할 수 있는 추가적인 API 기능과 대체 구현 방법을 단계별 예제와 함께 제공합니다.
 
-- [Aspose.HTML를 사용한 .NET에서 메터링 라이선스 적용](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML for Java Runtime Service에서 타임아웃 설정 방법](/html/english/java/configuring-environment/configure-runtime-service/)
-- [Java에서 HTML 파일 생성 및 네트워크 서비스 설정 (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Aspose.HTML를 사용한 .NET에서 메터링 라이선스 적용](/html/ko/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML for Java Runtime Service에서 타임아웃 설정 방법](/html/ko/java/configuring-environment/configure-runtime-service/)
+- [Java에서 HTML 파일 생성 및 네트워크 서비스 설정 (Aspose.HTML)](/html/ko/java/configuring-environment/setup-network-service/)

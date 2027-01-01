@@ -262,6 +262,6 @@ Font size (computed): 18px
 
 以下教學與本指南緊密相關，能在此基礎上延伸出更多技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你熟悉其他 API 功能，或在專案中探索不同的實作方式。
 
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/zh-hant/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/zh-hant/java/editing-html-documents/advanced-external-css-editing/)
+- [Create html document java with internal CSS using Aspose.HTML](/html/zh-hant/java/editing-html-documents/implement-internal-css-html-documents/)

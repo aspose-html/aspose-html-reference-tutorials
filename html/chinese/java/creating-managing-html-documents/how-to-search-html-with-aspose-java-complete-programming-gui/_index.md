@@ -198,6 +198,6 @@ Match at node: div
 
 ## 相关教程
 
-- [如何使用 Aspose.HTML for Java 编辑 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML for Java 编辑 HTML](/html/zh/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/zh/java/editing-html-documents/edit-html-document-tree/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)

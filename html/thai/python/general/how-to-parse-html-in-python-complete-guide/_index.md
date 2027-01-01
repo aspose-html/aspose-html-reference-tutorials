@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: วิธีการแยกวิเคราะห์ HTML ด้วย Python อย่างรวดเร็ว—โหลดไฟล์ HTML, ใช้
   CSS selector, และดึงค่าแอตทริบิวต์ href ด้วยตัวอย่าง XPath ที่ใช้ contains.
-draft: false
 keywords:
 - how to parse html
 - get href attribute
@@ -243,6 +243,6 @@ if __name__ == "__main__":
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/editing-html-documents/edit-html-document-tree/)
+- [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/editing-html-documents/add-inline-css-html-documents/)

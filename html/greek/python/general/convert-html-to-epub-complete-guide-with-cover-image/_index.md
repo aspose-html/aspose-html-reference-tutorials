@@ -222,6 +222,6 @@ aw.Converter.convert(master_doc, epub_opt, "YOUR_DIRECTORY/full_book.epub")
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε EPUB σε PDF με Java – Χρησιμοποιώντας Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Μετατροπή EPUB σε PDF και Εικόνες με Aspose.HTML για Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Aspose HTML Java – Tutorial Μετατροπής EPUB σε XPS](/html/english/java/conversion-epub-to-xps/)
+- [Πώς να Μετατρέψετε EPUB σε PDF με Java – Χρησιμοποιώντας Aspose.HTML](/html/el/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Μετατροπή EPUB σε PDF και Εικόνες με Aspose.HTML για Java](/html/el/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Aspose HTML Java – Tutorial Μετατροπής EPUB σε XPS](/html/el/java/conversion-epub-to-xps/)

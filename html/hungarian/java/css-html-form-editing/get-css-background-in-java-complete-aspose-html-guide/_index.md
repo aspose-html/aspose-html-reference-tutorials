@@ -238,6 +238,6 @@ Nyugodtan hagyj megjegyzést, ha elakadsz, és jó kódolást!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan adjunk hozzá CSS – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Hogyan szerkesszünk CSS – Haladó külső CSS szerkesztés az Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [HTML dokumentum létrehozása Java‑ban belső CSS‑szel az Aspose.HTML használatával](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Hogyan adjunk hozzá CSS – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java‑ban](/html/hu/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hogyan szerkesszünk CSS – Haladó külső CSS szerkesztés az Aspose.HTML for Java‑ban](/html/hu/java/editing-html-documents/advanced-external-css-editing/)
+- [HTML dokumentum létrehozása Java‑ban belső CSS‑szel az Aspose.HTML használatával](/html/hu/java/editing-html-documents/implement-internal-css-html-documents/)

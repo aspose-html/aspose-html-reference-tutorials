@@ -218,6 +218,6 @@ Eksperimen dengan variasi ini untuk menyesuaikan kebutuhan proyek Anda.
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menyimpan HTML di C# – Custom Resource Handlers & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [Simpan HTML ke ZIP di C# – Contoh In‑Memory Lengkap](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [Cara Meng‑ZIP HTML di C# – Panduan Langkah‑per‑Langkah Lengkap](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)
+- [Cara Menyimpan HTML di C# – Custom Resource Handlers & ZIP](/html/id/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [Simpan HTML ke ZIP di C# – Contoh In‑Memory Lengkap](/html/id/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Cara Meng‑ZIP HTML di C# – Panduan Langkah‑per‑Langkah Lengkap](/html/id/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)

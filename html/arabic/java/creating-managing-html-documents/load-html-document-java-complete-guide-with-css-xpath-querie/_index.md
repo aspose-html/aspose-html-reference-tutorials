@@ -247,6 +247,6 @@ Paragraph: Aspose provides powerful APIs for both CSS and XPath.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحميل مستندات HTML من URL في Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [تحميل مستندات HTML من Stream باستخدام Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [تحميل مستندات HTML من ملف في Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [تحميل مستندات HTML من URL في Aspose.HTML for Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [تحميل مستندات HTML من Stream باستخدام Aspose.HTML for Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [تحميل مستندات HTML من ملف في Aspose.HTML for Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-file/)

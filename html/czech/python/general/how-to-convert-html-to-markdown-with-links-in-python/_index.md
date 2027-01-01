@@ -233,6 +233,6 @@ Neváhejte experimentovat s možnostmi, kombinovat je s post‑zpracovatelskými
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak používat Aspose – Převést HTML na Markdown a extrahovat odkazy](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
-- [Jak exportovat odkazy: Převést HTML na Markdown s Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
-- [Převést HTML na Markdown s Aspose – Kompletní průvodce pro Python](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
+- [Jak používat Aspose – Převést HTML na Markdown a extrahovat odkazy](/html/cs/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
+- [Jak exportovat odkazy: Převést HTML na Markdown s Aspose.Words](/html/cs/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
+- [Převést HTML na Markdown s Aspose – Kompletní průvodce pro Python](/html/cs/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)

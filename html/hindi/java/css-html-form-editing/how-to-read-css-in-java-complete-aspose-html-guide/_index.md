@@ -223,6 +223,6 @@ public class ComputedStyleExample {
 
 ## संबंधित ट्यूटोरियल्स
 
-- [कैसे जोड़ें CSS – Inline CSS को HTML दस्तावेज़ों में Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [कैसे संपादित करें CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [कैसे क्वेरी करें HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [कैसे जोड़ें CSS – Inline CSS को HTML दस्तावेज़ों में Aspose.HTML for Java](/html/hi/java/editing-html-documents/add-inline-css-html-documents/)
+- [कैसे संपादित करें CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/hi/java/editing-html-documents/advanced-external-css-editing/)
+- [कैसे क्वेरी करें HTML in Java – Complete Tutorial](/html/hi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

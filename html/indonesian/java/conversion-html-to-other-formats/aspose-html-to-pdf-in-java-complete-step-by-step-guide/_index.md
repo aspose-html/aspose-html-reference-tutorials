@@ -260,6 +260,6 @@ Siap mengotomatisasi laporan, faktur, atau e‑book Anda? Tambahkan kode ke proy
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Convert HTML to PDF Java – Mengonfigurasi Lingkungan di Aspose.HTML](/html/english/java/configuring-environment/)
-- [Cara Menggunakan Aspose.HTML untuk Mengonfigurasi Font untuk HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Buat PDF dari HTML – Atur User Style Sheet di Aspose.HTML untuk Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Convert HTML to PDF Java – Mengonfigurasi Lingkungan di Aspose.HTML](/html/id/java/configuring-environment/)
+- [Cara Menggunakan Aspose.HTML untuk Mengonfigurasi Font untuk HTML‑to‑PDF Java](/html/id/java/configuring-environment/configure-fonts/)
+- [Buat PDF dari HTML – Atur User Style Sheet di Aspose.HTML untuk Java](/html/id/java/configuring-environment/set-user-style-sheet/)

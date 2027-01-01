@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: 在 Python 中解析 HTML 文件，从文件加载 HTML 文档，并使用简洁、可直接运行的代码从字符串创建 HTML 文档。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -210,6 +210,6 @@ def safe_load_html(path: Union[str, Path]) -> HTMLDocument:
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源均包含完整的可运行代码示例和逐步解释。
 
-- [在 Aspose.HTML for Java 中将 HTML 文档保存到文件](/html/english/java/saving-html-documents/save-html-to-file/)
-- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [使用 Aspose.HTML 创建 HTML 文档 – 步骤指南](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [在 Aspose.HTML for Java 中将 HTML 文档保存到文件](/html/zh/java/saving-html-documents/save-html-to-file/)
+- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/zh/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [使用 Aspose.HTML 创建 HTML 文档 – 步骤指南](/html/zh/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: 固定スレッドプールを使用して Java で HTML を PDF に変換する方法を学びます。このガイドでは、HTML から PDF を生成するステップバイステップのコード、ファイルを並列処理する方法、そして
   Aspose.HTML を使用したパフォーマンス最適化について示します。
-draft: false
 keywords:
 - html to pdf java
 - fixed thread pool java

@@ -207,6 +207,6 @@ my-pdf-project/
 
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
-- [Πώς να μετατρέψετε HTML σε PDF με Java – Χρήση Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Μετατροπή HTML σε PDF σε Java – Οδηγός βήμα‑βήμα με ρυθμίσεις μεγέθους σελίδας](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Πώς να χρησιμοποιήσετε το Aspose.HTML για να ρυθμίσετε γραμματοσειρές για HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Πώς να μετατρέψετε HTML σε PDF με Java – Χρήση Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Μετατροπή HTML σε PDF σε Java – Οδηγός βήμα‑βήμα με ρυθμίσεις μεγέθους σελίδας](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Πώς να χρησιμοποιήσετε το Aspose.HTML για να ρυθμίσετε γραμματοσειρές για HTML‑to‑PDF Java](/html/el/java/configuring-environment/configure-fonts/)

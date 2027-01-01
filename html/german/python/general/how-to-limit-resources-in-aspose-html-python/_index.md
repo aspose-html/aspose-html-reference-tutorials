@@ -203,6 +203,6 @@ Haben Sie weitere Fragen oder eine knifflige Seite, die immer noch Ihren Speiche
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Timeout festlegt – Netzwerk‑Timeout in Aspose.HTML für Java verwalten](/html/english/java/message-handling-networking/network-timeout/)
-- [Wie man Timeout im Aspose.HTML für Java Runtime Service festlegt](/html/english/java/configuring-environment/configure-runtime-service/)
-- [Wie man Charset in Aspose.HTML für Java festlegt](/html/english/java/configuring-environment/set-character-set/)
+- [Wie man Timeout festlegt – Netzwerk‑Timeout in Aspose.HTML für Java verwalten](/html/de/java/message-handling-networking/network-timeout/)
+- [Wie man Timeout im Aspose.HTML für Java Runtime Service festlegt](/html/de/java/configuring-environment/configure-runtime-service/)
+- [Wie man Charset in Aspose.HTML für Java festlegt](/html/de/java/configuring-environment/set-character-set/)

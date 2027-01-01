@@ -266,6 +266,6 @@ python load_html_demo.py
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как разобрать HTML на Java – загрузка, запрос и подсчёт элементов](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Обработка событий загрузки документа в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Как разобрать HTML на Java – загрузка, запрос и подсчёт элементов](/html/ru/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/ru/java/editing-html-documents/edit-html-document-tree/)
+- [Обработка событий загрузки документа в Aspose.HTML для Java](/html/ru/java/creating-managing-html-documents/handle-document-load-events/)

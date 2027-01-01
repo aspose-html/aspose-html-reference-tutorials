@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: Buat PDF dari HTML di Python menggunakan Aspose.HTML. Pelajari konversi
   HTML ke PDF, simpan HTML sebagai PDF, dan tangani kasus tepi umum.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -251,6 +251,6 @@ Berikut adalah versi ringkas yang dapat Anda salin‑tempel ke dalam satu file. 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat PDF dari HTML di Java – Panduan Lengkap Langkah‑per‑Langkah](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [Buat PDF dari HTML – Panduan Langkah‑per‑Langkah C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Buat PDF dari HTML di Java – Panduan Lengkap Langkah‑per‑Langkah](/html/id/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [Buat PDF dari HTML – Panduan Langkah‑per‑Langkah C#](/html/id/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)

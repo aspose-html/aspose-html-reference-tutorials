@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: เรียนรู้วิธีสร้างเอกสาร SVG ด้วย Python, บันทึก SVG ลงไฟล์, และส่งออกภาพ
   SVG ด้วยสคริปต์สั้น ๆ ที่ครบถ้วน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -200,6 +200,6 @@ print("PNG version saved as circle.png")
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/th/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Save SVG Document in Aspose.HTML for Java](/html/th/java/saving-html-documents/save-svg-document/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-svg-to-image/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: 간단한 파이썬 스크립트를 사용하여 HTML 문서를 만들고, 요소의 CSS를 선택하고, HTML 텍스트를 수정하며, HTML
   파일을 저장하는 방법을 배우세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -224,6 +224,6 @@ output_path = "/home/user/updated.html"  # Linux/macOS
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/ko/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/ko/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document in Aspose.HTML for Java](/html/ko/java/saving-html-documents/save-html-document/)

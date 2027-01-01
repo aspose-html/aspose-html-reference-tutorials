@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Obtenez rapidement le texte d’un EPUB et apprenez comment lire les fichiers
   EPUB, convertir un EPUB en texte et extraire les chapitres avec Python.
-draft: false
 keywords:
 - get text from epub
 - convert epub to text
@@ -252,6 +252,6 @@ Bon codage, et n’hésitez pas à laisser un commentaire si vous rencontrez des
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment convertir un EPUB en PDF avec Java – Utilisation d’Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [Convertir un EPUB en images avec Aspose HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Convertir un EPUB en PDF et images avec Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Comment convertir un EPUB en PDF avec Java – Utilisation d’Aspose.HTML](/html/fr/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [Convertir un EPUB en images avec Aspose HTML for Java](/html/fr/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Convertir un EPUB en PDF et images avec Aspose.HTML for Java](/html/fr/java/conversion-epub-to-image-and-pdf/)

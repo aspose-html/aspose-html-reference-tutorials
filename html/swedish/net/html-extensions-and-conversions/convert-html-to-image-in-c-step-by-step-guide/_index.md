@@ -285,6 +285,6 @@ Om du stöter på problem eller har ett coolt användningsfall att dela, lämna 
 
 ## Relaterade handledningar
 
-- [HTML till PNG Java – Konvertera HTML till PNG med Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Konvertera HTML till PNG i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML till PNG Java – Konvertera HTML till PNG med Aspose.HTML](/html/sv/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Konvertera HTML till PNG i .NET med Aspose.HTML](/html/sv/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/sv/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

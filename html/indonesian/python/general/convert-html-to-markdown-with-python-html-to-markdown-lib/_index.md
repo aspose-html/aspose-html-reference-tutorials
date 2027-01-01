@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Konversi HTML ke Markdown menggunakan perpustakaan HTML ke Markdown yang
   ringan. Pelajari cara menyimpan file Markdown output HTML hanya dalam beberapa baris.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

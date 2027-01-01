@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: GitLab‑tarzı biçimlendiriciyi kullanarak HTML'yi Markdown'a dönüştürmeyi
   ve HTML'yi Markdown olarak dışa aktarmayı öğrenin. Tam Python kodu içeren adım adım
   rehber.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -155,6 +155,6 @@ Diğer biçimlendirici seçeneklerini (`GFM`, `DEFAULT`) denemekten veya bu beti
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/tr/java/saving-html-documents/convert-html-to-markdown/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/tr/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: Tanulja meg, hogyan generáljon táblázatot adatokból, és hogyan töltse
   fel a táblázatot JSON-ból Handlebars segítségével. Lépésről‑lépésre útmutató a táblázatsorok
   ismétléséhez dinamikus HTML‑táblázatokban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -369,6 +369,6 @@ Nyugodtan kísérletezz különböző JSON struktúrákkal, adj hozzá feltétel
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML dokumentum létrehozása Java‑val – JSON lekérése és tartalom generálása](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Adatkezelés és adatfolyam-kezelés Aspose.HTML‑ben Java számára](/html/english/java/data-handling-stream-management/)
-- [HTML betöltése Java‑ban – Lépésről‑lépésre útmutató](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [HTML dokumentum létrehozása Java‑val – JSON lekérése és tartalom generálása](/html/hu/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Adatkezelés és adatfolyam-kezelés Aspose.HTML‑ben Java számára](/html/hu/java/data-handling-stream-management/)
+- [HTML betöltése Java‑ban – Lépésről‑lépésre útmutató](/html/hu/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)

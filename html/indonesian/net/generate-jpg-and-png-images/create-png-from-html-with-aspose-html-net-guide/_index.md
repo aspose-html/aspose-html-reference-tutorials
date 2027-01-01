@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Buat PNG dari HTML menggunakan Aspose.HTML di .NET. Pelajari cara merender
   HTML ke PNG, mengonversi HTML ke gambar, dan kuasai cara merender HTML sebagai PNG
   dengan kode lengkap.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -244,6 +244,6 @@ Berikut adalah program akhir yang mandiri yang dapat Anda salin‑tempel ke `Pro
 
 Tutorial berikut mencakup topik‑topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Render HTML sebagai PNG di .NET dengan Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [Konversi HTML ke PNG di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Render HTML sebagai PNG di .NET dengan Aspose.HTML](/html/id/net/rendering-html-documents/render-html-as-png/)
+- [Konversi HTML ke PNG di .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/id/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

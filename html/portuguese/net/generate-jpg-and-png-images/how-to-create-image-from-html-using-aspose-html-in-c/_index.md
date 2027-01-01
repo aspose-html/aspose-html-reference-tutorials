@@ -215,6 +215,6 @@ Sinta‑se à vontade para experimentar as opções, e deixe a flexibilidade do 
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como usar Aspose para renderizar HTML para PNG – Guia passo a passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Tutorial HTML para Imagem – Renderizar HTML para PNG em C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Criar PNG a partir de HTML com Aspose.Html – Guia passo a passo](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
+- [Como usar Aspose para renderizar HTML para PNG – Guia passo a passo](/html/pt/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Tutorial HTML para Imagem – Renderizar HTML para PNG em C#](/html/pt/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Criar PNG a partir de HTML com Aspose.Html – Guia passo a passo](/html/pt/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)

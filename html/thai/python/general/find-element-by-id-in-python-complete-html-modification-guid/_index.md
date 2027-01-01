@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: ค้นหาองค์ประกอบโดยใช้ id ด้วย Python เพื่อเปลี่ยนชื่อเรื่อง HTML, แก้ไของค์ประกอบ
   HTML, และเขียนไฟล์ HTML ด้วย Python อย่างรวดเร็ว เรียนรู้แบบทีละขั้นตอน
-draft: false
 keywords:
 - find element by id
 - change html title
@@ -256,6 +256,6 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [บันทึกเอกสาร HTML ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [การโหลดไฟล์ขั้นสูงสำหรับเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [บันทึกเอกสาร HTML ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/th/java/saving-html-documents/save-html-to-file/)
+- [การโหลดไฟล์ขั้นสูงสำหรับเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

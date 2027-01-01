@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-02
 description: Lär dig hur du skapar SVG-dokument i Python, sparar SVG till fil och
   exporterar SVG-bilden med ett kort, komplett skript.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -196,6 +196,6 @@ Nästa steg är att utforska ytterligare **SVG Python tutorial**‑ämnen som at
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa och hantera SVG-dokument i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Spara SVG-dokument i Aspose.HTML för Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg till png java – Konvertera SVG till bild med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Skapa och hantera SVG-dokument i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Spara SVG-dokument i Aspose.HTML för Java](/html/sv/java/saving-html-documents/save-svg-document/)
+- [svg till png java – Konvertera SVG till bild med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-svg-to-image/)

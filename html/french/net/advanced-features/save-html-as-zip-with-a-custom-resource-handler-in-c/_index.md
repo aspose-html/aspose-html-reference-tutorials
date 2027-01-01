@@ -305,6 +305,6 @@ Expérimentez avec différents types de flux, niveaux de compression et structur
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Gestionnaire de ressources personnalisé en C# – Tutoriel de conversion HTML vers ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [Comment rendre du HTML – Guide complet avec gestionnaire de ressources personnalisé](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/fr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Gestionnaire de ressources personnalisé en C# – Tutoriel de conversion HTML vers ZIP](/html/fr/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [Comment rendre du HTML – Guide complet avec gestionnaire de ressources personnalisé](/html/fr/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)

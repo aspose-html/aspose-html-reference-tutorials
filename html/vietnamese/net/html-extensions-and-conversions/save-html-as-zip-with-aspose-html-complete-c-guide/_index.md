@@ -331,6 +331,6 @@ Bước tiếp theo? Thử thay thế `MemoryStream` bằng `FileStream` để x
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu HTML dưới dạng ZIP – Hướng dẫn C# đầy đủ](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Cách Lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Lưu HTML thành ZIP trong C# – Ví dụ In‑Memory đầy đủ](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Lưu HTML dưới dạng ZIP – Hướng dẫn C# đầy đủ](/html/vi/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Cách Lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Custom Resource Handler](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Lưu HTML thành ZIP trong C# – Ví dụ In‑Memory đầy đủ](/html/vi/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

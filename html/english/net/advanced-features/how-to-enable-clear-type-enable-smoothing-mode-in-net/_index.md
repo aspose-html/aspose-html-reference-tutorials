@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Learn how to enable Clear Type in .NET and enable smoothing mode for
   sharper text and smoother graphics. Follow this step‑by‑step guide with full code.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode
@@ -215,6 +215,6 @@ using System.Windows.Forms;
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Enable Antialiasing in C# – Smooth Edges](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [How to Enable Antialiasing in C# – Smooth Edges](/html/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

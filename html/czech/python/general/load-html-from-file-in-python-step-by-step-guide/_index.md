@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Rychle načtěte HTML ze souboru v Pythonu. Naučte se, jak číst HTML soubor
   pomocí Pythonu, načíst HTML z URL a vytvořit htmldokument ze řetězce v jednom tutoriálu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -197,6 +197,6 @@ Nyní víte, jak **load html from file in Python** pomocí třídy `HTMLDocument
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Load HTML Documents from URL in Aspose.HTML for Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/cs/java/saving-html-documents/save-html-to-file/)

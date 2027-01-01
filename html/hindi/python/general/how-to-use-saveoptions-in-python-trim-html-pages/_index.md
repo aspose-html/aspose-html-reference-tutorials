@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: जानिए कैसे SaveOptions का उपयोग करके Python में HTML पेजों को ट्रिम किया
   जाता है। यह चरण‑दर‑चरण गाइड यह भी समझाता है कि HTML दस्तावेज़ को कैसे लोड करें और
   नेस्टेड संसाधनों को प्रभावी ढंग से कैसे हटाएँ।
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document
@@ -225,6 +225,6 @@ if __name__ == "__main__":
 
 ## Related Tutorials
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/hi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/hi/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [How to Zip HTML in C# – Save HTML to Zip](/html/hi/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

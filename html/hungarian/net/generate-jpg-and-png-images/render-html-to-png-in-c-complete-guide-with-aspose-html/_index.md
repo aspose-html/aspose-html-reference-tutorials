@@ -260,6 +260,6 @@ Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML renderelése PNG‑ként .NET‑ben az Aspose.HTML‑el](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [Hogyan renderelj HTML‑t PNG‑ként – Teljes C# útmutató](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [HTML konvertálása PNG‑re .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
+- [HTML renderelése PNG‑ként .NET‑ben az Aspose.HTML‑el](/html/hu/net/rendering-html-documents/render-html-as-png/)
+- [Hogyan renderelj HTML‑t PNG‑ként – Teljes C# útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [HTML konvertálása PNG‑re .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-png/)

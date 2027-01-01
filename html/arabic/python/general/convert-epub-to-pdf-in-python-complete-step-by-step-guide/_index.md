@@ -259,6 +259,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حجم صفحة PDF مخصص - تحديد خيارات حفظ PDF لتحويل EPUB إلى PDF](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [كيفية دمج الخطوط عند تحويل EPUB إلى PDF في Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [تحويل EPUB إلى PDF وصور باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [حجم صفحة PDF مخصص - تحديد خيارات حفظ PDF لتحويل EPUB إلى PDF](/html/ar/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [كيفية دمج الخطوط عند تحويل EPUB إلى PDF في Java](/html/ar/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [تحويل EPUB إلى PDF وصور باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-epub-to-image-and-pdf/)

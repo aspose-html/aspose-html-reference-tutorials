@@ -220,6 +220,6 @@ def apply_license_from_bytes(lic_bytes: bytes) -> None:
 
 以下教學與本指南的技巧緊密相關，提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/zh-hant/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/zh-hant/net/licensing-and-initialization/apply-metered-license/)
+- [Använd Metered License i .NET med Aspose.HTML](/html/zh-hant/net/licensing-and-initialization/apply-metered-license/)

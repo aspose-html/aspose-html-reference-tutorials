@@ -226,6 +226,6 @@ Artık **HTML'yi PDF'ye dönüştürürken** özel yazı tipi ayarlarını kulla
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [HTML'yi .NET'te Aspose.HTML ile PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Stilize Metinli HTML Belgesi Oluşturma ve PDF'ye Dışa Aktarma – Tam Kılavuz](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [SVG'yi .NET'te Aspose.HTML ile PDF'ye Dönüştürme](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [HTML'yi .NET'te Aspose.HTML ile PDF'ye Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Stilize Metinli HTML Belgesi Oluşturma ve PDF'ye Dışa Aktarma – Tam Kılavuz](/html/tr/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [SVG'yi .NET'te Aspose.HTML ile PDF'ye Dönüştürme](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

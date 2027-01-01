@@ -224,6 +224,6 @@ Paragraph text: Hello from JavaScript!
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات التي استعرضناها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية الاستعلام عن HTML في Java – دليل كامل](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [كيفية تحرير HTML باستخدام Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [كيفية الاستعلام عن HTML في Java – دليل كامل](/html/ar/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [كيفية تحرير HTML باستخدام Aspose.HTML for Java](/html/ar/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML for Java](/html/ar/java/editing-html-documents/add-inline-css-html-documents/)

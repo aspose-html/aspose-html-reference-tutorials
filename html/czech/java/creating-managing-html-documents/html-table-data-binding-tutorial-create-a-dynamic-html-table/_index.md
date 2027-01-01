@@ -268,6 +268,6 @@ Neváhejte přizpůsobit tento vzor jiným datovým strukturám, experimentovat 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
-- [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Merge HTML with Json in .NET with Aspose.HTML](/html/cs/net/html-document-manipulation/merge-html-with-json/)
+- [Merge HTML with XML in .NET with Aspose.HTML](/html/cs/net/html-document-manipulation/merge-html-with-xml/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/cs/java/editing-html-documents/edit-html-document-tree/)

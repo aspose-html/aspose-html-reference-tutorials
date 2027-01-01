@@ -221,6 +221,6 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.HTML for Java で HTML ドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java でドキュメントロードイベントを処理する](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Aspose.HTML for Java で HTML ドキュメントを保存する](/html/english/java/saving-html-documents/save-html-document/)
+- [Aspose.HTML for Java で HTML ドキュメントツリーを編集する方法](/html/ja/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java でドキュメントロードイベントを処理する](/html/ja/java/creating-managing-html-documents/handle-document-load-events/)
+- [Aspose.HTML for Java で HTML ドキュメントを保存する](/html/ja/java/saving-html-documents/save-html-document/)

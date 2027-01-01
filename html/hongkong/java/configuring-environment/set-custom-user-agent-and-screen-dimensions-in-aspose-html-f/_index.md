@@ -175,6 +175,6 @@ public class SandboxDemo {
 
 以下教學與本篇內容緊密相關，皆以相同的技巧為基礎，提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能或探索其他實作方式。
 
-- [High DPI Rendering in Java – Capture Webpage Screenshots with Custom User Agent](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [How to Load HTML, Set Device DPI & Read Background Color](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [High DPI Rendering in Java – Capture Webpage Screenshots with Custom User Agent](/html/zh-hant/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [How to Load HTML, Set Device DPI & Read Background Color](/html/zh-hant/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/zh-hant/java/configuring-environment/setup-network-service/)

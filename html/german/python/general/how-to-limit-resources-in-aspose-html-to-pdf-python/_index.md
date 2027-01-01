@@ -259,6 +259,6 @@ Haben Sie Fragen oder eine knifflige Seite, die nicht mitarbeiten will? Hinterla
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML zu PDF mit Aspose.HTML konvertieren – Vollständiger Manipulationsleitfaden](/html/english/)
-- [PDF aus HTML mit Aspose.HTML für Java erstellen – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Wie man HTML zu PDF in Java konvertiert – Verwendung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML zu PDF mit Aspose.HTML konvertieren – Vollständiger Manipulationsleitfaden](/html/de/)
+- [PDF aus HTML mit Aspose.HTML für Java erstellen – Sandbox](/html/de/java/configuring-environment/implement-sandboxing/)
+- [Wie man HTML zu PDF in Java konvertiert – Verwendung von Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)

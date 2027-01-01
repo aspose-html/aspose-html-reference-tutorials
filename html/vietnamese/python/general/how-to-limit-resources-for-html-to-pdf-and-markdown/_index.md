@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Cách giới hạn tài nguyên khi chuyển đổi HTML sang PDF hoặc Markdown.
   Tìm hiểu cách xuất PDF, trích xuất liên kết từ HTML và kiểm soát độ sâu tài nguyên.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -180,6 +180,6 @@ Tiếp theo, khám phá các tính năng nâng cao như **custom CSS injection**
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên cung cấp các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cách sử dụng Aspose.HTML để cấu hình phông chữ cho HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Cách chuyển đổi HTML sang MHTML với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cách sử dụng Aspose.HTML để cấu hình phông chữ cho HTML‑to‑PDF Java](/html/vi/java/configuring-environment/configure-fonts/)
+- [Cách chuyển đổi HTML sang MHTML với Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

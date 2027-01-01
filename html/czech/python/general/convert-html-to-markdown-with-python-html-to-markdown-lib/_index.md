@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Převést HTML na Markdown pomocí lehké knihovny pro převod HTML na Markdown.
   Naučte se, jak uložit výstup HTML do souboru Markdown během několika řádků.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

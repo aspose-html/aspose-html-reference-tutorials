@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Python'da SaveOptions kullanarak HTML sayfalarını nasıl kırpacağınızı
   öğrenin. Bu adım adım rehber, bir HTML belgesini nasıl yükleyeceğinizi ve iç içe
   kaynakları verimli bir şekilde nasıl kaldıracağınızı da açıklar.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document
@@ -205,6 +205,6 @@ Bir deneyin, farklı `max_handling_depth` değerleriyle oynayın ve kırpılmı�
 
 ## İlgili Öğreticiler
 
-- [C#’ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML’yi PNG Olarak Render Etme – Tam C# Kılavuzu](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [C#’ta HTML’yi Zip’lemek – HTML’yi Zip’e Kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [C#’ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML’yi PNG Olarak Render Etme – Tam C# Kılavuzu](/html/tr/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [C#’ta HTML’yi Zip’lemek – HTML’yi Zip’e Kaydet](/html/tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

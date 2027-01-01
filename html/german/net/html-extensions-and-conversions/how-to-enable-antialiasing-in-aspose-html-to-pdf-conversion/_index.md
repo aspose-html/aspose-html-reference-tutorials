@@ -263,6 +263,6 @@ Wir haben **wie man Antialiasing** in der Aspose HTML‑zu‑PDF‑Pipeline akti
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML zu PDF mit Aspose.HTML – Vollständiger Manipulationsleitfaden](/html/english/)
-- [Wie man HTML zu PDF in Java konvertiert – Verwendung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Wie man Aspose.HTML verwendet, um Schriftarten für HTML‑zu‑PDF in Java zu konfigurieren](/html/english/java/configuring-environment/configure-fonts/)
+- [HTML zu PDF mit Aspose.HTML – Vollständiger Manipulationsleitfaden](/html/de/)
+- [Wie man HTML zu PDF in Java konvertiert – Verwendung von Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Wie man Aspose.HTML verwendet, um Schriftarten für HTML‑zu‑PDF in Java zu konfigurieren](/html/de/java/configuring-environment/configure-fonts/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: 在 C# 中将 HTML 转换为 PDF 的完整示例。学习如何将 HTML 保存为 PDF、使用 C# 从 HTML 创建 PDF，以及从
   HTML 文件生成 PDF。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -257,6 +257,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 C# 中从 HTML 创建 PDF – 完整步骤指南](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整步骤指南](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/english/)
+- [在 C# 中从 HTML 创建 PDF – 完整步骤指南](/html/zh/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整步骤指南](/html/zh/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/zh/)

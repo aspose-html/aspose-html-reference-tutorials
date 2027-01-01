@@ -227,6 +227,6 @@ Masz więcej pytań o Aspose.HTML, zgodność PDF/A lub optymalizację wydajnoś
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak konwertować HTML do PDF w Javie – Ustaw marginesy strony przy użyciu Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Javie](/html/english/java/configuring-environment/configure-fonts/)
-- [Tworzenie PDF z HTML – Ustaw arkusz stylów użytkownika w Aspose.HTML dla Javy](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Jak konwertować HTML do PDF w Javie – Ustaw marginesy strony przy użyciu Aspose.HTML](/html/pl/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Javie](/html/pl/java/configuring-environment/configure-fonts/)
+- [Tworzenie PDF z HTML – Ustaw arkusz stylów użytkownika w Aspose.HTML dla Javy](/html/pl/java/configuring-environment/set-user-style-sheet/)

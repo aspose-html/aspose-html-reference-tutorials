@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Python으로 HTML을 빠르게 마크다운으로 변환하세요. HTML을 마크다운으로 변환하는 방법, 엣지 케이스 처리, 그리고
   HTML을 마크다운으로 변환하는 파이썬 워크플로우 자동화에 대해 배워보세요.
-draft: false
 keywords:
 - create markdown from html
 - convert html to markdown
@@ -315,6 +315,6 @@ Integrate
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고, 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML for .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown을 HTML로 변환 (Java) – Aspose.HTML 사용](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/ko/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML for .NET에서 HTML을 Markdown으로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown을 HTML로 변환 (Java) – Aspose.HTML 사용](/html/ko/java/conversion-html-to-other-formats/convert-markdown-to-html/)

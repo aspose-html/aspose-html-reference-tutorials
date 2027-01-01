@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Tanulja meg, hogyan lehet elemet lekérni azonosító alapján, megváltoztatni
   a HTML háttérszínét, HTML szöveget olvasni és HTML attribútumot beállítani Python
   használatával. Lépésről‑lépésre útmutató.
-draft: false
 keywords:
 - get element by id
 - change background colour html
@@ -272,6 +272,6 @@ Miután elsajátítottad az alapokat, gondolj a következő lépésekre:
 
 ## Mit érdemes még megtanulni?
 
-- [Hogyan szerkessz HTML-t Aspose.HTML for Java segítségével](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Hogyan kérdezz le HTML-t Java‑ban – Teljes tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Hogyan konvertálj HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hogyan szerkessz HTML-t Aspose.HTML for Java segítségével](/html/hu/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Hogyan kérdezz le HTML-t Java‑ban – Teljes tutorial](/html/hu/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Hogyan konvertálj HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)

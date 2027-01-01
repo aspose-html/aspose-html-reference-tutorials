@@ -169,6 +169,6 @@ Sonra, **özellikleri değiştirme**, **düğümleri kaldırma** veya **CSS stil
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java ile yeni html öğesi oluşturma – Tam Aspose.HTML Rehberi](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-- [Java’da gövdeye çocuk ekleme – Tam Aspose.HTML Öğreticisi](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
-- [Aspose.HTML for Java ile DOM Mutasyon Gözlemcisi kullanarak Öğeyi Gövdeye Ekleme](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Java ile yeni html öğesi oluşturma – Tam Aspose.HTML Rehberi](/html/tr/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Java’da gövdeye çocuk ekleme – Tam Aspose.HTML Öğreticisi](/html/tr/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
+- [Aspose.HTML for Java ile DOM Mutasyon Gözlemcisi kullanarak Öğeyi Gövdeye Ekleme](/html/tr/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Jak omezit zdroje při převodu HTML na PDF nebo Markdown. Naučte se exportovat
   PDF, extrahovat odkazy z HTML a řídit hloubku zdrojů.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -179,6 +179,6 @@ Dále prozkoumejte pokročilé funkce, jako je **custom CSS injection**, **water
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/cs/java/configuring-environment/configure-fonts/)
+- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

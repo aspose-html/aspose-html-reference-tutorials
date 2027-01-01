@@ -275,6 +275,6 @@ A: बिल्कुल। `input_path` को URL स्ट्रिंग स
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
-- [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML‑to‑PDF Java के लिए फ़ॉन्ट कॉन्फ़िगर करने हेतु Aspose.HTML का उपयोग कैसे करें](/html/english/java/configuring-environment/configure-fonts/)
-- [HTML से PDF बनाएं – Java के लिए Aspose.HTML में यूज़र स्टाइल शीट सेट करें](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML‑to‑PDF Java के लिए फ़ॉन्ट कॉन्फ़िगर करने हेतु Aspose.HTML का उपयोग कैसे करें](/html/hi/java/configuring-environment/configure-fonts/)
+- [HTML से PDF बनाएं – Java के लिए Aspose.HTML में यूज़र स्टाइल शीट सेट करें](/html/hi/java/configuring-environment/set-user-style-sheet/)

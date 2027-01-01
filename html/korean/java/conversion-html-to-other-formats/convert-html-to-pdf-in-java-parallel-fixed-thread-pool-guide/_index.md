@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: 고정 스레드 풀을 사용하여 Java에서 HTML을 PDF로 변환하는 방법을 배웁니다. 이 가이드는 HTML에서 PDF를 생성하고,
   파일을 병렬 처리하며, Aspose.HTML을 사용해 성능을 최적화하는 단계별 코드를 보여줍니다.
-draft: false
 keywords:
 - html to pdf java
 - fixed thread pool java

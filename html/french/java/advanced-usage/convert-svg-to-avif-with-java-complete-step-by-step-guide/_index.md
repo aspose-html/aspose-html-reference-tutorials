@@ -263,6 +263,6 @@ N'hésitez pas à laisser un commentaire si vous rencontrez des problèmes ou d�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [svg to png java – Convertir SVG en image avec Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Comment convertir SVG en XPS avec Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Convertir html en webp – Guide complet Java avec Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
+- [svg to png java – Convertir SVG en image avec Aspose.HTML for Java](/html/fr/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Comment convertir SVG en XPS avec Aspose.HTML for Java](/html/fr/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Convertir html en webp – Guide complet Java avec Aspose.HTML](/html/fr/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)

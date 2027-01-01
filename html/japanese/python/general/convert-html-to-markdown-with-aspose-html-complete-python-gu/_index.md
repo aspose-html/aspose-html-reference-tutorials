@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: Aspose.HTML を使用して Python で HTML を Markdown に変換します。GitLab 風 Markdown を有効にする方法、HTML
   を Markdown として保存する方法、そして HTML から Markdown を簡単に生成する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -265,6 +265,6 @@ Aspose.HTML for Python を使った **html を markdown に変換** の全手順
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML for .NET で HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown から HTML へ（Java） – Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java で HTML を Markdown に変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML for .NET で HTML を Markdown に変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown から HTML へ（Java） – Aspose.HTML で変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)

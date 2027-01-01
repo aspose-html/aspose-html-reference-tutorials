@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: تحويل HTML إلى Markdown باستخدام Aspose.HTML في بايثون. تعلّم كيفية تمكين
   Markdown بنكهة GitLab، حفظ HTML كـ Markdown، وإنشاء Markdown من HTML بسهولة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -268,6 +268,6 @@ print("Hello, world!")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown إلى HTML Java - التحويل باستخدام Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/ar/java/saving-html-documents/convert-html-to-markdown/)
+- [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/ar/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown إلى HTML Java - التحويل باستخدام Aspose.HTML](/html/ar/java/conversion-html-to-other-formats/convert-markdown-to-html/)

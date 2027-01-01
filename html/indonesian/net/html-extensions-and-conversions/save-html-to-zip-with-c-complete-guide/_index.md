@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-01
 description: simpan html ke zip di C# dengan cepat – juga pelajari cara merender html
   menjadi gambar di Linux, menyimpan html sebagai zip, dan menyimpan dokumen ke memori
   dalam satu tutorial.
-draft: false
 keywords:
 - save html to zip
 - render html to image

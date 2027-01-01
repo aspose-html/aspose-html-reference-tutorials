@@ -215,6 +215,6 @@ Word dosyasını açıp `Ctrl+End` tuşlarına basarsanız, son bölümün tam s
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Java ile EPUB'u PDF'e Dönüştür – Aspose.HTML Kullanarak](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Aspose HTML Java – EPUB'u XPS'e Dönüştürme Öğreticisi](/html/english/java/converting-epub-to-xps/)
-- [Aspose HTML for Java Kullanarak EPUB'u Görsellere Dönüştür](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Java ile EPUB'u PDF'e Dönüştür – Aspose.HTML Kullanarak](/html/tr/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Aspose HTML Java – EPUB'u XPS'e Dönüştürme Öğreticisi](/html/tr/java/converting-epub-to-xps/)
+- [Aspose HTML for Java Kullanarak EPUB'u Görsellere Dönüştür](/html/tr/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

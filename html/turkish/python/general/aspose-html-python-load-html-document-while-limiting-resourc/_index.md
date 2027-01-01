@@ -171,6 +171,6 @@ Projelerinizin ihtiyaçlarına göre kodu özgürce uyarlayın ve sonuçlarını
 
 Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [Aspose.HTML for Java'da Dosyadan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for Java'da URL'den HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Aspose.HTML for Java ile Akıştan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Aspose.HTML for Java'da Dosyadan HTML Belgeleri Yükleme](/html/tr/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for Java'da URL'den HTML Belgeleri Yükleme](/html/tr/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Aspose.HTML for Java ile Akıştan HTML Belgeleri Yükleme](/html/tr/java/creating-managing-html-documents/load-html-documents-from-stream/)

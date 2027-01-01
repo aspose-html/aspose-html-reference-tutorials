@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Встраивание шрифтов в PDF при выполнении преобразования HTML в PDF с
   помощью Aspose в Java. Изучите преобразование HTML в PDF на Java с соблюдением стандарта
   PDF/A‑2b и встраиванием шрифтов.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf
@@ -252,6 +252,6 @@ public class HtmlToPdfAExample {
 
 ## Related Tutorials
 
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Embed Fonts When Converting EPUB to PDF in Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/ru/java/configuring-environment/configure-fonts/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Embed Fonts When Converting EPUB to PDF in Java](/html/ru/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

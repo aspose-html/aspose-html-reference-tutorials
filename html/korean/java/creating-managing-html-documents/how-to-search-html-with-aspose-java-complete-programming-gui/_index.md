@@ -200,6 +200,6 @@ Match at node: div
 
 ## 관련 튜토리얼
 
-- [Aspose.HTML for Java를 사용한 HTML 편집 방법](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Aspose.HTML for Java에서 HTML 문서 트리 편집 방법](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java를 사용한 HTML을 PDF(Java)로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java를 사용한 HTML 편집 방법](/html/ko/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Aspose.HTML for Java에서 HTML 문서 트리 편집 방법](/html/ko/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java를 사용한 HTML을 PDF(Java)로 변환하는 방법](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)

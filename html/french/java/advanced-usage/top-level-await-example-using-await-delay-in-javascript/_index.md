@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Exemple d'await de niveau supérieur montrant await delay en JavaScript,
   classe d'incrémentation de compteur et champs de classe publics en JavaScript dans
   une démo en direct.
-draft: false
 keywords:
 - top level await example
 - await delay javascript

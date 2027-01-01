@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: jak powiązać dane w dynamicznej tabeli HTML – dowiedz się, jak generować
   wiersze tabeli i efektywnie wypełniać pola imienia i nazwiska
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -310,6 +310,6 @@ Teraz wiesz **jak powiązać dane** z **dynamiczną tabelą HTML**, generować w
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML dla Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Jak włączyć JavaScript w Aspose HTML – Ładowanie HTML i pobieranie tekstu](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML dla Java](/html/pl/java/editing-html-documents/add-inline-css-html-documents/)
+- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Java](/html/pl/java/editing-html-documents/edit-html-document-tree/)
+- [Jak włączyć JavaScript w Aspose HTML – Ładowanie HTML i pobieranie tekstu](/html/pl/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

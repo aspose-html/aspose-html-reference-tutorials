@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: HTML fájl feldolgozása Pythonban, HTML dokumentum betöltése fájlból,
   és HTML dokumentum létrehozása karakterláncból egyszerű, azonnal futtatható kóddal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -269,6 +269,6 @@ def main():
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML dokumentum mentése fájlba Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-html-to-file/)
-- [HTML dokumentumok betöltése fájlból Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [HTML dokumentum létrehozása Aspose.HTML – lépésről‑lépésre útmutató](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [HTML dokumentum mentése fájlba Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/save-html-to-file/)
+- [HTML dokumentumok betöltése fájlból Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [HTML dokumentum létrehozása Aspose.HTML – lépésről‑lépésre útmutató](/html/hu/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

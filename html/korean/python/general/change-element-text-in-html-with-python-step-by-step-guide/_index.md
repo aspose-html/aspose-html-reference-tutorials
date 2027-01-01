@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Python을 사용하여 HTML 파일의 요소 텍스트를 변경합니다. HTML 파일을 로드하고, title 태그를 편집하며, HTML
   제목을 효율적으로 업데이트하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -214,6 +214,6 @@ doc.write(destination, encoding="utf-8")
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for Java에서 HTML 문서 트리 편집](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [HTML Java 파싱 – 로드, 쿼리 및 요소 개수 세기](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드](/html/ko/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for Java에서 HTML 문서 트리 편집](/html/ko/java/editing-html-documents/edit-html-document-tree/)
+- [HTML Java 파싱 – 로드, 쿼리 및 요소 개수 세기](/html/ko/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Vytvořte možnosti správy zdrojů pro efektivní načítání velkých souborů
   HTML stránek při řízení hloubky a využití paměti.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -178,6 +178,6 @@ Dále zvažte prozkoumání technik **HTML document parsing**, jako jsou XPath d
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak renderovat HTML – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního správce zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Vlastní správce zdrojů v Aspose HTML – Průvodce ukládáním do streamu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Jak renderovat HTML – Kompletní průvodce s vlastním správcem zdrojů](/html/cs/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního správce zdrojů](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Vlastní správce zdrojů v Aspose HTML – Průvodce ukládáním do streamu](/html/cs/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

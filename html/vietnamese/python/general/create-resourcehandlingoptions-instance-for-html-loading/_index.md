@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Tạo một thể hiện ResourceHandlingOptions để kiểm soát việc tải tài nguyên
   HTML. Tìm hiểu cách giới hạn độ sâu tài nguyên và tải một HTMLDocument với các tùy
   chọn tùy chỉnh.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth
@@ -164,6 +164,6 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy thoải mái chia sẻ, 
 
 ## Bạn nên học gì tiếp theo?
 
-- [Tạo HTML từ chuỗi trong C# – Hướng dẫn Trình xử lý tài nguyên tùy chỉnh](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Trình xử lý tài nguyên tùy chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Tạo Stream Provider trong .NET với Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
+- [Tạo HTML từ chuỗi trong C# – Hướng dẫn Trình xử lý tài nguyên tùy chỉnh](/html/vi/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Trình xử lý tài nguyên tùy chỉnh](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Tạo Stream Provider trong .NET với Aspose.HTML](/html/vi/net/advanced-features/create-stream-provider/)

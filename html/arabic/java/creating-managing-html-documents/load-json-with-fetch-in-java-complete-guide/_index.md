@@ -276,6 +276,6 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [How to Run JavaScript in Java – Complete Guide](/html/ar/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [How to Query HTML in Java – Complete Tutorial](/html/ar/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Load HTML Documents from URL in Aspose.HTML for Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-url/)

@@ -312,6 +312,6 @@ Chúc lập trình vui vẻ, và tận hưởng sự tiện lợi của một t�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [How to Save HTML in C# – Custom Resource Handlers & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/vi/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [How to Save HTML in C# – Custom Resource Handlers & ZIP](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [How to Zip HTML in C# – Save HTML to Zip](/html/vi/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

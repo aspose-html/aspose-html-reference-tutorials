@@ -204,6 +204,6 @@ Converter.convert(dynamicHtml, pdfPath, new PdfSaveOptions());
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [HTML को PDF में बदलने का तरीका Java – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML को PDF में बदलें Java – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/english/java/configuring-environment/)
-- [Java में HTML को PDF में बदलें – पेज साइज सेटिंग्स के साथ स्टेप‑बाय‑स्टेप गाइड](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [HTML को PDF में बदलने का तरीका Java – Aspose.HTML for Java का उपयोग करके](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML को PDF में बदलें Java – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/hi/java/configuring-environment/)
+- [Java में HTML को PDF में बदलें – पेज साइज सेटिंग्स के साथ स्टेप‑बाय‑स्टेप गाइड](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

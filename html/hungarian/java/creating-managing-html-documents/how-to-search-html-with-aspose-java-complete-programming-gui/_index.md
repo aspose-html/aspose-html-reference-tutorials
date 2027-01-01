@@ -202,6 +202,6 @@ Ha kérdésed van, írd meg a kommentekben – jó kódolást!
 
 ## Kapcsolódó oktatóanyagok
 
-- [HTML szerkesztése Aspose.HTML for Java használatával](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [HTML dokumentumfa szerkesztése Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [HTML konvertálása PDF-re Java – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML szerkesztése Aspose.HTML for Java használatával](/html/hu/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [HTML dokumentumfa szerkesztése Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/edit-html-document-tree/)
+- [HTML konvertálása PDF-re Java – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)

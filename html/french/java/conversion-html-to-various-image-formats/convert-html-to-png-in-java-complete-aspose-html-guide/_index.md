@@ -273,6 +273,6 @@ The following tutorials cover closely related topics that build on the technique
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Comment convertir HTML en JPEG avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML en image Java – Convertir HTML en TIFF avec Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [Comment convertir HTML en PDF Java – Utiliser Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Comment convertir HTML en JPEG avec Aspose.HTML pour Java](/html/fr/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML en image Java – Convertir HTML en TIFF avec Aspose.HTML](/html/fr/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Comment convertir HTML en PDF Java – Utiliser Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

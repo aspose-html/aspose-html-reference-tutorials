@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: โหลดไฟล์ HTML ด้วย Python พร้อมจำกัดความลึกสูงสุดเพื่อประมวลผลไฟล์ HTML
   ขนาดใหญ่อย่างมีประสิทธิภาพ คู่มือขั้นตอนโดยใช้ ResourceHandlingOptions และการแยกวิเคราะห์แบบสตรีมมิ่ง
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -218,6 +218,6 @@ class HTMLDocument:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [การโหลดไฟล์ขั้นสูงสำหรับเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-- [บันทึกเอกสาร HTML ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [การโหลดไฟล์ขั้นสูงสำหรับเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [บันทึกเอกสาร HTML ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/th/java/saving-html-documents/save-html-to-file/)

@@ -224,6 +224,6 @@ options.resource_handling_event_handler = lambda sender, args: \
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/zh/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/zh/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/zh/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

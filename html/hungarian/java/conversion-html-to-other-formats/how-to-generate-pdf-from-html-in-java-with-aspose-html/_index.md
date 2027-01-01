@@ -273,6 +273,6 @@ Most már tudja, **hogyan generáljunk pdf-et** HTML-ből Java-ban az Aspose.HTM
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hogyan konvertáljunk HTML-t PDF-re az Aspose HTML‑el – Aszinkron Java útmutató](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-- [Hogyan használjuk az Aspose‑t – Kötegelt HTML‑PDF konvertálás Java‑ban](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hogyan konvertáljunk HTML-t PDF-re az Aspose HTML‑el – Aszinkron Java útmutató](/html/hu/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [Hogyan használjuk az Aspose‑t – Kötegelt HTML‑PDF konvertálás Java‑ban](/html/hu/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

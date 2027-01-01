@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Extraire le SVG du HTML et exporter le fichier SVG avec des options d’enregistrement
   SVG personnalisées, en conservant le CSS externe intact. Suivez ce tutoriel étape
   par étape.
-draft: false
 keywords:
 - extract svg from html
 - export svg file
@@ -172,6 +172,6 @@ Voici le script complet, prêt à être collé dans une fenêtre d'ExtendScript 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Enregistrer le document SVG avec Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Comment convertir un SVG en XPS avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Créer un PDF à partir de SVG avec Aspose.HTML pour Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [Enregistrer le document SVG avec Aspose.HTML pour Java](/html/fr/java/saving-html-documents/save-svg-document/)
+- [Comment convertir un SVG en XPS avec Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Créer un PDF à partir de SVG avec Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

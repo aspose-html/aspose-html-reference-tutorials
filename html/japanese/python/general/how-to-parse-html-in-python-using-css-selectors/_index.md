@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: PythonでHTMLを解析し、HTMLドキュメントを読み込み、CSSセレクタを使用し、HTMLからハイパーリンクを迅速に抽出する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -207,6 +207,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースは、ステップバイステップの解説と完全な動作コード例を含み、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [How to Parse HTML in Python – Complete Guide](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [How to Load HTML in Python – Step‑by‑Step Guide](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [How to configure HTML resource handling in Python and load an HTML document](/html/ja/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [How to Parse HTML in Python – Complete Guide](/html/ja/python/general/how-to-parse-html-in-python-complete-guide/)
+- [How to Load HTML in Python – Step‑by‑Step Guide](/html/ja/python/general/how-to-load-html-in-python-step-by-step-guide/)

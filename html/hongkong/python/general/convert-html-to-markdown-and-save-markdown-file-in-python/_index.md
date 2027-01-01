@@ -201,6 +201,6 @@ print(html_from_md[:200])
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並提供其他實作方式的範例。
 
-- [Convert HTML to Markdown – Step‑by‑Step Python Guide](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
-- [Convert HTML to Markdown with Python – Complete Guide](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-- [Convert HTML to Markdown in Python – save HTML as Markdown with Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
+- [Convert HTML to Markdown – Step‑by‑Step Python Guide](/html/zh-hant/python/general/convert-html-to-markdown-step-by-step-python-guide/)
+- [Convert HTML to Markdown with Python – Complete Guide](/html/zh-hant/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- [Convert HTML to Markdown in Python – save HTML as Markdown with Aspose.HTML](/html/zh-hant/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)

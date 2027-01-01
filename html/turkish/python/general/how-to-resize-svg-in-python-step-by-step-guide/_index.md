@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Python'da SVG'yi hızlıca yeniden boyutlandırma – SVG dosyasını Python
   ile yükleme, SVG dosyasını Python ile düzenleme ve hatta küçük bir script ile SVG
   dosyalarını toplu olarak yeniden boyutlandırma.
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files
@@ -237,6 +237,6 @@ Gradyanlar, gömülü fontlar ya da bu kodu bir Flask uygulamasına entegre etme
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.HTML के साथ .NET में SVG को इमेज में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Aspose.HTML के साथ .NET में SVG को इमेज में बदलें](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/tr/net/rendering-html-documents/render-svg-doc-as-png/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Osadź czcionki w PDF podczas konwersji HTML do PDF przy użyciu Aspose
   w Javie. Poznaj konwersję HTML do PDF w Javie z zachowaniem zgodności PDF/A‑2b oraz
   osadzaniem czcionek.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf
@@ -251,6 +251,6 @@ public class HtmlToPdfAExample {
 
 ## Related Tutorials
 
-- [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Javie](/html/english/java/configuring-environment/configure-fonts/)
-- [Jak konwertować HTML do PDF w Javie – przy użyciu Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Jak osadzić czcionki przy konwersji EPUB do PDF w Javie](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Javie](/html/pl/java/configuring-environment/configure-fonts/)
+- [Jak konwertować HTML do PDF w Javie – przy użyciu Aspose.HTML dla Java](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak osadzić czcionki przy konwersji EPUB do PDF w Javie](/html/pl/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

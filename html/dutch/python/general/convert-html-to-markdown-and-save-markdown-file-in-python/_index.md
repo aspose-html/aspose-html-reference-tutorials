@@ -202,6 +202,6 @@ Happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML naar Markdown – Stap‑voor‑stap Python‑gids](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
-- [HTML naar Markdown met Python – Complete gids](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-- [HTML naar Markdown in Python – HTML opslaan als Markdown met Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
+- [HTML naar Markdown – Stap‑voor‑stap Python‑gids](/html/nl/python/general/convert-html-to-markdown-step-by-step-python-guide/)
+- [HTML naar Markdown met Python – Complete gids](/html/nl/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- [HTML naar Markdown in Python – HTML opslaan als Markdown met Aspose.HTML](/html/nl/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)

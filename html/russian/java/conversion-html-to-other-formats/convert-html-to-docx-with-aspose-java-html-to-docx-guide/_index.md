@@ -200,6 +200,6 @@ Conversion complete! Check YOUR_DIRECTORY for complex-table.docx
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/ru/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

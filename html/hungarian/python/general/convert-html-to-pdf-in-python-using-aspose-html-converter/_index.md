@@ -326,5 +326,5 @@ Boldog kódolást, és élvezd az Aspose.HTML megbízhatóságát minden dokumen
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML PDF-re konvertálása Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
-- [EPUB PDF-re konvertálása .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [HTML PDF-re konvertálása Aspose.HTML‑el – Teljes manipulációs útmutató](/html/hu/)
+- [EPUB PDF-re konvertálása .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-epub-to-pdf/)

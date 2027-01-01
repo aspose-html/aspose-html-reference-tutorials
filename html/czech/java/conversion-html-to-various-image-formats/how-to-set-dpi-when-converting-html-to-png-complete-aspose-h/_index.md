@@ -243,6 +243,6 @@ Probrali jsme **jak nastavit DPI** při **konverzi HTML na PNG** pomocí **Aspos
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, abyste si osvojili další funkce API a prozkoumali alternativní implementační přístupy ve svých projektech.
 
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [How to Convert HTML to BMP with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-bmp/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [How to Convert HTML to BMP with Aspose.HTML for Java](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-bmp/)

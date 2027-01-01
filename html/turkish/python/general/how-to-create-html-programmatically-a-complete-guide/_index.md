@@ -190,6 +190,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [HTML Oluşturma ve CSS Stil Öğesi Ekleme – Adım Adım Rehber](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
-- [CSS Ekleme – Aspose.HTML for Java'da HTML Belgelerine Satır İçi CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Java DOM'da Çocuk Ekleme – Tam Aspose.HTML Rehberi](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [HTML Oluşturma ve CSS Stil Öğesi Ekleme – Adım Adım Rehber](/html/tr/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
+- [CSS Ekleme – Aspose.HTML for Java'da HTML Belgelerine Satır İçi CSS](/html/tr/java/editing-html-documents/add-inline-css-html-documents/)
+- [Java DOM'da Çocuk Ekleme – Tam Aspose.HTML Rehberi](/html/tr/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)

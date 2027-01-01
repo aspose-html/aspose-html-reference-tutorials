@@ -285,6 +285,6 @@ All conversions completed.
 
 ## دروس ذات صلة
 
-- [دليل تحويل Html إلى Pdf في Java باستخدام مجموعة خيوط ثابتة متوازية](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- دليل تحويل Html إلى Pdf في Java باستخدام مجموعة خيوط ثابتة متوازية
 - [تحويل Html إلى Pdf مع مجموعة خيوط ثابتة في Java خطوة بخطوة](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [إنشاء مجموعة خيوط ثابتة لتحويل Html إلى Pdf بشكل متوازي](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Naučte se, jak v .NET povolit ClearType a zapnout režim vyhlazování pro
   ostřejší text a hladší grafiku. Postupujte podle tohoto krok‑za‑krokem průvodce
   s kompletním kódem.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode
@@ -203,6 +203,6 @@ Níže je samostatný úryvek projektu WinForms, který můžete vložit do nov�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak povolit antialiasing v C# – Hladké hrany](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [Jak povolit antialiasing při konverzi DOCX na PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Jak renderovat HTML jako PNG – Kompletní C# průvodce](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Jak povolit antialiasing v C# – Hladké hrany](/html/cs/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [Jak povolit antialiasing při konverzi DOCX na PNG/JPG](/html/cs/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Jak renderovat HTML jako PNG – Kompletní C# průvodce](/html/cs/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

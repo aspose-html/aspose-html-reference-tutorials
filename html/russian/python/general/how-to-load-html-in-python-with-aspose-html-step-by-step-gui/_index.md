@@ -263,6 +263,6 @@ Modified document saved to output/modified_index.html
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [How to Load HTML in Java – Step‑by‑Step Guide](/html/ru/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/ru/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Create html document java with internal CSS using Aspose.HTML](/html/ru/java/editing-html-documents/implement-internal-css-html-documents/)

@@ -277,6 +277,6 @@ Od tego momentu możesz eksplorować:
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Renderuj HTML jako PNG w .NET przy użyciu Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [Jak renderować HTML jako PNG – Kompletny przewodnik C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Utwórz PNG z HTML – Pełny przewodnik renderowania C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Renderuj HTML jako PNG w .NET przy użyciu Aspose.HTML](/html/pl/net/rendering-html-documents/render-html-as-png/)
+- [Jak renderować HTML jako PNG – Kompletny przewodnik C#](/html/pl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Utwórz PNG z HTML – Pełny przewodnik renderowania C#](/html/pl/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

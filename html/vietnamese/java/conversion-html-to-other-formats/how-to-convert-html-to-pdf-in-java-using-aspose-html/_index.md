@@ -213,6 +213,6 @@ Hãy thoải mái thử nghiệm các tùy chọn, và để logic chuyển đ�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/english/java/configuring-environment/)
-- [Chuyển đổi HTML sang PDF trong Java – Hướng dẫn đầy đủ với nhúng phông chữ](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [Cách chuyển đổi HTML sang PDF Java - Đặt lề trang với Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/vi/java/configuring-environment/)
+- [Chuyển đổi HTML sang PDF trong Java – Hướng dẫn đầy đủ với nhúng phông chữ](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [Cách chuyển đổi HTML sang PDF Java - Đặt lề trang với Aspose.HTML](/html/vi/java/advanced-usage/css-extensions-adding-title-page-number/)

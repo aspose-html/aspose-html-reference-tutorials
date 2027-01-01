@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: 學習如何透過從 URL 載入 HTML 並從 link 標籤中提取 href 來取得 favicon。一步一步的 Python 程式碼，快速取得網站圖示。
-draft: false
 keywords:
 - how to get favicon
 - load html from url
@@ -274,6 +274,6 @@ response = requests.get(url, headers=headers, timeout=10)
 
 以下教學涵蓋與本指南技術密切相關的主題，讓你在此基礎上進一步精進。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 C# 中儲存 HTML – 使用自訂資源處理程式的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [如何使用 Aspose.HTML for Java 編輯 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [如何將 HTML 轉換為 PDF（Java） – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何在 C# 中儲存 HTML – 使用自訂資源處理程式的完整指南](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [如何使用 Aspose.HTML for Java 編輯 HTML](/html/zh-hant/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [如何將 HTML 轉換為 PDF（Java） – 使用 Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)

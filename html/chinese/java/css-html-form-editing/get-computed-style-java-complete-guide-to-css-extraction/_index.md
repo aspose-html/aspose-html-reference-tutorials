@@ -215,6 +215,6 @@ public class CssComputedExample {
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在已演示的技巧之上。每篇资源都提供完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Java 中查询 HTML – 完整教程](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [如何在 Aspose.HTML for Java 中添加 CSS – 将内联 CSS 添加到 HTML 文档](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [如何在 Java 中查询 HTML – 完整教程](/html/zh/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/zh/java/editing-html-documents/edit-html-document-tree/)
+- [如何在 Aspose.HTML for Java 中添加 CSS – 将内联 CSS 添加到 HTML 文档](/html/zh/java/editing-html-documents/add-inline-css-html-documents/)

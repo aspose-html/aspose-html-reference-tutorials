@@ -182,5 +182,5 @@ Pokud narazíte na potíže, vraťte se k sekci **Aktivace licence Aspose** nebo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Použít měřenou licenci v .NET s Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Jak použít Aspose k renderování HTML do PNG – krok za krokem](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Použít měřenou licenci v .NET s Aspose.HTML](/html/cs/net/licensing-and-initialization/apply-metered-license/)
+- [Jak použít Aspose k renderování HTML do PNG – krok za krokem](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

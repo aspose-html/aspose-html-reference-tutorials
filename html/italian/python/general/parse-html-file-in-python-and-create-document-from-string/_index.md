@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Analizza un file HTML in Python, carica il documento HTML da un file
   e crea un documento HTML da una stringa con codice semplice e pronto all'uso.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,6 +212,6 @@ Di seguito trovi uno script autonomo che dimostra ogni passaggio discusso. Salva
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Salva documento HTML su file in Aspose.HTML per Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Carica documenti HTML da file in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Crea documento HTML con Aspose.HTML – Guida passo‑passo](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Salva documento HTML su file in Aspose.HTML per Java](/html/it/java/saving-html-documents/save-html-to-file/)
+- [Carica documenti HTML da file in Aspose.HTML per Java](/html/it/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Crea documento HTML con Aspose.HTML – Guida passo‑passo](/html/it/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

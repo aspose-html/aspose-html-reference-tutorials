@@ -281,6 +281,6 @@ java -cp ".:libs/*" ParallelConversionDemo
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [تحويل HTML إلى PDF في Java – إعداد البيئة في Aspose.HTML](/html/english/java/configuring-environment/)
-- [تحويل HTML إلى PDF في Java – دليل خطوة بخطوة مع إعدادات حجم الصفحة](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [تحويل HTML إلى PDF في Java – إعداد البيئة في Aspose.HTML](/html/ar/java/configuring-environment/)
+- [تحويل HTML إلى PDF في Java – دليل خطوة بخطوة مع إعدادات حجم الصفحة](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Maak een HTML-document in Java en embed JavaScript om een teller te verhogen.
   Leer een voorbeeld van een scriptengine, haal de innerHTML van een element op, en
   meer.
-draft: false
 keywords:
 - create html document
 - embed javascript html
@@ -309,6 +309,6 @@ public class HtmlJsDemo {
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Leeg HTML-documenten maken in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [HTML-documenten maken vanuit een string in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [HTML-document opslaan in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Leeg HTML-documenten maken in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/create-empty-html-documents/)
+- [HTML-documenten maken vanuit een string in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [HTML-document opslaan in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/save-html-document/)

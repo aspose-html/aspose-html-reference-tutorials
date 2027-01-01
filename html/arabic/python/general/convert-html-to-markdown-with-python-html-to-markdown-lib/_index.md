@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: حوّل HTML إلى Markdown باستخدام مكتبة خفيفة الوزن لتحويل HTML إلى Markdown.
   تعلم كيفية حفظ ملف Markdown وإخراج HTML في بضع سطور فقط.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

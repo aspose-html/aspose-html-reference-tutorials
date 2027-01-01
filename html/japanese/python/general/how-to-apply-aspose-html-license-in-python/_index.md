@@ -246,6 +246,6 @@ Aspose HTML license applied – ready for use.
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.HTML Python でライセンスをロードする方法 – 完全ステップバイステップガイド](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [Aspose ライセンスの設定方法 – 完全 Python ガイド](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [Python での Aspose HTML ライセンス設定 – 完全ガイド](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [Aspose.HTML Python でライセンスをロードする方法 – 完全ステップバイステップガイド](/html/ja/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Aspose ライセンスの設定方法 – 完全 Python ガイド](/html/ja/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [Python での Aspose HTML ライセンス設定 – 完全ガイド](/html/ja/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

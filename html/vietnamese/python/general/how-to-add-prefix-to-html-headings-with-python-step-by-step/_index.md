@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Cách thêm tiền tố vào các tiêu đề HTML bằng Python. Học cách chọn nhiều
   tiêu đề, thay đổi tiêu đề HTML và lưu HTML đã chỉnh sửa một cách hiệu quả.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings
@@ -261,6 +261,6 @@ Bước tiếp theo? Hãy thử thêm dấu thời gian thay vì thẻ tĩnh, ho
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh cùng các giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Chỉnh Sửa HTML Bằng Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Cách Thêm CSS – Inline CSS vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cách Truy Vấn HTML trong Java – Hướng Dẫn Toàn Diện](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Cách Chỉnh Sửa HTML Bằng Aspose.HTML cho Java](/html/vi/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Cách Thêm CSS – Inline CSS vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cách Truy Vấn HTML trong Java – Hướng Dẫn Toàn Diện](/html/vi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

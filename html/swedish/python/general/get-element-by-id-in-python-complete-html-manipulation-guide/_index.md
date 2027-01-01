@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Lär dig hur du hämtar element efter id, ändrar bakgrundsfärg i HTML,
   läser HTML‑text och sätter HTML‑attribut med Python. Steg‑för‑steg‑handledning.
-draft: false
 keywords:
 - get element by id
 - change background colour html
@@ -270,6 +270,6 @@ Nu när du behärskar grunderna, överväg följande nästa steg:
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man redigerar HTML med Aspose.HTML för Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Hur man frågar HTML i Java – Komplett handledning](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Hur man konverterar HTML till PDF i Java – Med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hur man redigerar HTML med Aspose.HTML för Java](/html/sv/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Hur man frågar HTML i Java – Komplett handledning](/html/sv/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Hur man konverterar HTML till PDF i Java – Med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -197,6 +197,6 @@ Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc tham k
 
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ với giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo PDF từ HTML bằng Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Tạo PDF từ HTML – Đặt User Style Sheet trong Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Cách đặt Charset trong Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
+- [Tạo PDF từ HTML bằng Aspose.HTML for Java – Sandbox](/html/vi/java/configuring-environment/implement-sandboxing/)
+- [Tạo PDF từ HTML – Đặt User Style Sheet trong Aspose.HTML for Java](/html/vi/java/configuring-environment/set-user-style-sheet/)
+- [Cách đặt Charset trong Aspose.HTML for Java](/html/vi/java/configuring-environment/set-character-set/)

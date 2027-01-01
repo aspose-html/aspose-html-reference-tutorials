@@ -332,6 +332,6 @@ Aspose.HTML은 기본 네트워크 설정을 사용해 원격 리소스를 다�
 
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Read ZIP File Java – Aspose.HTML Message Handler Tutorial](/html/english/java/handling-zip-files/zip-archive-message-handler/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/ko/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/ko/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Read ZIP File Java – Aspose.HTML Message Handler Tutorial](/html/ko/java/handling-zip-files/zip-archive-message-handler/)

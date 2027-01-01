@@ -226,6 +226,6 @@ Kenarda sorularınız mı var, yoksa bütün hesaplanmış stil sayfasını dı�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın konuları kapsayan içeriklerdir. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [How to Query HTML in Java – Complete Tutorial](/html/tr/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [select element by class in Java – Complete How‑To Guide](/html/tr/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/tr/java/editing-html-documents/edit-html-document-tree/)

@@ -207,6 +207,6 @@ Aspose.HTML이 풍부한 DOM API를 제공하지만, 순수 문자열 연결이�
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Create HTML from Code with Aspose.HTML for Java and Save](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [How to Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Create HTML from Code with Aspose.HTML for Java and Save](/html/ko/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [How to Save HTML Document in Aspose.HTML for Java](/html/ko/java/saving-html-documents/save-html-document/)
+- [Create new html element with Java – Full Aspose.HTML Guide](/html/ko/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

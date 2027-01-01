@@ -276,6 +276,6 @@ public class CssSelectorDemo {
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하거나 대체 구현 방식을 탐색할 수 있도록 구성되었습니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함합니다.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/ko/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Query HTML in Java – Complete Tutorial](/html/ko/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/ko/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

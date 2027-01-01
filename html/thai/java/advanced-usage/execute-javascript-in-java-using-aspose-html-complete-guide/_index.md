@@ -254,6 +254,6 @@ Result after JS: Hello from JavaScript!
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ ทุกแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มและคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธี Query HTML ใน Java – บทเรียนเต็ม](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [วิธีแก้ไข HTML ด้วย Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [วิธี Query HTML ใน Java – บทเรียนเต็ม](/html/th/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML for Java](/html/th/java/editing-html-documents/edit-html-document-tree/)
+- [วิธีแก้ไข HTML ด้วย Aspose.HTML for Java](/html/th/java/editing-html-documents/advanced-html-document-tree-editing/)

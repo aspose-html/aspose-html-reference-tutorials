@@ -267,6 +267,6 @@ Got questions about handling complex CSS, embedding fonts, or scaling this to a 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [HTML konvertálása PDF-be .NET-ben az Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [EPUB konvertálása PDF-be .NET-ben az Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [SVG konvertálása PDF-be .NET-ben az Aspose.HTML használatával](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [HTML konvertálása PDF-be .NET-ben az Aspose.HTML használatával](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [EPUB konvertálása PDF-be .NET-ben az Aspose.HTML használatával](/html/hu/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [SVG konvertálása PDF-be .NET-ben az Aspose.HTML használatával](/html/hu/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

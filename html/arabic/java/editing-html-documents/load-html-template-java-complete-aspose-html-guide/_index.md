@@ -287,6 +287,6 @@ try (InputStream is = Files.newInputStream(Paths.get("template.html"))) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحرير شجرة مستند HTML في Aspose.HTML لـ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [إلحاق عنصر إلى الـ Body باستخدام Aspose.HTML لـ Java مع مراقب تعديل DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [تحميل مستندات HTML من ملف في Aspose.HTML لـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [كيفية تحرير شجرة مستند HTML في Aspose.HTML لـ Java](/html/ar/java/editing-html-documents/edit-html-document-tree/)
+- [إلحاق عنصر إلى الـ Body باستخدام Aspose.HTML لـ Java مع مراقب تعديل DOM](/html/ar/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [تحميل مستندات HTML من ملف في Aspose.HTML لـ Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-file/)

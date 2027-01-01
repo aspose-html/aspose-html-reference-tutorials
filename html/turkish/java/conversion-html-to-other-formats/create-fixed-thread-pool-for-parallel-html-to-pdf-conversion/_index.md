@@ -260,6 +260,6 @@ public class ParallelConversion {
 
 ## İlgili Öğreticiler
 
-- [Java Paralel Sabit İş Parçacığı Havuzu Rehberi ile HTML'yi PDF'ye Dönüştürme](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Java Paralel Sabit İş Parçacığı Havuzu Rehberi ile HTML'yi PDF'ye Dönüştürme
 - [Java İş Parçacığı Havuzu Öğreticisi - Birden Çok HTML Dosyasını PDF'ye Dönüştürme](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Toplu HTML'den PDF'ye Dönüşüm İçin Sabit İş Parçacığı Havuzu Oluşturma](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)

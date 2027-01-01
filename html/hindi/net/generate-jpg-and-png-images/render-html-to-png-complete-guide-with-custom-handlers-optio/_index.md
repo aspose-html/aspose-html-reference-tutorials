@@ -277,6 +277,6 @@ class Program
 
 ## संबंधित ट्यूटोरियल
 
-- [HTML को PNG के रूप में रेंडर करने का तरीका – पूर्ण C# गाइड](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Aspose का उपयोग करके HTML को PNG में रेंडर करने का तरीका – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML से PNG बनाना – पूर्ण C# रेंडरिंग गाइड](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [HTML को PNG के रूप में रेंडर करने का तरीका – पूर्ण C# गाइड](/html/hi/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Aspose का उपयोग करके HTML को PNG में रेंडर करने का तरीका – चरण‑दर‑चरण गाइड](/html/hi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML से PNG बनाना – पूर्ण C# रेंडरिंग गाइड](/html/hi/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

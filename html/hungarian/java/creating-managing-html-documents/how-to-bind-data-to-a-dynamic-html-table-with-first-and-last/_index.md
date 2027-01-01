@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: Hogyan kössük össze az adatokat egy dinamikus HTML táblázatban – tanulja
   meg, hogyan generáljon táblázatsorokat, és hogyan töltse fel hatékonyan a keresztnév
   és vezetéknév mezőket.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -312,6 +312,6 @@ Most már tudod, **hogyan kössük össze az adatokat** egy **dinamikus HTML tá
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Hogyan szerkesszük a HTML dokumentumfát Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Hogyan engedélyezzük a JavaScriptet az Aspose HTML‑ben – HTML betöltése és szöveg kinyerése](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hogyan szerkesszük a HTML dokumentumfát Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/edit-html-document-tree/)
+- [Hogyan engedélyezzük a JavaScriptet az Aspose HTML‑ben – HTML betöltése és szöveg kinyerése](/html/hu/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

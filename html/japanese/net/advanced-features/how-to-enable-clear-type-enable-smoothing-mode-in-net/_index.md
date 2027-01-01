@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: .NETでClearTypeを有効にし、スムージングモードを設定してテキストをより鮮明に、グラフィックを滑らかにする方法を学びましょう。完全なコード付きのステップバイステップガイドをご覧ください。
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode
@@ -202,6 +202,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [C# でアンチエイリアスを有効にする方法 – エッジを滑らかに](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [DOCX を PNG/JPG に変換する際のアンチエイリアス有効化方法](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [HTML を PNG としてレンダリングする方法 – 完全 C# ガイド](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [C# でアンチエイリアスを有効にする方法 – エッジを滑らかに](/html/ja/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [DOCX を PNG/JPG に変換する際のアンチエイリアス有効化方法](/html/ja/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [HTML を PNG としてレンダリングする方法 – 完全 C# ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

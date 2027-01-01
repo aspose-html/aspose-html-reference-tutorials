@@ -262,6 +262,6 @@ Debug PDF saved as debug_output.pdf
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 C# 中儲存 HTML – 使用自訂資源處理程式的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [在 .NET 中使用 Aspose.HTML 轉換 SVG 為 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [如何在 C# 中儲存 HTML – 使用自訂資源處理程式的完整指南](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [在 .NET 中使用 Aspose.HTML 轉換 SVG 為 PDF](/html/zh-hant/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

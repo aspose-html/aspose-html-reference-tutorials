@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Jak přidat předponu k HTML nadpisům pomocí Pythonu. Naučte se vybrat
   více nadpisů, změnit HTML titulky a efektivně uložit upravený HTML.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings
@@ -251,6 +251,6 @@ Další kroky? Zkuste přidat časové razítko místo statické značky, nebo v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak upravit HTML pomocí Aspose.HTML pro Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Jak dotazovat HTML v Javě – Kompletní tutoriál](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Jak upravit HTML pomocí Aspose.HTML pro Java](/html/cs/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/cs/java/editing-html-documents/add-inline-css-html-documents/)
+- [Jak dotazovat HTML v Javě – Kompletní tutoriál](/html/cs/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

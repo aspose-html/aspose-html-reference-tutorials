@@ -230,5 +230,5 @@ Al seguir este tutorial has aprendido cómo **guardar HTML como PDF en Python** 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [convertir html a pdf python – convertir html grande a pdf](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
-- [cómo usar el conversor – Convertir HTML a PDF/A en Python](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
+- [convertir html a pdf python – convertir html grande a pdf](/html/es/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
+- [cómo usar el conversor – Convertir HTML a PDF/A en Python](/html/es/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)

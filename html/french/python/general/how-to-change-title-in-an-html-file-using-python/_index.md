@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Apprenez à modifier le titre dans un fichier HTML avec Python. Ce guide
   couvre la lecture du HTML, la mise à jour de la balise <title> et l’enregistrement
   du HTML modifié.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -249,6 +249,6 @@ Ensuite, explorez des sujets connexes tels que **read html with python** pour ex
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer du HTML avec Aspose.Html – Guide complet C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Comment rendre du HTML en PNG – Guide complet étape par étape](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [Comment enregistrer du HTML avec Aspose.Html – Guide complet C#](/html/fr/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/fr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Comment rendre du HTML en PNG – Guide complet étape par étape](/html/fr/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)

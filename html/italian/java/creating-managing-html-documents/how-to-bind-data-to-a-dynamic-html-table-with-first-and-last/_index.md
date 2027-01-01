@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: come collegare i dati in una tabella HTML dinamica – impara a generare
   le righe della tabella e a popolare i campi nome e cognome in modo efficiente
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -310,6 +310,6 @@ Ora sai **come associare dati** a una **tabella HTML dinamica**, generare righe 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come aggiungere CSS – CSS inline ai documenti HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Come modificare l'albero del documento HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Come abilitare JavaScript in Aspose HTML – Caricare HTML e ottenere testo](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Come aggiungere CSS – CSS inline ai documenti HTML in Aspose.HTML per Java](/html/it/java/editing-html-documents/add-inline-css-html-documents/)
+- [Come modificare l'albero del documento HTML in Aspose.HTML per Java](/html/it/java/editing-html-documents/edit-html-document-tree/)
+- [Come abilitare JavaScript in Aspose HTML – Caricare HTML e ottenere testo](/html/it/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

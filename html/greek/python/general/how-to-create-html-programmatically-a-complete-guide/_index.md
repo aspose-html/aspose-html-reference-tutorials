@@ -191,6 +191,6 @@ if __name__ == '__main__':
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε HTML και να προσθέσετε στοιχείο στυλ CSS – Οδηγός βήμα‑βήμα](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
-- [Πώς να προσθέσετε CSS – Inline CSS σε έγγραφα HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Πώς να προσθέσετε Child σε Java DOM – Πλήρης οδηγός Aspose.HTML](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [Πώς να δημιουργήσετε HTML και να προσθέσετε στοιχείο στυλ CSS – Οδηγός βήμα‑βήμα](/html/el/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
+- [Πώς να προσθέσετε CSS – Inline CSS σε έγγραφα HTML στο Aspose.HTML για Java](/html/el/java/editing-html-documents/add-inline-css-html-documents/)
+- [Πώς να προσθέσετε Child σε Java DOM – Πλήρης οδηγός Aspose.HTML](/html/el/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)

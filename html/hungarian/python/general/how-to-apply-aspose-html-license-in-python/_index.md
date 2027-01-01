@@ -249,6 +249,6 @@ Nyugodtan módosítsa a kódrészletet, ossza meg tapasztalatait a megjegyzések
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [how to load license in Aspose.HTML Python – Complete Step‑by‑Step Guide](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [How to Set Aspose License – Complete Python Guide](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [Configure Aspose HTML Licensing in Python – Complete Guide](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [how to load license in Aspose.HTML Python – Complete Step‑by‑Step Guide](/html/hu/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [How to Set Aspose License – Complete Python Guide](/html/hu/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [Configure Aspose HTML Licensing in Python – Complete Guide](/html/hu/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

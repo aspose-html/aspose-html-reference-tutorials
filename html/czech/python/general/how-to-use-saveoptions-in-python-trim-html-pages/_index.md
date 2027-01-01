@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Naučte se, jak pomocí SaveOptions oříznout HTML stránky v Pythonu. Tento
   krok‑za‑krokem průvodce také vysvětluje, jak načíst HTML dokument a efektivně odstranit
   vnořené zdroje.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document
@@ -225,6 +225,6 @@ Vyzkoušejte to, experimentujte s různými hodnotami `max_handling_depth` a nec
 
 ## Související tutoriály
 
-- [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Jak renderovat HTML jako PNG – Kompletní průvodce v C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Jak renderovat HTML jako PNG – Kompletní průvodce v C#](/html/cs/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

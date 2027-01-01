@@ -238,6 +238,6 @@ Bon codage, et n’hésitez pas à laisser un commentaire si vous rencontrez des
 
 ## Tutoriels associés
 
-- [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Comment rendre du HTML en PNG avec Aspose – Guide complet](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Gestion des données et des flux dans Aspose.HTML pour Java](/html/english/java/data-handling-stream-management/)
+- [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/fr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Comment rendre du HTML en PNG avec Aspose – Guide complet](/html/fr/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Gestion des données et des flux dans Aspose.HTML pour Java](/html/fr/java/data-handling-stream-management/)

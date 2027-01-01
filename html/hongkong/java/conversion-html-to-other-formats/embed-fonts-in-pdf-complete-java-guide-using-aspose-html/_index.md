@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: 在 Java 中使用 Aspose 轉換 HTML 為 PDF 時嵌入字型。了解 Java HTML 轉 PDF 的轉換，並符合 PDF/A‑2b
   標準及字型嵌入。
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf
@@ -214,6 +214,6 @@ byte[] pdfBytes = outputStream.toByteArray();
 
 ## 相關教學
 
-- [如何使用 Aspose.HTML 為 HTML‑to‑PDF Java 配置字型](/html/english/java/configuring-environment/configure-fonts/)
-- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何在將 EPUB 轉換為 PDF 時嵌入字型（Java）](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [如何使用 Aspose.HTML 為 HTML‑to‑PDF Java 配置字型](/html/zh-hant/java/configuring-environment/configure-fonts/)
+- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何在將 EPUB 轉換為 PDF 時嵌入字型（Java）](/html/zh-hant/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

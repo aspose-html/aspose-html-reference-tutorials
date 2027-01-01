@@ -211,6 +211,6 @@ class Program
 
 ## संबंधित ट्यूटोरियल्स
 
-- [C# में HTML को ZIP कैसे करें – HTML को ZIP में सहेजें](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML को ZIP के रूप में सहेजें – पूर्ण C# ट्यूटोरियल](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [C# में HTML को ZIP में सहेजें – पूर्ण इन‑मेमोरी उदाहरण](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [C# में HTML को ZIP कैसे करें – HTML को ZIP में सहेजें](/html/hi/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML को ZIP के रूप में सहेजें – पूर्ण C# ट्यूटोरियल](/html/hi/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [C# में HTML को ZIP में सहेजें – पूर्ण इन‑मेमोरी उदाहरण](/html/hi/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

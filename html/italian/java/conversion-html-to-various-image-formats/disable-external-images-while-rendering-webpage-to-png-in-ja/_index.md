@@ -256,6 +256,6 @@ Buon coding, e non dimenticare di condividere le tue storie di successo nei comm
 
 ## Cosa Dovresti Imparare Dopo?
 
-- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Come renderizzare HTML in PNG con Aspose – Guida completa](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Come modificare CSS - Modifica avanzata di CSS esterno con Aspose.HTML per Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑passo](/html/it/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Come renderizzare HTML in PNG con Aspose – Guida completa](/html/it/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Come modificare CSS - Modifica avanzata di CSS esterno con Aspose.HTML per Java](/html/it/java/editing-html-documents/advanced-external-css-editing/)

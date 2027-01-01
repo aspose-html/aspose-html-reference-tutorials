@@ -274,6 +274,6 @@ public class PdfController {
 
 以下教程涵盖与本指南密切相关的主题，基于本教程展示的技术。每个资源都包含完整可运行的代码示例和逐步说明，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方式。
 
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose.HTML 为 HTML‑to‑PDF（Java）配置字体](/html/english/java/configuring-environment/configure-fonts/)
-- [如何使用 Aspose.HTML 将 HTML 转换为 PDF（Java）— 设置页面边距](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML 为 HTML‑to‑PDF（Java）配置字体](/html/zh/java/configuring-environment/configure-fonts/)
+- [如何使用 Aspose.HTML 将 HTML 转换为 PDF（Java）— 设置页面边距](/html/zh/java/advanced-usage/css-extensions-adding-title-page-number/)

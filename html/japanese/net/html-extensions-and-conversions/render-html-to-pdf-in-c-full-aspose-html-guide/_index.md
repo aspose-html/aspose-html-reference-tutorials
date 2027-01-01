@@ -268,6 +268,6 @@ namespace HtmlToPdfDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.HTML を使用した .NET での HTML から PDF への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML を使用した .NET で PdfDevice による暗号化 PDF の生成](/html/english/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
-- [Aspose.HTML を使用した .NET で EPUB から PDF への変換](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Aspose.HTML を使用した .NET での HTML から PDF への変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML を使用した .NET で PdfDevice による暗号化 PDF の生成](/html/ja/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
+- [Aspose.HTML を使用した .NET で EPUB から PDF への変換](/html/ja/net/html-extensions-and-conversions/convert-epub-to-pdf/)

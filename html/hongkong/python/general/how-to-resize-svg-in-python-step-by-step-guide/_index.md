@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: 快速在 Python 中調整 SVG 大小 – 載入 SVG 檔案、編輯 SVG 檔案，甚至使用小腳本批量調整 SVG 檔案大小。
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files
@@ -232,6 +232,6 @@ batch_resize("assets/icons", "assets/icons_resized", 64)
 
 以下教學涵蓋與本指南技術密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose.HTML 在 .NET 中將 SVG 轉換為圖像](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [使用 Aspose.HTML 在 .NET 中將 SVG 轉換為 PDF](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [使用 Aspose.HTML 在 .NET 中將 SVG 文件呈現為 PNG](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [使用 Aspose.HTML 在 .NET 中將 SVG 轉換為圖像](/html/zh-hant/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [使用 Aspose.HTML 在 .NET 中將 SVG 轉換為 PDF](/html/zh-hant/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [使用 Aspose.HTML 在 .NET 中將 SVG 文件呈現為 PNG](/html/zh-hant/net/rendering-html-documents/render-svg-doc-as-png/)

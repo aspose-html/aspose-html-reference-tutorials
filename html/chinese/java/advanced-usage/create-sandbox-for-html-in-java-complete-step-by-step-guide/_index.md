@@ -255,6 +255,6 @@ Document loaded with CSP enforcement.
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose.HTML for Java 创建 PDF（沙箱版）](/html/english/java/configuring-environment/implement-sandboxing/)
-- [在 Aspose.HTML for Java 中创建空 HTML 文档](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [在 Aspose.HTML for Java 中从字符串创建 HTML 文档](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [使用 Aspose.HTML for Java 创建 PDF（沙箱版）](/html/zh/java/configuring-environment/implement-sandboxing/)
+- [在 Aspose.HTML for Java 中创建空 HTML 文档](/html/zh/java/creating-managing-html-documents/create-empty-html-documents/)
+- [在 Aspose.HTML for Java 中从字符串创建 HTML 文档](/html/zh/java/creating-managing-html-documents/create-html-documents-from-string/)

@@ -232,6 +232,6 @@ Boa codificação!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Obter Estilo Computado Java – Extrair Cor de Fundo do HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-- [Como Carregar HTML, Definir DPI do Dispositivo e Ler Cor de Fundo](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Gerar HTML a partir de JavaScript em Java – Guia Completo Passo a Passo](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
+- [Obter Estilo Computado Java – Extrair Cor de Fundo do HTML](/html/pt/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [Como Carregar HTML, Definir DPI do Dispositivo e Ler Cor de Fundo](/html/pt/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Gerar HTML a partir de JavaScript em Java – Guia Completo Passo a Passo](/html/pt/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)

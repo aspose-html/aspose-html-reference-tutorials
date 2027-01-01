@@ -316,5 +316,5 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 ## Kapcsolódó oktatóanyagok
 
 - [HTML konvertálása PDF Java – Környezet beállítása az Aspose.HTML-ben](/html/java/configuring-environment/)
-- [HTML PDF konvertálása Java-ban párhuzamos fix szálkészlet útmutató](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- HTML PDF konvertálása Java-ban párhuzamos fix szálkészlet útmutató
 - [Fix szálkészlet létrehozása párhuzamos HTML‑PDF konverzióhoz](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

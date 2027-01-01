@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Sematkan font dalam PDF saat melakukan konversi Aspose HTML ke PDF di
   Java. Pelajari konversi HTML ke PDF dengan Java yang mematuhi PDF/A‑2b dan penyematan
   font.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf
@@ -218,6 +218,6 @@ Logika **aspose convert html to pdf** yang sama berlaku; font tetap disematkan k
 
 ## Related Tutorials
 
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Embed Fonts When Converting EPUB to PDF in Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/id/java/configuring-environment/configure-fonts/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Embed Fonts When Converting EPUB to PDF in Java](/html/id/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

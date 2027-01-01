@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: シンプルなPythonスクリプトを使って、HTMLドキュメントの作成、要素のCSS選択、HTMLテキストの編集、HTMLファイルの保存方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,6 +222,6 @@ output_path = "/home/user/updated.html"  # Linux/macOS
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.HTMLでHTMLドキュメントを作成する – ステップバイステップガイド](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for JavaでHTMLドキュメントを保存する](/html/english/java/saving-html-documents/save-html-document/)
+- [Aspose.HTMLでHTMLドキュメントを作成する – ステップバイステップガイド](/html/ja/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/ja/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for JavaでHTMLドキュメントを保存する](/html/ja/java/saving-html-documents/save-html-document/)

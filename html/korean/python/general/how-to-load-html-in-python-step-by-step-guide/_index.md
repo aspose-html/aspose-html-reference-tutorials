@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Python에서 HTML을 로드하고, id로 요소를 가져오며, 파일에서 텍스트를 추출하는 방법을 배워보세요. 이 실용적인 튜토리얼은
   BeautifulSoup을 사용한 HTML 파일 읽기를 보여줍니다.
-draft: false
 keywords:
 - how to load html
 - how to get element
@@ -219,6 +219,6 @@ Happy coding! 문제가 발생하거나 멋진 활용 사례를 공유하고 싶
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드하기](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Java에서 HTML 쿼리하기 – 완전 가이드](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Aspose.HTML for Java를 사용해 HTML 편집하기](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드하기](/html/ko/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Java에서 HTML 쿼리하기 – 완전 가이드](/html/ko/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Aspose.HTML for Java를 사용해 HTML 편집하기](/html/ko/java/editing-html-documents/advanced-html-document-tree-editing/)

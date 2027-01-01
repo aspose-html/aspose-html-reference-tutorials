@@ -207,6 +207,6 @@ Jalankan ini dengan `mvn compile exec:java -Dexec.mainClass=com.example.asposeht
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [HTML ke PNG Java - Mengonversi HTML ke PNG dengan Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [HTML ke Gambar Java – Mengonversi HTML ke TIFF dengan Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML ke PNG Java - Mengonversi HTML ke PNG dengan Aspose.HTML](/html/id/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [HTML ke Gambar Java – Mengonversi HTML ke TIFF dengan Aspose.HTML](/html/id/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/id/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

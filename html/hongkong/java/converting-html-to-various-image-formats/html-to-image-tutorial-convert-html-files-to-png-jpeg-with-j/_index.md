@@ -230,6 +230,6 @@ JPEG saved: YOUR_DIRECTORY/sample.jpg (37,105 bytes)
 
 以下教學涵蓋與本指南密切相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose.HTML for Java 將 HTML 轉換為 PNG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG 的方法](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML 轉圖 Java – 使用 Aspose.HTML 將 HTML 轉換為 TIFF](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [使用 Aspose.HTML for Java 將 HTML 轉換為 PNG](/html/zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG 的方法](/html/zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML 轉圖 Java – 使用 Aspose.HTML 將 HTML 轉換為 TIFF](/html/zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)

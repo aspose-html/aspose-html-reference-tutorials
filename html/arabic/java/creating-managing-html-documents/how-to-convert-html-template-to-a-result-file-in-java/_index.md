@@ -275,6 +275,6 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند HTML باستخدام Java – جلب JSON وتوليد المحتوى](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [تحويل HTML إلى سلسلة باستخدام Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [إنشاء مستند HTML باستخدام Java – جلب JSON وتوليد المحتوى](/html/ar/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [تحويل HTML إلى سلسلة باستخدام Aspose.HTML for Java](/html/ar/java/editing-html-documents/manage-inner-outer-html-properties/)

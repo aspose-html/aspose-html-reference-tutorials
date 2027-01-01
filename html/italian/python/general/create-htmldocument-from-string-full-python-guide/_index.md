@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Crea HTMLDocument da una stringa in Python rapidamente. Impara SVG inline
   in HTML, salva il file HTML in stile Python ed evita gli errori comuni.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -245,6 +245,6 @@ Hai domande su come gestire template più grandi o integrare Jinja2? Lascia un c
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Salva documento HTML su file in Aspose.HTML per Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Crea e gestisci documenti SVG in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Crea documenti HTML da stringa in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Salva documento HTML su file in Aspose.HTML per Java](/html/it/java/saving-html-documents/save-html-to-file/)
+- [Crea e gestisci documenti SVG in Aspose.HTML per Java](/html/it/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Crea documenti HTML da stringa in Aspose.HTML per Java](/html/it/java/creating-managing-html-documents/create-html-documents-from-string/)

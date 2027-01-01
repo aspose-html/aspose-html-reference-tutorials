@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Ler documentos HTML em Python rapidamente. Aprenda como analisar arquivos
   HTML em Python, buscar HTML de um site em Python e como carregar HTML em Python
   com exemplos prontos para executar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -260,6 +260,6 @@ Agora você sabe **how to read HTML document in Python** usando uma classe compa
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Carregar documentos HTML a partir de arquivo em Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Como editar a árvore de documentos HTML em Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Salvar documento HTML em arquivo em Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Carregar documentos HTML a partir de arquivo em Aspose.HTML para Java](/html/pt/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Como editar a árvore de documentos HTML em Aspose.HTML para Java](/html/pt/java/editing-html-documents/edit-html-document-tree/)
+- [Salvar documento HTML em arquivo em Aspose.HTML para Java](/html/pt/java/saving-html-documents/save-html-to-file/)

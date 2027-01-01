@@ -253,6 +253,6 @@ Känn dig fri att experimentera med olika DOM‑API:n, ladda externa skript elle
 
 De följande handledningarna täcker närliggande ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man lägger till barn i Java DOM – Komplett Aspose.HTML‑guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-- [Hur man aktiverar JavaScript i Java – Komplett Aspose.HTML‑guide](/html/english/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
-- [Hur man redigerar HTML med Aspose.HTML för Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Hur man lägger till barn i Java DOM – Komplett Aspose.HTML‑guide](/html/sv/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [Hur man aktiverar JavaScript i Java – Komplett Aspose.HTML‑guide](/html/sv/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
+- [Hur man redigerar HTML med Aspose.HTML för Java](/html/sv/java/editing-html-documents/advanced-html-document-tree-editing/)

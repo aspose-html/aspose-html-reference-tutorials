@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: 學習如何在 Python 中使用 SaveOptions 裁剪 HTML 頁面。本一步一步的指南亦說明如何載入 HTML 文件並高效移除嵌套資源。
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document
@@ -221,6 +221,6 @@ if __name__ == "__main__":
 
 ## 相關教學
 
-- [如何在 C# 中儲存 HTML – 使用自訂資源處理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [如何將 HTML 渲染為 PNG – 完整 C# 教學](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [如何在 C# 中壓縮 HTML – 將 HTML 儲存為 Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [如何在 C# 中儲存 HTML – 使用自訂資源處理器的完整指南](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [如何將 HTML 渲染為 PNG – 完整 C# 教學](/html/zh-hant/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [如何在 C# 中壓縮 HTML – 將 HTML 儲存為 Zip](/html/zh-hant/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

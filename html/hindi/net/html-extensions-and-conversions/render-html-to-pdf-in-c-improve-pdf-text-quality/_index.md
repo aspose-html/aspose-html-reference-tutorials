@@ -240,6 +240,6 @@ A: मल्टी‑पेज HTML के लिए लाइब्रेरी
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
-- [स्टाइल्ड टेक्स्ट के साथ HTML डॉक्यूमेंट बनाएं और PDF में एक्सपोर्ट करें – पूर्ण गाइड](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनिपुलेशन गाइड](/html/english/)
-- [HTML को PDF में जावा में कैसे बदलें – Aspose.HTML फॉर जावा का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [स्टाइल्ड टेक्स्ट के साथ HTML डॉक्यूमेंट बनाएं और PDF में एक्सपोर्ट करें – पूर्ण गाइड](/html/hi/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनिपुलेशन गाइड](/html/hi/)
+- [HTML को PDF में जावा में कैसे बदलें – Aspose.HTML फॉर जावा का उपयोग करके](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)

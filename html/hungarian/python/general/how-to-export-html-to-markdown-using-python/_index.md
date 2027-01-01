@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-09
 description: Hogyan exportáljunk HTML-t Markdown-be Python használatával. Tanulja
   meg a HTML Markdown konvertálását, a linkek Markdown-be való beillesztését, és percek
   alatt sajátítsa el a Markdown konverziót Pythonban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -245,6 +245,6 @@ Boldog konvertálást, és nyugodtan kísérletezz a beállításokkal, hogy meg
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása Markdown-be Aspose.HTML Java-hoz](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML konvertálása Markdown-be .NET-ben az Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [HTML konvertálása Markdown-be – Teljes C# útmutató](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- [HTML konvertálása Markdown-be Aspose.HTML Java-hoz](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML konvertálása Markdown-be .NET-ben az Aspose.HTML használatával](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [HTML konvertálása Markdown-be – Teljes C# útmutató](/html/hu/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)

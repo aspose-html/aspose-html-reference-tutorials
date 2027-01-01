@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Python में जल्दी SVG दस्तावेज़ बनाएं। सीखें कैसे SVG बनाएं, SVG छवि निर्यात
   करें, और स्पष्ट, चलाने योग्य उदाहरण के साथ SVG फ़ाइल सहेजें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -225,6 +225,6 @@ if __name__ == "__main__":
 
 ## आगे आप क्या सीखें?
 
-- [Java के लिए Aspose.HTML में SVG दस्तावेज़ बनाना और प्रबंधित करना](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Java के लिए Aspose.HTML में SVG दस्तावेज़ सहेजना](/html/english/java/saving-html-documents/save-svg-document/)
-- [SVG को कैसे कनवर्ट करें – Aspose HTML कनवर्टर का उपयोग करके पूर्ण गाइड](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
+- [Java के लिए Aspose.HTML में SVG दस्तावेज़ बनाना और प्रबंधित करना](/html/hi/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Java के लिए Aspose.HTML में SVG दस्तावेज़ सहेजना](/html/hi/java/saving-html-documents/save-svg-document/)
+- [SVG को कैसे कनवर्ट करें – Aspose HTML कनवर्टर का उपयोग करके पूर्ण गाइड](/html/hi/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)

@@ -179,6 +179,6 @@ NodeList visibleSpecialLinks = specialLinks.querySelectorAll("a:not([hidden])");
 
 Следующие учебники охватывают тесно связанные темы, развивая техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как добавить CSS – Inline CSS в HTML‑документы в Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Как редактировать CSS — продвинутое внешнее редактирование CSS с Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Создать html document java с внутренним CSS с помощью Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Как добавить CSS – Inline CSS в HTML‑документы в Aspose.HTML for Java](/html/ru/java/editing-html-documents/add-inline-css-html-documents/)
+- [Как редактировать CSS — продвинутое внешнее редактирование CSS с Aspose.HTML for Java](/html/ru/java/editing-html-documents/advanced-external-css-editing/)
+- [Создать html document java с внутренним CSS с помощью Aspose.HTML](/html/ru/java/editing-html-documents/implement-internal-css-html-documents/)

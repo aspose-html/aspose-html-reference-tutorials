@@ -255,6 +255,6 @@ Se você substituir `data.xml` por um arquivo JSON que contenha as mesmas chaves
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Gerar novos documentos HTML usando Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
-- [Como converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Como converter HTML para JPEG usando Aspose.HTML para Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Gerar novos documentos HTML usando Aspose.HTML para Java](/html/pt/java/creating-managing-html-documents/generate-new-html-documents/)
+- [Como converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/pt/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Como converter HTML para JPEG usando Aspose.HTML para Java](/html/pt/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

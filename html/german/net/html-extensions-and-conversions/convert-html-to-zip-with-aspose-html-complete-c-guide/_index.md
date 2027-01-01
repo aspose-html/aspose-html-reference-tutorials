@@ -335,6 +335,6 @@ Aspose.HTML versucht, die entfernte Ressource mit den Standard‑Netzwerkeinstel
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man HTML in C# speichert – Vollständige Anleitung mit benutzerdefiniertem Resource‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Resource‑Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [ZIP‑Datei in Java lesen – Aspose.HTML Message‑Handler‑Tutorial](/html/english/java/handling-zip-files/zip-archive-message-handler/)
+- [Wie man HTML in C# speichert – Vollständige Anleitung mit benutzerdefiniertem Resource‑Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Resource‑Handler](/html/de/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [ZIP‑Datei in Java lesen – Aspose.HTML Message‑Handler‑Tutorial](/html/de/java/handling-zip-files/zip-archive-message-handler/)

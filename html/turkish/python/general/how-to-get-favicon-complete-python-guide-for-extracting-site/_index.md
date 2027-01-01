@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: URL'den HTML'yi yükleyip link etiketlerinden href'yi çıkararak favicon
   nasıl alınır öğrenin. Web sitesi ikonlarını hızlıca elde etmek için adım adım Python
   kodu.
-draft: false
 keywords:
 - how to get favicon
 - load html from url
@@ -273,6 +273,6 @@ Bu küçük değişiklik, daha katı alanlarda “how to get favicon” sorununu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyici Kullanarak Tam Rehber](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Aspose.HTML for Java Kullanarak HTML Nasıl Düzenlenir](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [HTML'yi PDF'ye Java ile Dönüştürme – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [C#'ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyici Kullanarak Tam Rehber](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Aspose.HTML for Java Kullanarak HTML Nasıl Düzenlenir](/html/tr/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [HTML'yi PDF'ye Java ile Dönüştürme – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

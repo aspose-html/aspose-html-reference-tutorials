@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Impara a analizzare l'HTML in Python, caricare un documento HTML, utilizzare
   i selettori CSS ed estrarre rapidamente i collegamenti ipertestuali dall'HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -209,6 +209,6 @@ Buona analisi e sentiti libero di sperimentare con diversi selettori per sblocca
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [How to Parse HTML in Python – Complete Guide](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [How to Load HTML in Python – Step‑by‑Step Guide](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [How to configure HTML resource handling in Python and load an HTML document](/html/it/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [How to Parse HTML in Python – Complete Guide](/html/it/python/general/how-to-parse-html-in-python-complete-guide/)
+- [How to Load HTML in Python – Step‑by‑Step Guide](/html/it/python/general/how-to-load-html-in-python-step-by-step-guide/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: HTML-t gyorsan PNG-re renderel Java-ban mobil eszköz emulálásával. Ismerje
   meg, hogyan állítható be a nézetablak mérete, a felhasználói ügynök, és hogyan konvertálható
   a HTML kép formátumba az Aspose.HTML segítségével.
-draft: false
 keywords:
 - render html to png
 - convert html to image

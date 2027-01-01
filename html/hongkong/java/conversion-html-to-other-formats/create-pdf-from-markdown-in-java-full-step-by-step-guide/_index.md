@@ -226,6 +226,6 @@ PdfConversionOptions pdfOptions = new PdfConversionOptions()
 
 以下教學涵蓋與本指南技術緊密相關的主題。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [Markdown 轉 HTML Java - 使用 Aspose.HTML 轉換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [如何將 HTML 轉 PDF Java – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose.HTML 為 HTML‑to‑PDF Java 設定字型](/html/english/java/configuring-environment/configure-fonts/)
+- [Markdown 轉 HTML Java - 使用 Aspose.HTML 轉換](/html/zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [如何將 HTML 轉 PDF Java – 使用 Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML 為 HTML‑to‑PDF Java 設定字型](/html/zh-hant/java/configuring-environment/configure-fonts/)

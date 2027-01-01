@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: حوّل HTML إلى EPUB في بايثون بسرعة. تعلّم كيفية تحميل ملف HTML في بايثون
   وأيضًا تحويل HTML إلى MHTML باستخدام مكتبات بسيطة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -286,6 +286,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [How to Convert EPUB to Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/ar/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [How to Convert EPUB to Images with Aspose.HTML for Java](/html/ar/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

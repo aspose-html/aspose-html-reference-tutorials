@@ -213,5 +213,5 @@ Kodlamanın tadını çıkarın ve Word belgelerinizden üretilen temiz, bağlan
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalarla birlikte tam çalışan kod örnekleri içerir.
 
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Convert Markdown to PDF in Java – Complete Guide](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert Markdown to PDF in Java – Complete Guide](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)

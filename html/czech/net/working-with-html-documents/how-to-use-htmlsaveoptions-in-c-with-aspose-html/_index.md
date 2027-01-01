@@ -298,6 +298,6 @@ Odtud můžete prozkoumat další vlastnosti `HtmlSaveOptions`, jako jsou `Image
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak uložit HTML pomocí Aspose.Html – Kompletní průvodce C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Jak použít Aspose k renderování HTML do PNG v C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Jak použít Aspose k renderování HTML do PNG – Krok za krokem průvodce](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Jak uložit HTML pomocí Aspose.Html – Kompletní průvodce C#](/html/cs/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Jak použít Aspose k renderování HTML do PNG v C#](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Jak použít Aspose k renderování HTML do PNG – Krok za krokem průvodce](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

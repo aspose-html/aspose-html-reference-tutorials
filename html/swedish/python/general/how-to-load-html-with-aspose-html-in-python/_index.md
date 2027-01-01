@@ -266,6 +266,6 @@ I den här handledningen gick vi igenom **how to load html** med **Aspose.HTML f
 
 Följande handledningar täcker närbesläktade ämnen som bygger på de tekniker som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man parsar HTML Java – Ladda, fråga & räkna element](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Hur man redigerar HTML-dokumentträd i Aspose.HTML för Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Hantera dokumentladdningshändelser i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Hur man parsar HTML Java – Ladda, fråga & räkna element](/html/sv/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Hur man redigerar HTML-dokumentträd i Aspose.HTML för Java](/html/sv/java/editing-html-documents/edit-html-document-tree/)
+- [Hantera dokumentladdningshändelser i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/handle-document-load-events/)

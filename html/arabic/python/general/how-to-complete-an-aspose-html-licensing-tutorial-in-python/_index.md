@@ -222,6 +222,6 @@ Aspose HTML licensing tutorial completed successfully.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تطبيق ترخيص مدفوع في .NET باستخدام Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [استخدام Aspose.HTML لتطبيق ترخيص مدفوع في .NET](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [تطبيق ترخيص مدفوع في .NET مع Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [تطبيق ترخيص مدفوع في .NET باستخدام Aspose.HTML](/html/ar/net/licensing-and-initialization/apply-metered-license/)
+- [استخدام Aspose.HTML لتطبيق ترخيص مدفوع في .NET](/html/ar/net/licensing-and-initialization/apply-metered-license/)
+- [تطبيق ترخيص مدفوع في .NET مع Aspose.HTML](/html/ar/net/licensing-and-initialization/apply-metered-license/)

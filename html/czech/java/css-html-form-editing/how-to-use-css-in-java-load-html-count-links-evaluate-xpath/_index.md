@@ -263,6 +263,6 @@ Pokud vám tento průvodce přišel užitečný, klidně ho sdílejte, dejte hv�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Jak upravit CSS – Pokročilé externí úpravy CSS s Aspose.HTML pro Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/cs/java/editing-html-documents/add-inline-css-html-documents/)
+- [Jak upravit CSS – Pokročilé externí úpravy CSS s Aspose.HTML pro Java](/html/cs/java/editing-html-documents/advanced-external-css-editing/)
+- [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/cs/java/editing-html-documents/edit-html-document-tree/)

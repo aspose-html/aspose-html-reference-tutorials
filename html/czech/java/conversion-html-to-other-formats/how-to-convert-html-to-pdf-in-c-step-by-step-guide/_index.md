@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Převod HTML na PDF v C# s kompletním příkladem. Naučte se uložit HTML
   jako PDF, vytvořit PDF z HTML v C# a generovat PDF z HTML souboru.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -260,6 +260,6 @@ Neváhejte upravit kód, vyzkoušet různé velikosti stránek nebo jej integrov
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit PDF z HTML v C# – Kompletní krok‑za‑krokem průvodce](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [Převést HTML na PDF s Aspose.HTML – Kompletní krok‑za‑krokem průvodce](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Převést HTML na PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
+- [Vytvořit PDF z HTML v C# – Kompletní krok‑za‑krokem průvodce](/html/cs/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [Převést HTML na PDF s Aspose.HTML – Kompletní krok‑za‑krokem průvodce](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Převést HTML na PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/cs/)

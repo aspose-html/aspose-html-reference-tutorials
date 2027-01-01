@@ -196,6 +196,6 @@ Boldog kódolást!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML dokumentum betöltése Java – Teljes útmutató XPath & CSS használatával](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [NodeList iterálása Java – HTML olvasása és kép src lekérése](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Hogyan használjuk az XPath-et Java-ban – HTML olvasása és szöveg kinyerése](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [HTML dokumentum betöltése Java – Teljes útmutató XPath & CSS használatával](/html/hu/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [NodeList iterálása Java – HTML olvasása és kép src lekérése](/html/hu/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Hogyan használjuk az XPath-et Java-ban – HTML olvasása és szöveg kinyerése](/html/hu/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

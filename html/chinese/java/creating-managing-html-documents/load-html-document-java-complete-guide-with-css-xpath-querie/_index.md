@@ -254,6 +254,6 @@ Paragraph: Aspose provides powerful APIs for both CSS and XPath.
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方案。每篇资源都提供完整可运行的代码示例以及逐步解释。
 
-- [在 Aspose.HTML for Java 中从 URL 加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [在 Aspose.HTML for Java 中从流加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [在 Aspose.HTML for Java 中从 URL 加载 HTML 文档](/html/zh/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [在 Aspose.HTML for Java 中从流加载 HTML 文档](/html/zh/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/zh/java/creating-managing-html-documents/load-html-documents-from-file/)

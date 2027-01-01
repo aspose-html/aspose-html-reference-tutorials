@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Python을 사용하여 큰 HTML 파일을 저장할 때 리소스 깊이를 제한하고 리소스 처리를 적용하는 방법을 배우세요. 신뢰할
   수 있는 결과를 위해 단계별 가이드를 따라보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -181,6 +181,6 @@ Python으로 대형 HTML 문서를 저장할 때 **리소스 깊이 제한**과 
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.HTML Python에서 max_handling_depth 설정 방법 – 완전 가이드](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-- [Python에서 리소스 처리 옵션을 생성하고 HTML 문서를 로드하는 방법](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
-- [제어된 깊이로 HTML 저장하기 – 단계별 Python 가이드](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
+- [Aspose.HTML Python에서 max_handling_depth 설정 방법 – 완전 가이드](/html/ko/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Python에서 리소스 처리 옵션을 생성하고 HTML 문서를 로드하는 방법](/html/ko/python/general/create-resource-handling-options-and-load-an-html-document-i/)
+- [제어된 깊이로 HTML 저장하기 – 단계별 Python 가이드](/html/ko/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)

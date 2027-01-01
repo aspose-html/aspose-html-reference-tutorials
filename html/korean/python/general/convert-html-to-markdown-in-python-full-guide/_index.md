@@ -252,6 +252,6 @@ python convert_html_to_markdown.py YOUR_DIRECTORY markdown_output
 
 ## 관련 튜토리얼
 
-- [Aspose.HTML을 사용한 .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown을 HTML로 변환 Java - Aspose.HTML으로 변환](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML을 사용한 .NET에서 HTML을 Markdown으로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/ko/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown을 HTML로 변환 Java - Aspose.HTML으로 변환](/html/ko/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -232,6 +232,6 @@ Artık bir HTML dosyasını Java'da **change background color javascript** yükl
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Computed Style Java – HTML'den Arka Plan Rengini Çıkar](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-- [HTML'yi Nasıl Yüklenir, Cihaz DPI'sı Ayarlanır ve Arka Plan Rengi Okunur](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Java'da JavaScript'ten HTML Oluşturma – Tam Adım Adım Kılavuz](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
+- [Computed Style Java – HTML'den Arka Plan Rengini Çıkar](/html/tr/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [HTML'yi Nasıl Yüklenir, Cihaz DPI'sı Ayarlanır ve Arka Plan Rengi Okunur](/html/tr/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Java'da JavaScript'ten HTML Oluşturma – Tam Adım Adım Kılavuz](/html/tr/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)

@@ -283,6 +283,6 @@ Background color: rgb(255, 255, 0)
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
-- [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [كيفية تحرير CSS - تحرير متقدم للـ CSS الخارجي مع Aspose.HTML للـ Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [إنشاء مستند HTML في Java مع CSS داخلي باستخدام Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML للـ Java](/html/ar/java/editing-html-documents/add-inline-css-html-documents/)
+- [كيفية تحرير CSS - تحرير متقدم للـ CSS الخارجي مع Aspose.HTML للـ Java](/html/ar/java/editing-html-documents/advanced-external-css-editing/)
+- [إنشاء مستند HTML في Java مع CSS داخلي باستخدام Aspose.HTML](/html/ar/java/editing-html-documents/implement-internal-css-html-documents/)

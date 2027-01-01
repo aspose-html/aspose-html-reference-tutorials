@@ -255,6 +255,6 @@ Memiliki skenario rumit atau pertanyaan lisensi? Tinggalkan komentar di bawah, d
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Query HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Cara Query HTML di Java – Tutorial Lengkap](/html/id/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/editing-html-documents/edit-html-document-tree/)
+- [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/id/java/editing-html-documents/advanced-html-document-tree-editing/)

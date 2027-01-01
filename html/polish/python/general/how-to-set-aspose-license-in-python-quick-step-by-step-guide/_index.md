@@ -195,5 +195,5 @@ Jeśli napotkasz jakiekolwiek problemy, wróć do sekcji **Aktywacja licencji As
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zastosowanie licencji rozliczanej w .NET z Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Zastosowanie licencji rozliczanej w .NET z Aspose.HTML](/html/pl/net/licensing-and-initialization/apply-metered-license/)
+- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/pl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: PythonでHTMLを迅速にEPUBに変換します。PythonでHTMLファイルを読み込む方法と、シンプルなライブラリを使ってHTMLをMHTMLに変換する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -305,6 +305,6 @@ import mimetypes
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [How to Convert EPUB to Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/ja/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [How to Convert EPUB to Images with Aspose.HTML for Java](/html/ja/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

@@ -216,6 +216,6 @@ public class CssComputedExample {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ.
 
-- [วิธี Query HTML ใน Java – คู่มือเต็ม](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [วิธีแก้ไขต้นไม้เอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [วิธี Query HTML ใน Java – คู่มือเต็ม](/html/th/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [วิธีแก้ไขต้นไม้เอกสาร HTML ใน Aspose.HTML for Java](/html/th/java/editing-html-documents/edit-html-document-tree/)
+- [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML for Java](/html/th/java/editing-html-documents/add-inline-css-html-documents/)

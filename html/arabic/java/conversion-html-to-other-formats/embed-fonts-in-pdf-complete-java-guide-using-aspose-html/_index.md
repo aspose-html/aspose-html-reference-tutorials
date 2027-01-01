@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: تضمين الخطوط في ملف PDF أثناء تنفيذ تحويل Aspose من HTML إلى PDF في جافا.
   تعلم تحويل HTML إلى PDF باستخدام جافا مع الامتثال لمعيار PDF/A‑2b وتضمين الخطوط.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf
@@ -247,6 +247,6 @@ The same **aspose convert html to pdf** logic applies; fonts remain embedded bec
 
 ## دروس ذات صلة
 
-- [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF باستخدام Java](/html/english/java/configuring-environment/configure-fonts/)
-- [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [كيفية تضمين الخطوط عند تحويل EPUB إلى PDF باستخدام Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF باستخدام Java](/html/ar/java/configuring-environment/configure-fonts/)
+- [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [كيفية تضمين الخطوط عند تحويل EPUB إلى PDF باستخدام Java](/html/ar/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

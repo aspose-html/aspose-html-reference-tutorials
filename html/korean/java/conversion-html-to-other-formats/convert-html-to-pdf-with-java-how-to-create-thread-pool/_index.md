@@ -284,6 +284,6 @@ All conversions completed.
 
 ## 관련 튜토리얼
 
-- [Java 병렬 고정 스레드 풀 가이드: HTML을 PDF 변환](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Java 병렬 고정 스레드 풀 가이드: HTML을 PDF 변환
 - [고정 스레드 풀 Java 단계별 HTML을 PDF로 변환](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [병렬 HTML을 PDF 변환을 위한 고정 스레드 풀 생성](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

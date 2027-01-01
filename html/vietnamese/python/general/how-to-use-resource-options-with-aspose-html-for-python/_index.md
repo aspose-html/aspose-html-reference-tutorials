@@ -235,6 +235,6 @@ Khi xử lý nhiều tệp HTML trong một batch, hãy tái sử dụng một t
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Trình xử lý tài nguyên tùy chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Cách thêm Trình xử lý với Aspose.HTML cho Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Xử lý dữ liệu và Quản lý luồng trong Aspose.HTML cho Java](/html/english/java/data-handling-stream-management/)
+- [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Trình xử lý tài nguyên tùy chỉnh](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cách thêm Trình xử lý với Aspose.HTML cho Java](/html/vi/java/message-handling-networking/custom-message-handler/)
+- [Xử lý dữ liệu và Quản lý luồng trong Aspose.HTML cho Java](/html/vi/java/data-handling-stream-management/)

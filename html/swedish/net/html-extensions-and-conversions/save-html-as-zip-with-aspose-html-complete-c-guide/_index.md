@@ -333,6 +333,6 @@ Nästa steg? Prova att byta ut `MemoryStream` mot en `FileStream` för att hante
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara HTML som ZIP – Komplett C#‑tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Hur man sparar HTML i C# – Komplett guide med en anpassad resource handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Spara HTML till ZIP i C# – Komplett in‑memory‑exempel](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Spara HTML som ZIP – Komplett C#‑tutorial](/html/sv/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Hur man sparar HTML i C# – Komplett guide med en anpassad resource handler](/html/sv/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Spara HTML till ZIP i C# – Komplett in‑memory‑exempel](/html/sv/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

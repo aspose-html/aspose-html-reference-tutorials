@@ -349,6 +349,6 @@ The following tutorials cover closely related topics that build on the technique
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java DOM에서 자식 요소 추가하기 – 완전한 Aspose.HTML 가이드](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-- [Java에서 JavaScript 활성화하기 – 완전한 Aspose.HTML 가이드](/html/english/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
-- [Aspose.HTML for Java를 사용한 HTML 편집](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Java DOM에서 자식 요소 추가하기 – 완전한 Aspose.HTML 가이드](/html/ko/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [Java에서 JavaScript 활성화하기 – 완전한 Aspose.HTML 가이드](/html/ko/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
+- [Aspose.HTML for Java를 사용한 HTML 편집](/html/ko/java/editing-html-documents/advanced-html-document-tree-editing/)

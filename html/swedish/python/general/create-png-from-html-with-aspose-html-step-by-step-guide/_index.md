@@ -286,6 +286,6 @@ Om du stöter på problem eller har idéer för utökningar, lämna en kommentar
 
 ## Relaterade handledningar
 
-- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Hur man konverterar HTML till JPEG med Aspose.HTML för Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Hur man konverterar HTML till PDF i Java – med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg guide](/html/sv/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hur man konverterar HTML till JPEG med Aspose.HTML för Java](/html/sv/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Hur man konverterar HTML till PDF i Java – med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Cree opciones de manejo de recursos para cargar eficientemente archivos
   de páginas HTML grandes mientras controla la profundidad y el uso de memoria.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -180,6 +180,6 @@ A continuación, considera explorar técnicas de **análisis de documentos HTML*
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/es/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/es/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/es/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

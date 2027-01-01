@@ -266,6 +266,6 @@ Mindegyik azonos alapötleteken épül: **execute async javascript**, **run asyn
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan futtass JavaScript-et Java-ban – Teljes útmutató](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Elem hozzáfűzése a body-hoz Aspose.HTML for Java-val DOM Mutation Observer használatával](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Hogyan állíts be timeout-ot – Hálózati timeout kezelése Aspose.HTML for Java-ban](/html/english/java/message-handling-networking/network-timeout/)
+- [Hogyan futtass JavaScript-et Java-ban – Teljes útmutató](/html/hu/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Elem hozzáfűzése a body-hoz Aspose.HTML for Java-val DOM Mutation Observer használatával](/html/hu/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Hogyan állíts be timeout-ot – Hálózati timeout kezelése Aspose.HTML for Java-ban](/html/hu/java/message-handling-networking/network-timeout/)

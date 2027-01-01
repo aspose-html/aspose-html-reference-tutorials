@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Ändere den Elementtext in einer HTML-Datei mit Python. Erfahre, wie du
   eine HTML-Datei lädst, das Title-Tag bearbeitest und den HTML‑Titel effizient aktualisierst.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -215,6 +215,6 @@ Viel Spaß beim Coden und experimentieren Sie gern mit verschiedenen Elementen, 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/de/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/de/java/editing-html-documents/edit-html-document-tree/)
+- [How to Parse HTML Java – Load, Query & Count Elements](/html/de/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)

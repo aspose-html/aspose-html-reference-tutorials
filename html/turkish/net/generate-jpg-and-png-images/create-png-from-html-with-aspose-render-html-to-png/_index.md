@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: C#'ta Aspose HTML kullanarak HTML'den PNG oluşturun. HTML'yi PNG'ye nasıl
   render edeceğinizi ve HTML'yi görüntüye verimli bir şekilde nasıl dönüştüreceğinizi
   öğrenin.
-draft: false
 keywords:
 - create png from html
 - render html to png
@@ -222,6 +222,6 @@ class Program
 
 ## İlgili Eğitimler
 
-- [Aspose'u HTML'den PNG'ye Render Etmek İçin Nasıl Kullanılır – Adım‑Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose ile HTML'yi PNG'ye Render Etmek – Tam Rehber](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Aspose.HTML ile .NET'te HTML'yi PNG'ye Render Et](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Aspose'u HTML'den PNG'ye Render Etmek İçin Nasıl Kullanılır – Adım‑Adım Kılavuz](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose ile HTML'yi PNG'ye Render Etmek – Tam Rehber](/html/tr/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose.HTML ile .NET'te HTML'yi PNG'ye Render Et](/html/tr/net/rendering-html-documents/render-html-as-png/)

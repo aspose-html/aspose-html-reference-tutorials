@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Разберите HTML‑файл в Python, загрузите HTML‑документ из файла и создайте
   HTML‑документ из строки с простым, готовым к запуску кодом.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,6 +212,6 @@ def safe_load_html(path: Union[str, Path]) -> HTMLDocument:
 
 Следующие уроки охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/ru/java/saving-html-documents/save-html-to-file/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/ru/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/ru/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: 學習如何使用 Python 下載圖示。我們還會在同一個教學中說明如何擷取 favicon、使用 Python 讀取 HTML 文件，以及寫入二進位檔案。
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon
@@ -234,6 +234,6 @@ for index, href in enumerate(icon_hrefs):
 
 ## 接下來你可以學什麼？
 
-- [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [如何將 HTML 轉換為 PDF（Java） – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/zh-hant/java/editing-html-documents/edit-html-document-tree/)
+- [如何將 HTML 轉換為 PDF（Java） – 使用 Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG](/html/zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Hogyan korlátozhatja az erőforrásokat HTML PDF-re vagy Markdownra konvertálás
   közben. Tanulja meg a PDF exportálását, a linkek kinyerését HTML‑ből, és az erőforrás
   mélységének szabályozását.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -181,6 +181,6 @@ Ezután fedezd fel a fejlett funkciókat, mint a **custom CSS injection**, **wat
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítse a további API‑funkciók elsajátítását és alternatív megvalósítási megközelítések felfedezését a saját projektjeidben.
 
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑val – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑tól PDF‑re Java‑ban](/html/english/java/configuring-environment/configure-fonts/)
-- [Hogyan konvertáljunk HTML‑t MHTML‑re az Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑val – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑tól PDF‑re Java‑ban](/html/hu/java/configuring-environment/configure-fonts/)
+- [Hogyan konvertáljunk HTML‑t MHTML‑re az Aspose.HTML for Java segítségével](/html/hu/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

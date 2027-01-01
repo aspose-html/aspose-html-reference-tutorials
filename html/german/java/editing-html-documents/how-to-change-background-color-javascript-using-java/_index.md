@@ -232,6 +232,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Erhalten Sie den berechneten Stil in Java – Hintergrundfarbe aus HTML extrahieren](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-- [Wie man HTML lädt, DPI des Geräts einstellt & Hintergrundfarbe liest](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [HTML aus JavaScript in Java generieren – Vollständige Schritt‑für‑Schritt‑Anleitung](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
+- [Erhalten Sie den berechneten Stil in Java – Hintergrundfarbe aus HTML extrahieren](/html/de/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [Wie man HTML lädt, DPI des Geräts einstellt & Hintergrundfarbe liest](/html/de/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [HTML aus JavaScript in Java generieren – Vollständige Schritt‑für‑Schritt‑Anleitung](/html/de/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)

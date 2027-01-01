@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Rychle převádějte HTML na PDF pomocí Pythonu. Naučte se, jak převádět
   HTML, omezit hloubku vnoření a zabránit nekonečným smyčkám v tomto krok‑za‑krokem
   tutoriálu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -271,6 +271,6 @@ Open `big.pdf` with
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod HTML do PDF pomocí Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
-- [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Převod HTML do PDF v .NET pomocí Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Převod HTML do PDF pomocí Aspose.HTML – Kompletní průvodce manipulací](/html/cs/)
+- [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Převod HTML do PDF v .NET pomocí Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf/)

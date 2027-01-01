@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: 在 Python 中快速从字符串创建 HTMLDocument。学习 HTML 中的内联 SVG，以 Python 方式保存 HTML 文件，并避免常见陷阱。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -242,6 +242,6 @@ print(f"✅ HTMLDocument saved to {output_file.resolve()}")
 
 以下教程涵盖了与本指南技术紧密相关的主题，提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 Aspose.HTML for Java 中将 HTML 文档保存到文件](/html/english/java/saving-html-documents/save-html-to-file/)
-- [在 Aspose.HTML for Java 中创建和管理 SVG 文档](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [在 Aspose.HTML for Java 中从字符串创建 HTML 文档](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [在 Aspose.HTML for Java 中将 HTML 文档保存到文件](/html/zh/java/saving-html-documents/save-html-to-file/)
+- [在 Aspose.HTML for Java 中创建和管理 SVG 文档](/html/zh/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [在 Aspose.HTML for Java 中从字符串创建 HTML 文档](/html/zh/java/creating-managing-html-documents/create-html-documents-from-string/)

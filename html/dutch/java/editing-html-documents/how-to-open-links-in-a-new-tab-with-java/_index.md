@@ -217,6 +217,6 @@ Voel je vrij om te experimenteren met verschillende selectors of outputformaten,
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe CSS in Java te gebruiken – HTML laden, links tellen & XPath evalueren](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
-- [Hoe HTML in Java te parseren – Tekst extraheren uit HTML‑artikelen](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Nieuw HTML‑element maken met Java – Volledige Aspose.HTML‑gids](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Hoe CSS in Java te gebruiken – HTML laden, links tellen & XPath evalueren](/html/nl/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
+- [Hoe HTML in Java te parseren – Tekst extraheren uit HTML‑artikelen](/html/nl/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Nieuw HTML‑element maken met Java – Volledige Aspose.HTML‑gids](/html/nl/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

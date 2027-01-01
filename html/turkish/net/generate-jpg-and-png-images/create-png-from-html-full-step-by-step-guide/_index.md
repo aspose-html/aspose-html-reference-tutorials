@@ -298,6 +298,6 @@ Sonraki adımlar? HTML'yi CSS animasyonlarıyla zenginleştirin, uzaktan görsel
 
 ## İlgili Öğreticiler
 
-- [Aspose ile HTML'yi PNG'ye Render Etme – Adım‑Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Aspose.HTML ile .NET'te HTML'yi PNG olarak Render Etme](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Adım‑Adım Kılavuz](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/tr/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose.HTML ile .NET'te HTML'yi PNG olarak Render Etme](/html/tr/net/rendering-html-documents/render-html-as-png/)

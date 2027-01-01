@@ -253,6 +253,6 @@ Sinta‑se à vontade para experimentar diferentes APIs do DOM, carregar scripts
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como anexar filho em Java DOM – Guia completo Aspose.HTML](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-- [Como habilitar JavaScript em Java – Guia completo Aspose.HTML](/html/english/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
-- [Como editar HTML usando Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Como anexar filho em Java DOM – Guia completo Aspose.HTML](/html/pt/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [Como habilitar JavaScript em Java – Guia completo Aspose.HTML](/html/pt/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
+- [Como editar HTML usando Aspose.HTML para Java](/html/pt/java/editing-html-documents/advanced-html-document-tree-editing/)

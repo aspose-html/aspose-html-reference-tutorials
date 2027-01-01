@@ -282,6 +282,6 @@ Silakan bereksperimen, dan tinggalkan komentar jika Anda menemukan kendala. Sela
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Handler Sumber Daya Khusus](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Cara Meng‑zip HTML di C# – Simpan HTML ke Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Simpan HTML sebagai ZIP – Tutorial Lengkap C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Handler Sumber Daya Khusus](/html/id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cara Meng‑zip HTML di C# – Simpan HTML ke Zip](/html/id/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Simpan HTML sebagai ZIP – Tutorial Lengkap C#](/html/id/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

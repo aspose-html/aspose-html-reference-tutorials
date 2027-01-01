@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Python में HTML से मार्कडाउन निर्यात करना सीखें। यह ट्यूटोरियल HTML को
   मार्कडाउन में बदलने, HTML को मार्कडाउन के रूप में निर्यात करने, और स्पष्ट कोड उदाहरणों
   के साथ मार्कडाउन फ़ाइल लिखने को कवर करता है।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -235,6 +235,6 @@ batch_convert("YOUR_DIRECTORY")
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को खोजने में मदद करती हैं।
 
-- [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET में Aspose.HTML के साथ HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown को HTML में बदलें – Java गाइड PDF आउटपुट के साथ](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/hi/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET में Aspose.HTML के साथ HTML को Markdown में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown को HTML में बदलें – Java गाइड PDF आउटपुट के साथ](/html/hi/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

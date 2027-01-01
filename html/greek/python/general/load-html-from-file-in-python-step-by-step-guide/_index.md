@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Φορτώστε HTML από αρχείο στην Python γρήγορα. Μάθετε πώς να διαβάζετε
   αρχείο HTML χρησιμοποιώντας Python, να φορτώνετε HTML από URL και να δημιουργείτε
   htmldocument από συμβολοσειρά σε ένα ενιαίο σεμινάριο.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -199,6 +199,6 @@ You now know how to **load html from file in Python** using the `HTMLDocument` c
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Load HTML Documents from URL in Aspose.HTML for Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/el/java/saving-html-documents/save-html-to-file/)

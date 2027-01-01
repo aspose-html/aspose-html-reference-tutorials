@@ -306,6 +306,6 @@ A: Aspose दस्तावेज़ कहता है कि लाइसे
 
 ## संबंधित ट्यूटोरियल
 
-- [Aspose.HTML के साथ .NET में मीटरड लाइसेंस लागू करें](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [C# में स्ट्रिंग से HTML बनाएं – कस्टम रिसोर्स हैंडलर गाइड](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Java के लिए Aspose.HTML में फ़ाइल से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML के साथ .NET में मीटरड लाइसेंस लागू करें](/html/hi/net/licensing-and-initialization/apply-metered-license/)
+- [C# में स्ट्रिंग से HTML बनाएं – कस्टम रिसोर्स हैंडलर गाइड](/html/hi/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Java के लिए Aspose.HTML में फ़ाइल से HTML दस्तावेज़ लोड करें](/html/hi/java/creating-managing-html-documents/load-html-documents-from-file/)

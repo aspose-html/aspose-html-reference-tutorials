@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: تعلم كيفية تنزيل الأيقونات باستخدام بايثون. سنغطي أيضًا كيفية استخراج
   الفافيكون، قراءة مستند HTML باستخدام بايثون، وكتابة ملف ثنائي باستخدام بايثون في
   دليل واحد.
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon
@@ -236,6 +236,6 @@ for index, href in enumerate(icon_hrefs):
 
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/ar/java/editing-html-documents/edit-html-document-tree/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/ar/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

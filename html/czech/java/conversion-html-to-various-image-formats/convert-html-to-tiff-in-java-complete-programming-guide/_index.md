@@ -173,6 +173,6 @@ Co dál? Zkuste změnit výstupní formát na PNG nebo JPEG úpravou přípony s
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomůže zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [svg to png java – Převod SVG na obrázek pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Převod EPUB na obrázek pomocí Aspose.HTML pro Java – Nastavení vlastní velikosti stránky](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-- [Převod EPUB na vysoce kvalitní TIFF s Aspose.HTML pro Java](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
+- [svg to png java – Převod SVG na obrázek pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Převod EPUB na obrázek pomocí Aspose.HTML pro Java – Nastavení vlastní velikosti stránky](/html/cs/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [Převod EPUB na vysoce kvalitní TIFF s Aspose.HTML pro Java](/html/cs/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)

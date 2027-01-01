@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Python을 사용해 링크를 새 탭에서 열기 – target="_blank" 추가 방법, 링크 타깃 변경, 속성 포함 선택자
   사용, 그리고 수정된 HTML을 손쉽게 저장하는 방법을 배워보세요.
-draft: false
 keywords:
 - open links new tab
 - add target blank
@@ -258,5 +258,5 @@ anchors = soup.select(selector)
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.HTML for Java를 사용하여 HTML 편집하기](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Aspose.HTML for Java에서 HTML 문서에 CSS 추가하기 – 인라인 CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Aspose.HTML for Java를 사용하여 HTML 편집하기](/html/ko/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Aspose.HTML for Java에서 HTML 문서에 CSS 추가하기 – 인라인 CSS](/html/ko/java/editing-html-documents/add-inline-css-html-documents/)

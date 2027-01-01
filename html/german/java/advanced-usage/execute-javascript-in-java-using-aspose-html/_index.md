@@ -210,6 +210,6 @@ Probieren Sie es in Ihrem nächsten Java‑Projekt aus – kein Selenium, kein C
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Wie man JavaScript in Java ausführt – Vollständige Anleitung](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [HTML‑Dokumente aus Datei in Aspose.HTML für Java laden](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Wie man den HTML‑Dokumentbaum in Aspose.HTML für Java bearbeitet](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Wie man JavaScript in Java ausführt – Vollständige Anleitung](/html/de/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [HTML‑Dokumente aus Datei in Aspose.HTML für Java laden](/html/de/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Wie man den HTML‑Dokumentbaum in Aspose.HTML für Java bearbeitet](/html/de/java/editing-html-documents/edit-html-document-tree/)

@@ -151,6 +151,6 @@ Van kérdésed? Írj egy megjegyzést, és jó streaminget!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML dokumentum mentése Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/save-html-document/)
-- [HTML dokumentum mentése fájlba Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Hogyan szerkesszük a HTML dokumentum fát Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [HTML dokumentum mentése Aspose.HTML for Java‑ban](/html/hu/java/saving-html-documents/save-html-document/)
+- [HTML dokumentum mentése fájlba Aspose.HTML for Java‑ban](/html/hu/java/saving-html-documents/save-html-to-file/)
+- [Hogyan szerkesszük a HTML dokumentum fát Aspose.HTML for Java‑ban](/html/hu/java/editing-html-documents/edit-html-document-tree/)

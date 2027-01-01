@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Konvertera HTML till PDF med fast trådpool i Java. Lär dig batchkonvertera
   HTML-filer effektivt med Java parallell filbehandling och korrekt nedstängning av
   ExecutorService i Java.
-draft: false
 keywords:
 - convert html to pdf
 - fixed thread pool java
@@ -262,6 +262,6 @@ public class ParallelHtmlToPdf {
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Convert HTML to PDF Java – Konfigurera miljö i Aspose.HTML](/html/english/java/configuring-environment/)
-- [Hur man konverterar HTML till PDF Java – Använda Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Fixed thread pool java – Parallell HTML‑rengöring med ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Convert HTML to PDF Java – Konfigurera miljö i Aspose.HTML](/html/sv/java/configuring-environment/)
+- [Hur man konverterar HTML till PDF Java – Använda Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Fixed thread pool java – Parallell HTML‑rengöring med ExecutorService](/html/sv/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

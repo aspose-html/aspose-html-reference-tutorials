@@ -243,6 +243,6 @@ Veel plezier met coderen, en moge je PDF’s altijd precies renderen zoals je ve
 
 ## Gerelateerde tutorials
 
-- [Hoe Aspose.HTML te gebruiken om lettertypen te configureren voor HTML‑naar‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Hoe timeout in te stellen – netwerk‑timeout beheren in Aspose.HTML voor Java](/html/english/java/message-handling-networking/network-timeout/)
-- [Hoe HTML naar PDF te converteren in Java – Aspose.HTML voor Java gebruiken](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hoe Aspose.HTML te gebruiken om lettertypen te configureren voor HTML‑naar‑PDF Java](/html/nl/java/configuring-environment/configure-fonts/)
+- [Hoe timeout in te stellen – netwerk‑timeout beheren in Aspose.HTML voor Java](/html/nl/java/message-handling-networking/network-timeout/)
+- [Hoe HTML naar PDF te converteren in Java – Aspose.HTML voor Java gebruiken](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)

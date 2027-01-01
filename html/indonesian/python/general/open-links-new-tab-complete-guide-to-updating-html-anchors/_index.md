@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Buka tautan di tab baru menggunakan Python – pelajari cara menambahkan
   target blank, mengubah target tautan, menggunakan selector yang mengandung atribut,
   dan menyimpan HTML yang dimodifikasi dengan mudah.
-draft: false
 keywords:
 - open links new tab
 - add target blank
@@ -260,5 +260,5 @@ Silakan tinggalkan komentar jika Anda menemukan kejanggalan, atau bagikan bagaim
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Cara Menambahkan CSS – Inline CSS ke Dokumen HTML dalam Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/id/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Cara Menambahkan CSS – Inline CSS ke Dokumen HTML dalam Aspose.HTML untuk Java](/html/id/java/editing-html-documents/add-inline-css-html-documents/)

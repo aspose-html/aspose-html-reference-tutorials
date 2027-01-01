@@ -231,6 +231,6 @@ Heb je vragen of loop je tegen een probleem aan? Laat een reactie achter hierond
 
 ## Gerelateerde tutorials
 
-- [Metered licentie toepassen in .NET met Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [HTML laden via URL in .NET met Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [HTML renderen naar PNG met Aspose – Complete gids](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Metered licentie toepassen in .NET met Aspose.HTML](/html/nl/net/licensing-and-initialization/apply-metered-license/)
+- [HTML laden via URL in .NET met Aspose.HTML](/html/nl/net/html-document-manipulation/load-html-using-url/)
+- [HTML renderen naar PNG met Aspose – Complete gids](/html/nl/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

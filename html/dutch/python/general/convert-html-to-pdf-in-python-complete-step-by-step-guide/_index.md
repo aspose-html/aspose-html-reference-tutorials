@@ -268,6 +268,6 @@ Als je vragen hebt, laat dan een reactie achter of fork het script op GitHub en 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML naar PDF converteren met Aspose.HTML – Volledige manipulatiegids](/html/english/)
-- [HTML naar PDF converteren Java – Omgeving configureren in Aspose.HTML](/html/english/java/configuring-environment/)
-- [HTML naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML naar PDF converteren met Aspose.HTML – Volledige manipulatiegids](/html/nl/)
+- [HTML naar PDF converteren Java – Omgeving configureren in Aspose.HTML](/html/nl/java/configuring-environment/)
+- [HTML naar PDF converteren in .NET met Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-html-to-pdf/)

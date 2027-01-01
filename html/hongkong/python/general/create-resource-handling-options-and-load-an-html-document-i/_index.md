@@ -218,6 +218,6 @@ Fetched 8 external resources (max depth = 3).
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，或在自己的專案中探索替代實作方式。
 
-- [如何渲染 HTML – 完整指南與自訂資源處理程式](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [在 .NET 中使用 URL 載入 HTML（搭配 Aspose.HTML）](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [在 .NET 中使用遠端伺服器載入 HTML（搭配 Aspose.HTML）](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [如何渲染 HTML – 完整指南與自訂資源處理程式](/html/zh-hant/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [在 .NET 中使用 URL 載入 HTML（搭配 Aspose.HTML）](/html/zh-hant/net/html-document-manipulation/load-html-using-url/)
+- [在 .NET 中使用遠端伺服器載入 HTML（搭配 Aspose.HTML）](/html/zh-hant/net/html-document-manipulation/load-html-using-remote-server/)

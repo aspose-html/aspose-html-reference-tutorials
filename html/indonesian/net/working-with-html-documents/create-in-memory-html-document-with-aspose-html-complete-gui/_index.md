@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Buat dokumen HTML dalam memori dan konversi HTML ke stream menggunakan
   Aspose.HTML dalam C#. Kode langkah demi langkah dan penjelasannya.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -252,6 +252,6 @@ namespace InMemoryHtmlDemo
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Memory Stream Provider in .NET with Aspose.HTML](/html/id/net/advanced-features/memory-stream-provider/)
+- [Create Stream Provider in .NET with Aspose.HTML](/html/id/net/advanced-features/create-stream-provider/)
+- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/id/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

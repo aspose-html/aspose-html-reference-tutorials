@@ -304,6 +304,6 @@ Silakan ubah path, coba elemen berbeda, atau bahkan
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Menambahkan Elemen ke Body dengan Aspose.HTML untuk Java menggunakan DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/editing-html-documents/edit-html-document-tree/)
+- [Menambahkan Elemen ke Body dengan Aspose.HTML untuk Java menggunakan DOM Mutation Observer](/html/id/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-file/)

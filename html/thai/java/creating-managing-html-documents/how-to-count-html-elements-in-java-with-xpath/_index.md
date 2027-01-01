@@ -196,6 +196,6 @@ Found 0 logo images.
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบอื่นในโปรเจคของคุณ.
 
-- [วิธีแยกวิเคราะห์ HTML ด้วย Java – โหลด, คิวรี & นับองค์ประกอบ](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [วิธีคิวรี HTML ใน Java – เลือกองค์ประกอบ, กรองตาม attribute, และดึงข้อความ](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [โหลดเอกสาร HTML ด้วย Java – คู่มือฉบับสมบูรณ์ด้วย XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [วิธีแยกวิเคราะห์ HTML ด้วย Java – โหลด, คิวรี & นับองค์ประกอบ](/html/th/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [วิธีคิวรี HTML ใน Java – เลือกองค์ประกอบ, กรองตาม attribute, และดึงข้อความ](/html/th/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [โหลดเอกสาร HTML ด้วย Java – คู่มือฉบับสมบูรณ์ด้วย XPath & CSS](/html/th/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)

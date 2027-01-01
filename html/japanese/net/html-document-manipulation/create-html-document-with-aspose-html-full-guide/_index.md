@@ -231,6 +231,6 @@ Happy coding! 🚀
 
 ## 次に学ぶべきこと
 
-- [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Create html document java with internal CSS using Aspose.HTML](/html/ja/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/ja/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/ja/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

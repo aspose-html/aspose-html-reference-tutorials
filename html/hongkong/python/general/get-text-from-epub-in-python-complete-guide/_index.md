@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: 快速從 EPUB 取得文字，學習如何閱讀 EPUB 檔案、將 EPUB 轉換為文字，並使用 Python 抽取章節。
-draft: false
 keywords:
 - get text from epub
 - convert epub to text
@@ -249,6 +249,6 @@ A: 不是。還有 `zipfile` 搭配手動 HTML 解析，或 `pypub` 提供更高
 
 以下教學與本指南的技巧密切相關，能幫助你進一步掌握相關 API 功能，並探索在專案中使用的其他實作方式。
 
-- [如何使用 Aspose.HTML 於 Java 將 EPUB 轉成 PDF](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [使用 Aspose HTML for Java 將 EPUB 轉成圖片](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [使用 Aspose.HTML for Java 同時將 EPUB 轉成 PDF 與圖片](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [如何使用 Aspose.HTML 於 Java 將 EPUB 轉成 PDF](/html/zh-hant/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [使用 Aspose HTML for Java 將 EPUB 轉成圖片](/html/zh-hant/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [使用 Aspose.HTML for Java 同時將 EPUB 轉成 PDF 與圖片](/html/zh-hant/java/conversion-epub-to-image-and-pdf/)

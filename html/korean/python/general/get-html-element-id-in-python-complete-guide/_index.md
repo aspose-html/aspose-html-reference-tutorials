@@ -245,6 +245,6 @@ elements = [document.get_element_by_id(i) for i in ids if document.get_element_b
 
 ## 관련 튜토리얼
 
-- [DOM Mutation Observer를 사용한 Aspose.HTML for Java로 Body에 요소 추가](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Java에서 Aspose.HTML을 사용해 HTML을 PDF로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Java에서 Aspose.HTML을 사용해 HTML을 JPEG로 변환하는 방법](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [DOM Mutation Observer를 사용한 Aspose.HTML for Java로 Body에 요소 추가](/html/ko/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Java에서 Aspose.HTML을 사용해 HTML을 PDF로 변환하는 방법](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Java에서 Aspose.HTML을 사용해 HTML을 JPEG로 변환하는 방법](/html/ko/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

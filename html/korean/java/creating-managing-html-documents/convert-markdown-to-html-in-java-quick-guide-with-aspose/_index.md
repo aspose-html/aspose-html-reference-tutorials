@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-26
 description: Aspose HTML for Java를 사용하여 마크다운을 HTML로 변환합니다. 마크다운에서 HTML을 생성하는 방법을 배우고,
   마크다운을 HTML로 변환하는 Java 기술을 마스터하며, 마크다운을 효율적으로 변환하는 방법에 대해 답변합니다.
-draft: false
 keywords:
 - convert markdown to html
 - generate html from markdown

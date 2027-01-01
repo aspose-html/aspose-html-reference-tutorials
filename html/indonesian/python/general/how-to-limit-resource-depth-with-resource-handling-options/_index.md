@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Pelajari cara membatasi kedalaman sumber daya dan menerapkan penanganan
   sumber daya saat menyimpan file HTML besar menggunakan Python. Ikuti panduan langkah
   demi langkah ini untuk hasil yang dapat diandalkan.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -180,6 +180,6 @@ Anda telah mempelajari cara **membatasi kedalaman sumber daya** dan **menerapkan
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menetapkan max_handling_depth dalam Aspose.HTML Python – Panduan Lengkap](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-- [Buat opsi penanganan sumber daya dan muat dokumen HTML dalam Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
-- [Cara Menyimpan HTML dengan Kedalaman Terkontrol – Panduan Python Langkah‑per‑Langkah](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
+- [Cara Menetapkan max_handling_depth dalam Aspose.HTML Python – Panduan Lengkap](/html/id/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Buat opsi penanganan sumber daya dan muat dokumen HTML dalam Python](/html/id/python/general/create-resource-handling-options-and-load-an-html-document-i/)
+- [Cara Menyimpan HTML dengan Kedalaman Terkontrol – Panduan Python Langkah‑per‑Langkah](/html/id/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)

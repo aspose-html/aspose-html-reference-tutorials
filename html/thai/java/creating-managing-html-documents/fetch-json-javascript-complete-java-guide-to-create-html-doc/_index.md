@@ -321,6 +321,6 @@ public class JsExecution {
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [สร้างเอกสาร HTML แบบอะซิงโครนัสใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [สร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [สร้างไฟล์ HTML ด้วย Java & ตั้งค่า Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [สร้างเอกสาร HTML แบบอะซิงโครนัสใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/create-html-documents-async/)
+- [สร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [สร้างไฟล์ HTML ด้วย Java & ตั้งค่า Network Service (Aspose.HTML)](/html/th/java/configuring-environment/setup-network-service/)

@@ -224,6 +224,6 @@ print(f"Memory after save: {process.memory_info().rss / 1024**2:.2f} MB")
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 예제 코드를 제공합니다.
 
-- [HTML 문서 Java 로드 – XPath & CSS 완전 가이드](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [URL을 사용한 .NET HTML 로드 – Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Aspose HTML에서 JavaScript 활성화 – HTML 로드 및 텍스트 가져오기](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [HTML 문서 Java 로드 – XPath & CSS 완전 가이드](/html/ko/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [URL을 사용한 .NET HTML 로드 – Aspose.HTML](/html/ko/net/html-document-manipulation/load-html-using-url/)
+- [Aspose HTML에서 JavaScript 활성화 – HTML 로드 및 텍스트 가져오기](/html/ko/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

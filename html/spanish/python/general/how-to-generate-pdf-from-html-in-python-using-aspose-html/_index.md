@@ -257,6 +257,6 @@ Abrir `result.pdf` muestra una representación fiel del HTML original, incluyend
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir HTML a PDF con Aspose.HTML – Guía completa de manipulación](/html/english/)
-- [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convertir HTML a PDF en Java – Configuración del entorno en Aspose.HTML](/html/english/java/configuring-environment/)
+- [Convertir HTML a PDF con Aspose.HTML – Guía completa de manipulación](/html/es/)
+- [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convertir HTML a PDF en Java – Configuración del entorno en Aspose.HTML](/html/es/java/configuring-environment/)

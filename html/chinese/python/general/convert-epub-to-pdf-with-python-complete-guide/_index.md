@@ -262,6 +262,6 @@ python convert_epub_to_pdf.py
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索其他实现方式。
 
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [How to Convert EPUB to PNG using Aspose.HTML for Java](/html/english/java/converting-epub-to-pdf/convert-epub-to-png/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/zh/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/zh/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [How to Convert EPUB to PNG using Aspose.HTML for Java](/html/zh/java/converting-epub-to-pdf/convert-epub-to-png/)

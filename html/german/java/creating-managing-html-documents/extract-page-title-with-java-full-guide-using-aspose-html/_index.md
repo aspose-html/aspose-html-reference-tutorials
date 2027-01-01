@@ -235,6 +235,6 @@ Möchten Sie das Ganze in einen größeren Crawler einbinden? Fügen Sie einen T
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Load HTML Documents from URL in Aspose.HTML for Java](/html/de/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/de/java/creating-managing-html-documents/handle-document-load-events/)
+- [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/de/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

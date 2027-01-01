@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Μάθετε πώς να λαμβάνετε το favicon φορτώνοντας HTML από URL και εξάγοντας
   το href από ετικέτες link. Βήμα‑βήμα κώδικας Python για γρήγορη λήψη εικονιδίων
   ιστοσελίδων.
-draft: false
 keywords:
 - how to get favicon
 - load html from url
@@ -275,6 +275,6 @@ response = requests.get(url, headers=headers, timeout=10)
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός Χρησιμοποιώντας έναν Προσαρμοσμένο Διαχειριστή Πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Πώς να Επεξεργαστείτε HTML Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Πώς να Μετατρέψετε HTML σε PDF με Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός Χρησιμοποιώντας έναν Προσαρμοσμένο Διαχειριστή Πόρων](/html/el/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Πώς να Επεξεργαστείτε HTML Χρησιμοποιώντας Aspose.HTML για Java](/html/el/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Πώς να Μετατρέψετε HTML σε PDF με Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -213,6 +213,6 @@ class Program
 
 ## Related Tutorials
 
-- [如何在 C# 中壓縮 HTML – 儲存 HTML 為 Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [將 HTML 儲存為 ZIP – 完整 C# 教程](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [在 C# 中將 HTML 儲存為 ZIP – 完整記憶體內範例](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [如何在 C# 中壓縮 HTML – 儲存 HTML 為 Zip](/html/zh-hant/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [將 HTML 儲存為 ZIP – 完整 C# 教程](/html/zh-hant/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [在 C# 中將 HTML 儲存為 ZIP – 完整記憶體內範例](/html/zh-hant/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

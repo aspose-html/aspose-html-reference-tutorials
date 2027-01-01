@@ -266,6 +266,6 @@ Chacune de ces étapes repose sur les mêmes idées de base : **execute async 
 
 ## Tutoriels associés
 
-- [Comment exécuter JavaScript en Java – Guide complet](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Ajouter un élément au corps avec Aspose.HTML pour Java en utilisant un observateur de mutation DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Comment définir un délai d'attente – Gérer le délai d'attente réseau dans Aspose.HTML pour Java](/html/english/java/message-handling-networking/network-timeout/)
+- [Comment exécuter JavaScript en Java – Guide complet](/html/fr/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Ajouter un élément au corps avec Aspose.HTML pour Java en utilisant un observateur de mutation DOM](/html/fr/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Comment définir un délai d'attente – Gérer le délai d'attente réseau dans Aspose.HTML pour Java](/html/fr/java/message-handling-networking/network-timeout/)

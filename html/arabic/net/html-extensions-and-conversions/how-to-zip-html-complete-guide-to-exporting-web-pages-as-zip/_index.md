@@ -266,6 +266,6 @@ using var zipStream = new FileStream("temp.zip", FileMode.Create, FileAccess.Rea
 
 ## دروس ذات صلة
 
-- [كيفية ضغط HTML في C# – حفظ HTML إلى Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [حفظ HTML كملف ZIP – درس C# كامل](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [حفظ HTML إلى ZIP في C# – مثال كامل في الذاكرة](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [كيفية ضغط HTML في C# – حفظ HTML إلى Zip](/html/ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [حفظ HTML كملف ZIP – درس C# كامل](/html/ar/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [حفظ HTML إلى ZIP في C# – مثال كامل في الذاكرة](/html/ar/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

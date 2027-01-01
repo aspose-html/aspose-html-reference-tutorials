@@ -257,6 +257,6 @@ Depth limit applied: 3
 
 以下教學涵蓋與本指南緊密相關的主題，進一步延伸所示技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [Aspose.HTML for Java 的訊息處理與網路功能](/html/english/java/message-handling-networking/)
-- [如何在 Aspose.HTML for Java 中新增處理器](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Aspose.HTML for Java 的資料處理與串流管理](/html/english/java/data-handling-stream-management/)
+- [Aspose.HTML for Java 的訊息處理與網路功能](/html/zh-hant/java/message-handling-networking/)
+- [如何在 Aspose.HTML for Java 中新增處理器](/html/zh-hant/java/message-handling-networking/custom-message-handler/)
+- [Aspose.HTML for Java 的資料處理與串流管理](/html/zh-hant/java/data-handling-stream-management/)

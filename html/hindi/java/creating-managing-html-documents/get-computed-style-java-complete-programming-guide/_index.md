@@ -225,6 +225,6 @@ public class ComputedStyleExample {
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को कैसे संपादित करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java में दस्तावेज़ लोड इवेंट्स को संभालें](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Aspose.HTML for Java में HTML दस्तावेज़ को सहेजें](/html/english/java/saving-html-documents/save-html-document/)
+- [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को कैसे संपादित करें](/html/hi/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java में दस्तावेज़ लोड इवेंट्स को संभालें](/html/hi/java/creating-managing-html-documents/handle-document-load-events/)
+- [Aspose.HTML for Java में HTML दस्तावेज़ को सहेजें](/html/hi/java/saving-html-documents/save-html-document/)

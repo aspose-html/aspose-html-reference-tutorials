@@ -200,6 +200,6 @@ Found 0 logo images.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [JavaでHTMLを解析する方法 – ロード、クエリ、要素のカウント](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [JavaでHTMLをクエリする方法 – 要素の選択、属性でフィルタ、テキスト取得](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [JavaでHTMLドキュメントをロード – XPath と CSS を使用した完全ガイド](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [JavaでHTMLを解析する方法 – ロード、クエリ、要素のカウント](/html/ja/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [JavaでHTMLをクエリする方法 – 要素の選択、属性でフィルタ、テキスト取得](/html/ja/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [JavaでHTMLドキュメントをロード – XPath と CSS を使用した完全ガイド](/html/ja/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)

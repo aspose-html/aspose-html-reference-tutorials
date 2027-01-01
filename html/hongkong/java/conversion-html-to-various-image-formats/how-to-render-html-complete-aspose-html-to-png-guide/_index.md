@@ -141,6 +141,6 @@ public class LargePageToPng {
 
 以下教學與本指南緊密相關，能在此基礎上延伸技術，並提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能或探索其他實作方式。
 
-- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/zh-hant/java/configuring-environment/use-message-handlers/)
+- [Convert HTML to PNG with Aspose.HTML for Java](/html/zh-hant/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

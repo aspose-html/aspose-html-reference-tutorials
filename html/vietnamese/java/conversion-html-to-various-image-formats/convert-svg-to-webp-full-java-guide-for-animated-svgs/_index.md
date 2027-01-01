@@ -239,6 +239,6 @@ Hãy thử, nghiệm nghiệm các thiết lập chất lượng khác nhau, và
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi html sang webp – Hướng dẫn Java hoàn chỉnh với Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [svg sang png java – Chuyển đổi SVG sang Image với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Cách chuyển đổi SVG sang XPS với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Chuyển đổi html sang webp – Hướng dẫn Java hoàn chỉnh với Aspose.HTML](/html/vi/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
+- [svg sang png java – Chuyển đổi SVG sang Image với Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Cách chuyển đổi SVG sang XPS với Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-svg-to-xps/)

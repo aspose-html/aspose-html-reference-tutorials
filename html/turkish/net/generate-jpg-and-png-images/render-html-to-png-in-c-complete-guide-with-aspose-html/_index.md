@@ -258,6 +258,6 @@ Kodlamaktan keyif alın ve herhangi bir sorunla karşılaşırsanız yorum bıra
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.HTML ile .NET'te HTML'yi PNG Olarak Render Et](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [HTML'yi PNG Olarak Render Etme – Tam C# Kılavuzu](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Aspose.HTML ile .NET'te HTML'yi PNG'ye Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Aspose.HTML ile .NET'te HTML'yi PNG Olarak Render Et](/html/tr/net/rendering-html-documents/render-html-as-png/)
+- [HTML'yi PNG Olarak Render Etme – Tam C# Kılavuzu](/html/tr/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Aspose.HTML ile .NET'te HTML'yi PNG'ye Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-html-to-png/)

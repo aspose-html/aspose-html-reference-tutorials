@@ -276,6 +276,6 @@ Deney yapmaktan çekinmeyin—SVG bir XML'dir, sınırları hayal gücünüzle b
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.HTML for Java'da SVG Belgesi Kaydetme](/html/english/java/saving-html-documents/save-svg-document/)
-- [Aspose.HTML for Java'da SVG Belgeleri Oluşturma ve Yönetme](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Aspose.HTML for Java ile SVG'yi XPS'ye Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Aspose.HTML for Java'da SVG Belgesi Kaydetme](/html/tr/java/saving-html-documents/save-svg-document/)
+- [Aspose.HTML for Java'da SVG Belgeleri Oluşturma ve Yönetme](/html/tr/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Aspose.HTML for Java ile SVG'yi XPS'ye Dönüştürme](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-xps/)

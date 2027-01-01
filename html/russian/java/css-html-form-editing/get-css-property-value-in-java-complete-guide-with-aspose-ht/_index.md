@@ -278,6 +278,6 @@ Background color: rgb(255, 255, 0)
 
 ## Что изучать дальше?
 
-- [Как добавить CSS — Inline CSS в HTML‑документы в Aspose.HTML для Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Как редактировать CSS — продвинутое внешнее редактирование CSS с Aspose.HTML для Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Создать HTML‑документ Java с внутренним CSS с помощью Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Как добавить CSS — Inline CSS в HTML‑документы в Aspose.HTML для Java](/html/ru/java/editing-html-documents/add-inline-css-html-documents/)
+- [Как редактировать CSS — продвинутое внешнее редактирование CSS с Aspose.HTML для Java](/html/ru/java/editing-html-documents/advanced-external-css-editing/)
+- [Создать HTML‑документ Java с внутренним CSS с помощью Aspose.HTML](/html/ru/java/editing-html-documents/implement-internal-css-html-documents/)

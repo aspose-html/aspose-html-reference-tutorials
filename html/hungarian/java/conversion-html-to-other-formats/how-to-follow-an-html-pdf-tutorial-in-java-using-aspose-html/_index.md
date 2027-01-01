@@ -230,5 +230,5 @@ Ez a **html
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [HTML konvertálása PDF‑re Java – Környezet beállítása az Aspose.HTML‑ben](/html/english/java/configuring-environment/)
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Az Aspose.HTML használata Java‑hoz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML konvertálása PDF‑re Java – Környezet beállítása az Aspose.HTML‑ben](/html/hu/java/configuring-environment/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Az Aspose.HTML használata Java‑hoz](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)

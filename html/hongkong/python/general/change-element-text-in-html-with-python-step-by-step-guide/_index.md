@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: 使用 Python 更改 HTML 檔案中的元素文字。學習如何載入 HTML 檔案、編輯 title 標籤，並有效地更新 HTML 標題。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -213,6 +213,6 @@ doc.write(destination, encoding="utf-8")
 
 以下教學涵蓋與本指南緊密相關的主題，建立在所示技巧之上。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [在 Aspose.HTML for Java 中解析 HTML – 載入、查詢與計算元素](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/zh-hant/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/zh-hant/java/editing-html-documents/edit-html-document-tree/)
+- [在 Aspose.HTML for Java 中解析 HTML – 載入、查詢與計算元素](/html/zh-hant/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)

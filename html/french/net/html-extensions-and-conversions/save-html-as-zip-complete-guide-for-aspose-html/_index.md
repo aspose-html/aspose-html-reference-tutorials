@@ -209,6 +209,6 @@ N’hésitez pas à expérimenter : remplacez le `MyResourceHandler` par un co
 
 ## Tutoriels associés
 
-- [Comment zipper du HTML en C# – Enregistrer le HTML en Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Enregistrer le HTML en ZIP – Tutoriel complet C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Enregistrer le HTML en ZIP en C# – Exemple complet en mémoire](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Comment zipper du HTML en C# – Enregistrer le HTML en Zip](/html/fr/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Enregistrer le HTML en ZIP – Tutoriel complet C#](/html/fr/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Enregistrer le HTML en ZIP en C# – Exemple complet en mémoire](/html/fr/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

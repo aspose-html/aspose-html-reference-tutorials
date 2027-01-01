@@ -256,6 +256,6 @@ Happy coding!
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Criar PDF a partir de HTML em Java – Guia completo passo a passo](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [Criar PDF a partir de HTML em C# – Guia completo passo a passo](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [Como usar Aspose.HTML para configurar fontes para HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Criar PDF a partir de HTML em Java – Guia completo passo a passo](/html/pt/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [Criar PDF a partir de HTML em C# – Guia completo passo a passo](/html/pt/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [Como usar Aspose.HTML para configurar fontes para HTML‑to‑PDF Java](/html/pt/java/configuring-environment/configure-fonts/)

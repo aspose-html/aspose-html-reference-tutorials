@@ -265,6 +265,6 @@ asyncio.run(async_convert())
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 자료에는 완전한 동작 코드 예제와 단계별 설명이 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.HTML을 사용한 HTML → PDF 변환 – 전체 조작 가이드](/html/english/)
-- [Aspose.HTML을 이용한 .NET에서 HTML → PDF 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML에서 PDF 만들기 – C# 단계별 가이드](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Aspose.HTML을 사용한 HTML → PDF 변환 – 전체 조작 가이드](/html/ko/)
+- [Aspose.HTML을 이용한 .NET에서 HTML → PDF 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML에서 PDF 만들기 – C# 단계별 가이드](/html/ko/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Hogyan adjunk előtagot a HTML címsoroknak Python használatával. Tanulja
   meg, hogyan válasszon ki több címsort, módosítsa a HTML címeket, és hatékonyan mentse
   el a módosított HTML-t.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings
@@ -262,6 +262,6 @@ Mi a következő lépés? Próbálj meg időbélyeget használni egy statikus c�
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API funkciókat saját projektjeidben is könnyedén elsajátíthasd és alternatív megvalósítási megközelítéseket felfedezhess.
 
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/hu/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/hu/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Query HTML in Java – Complete Tutorial](/html/hu/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

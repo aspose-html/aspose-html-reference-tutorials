@@ -263,6 +263,6 @@ Heb je vragen over randgevallen, licenties of prestaties? Laat een reactie achte
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML naar PDF te converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [PDF maken van HTML met Aspose.HTML voor Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [PDF maken van HTML – Gebruikers‑stijlblad instellen in Aspose.HTML voor Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Hoe HTML naar PDF te converteren in Java – Met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [PDF maken van HTML met Aspose.HTML voor Java – Sandbox](/html/nl/java/configuring-environment/implement-sandboxing/)
+- [PDF maken van HTML – Gebruikers‑stijlblad instellen in Aspose.HTML voor Java](/html/nl/java/configuring-environment/set-user-style-sheet/)

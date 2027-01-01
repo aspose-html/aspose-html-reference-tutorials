@@ -182,6 +182,6 @@ python configure_html_resource_handling_example.py
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，或在自己的專案中探索替代實作方式。
 
-- [如何渲染 HTML – 完整指南與自訂資源處理器](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [使用 Aspose.HTML 建立 HTML 文件 – 步驟指南](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [從字串建立 HTML（C#） – 自訂資源處理器指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [如何渲染 HTML – 完整指南與自訂資源處理器](/html/zh-hant/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [使用 Aspose.HTML 建立 HTML 文件 – 步驟指南](/html/zh-hant/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [從字串建立 HTML（C#） – 自訂資源處理器指南](/html/zh-hant/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

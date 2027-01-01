@@ -188,6 +188,6 @@ print(html_from_md[:200])
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή HTML σε Markdown – Οδηγός Python Βήμα‑βήμα](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
-- [Μετατροπή HTML σε Markdown με Python – Πλήρης Οδηγός](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-- [Μετατροπή HTML σε Markdown σε Python – αποθήκευση HTML ως Markdown με Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
+- [Μετατροπή HTML σε Markdown – Οδηγός Python Βήμα‑βήμα](/html/el/python/general/convert-html-to-markdown-step-by-step-python-guide/)
+- [Μετατροπή HTML σε Markdown με Python – Πλήρης Οδηγός](/html/el/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- [Μετατροπή HTML σε Markdown σε Python – αποθήκευση HTML ως Markdown με Aspose.HTML](/html/el/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)

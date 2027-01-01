@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: أنشئ ماركداون من HTML بسرعة. تعلم كيفية تحويل HTML إلى ماركداون في بايثون،
   وتصدير HTML إلى ماركداون ومعالجة الحالات الخاصة.
-draft: false
 keywords:
 - create markdown from html
 - convert html to markdown
@@ -285,6 +285,6 @@ html = load_html(input_html).encode("utf-8", errors="ignore").decode()
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم عرضها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown إلى HTML Java - التحويل باستخدام Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/ar/java/saving-html-documents/convert-html-to-markdown/)
+- [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/ar/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown إلى HTML Java - التحويل باستخدام Aspose.HTML](/html/ar/java/conversion-html-to-other-formats/convert-markdown-to-html/)

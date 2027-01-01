@@ -216,6 +216,6 @@ Aspose.HTML 会流式读取 SVG 内容，并在每次转换后释放资源。对
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步深入。每个资源都提供完整的可运行代码示例和分步解释，助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [svg to png java – 使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Create PNG from SVG in Java – 在 Java 中从 SVG 创建 PNG – 完整分步指南](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
+- [svg to png java – 使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/zh/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/zh/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Create PNG from SVG in Java – 在 Java 中从 SVG 创建 PNG – 完整分步指南](/html/zh/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)

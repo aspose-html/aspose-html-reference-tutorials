@@ -224,6 +224,6 @@ Bonne programmation !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment modifier l'arborescence du document HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Gérer les événements de chargement du document dans Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Enregistrer le document HTML dans Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Comment modifier l'arborescence du document HTML dans Aspose.HTML pour Java](/html/fr/java/editing-html-documents/edit-html-document-tree/)
+- [Gérer les événements de chargement du document dans Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/handle-document-load-events/)
+- [Enregistrer le document HTML dans Aspose.HTML pour Java](/html/fr/java/saving-html-documents/save-html-document/)

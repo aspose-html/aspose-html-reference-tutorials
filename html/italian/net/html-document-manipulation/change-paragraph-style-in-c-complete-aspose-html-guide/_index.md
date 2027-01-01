@@ -263,6 +263,6 @@ Buon coding! 🚀
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Carica HTML usando URL in .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Carica HTML usando un server remoto in .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Carica documenti HTML in modo asincrono in .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
+- [Carica HTML usando URL in .NET con Aspose.HTML](/html/it/net/html-document-manipulation/load-html-using-url/)
+- [Carica HTML usando un server remoto in .NET con Aspose.HTML](/html/it/net/html-document-manipulation/load-html-using-remote-server/)
+- [Carica documenti HTML in modo asincrono in .NET con Aspose.HTML](/html/it/net/html-document-manipulation/load-html-doc-asynchronously/)

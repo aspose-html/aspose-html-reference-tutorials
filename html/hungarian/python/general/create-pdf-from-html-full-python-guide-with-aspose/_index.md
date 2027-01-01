@@ -222,6 +222,6 @@ Van egy konkrét szituáció, ami nem szerepelt? Írj egy kommentet, és együtt
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [HTML konvertálása PDF‑be .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML konvertálása PDF‑be Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML konvertálása PDF‑be az Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
+- [HTML konvertálása PDF‑be .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML konvertálása PDF‑be Java‑ban – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML konvertálása PDF‑be az Aspose.HTML‑el – Teljes manipulációs útmutató](/html/hu/)

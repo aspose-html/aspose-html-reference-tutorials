@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Jak povolit funkce při převodu HTML na Markdown pomocí Pythonu. Naučte
   se převést HTML dokument a uložit HTML jako Markdown s přesnou kontrolou funkcí.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -195,6 +195,6 @@ Neváhejte experimentovat s různými sadami funkcí a sdílet své poznatky s k
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převést HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown na HTML Java – Převést pomocí Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Jak povolit JavaScript v Aspose HTML – Načíst HTML a získat text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Převést HTML na Markdown v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown na HTML Java – Převést pomocí Aspose.HTML](/html/cs/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Jak povolit JavaScript v Aspose HTML – Načíst HTML a získat text](/html/cs/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

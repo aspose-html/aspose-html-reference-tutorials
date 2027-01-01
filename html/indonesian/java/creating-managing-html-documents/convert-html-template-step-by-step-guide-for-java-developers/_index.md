@@ -279,6 +279,6 @@ Cobalah dengan berbagai template, set data yang lebih besar, dan format output a
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cara Mengonversi HTML ke MHTML dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Mengonversi HTML ke String menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cara Mengonversi HTML ke MHTML dengan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Mengonversi HTML ke String menggunakan Aspose.HTML untuk Java](/html/id/java/editing-html-documents/manage-inner-outer-html-properties/)

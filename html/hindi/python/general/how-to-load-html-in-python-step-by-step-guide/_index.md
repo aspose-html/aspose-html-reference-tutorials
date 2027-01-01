@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: जानिए कैसे Python में HTML लोड करें, id द्वारा तत्व प्राप्त करें, और
   फ़ाइल से टेक्स्ट निकालें। यह व्यावहारिक ट्यूटोरियल BeautifulSoup के साथ HTML फ़ाइलें
   पढ़ने को दर्शाता है।
-draft: false
 keywords:
 - how to load html
 - how to get element
@@ -223,6 +223,6 @@ Happy coding! यदि आपको कोई समस्या आती ह�
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/hi/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Query HTML in Java – Complete Tutorial](/html/hi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/hi/java/editing-html-documents/advanced-html-document-tree-editing/)

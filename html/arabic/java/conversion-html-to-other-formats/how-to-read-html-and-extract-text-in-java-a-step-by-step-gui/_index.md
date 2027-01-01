@@ -299,6 +299,6 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام XPath في Java – قراءة HTML واستخراج النص](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-- [كيفية تحليل HTML في Java – استخراج النص من مقالات HTML](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [استخراج النص من HTML باستخدام Java – دليل خطوة بخطوة كامل](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
+- [كيفية استخدام XPath في Java – قراءة HTML واستخراج النص](/html/ar/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [كيفية تحليل HTML في Java – استخراج النص من مقالات HTML](/html/ar/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [استخراج النص من HTML باستخدام Java – دليل خطوة بخطوة كامل](/html/ar/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)

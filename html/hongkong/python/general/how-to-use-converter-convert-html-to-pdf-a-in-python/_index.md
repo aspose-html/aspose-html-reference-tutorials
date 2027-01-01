@@ -236,6 +236,6 @@ Converter.convert(doc, pdf_options, "report_a2b.pdf")
 
 以下教學與本篇內容密切相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/zh-hant/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/zh-hant/java/configuring-environment/configure-fonts/)

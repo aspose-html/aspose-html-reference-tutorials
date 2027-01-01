@@ -246,6 +246,6 @@ Máte obtížný HTML úryvek, který se vám nedaří parsovat? Zanechte koment
 
 ## Související tutoriály
 
-- [Přidání elementu do těla pomocí Aspose.HTML pro Java s DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Jak převést HTML na JPEG pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Přidání elementu do těla pomocí Aspose.HTML pro Java s DOM Mutation Observer](/html/cs/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak převést HTML na JPEG pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

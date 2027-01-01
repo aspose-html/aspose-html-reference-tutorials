@@ -277,6 +277,6 @@ Du har nu en solid grund för **convert HTML template**‑uppgifter i Java. Expe
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa HTML‑dokument med Java – Hämta JSON och generera innehåll](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Hur man konverterar HTML till PDF Java – Använder Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Konvertera HTML till sträng med Aspose.HTML för Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Skapa HTML‑dokument med Java – Hämta JSON och generera innehåll](/html/sv/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Hur man konverterar HTML till PDF Java – Använder Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Konvertera HTML till sträng med Aspose.HTML för Java](/html/sv/java/editing-html-documents/manage-inner-outer-html-properties/)

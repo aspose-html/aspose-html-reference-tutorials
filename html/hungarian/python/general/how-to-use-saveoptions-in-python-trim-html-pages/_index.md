@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Tanulja meg, hogyan használja a SaveOptions-t a HTML oldalak Pythonban
   történő vágásához. Ez a lépésről‑lépésre útmutató azt is elmagyarázza, hogyan töltsön
   be egy HTML dokumentumot, és hatékonyan távolítsa el a beágyazott erőforrásokat.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document
@@ -225,6 +225,6 @@ Próbáld ki, kísérletezz különböző `max_handling_depth` értékekkel, és
 
 ## Kapcsolódó bemutatók
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/hu/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [How to Zip HTML in C# – Save HTML to Zip](/html/hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

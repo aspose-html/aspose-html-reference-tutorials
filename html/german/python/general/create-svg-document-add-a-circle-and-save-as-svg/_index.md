@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-31
 description: Lernen Sie, wie man ein SVG‑Dokument erstellt, einen Kreis hinzufügt
   und die SVG‑Datei schnell speichert. Exportieren Sie die Grafik als SVG mit wenigen
   Zeilen Python‑Code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -197,6 +197,6 @@ Viel Spaß beim Coden, und mögen Ihre Vektoren immer scharf bleiben!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [SVG-Dokument in Aspose.HTML für Java speichern](/html/english/java/saving-html-documents/save-svg-document/)
-- [SVG-Dokumente in Aspose.HTML für Java erstellen und verwalten](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [svg zu png java – SVG in Bild konvertieren mit Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [SVG-Dokument in Aspose.HTML für Java speichern](/html/de/java/saving-html-documents/save-svg-document/)
+- [SVG-Dokumente in Aspose.HTML für Java erstellen und verwalten](/html/de/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [svg zu png java – SVG in Bild konvertieren mit Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-svg-to-image/)

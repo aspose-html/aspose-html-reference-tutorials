@@ -301,6 +301,6 @@ La console affiche à la fois l'extraction simple et le détail
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Use XPath in Java – Read HTML and Extract Text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-- [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Extract text from HTML with Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
+- [How to Use XPath in Java – Read HTML and Extract Text](/html/fr/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [How to Parse HTML in Java – Extract Text from HTML Articles](/html/fr/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Extract text from HTML with Java – Complete Step‑by‑Step Guide](/html/fr/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)

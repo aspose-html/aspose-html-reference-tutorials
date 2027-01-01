@@ -241,6 +241,6 @@ public override Stream HandleResource(ResourceInfo info)
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [как использовать обработчик в Aspose.HTML – загрузка HTML, сохранение в ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-- [Как упаковать HTML в ZIP на C# – экспорт веб‑страницы в ZIP с Aspose.HTML](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
-- [Как сохранить HTML в C# – пользовательские обработчики ресурсов и ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [как использовать обработчик в Aspose.HTML – загрузка HTML, сохранение в ZIP](/html/ru/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [Как упаковать HTML в ZIP на C# – экспорт веб‑страницы в ZIP с Aspose.HTML](/html/ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
+- [Как сохранить HTML в C# – пользовательские обработчики ресурсов и ZIP](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-29
 description: Сохранить HTML в ZIP с помощью Aspose.HTML на C#. Узнайте, как извлекать
   изображения из HTML и эффективно преобразовывать HTML в ZIP.
-draft: false
 keywords:
 - save html to zip
 - extract images from html
@@ -256,6 +256,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Сохранить HTML как ZIP – Полный C#‑урок](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Сохранить HTML в ZIP на C# – Полный пример в памяти](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [Как заархивировать HTML в C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Сохранить HTML как ZIP – Полный C#‑урок](/html/ru/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Сохранить HTML в ZIP на C# – Полный пример в памяти](/html/ru/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Как заархивировать HTML в C# – Save HTML to Zip](/html/ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

@@ -274,6 +274,6 @@ A: 當然可以。將 `input_path` 換成 URL 字串，Aspose.HTML 會即時下�
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [使用 .NET 的 Aspose.HTML 將 HTML 轉換為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [如何使用 Aspose.HTML 為 HTML‑to‑PDF（Java）設定字型](/html/english/java/configuring-environment/configure-fonts/)
-- [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [使用 .NET 的 Aspose.HTML 將 HTML 轉換為 PDF](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML 為 HTML‑to‑PDF（Java）設定字型](/html/zh-hant/java/configuring-environment/configure-fonts/)
+- [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/zh-hant/java/configuring-environment/set-user-style-sheet/)

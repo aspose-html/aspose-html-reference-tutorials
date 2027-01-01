@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Konversi HTML ke Markdown dengan Python, mengekstrak tautan dari HTML,
   dan menyimpan HTML sebagai Markdown. Pelajari cara mengonversi HTML langkah demi
   langkah.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -252,6 +252,6 @@ Selamat mengonversi!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Mengonversi HTML ke Markdown di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Mengonversi HTML ke Markdown di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Cara Mengatur Offset Saat Mengonversi HTML ke Markdown di Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Mengonversi HTML ke Markdown di .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Mengonversi HTML ke Markdown di Aspose.HTML untuk Java](/html/id/java/saving-html-documents/convert-html-to-markdown/)
+- [Cara Mengatur Offset Saat Mengonversi HTML ke Markdown di Java](/html/id/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)

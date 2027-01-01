@@ -243,6 +243,6 @@ java -cp ".:path/to/aspose-html.jar" ParallelConversion
 
 ## Связанные руководства
 
-- [Как использовать Aspose.HTML для настройки шрифтов при преобразовании HTML в PDF на Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Как установить тайм‑аут — управление сетевым тайм‑аутом в Aspose.HTML для Java](/html/english/java/message-handling-networking/network-timeout/)
-- [Как конвертировать HTML в PDF на Java — используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Как использовать Aspose.HTML для настройки шрифтов при преобразовании HTML в PDF на Java](/html/ru/java/configuring-environment/configure-fonts/)
+- [Как установить тайм‑аут — управление сетевым тайм‑аутом в Aspose.HTML для Java](/html/ru/java/message-handling-networking/network-timeout/)
+- [Как конвертировать HTML в PDF на Java — используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)

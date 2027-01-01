@@ -245,6 +245,6 @@ Neváhejte experimentovat s různými rodinami, velikostmi a kombinacemi stylů.
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/cs/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/cs/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [convert docx to png – create zip archive c# tutorial](/html/cs/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

@@ -189,6 +189,6 @@ Chúc lập trình vui vẻ!
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Create HTML and Add CSS Style Element – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [How to Create HTML and Add CSS Style Element – Step‑by‑Step Guide](/html/vi/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/vi/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/vi/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)

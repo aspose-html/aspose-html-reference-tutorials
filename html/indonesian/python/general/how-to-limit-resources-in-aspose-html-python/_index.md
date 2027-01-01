@@ -193,6 +193,6 @@ Dalam tutorial ini kami membahas **bagaimana cara membatasi sumber daya** saat m
 
 ## What’s Next?
 
-- [Cara Mengatur Timeout – Mengelola Timeout Jaringan di Aspose.HTML untuk Java](/html/english/java/message-handling-networking/network-timeout/)
-- [Cara Mengatur Timeout di Layanan Runtime Aspose.HTML untuk Java](/html/english/java/configuring-environment/configure-runtime-service/)
-- [Cara Mengatur Charset di Aspose.HTML untuk Java](/html/english/java/configuring-environment/set-character-set/)
+- [Cara Mengatur Timeout – Mengelola Timeout Jaringan di Aspose.HTML untuk Java](/html/id/java/message-handling-networking/network-timeout/)
+- [Cara Mengatur Timeout di Layanan Runtime Aspose.HTML untuk Java](/html/id/java/configuring-environment/configure-runtime-service/)
+- [Cara Mengatur Charset di Aspose.HTML untuk Java](/html/id/java/configuring-environment/set-character-set/)

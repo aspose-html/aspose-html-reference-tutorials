@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Aprenda como converter html para pdf java usando um fixed thread pool.
   Este guia mostra código passo a passo para gerar PDF a partir de HTML, processar
   arquivos em paralelo e otimizar o desempenho com Aspose.HTML.
-draft: false
 keywords:
 - html to pdf java
 - fixed thread pool java

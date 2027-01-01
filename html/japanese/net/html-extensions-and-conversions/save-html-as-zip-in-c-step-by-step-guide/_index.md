@@ -306,6 +306,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [HTML を ZIP として保存 – 完全な C# チュートリアル](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [C# で HTML を保存する方法 – カスタム リソース ハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [C# で文字列から HTML を作成 – カスタム リソース ハンドラ ガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [HTML を ZIP として保存 – 完全な C# チュートリアル](/html/ja/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [C# で HTML を保存する方法 – カスタム リソース ハンドラを使用した完全ガイド](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [C# で文字列から HTML を作成 – カスタム リソース ハンドラ ガイド](/html/ja/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

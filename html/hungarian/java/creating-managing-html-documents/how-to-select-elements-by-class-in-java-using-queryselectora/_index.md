@@ -238,6 +238,6 @@ Ezután fedezd fel a kapcsolódó témákat, mint a **dinamikus tartalom feldolg
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan kérdezzünk le HTML-t Java-ban – Elek kiválasztása, szűrés attribútum szerint, és szöveg lekérése](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [NodeList iterálása Java-ban – HTML beolvasása és kép src lekérése](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [HTML dokumentumok betöltése fájlból Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Hogyan kérdezzünk le HTML-t Java-ban – Elek kiválasztása, szűrés attribútum szerint, és szöveg lekérése](/html/hu/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [NodeList iterálása Java-ban – HTML beolvasása és kép src lekérése](/html/hu/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [HTML dokumentumok betöltése fájlból Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/load-html-documents-from-file/)

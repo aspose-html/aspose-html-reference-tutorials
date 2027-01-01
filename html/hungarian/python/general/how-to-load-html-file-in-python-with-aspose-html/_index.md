@@ -188,6 +188,6 @@ Boldog kódolást!
 
 ## Mit érdemes még megtanulni?
 
-- [HTML konvertálása PDF-be az Aspose.HTML segítségével – Teljes manipulációs útmutató](/html/english/)
-- [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [HTML konvertálása PDF-be Java-ban – Az Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML konvertálása PDF-be az Aspose.HTML segítségével – Teljes manipulációs útmutató](/html/hu/)
+- [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [HTML konvertálása PDF-be Java-ban – Az Aspose.HTML for Java használata](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)

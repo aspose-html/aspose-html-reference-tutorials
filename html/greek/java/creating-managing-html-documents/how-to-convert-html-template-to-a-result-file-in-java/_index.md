@@ -277,6 +277,6 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Εγγράφου HTML με Java – Λήψη JSON και Δημιουργία Περιεχομένου](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Πώς να Μετατρέψετε HTML σε PDF με Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Μετατροπή HTML σε String χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Δημιουργία Εγγράφου HTML με Java – Λήψη JSON και Δημιουργία Περιεχομένου](/html/el/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Πώς να Μετατρέψετε HTML σε PDF με Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Μετατροπή HTML σε String χρησιμοποιώντας Aspose.HTML για Java](/html/el/java/editing-html-documents/manage-inner-outer-html-properties/)

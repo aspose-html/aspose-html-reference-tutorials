@@ -259,6 +259,6 @@ Depth limit applied: 3
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.HTML for Java에서 메시지 처리 및 네트워킹](/html/english/java/message-handling-networking/)
-- [Aspose.HTML for Java에서 핸들러 추가 방법](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Aspose.HTML for Java에서 데이터 처리 및 스트림 관리](/html/english/java/data-handling-stream-management/)
+- [Aspose.HTML for Java에서 메시지 처리 및 네트워킹](/html/ko/java/message-handling-networking/)
+- [Aspose.HTML for Java에서 핸들러 추가 방법](/html/ko/java/message-handling-networking/custom-message-handler/)
+- [Aspose.HTML for Java에서 데이터 처리 및 스트림 관리](/html/ko/java/data-handling-stream-management/)

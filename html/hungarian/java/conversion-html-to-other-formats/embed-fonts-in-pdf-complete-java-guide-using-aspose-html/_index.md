@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Betűkészletek beágyazása PDF-be az Aspose HTML‑PDF konvertálás Java‑ban
   történő végrehajtása közben. Ismerje meg a Java HTML‑PDF konverziót PDF/A‑2b megfelelőséggel
   és betűkészlet‑beágyazással.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf
@@ -216,6 +216,6 @@ Ugyanez a **aspose convert html to pdf** logika érvényes; a betűtípusok beá
 
 ## Kapcsolódó útmutatók
 
-- [Hogyan használja az Aspose.HTML‑t a betűtípusok konfigurálásához HTML‑to‑PDF Java esetén](/html/english/java/configuring-environment/configure-fonts/)
-- [Hogyan konvertáljon HTML‑t PDF‑re Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hogyan ágyazzon be betűtípusokat EPUB‑ról PDF‑re konvertáláskor Java‑ban](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Hogyan használja az Aspose.HTML‑t a betűtípusok konfigurálásához HTML‑to‑PDF Java esetén](/html/hu/java/configuring-environment/configure-fonts/)
+- [Hogyan konvertáljon HTML‑t PDF‑re Java‑ban – Az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hogyan ágyazzon be betűtípusokat EPUB‑ról PDF‑re konvertáláskor Java‑ban](/html/hu/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

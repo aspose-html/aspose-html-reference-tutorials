@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Πώς να λάβετε CSS σε Java χρησιμοποιώντας ένα μικρό παράδειγμα. Μάθετε
   πώς να φορτώνετε ένα έγγραφο HTML, να επιλέγετε στοιχείο κατά ID, να παίρνετε το
   χαρακτηριστικό style του στοιχείου και να ανακτάτε το υπολογισμένο στυλ.
-draft: false
 keywords:
 - how to get css
 - select element by id
@@ -251,6 +251,6 @@ public class CssInspector {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [επιλογή στοιχείου με κλάση σε Java – Πλήρης Οδηγός](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Πώς να Προσθέσετε CSS – Inline CSS σε HTML Έγγραφα με Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Πώς να Επεξεργαστείτε CSS - Προχωρημένη Εξωτερική Επεξεργασία CSS με Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [επιλογή στοιχείου με κλάση σε Java – Πλήρης Οδηγός](/html/el/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Πώς να Προσθέσετε CSS – Inline CSS σε HTML Έγγραφα με Aspose.HTML for Java](/html/el/java/editing-html-documents/add-inline-css-html-documents/)
+- [Πώς να Επεξεργαστείτε CSS - Προχωρημένη Εξωτερική Επεξεργασία CSS με Aspose.HTML for Java](/html/el/java/editing-html-documents/advanced-external-css-editing/)

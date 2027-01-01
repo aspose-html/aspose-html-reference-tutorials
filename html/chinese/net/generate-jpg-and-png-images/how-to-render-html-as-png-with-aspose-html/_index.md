@@ -251,6 +251,6 @@ namespace HtmlToPngDemo
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 的其他功能或探索替代实现方式，每篇都包含完整的代码示例和逐步说明。
 
-- [如何使用 Aspose 完整指南将 HTML 渲染为 PNG](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Aspose 渲染 HTML 为 PNG 的逐步指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [在 C# 中保存 HTML 的完整指南（使用自定义资源处理器）](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [如何使用 Aspose 完整指南将 HTML 渲染为 PNG](/html/zh/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose 渲染 HTML 为 PNG 的逐步指南](/html/zh/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [在 C# 中保存 HTML 的完整指南（使用自定义资源处理器）](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

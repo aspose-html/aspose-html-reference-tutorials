@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Ví dụ top-level await hiển thị await delay trong JavaScript, lớp tăng
   bộ đếm và các trường công khai của lớp trong JavaScript trong một bản demo trực
   tiếp.
-draft: false
 keywords:
 - top level await example
 - await delay javascript

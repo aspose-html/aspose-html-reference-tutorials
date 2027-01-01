@@ -257,6 +257,6 @@ python convert.py
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 자료에는 완전한 동작 코드 예제와 단계별 설명이 포함돼 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.HTML을 사용한 HTML → PDF 변환 전체 조작 가이드](/html/english/)
-- [Aspose.HTML for Java로 HTML에서 PDF 만들기 – 샌드박스](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Java에서 HTML → PDF 변환 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML을 사용한 HTML → PDF 변환 전체 조작 가이드](/html/ko/)
+- [Aspose.HTML for Java로 HTML에서 PDF 만들기 – 샌드박스](/html/ko/java/configuring-environment/implement-sandboxing/)
+- [Java에서 HTML → PDF 변환 방법 – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)

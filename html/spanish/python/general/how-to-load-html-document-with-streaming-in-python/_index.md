@@ -225,6 +225,6 @@ Estos tres pasos te proporcionan un patrón robusto para procesar **large HTML f
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cargar documento HTML Java – Guía completa con XPath y CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Cargar HTML usando URL en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Cómo habilitar JavaScript en Aspose HTML – Cargar HTML y obtener texto](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Cargar documento HTML Java – Guía completa con XPath y CSS](/html/es/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Cargar HTML usando URL en .NET con Aspose.HTML](/html/es/net/html-document-manipulation/load-html-using-url/)
+- [Cómo habilitar JavaScript en Aspose HTML – Cargar HTML y obtener texto](/html/es/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

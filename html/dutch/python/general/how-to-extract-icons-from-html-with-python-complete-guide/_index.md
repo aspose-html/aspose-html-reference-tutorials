@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Hoe iconen uit een HTML‑bestand te extraheren met Python. Leer een HTML‑bestand
   te lezen met Python, een HTML‑document te parseren en het href‑attribuut te extraheren
   om favicon‑URL’s te verkrijgen.
-draft: false
 keywords:
 - how to extract icons
 - read html file python
@@ -243,6 +243,6 @@ Voel je vrij om te experimenteren, en als je tegen eigenaardigheden aanloopt, la
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML te queryen in Java – Complete tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Hoe de HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [HTML‑document opslaan naar bestand in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Hoe HTML te queryen in Java – Complete tutorial](/html/nl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Hoe de HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/nl/java/editing-html-documents/edit-html-document-tree/)
+- [HTML‑document opslaan naar bestand in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/save-html-to-file/)

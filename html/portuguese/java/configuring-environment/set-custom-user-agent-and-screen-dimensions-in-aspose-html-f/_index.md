@@ -179,6 +179,6 @@ Feliz codificação!
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [High DPI Rendering in Java – Capture Webpage Screenshots with Custom User Agent](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [How to Load HTML, Set Device DPI & Read Background Color](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [High DPI Rendering in Java – Capture Webpage Screenshots with Custom User Agent](/html/pt/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [How to Load HTML, Set Device DPI & Read Background Color](/html/pt/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/pt/java/configuring-environment/setup-network-service/)

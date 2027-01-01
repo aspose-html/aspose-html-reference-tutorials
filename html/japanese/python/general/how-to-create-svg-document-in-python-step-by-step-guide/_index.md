@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: PythonでSVGドキュメントをすばやく作成する。SVGの作成方法、SVG画像のエクスポート、SVGファイルの保存を、明確で実行可能な例とともに学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,6 +222,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは本ガイドで示した手法に基づく、密接に関連するトピックを扱っています。各リソースは完全なコード例とステップバイステップの解説を含み、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.HTML for Java で SVG ドキュメントを作成および管理する方法](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Aspose.HTML for Java で SVG ドキュメントを保存する方法](/html/english/java/saving-html-documents/save-svg-document/)
-- [SVG の変換方法 – Aspose HTML コンバータを使用した完全ガイド](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
+- [Aspose.HTML for Java で SVG ドキュメントを作成および管理する方法](/html/ja/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Aspose.HTML for Java で SVG ドキュメントを保存する方法](/html/ja/java/saving-html-documents/save-svg-document/)
+- [SVG の変換方法 – Aspose HTML コンバータを使用した完全ガイド](/html/ja/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)

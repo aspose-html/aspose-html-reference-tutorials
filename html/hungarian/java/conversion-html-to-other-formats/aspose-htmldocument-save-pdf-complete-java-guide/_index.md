@@ -253,6 +253,6 @@ Ha elakadsz, hagyj megjegyzést alább, vagy nézd meg a hivatalos Aspose.HTML f
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML dokumentum mentése Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/save-html-document/)
-- [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑tól PDF‑ig Java‑ban](/html/english/java/configuring-environment/configure-fonts/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML dokumentum mentése Aspose.HTML for Java‑ban](/html/hu/java/saving-html-documents/save-html-document/)
+- [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑tól PDF‑ig Java‑ban](/html/hu/java/configuring-environment/configure-fonts/)

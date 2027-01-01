@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Tanulja meg, hogyan engedélyezheti a ClearType-ot a .NET-ben, és hogyan
   állíthatja be a simítási módot az élesebb szöveg és a simább grafika érdekében.
   Kövesse ezt a lépésről‑lépésre útmutatót a teljes kóddal.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode
@@ -207,6 +207,6 @@ Az alábbiakban egy önálló WinForms projektkódrészletet találsz, amelyet b
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan engedélyezzük az antialiasing-et C#‑ban – Simított élek](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [Hogyan engedélyezzük az antialiasing-et DOCX PNG/JPG konvertálásakor](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [HTML PNG‑ként való renderelése – Teljes C# útmutató](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hogyan engedélyezzük az antialiasing-et C#‑ban – Simított élek](/html/hu/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [Hogyan engedélyezzük az antialiasing-et DOCX PNG/JPG konvertálásakor](/html/hu/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [HTML PNG‑ként való renderelése – Teljes C# útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

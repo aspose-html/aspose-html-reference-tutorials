@@ -291,4 +291,4 @@ Jika Anda mengalami kendala atau memiliki ide untuk peningkatan lebih lanjut—m
 
 - [Panduan Konversi Batch Convert Html ke Png](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Panduan Lengkap Convert Html ke Webp dengan Java dan Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [Panduan Convert Html ke Pdf di Java dengan Thread Pool Tetap Paralel](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Panduan Convert Html ke Pdf di Java dengan Thread Pool Tetap Paralel

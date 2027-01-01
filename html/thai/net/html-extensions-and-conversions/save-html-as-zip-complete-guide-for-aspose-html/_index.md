@@ -209,6 +209,6 @@ class Program
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีบีบอัด HTML ใน C# – บันทึก HTML เป็น Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [บันทึก HTML เป็น ZIP – คอร์ส C# ฉบับสมบูรณ์](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [บันทึก HTML เป็น ZIP ใน C# – ตัวอย่าง In‑Memory ฉบับสมบูรณ์](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [วิธีบีบอัด HTML ใน C# – บันทึก HTML เป็น Zip](/html/th/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [บันทึก HTML เป็น ZIP – คอร์ส C# ฉบับสมบูรณ์](/html/th/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [บันทึก HTML เป็น ZIP ใน C# – ตัวอย่าง In‑Memory ฉบับสมบูรณ์](/html/th/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

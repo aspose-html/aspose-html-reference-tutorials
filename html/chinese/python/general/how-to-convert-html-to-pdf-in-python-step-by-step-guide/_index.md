@@ -264,6 +264,6 @@ asyncio.run(async_convert())
 
 以下教程与本指南紧密相关，能够在此基础上进一步扩展技巧。每篇资源都提供完整可运行的代码示例以及逐步解释，帮助你掌握更多 API 功能并探索替代实现方式。
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/zh/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/zh/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Create PDF from HTML – C# Step‑by‑Step Guide](/html/zh/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

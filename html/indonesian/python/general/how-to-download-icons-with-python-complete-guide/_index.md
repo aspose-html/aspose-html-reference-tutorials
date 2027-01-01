@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Pelajari cara mengunduh ikon menggunakan Python. Kami juga akan membahas
   cara mengekstrak favicon, membaca dokumen HTML dengan Python, dan menulis file biner
   dengan Python dalam satu tutorial.
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon
@@ -238,6 +238,6 @@ Ada pertanyaan atau ingin berbagi kasus penggunaan menarik? Tinggalkan komentar 
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cara Mengonversi HTML ke JPEG Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/editing-html-documents/edit-html-document-tree/)
+- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cara Mengonversi HTML ke JPEG Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

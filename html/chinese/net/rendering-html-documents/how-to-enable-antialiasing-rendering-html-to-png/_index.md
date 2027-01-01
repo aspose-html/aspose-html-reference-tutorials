@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: 了解如何在使用 Aspose HTML 将 HTML 渲染为 PNG 时启用抗锯齿。本指南还涵盖将 HTML 转换为图像以及将 HTML
   保存为 PNG。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -200,6 +200,6 @@ public static void SaveHtmlAsPng(string html, string outputPath, bool antialias 
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行深入。每个资源均包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [.NET 中使用 Aspose.HTML 将 HTML 渲染为 PNG](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/zh/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/zh/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [.NET 中使用 Aspose.HTML 将 HTML 渲染为 PNG](/html/zh/net/rendering-html-documents/render-html-as-png/)

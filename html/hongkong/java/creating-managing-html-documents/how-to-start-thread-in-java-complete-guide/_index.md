@@ -230,6 +230,6 @@ Worker-2: 2567
 
 以下教學與本指南的技巧密切相關，能進一步深化你的能力。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [固定執行緒池 Java – 使用 ExecutorService 並行 HTML 清理](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [如何使用 Aspose.HTML for Java 編輯 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [如何將 HTML 轉換為 PDF Java – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [固定執行緒池 Java – 使用 ExecutorService 並行 HTML 清理](/html/zh-hant/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [如何使用 Aspose.HTML for Java 編輯 HTML](/html/zh-hant/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [如何將 HTML 轉換為 PDF Java – 使用 Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)

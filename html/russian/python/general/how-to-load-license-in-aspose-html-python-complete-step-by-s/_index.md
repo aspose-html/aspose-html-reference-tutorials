@@ -233,6 +233,6 @@ License validation error: System.IO.FileNotFoundException: Could not find file '
 
 ## Связанные руководства
 
-- [Применить лицензирование по метрам в .NET с Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Загрузить HTML по URL в .NET с Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Как отрендерить HTML в PNG с Aspose – Полное руководство](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Применить лицензирование по метрам в .NET с Aspose.HTML](/html/ru/net/licensing-and-initialization/apply-metered-license/)
+- [Загрузить HTML по URL в .NET с Aspose.HTML](/html/ru/net/html-document-manipulation/load-html-using-url/)
+- [Как отрендерить HTML в PNG с Aspose – Полное руководство](/html/ru/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

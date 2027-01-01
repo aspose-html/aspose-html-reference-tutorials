@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: 如何使用 Python 从 HTML 文件中提取图标。学习读取 HTML 文件（Python），解析 HTML 文档，并提取 href 属性以获取
   favicon URL。
-draft: false
 keywords:
 - how to extract icons
 - read html file python
@@ -240,6 +240,6 @@ Favicon URL: https://example.com/assets/apple-touch-icon.png
 
 以下教程与本指南紧密相关，能够帮助你进一步掌握相关 API 功能并探索替代实现方式：
 
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [How to Query HTML in Java – Complete Tutorial](/html/zh/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/zh/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/zh/java/saving-html-documents/save-html-to-file/)

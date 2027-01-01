@@ -191,6 +191,6 @@ public class XPathQuery {
 
 以下教程涵蓋與本指南技術緊密相關的主題，並在此基礎上進一步延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [載入 HTML 文件 Java – 完整指南，包含 XPath 與 CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [遍歷 NodeList Java – 讀取 HTML 並取得圖像 src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [如何在 Java 中使用 XPath – 讀取 HTML 並提取文字](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [載入 HTML 文件 Java – 完整指南，包含 XPath 與 CSS](/html/zh-hant/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [遍歷 NodeList Java – 讀取 HTML 並取得圖像 src](/html/zh-hant/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [如何在 Java 中使用 XPath – 讀取 HTML 並提取文字](/html/zh-hant/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

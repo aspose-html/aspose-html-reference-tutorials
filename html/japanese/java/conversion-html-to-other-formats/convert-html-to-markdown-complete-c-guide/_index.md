@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: Html to markdown c# 変換ガイドでは、HTML ドキュメントの読み込み、frontmatter の追加、そして .NET
   の Aspose.HTML を使用してクリーンな markdown を保存する方法を示します。
-draft: false
 keywords:
 - html to markdown c#
 - how to add frontmatter

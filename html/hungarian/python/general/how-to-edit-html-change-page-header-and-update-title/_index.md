@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Hogyan szerkeszd gyorsan a HTML-t az elem azonosítója alapján, hogy megváltoztasd
   az oldal fejléce, frissítsd a HTML címet, és módosítsd a HTML szöveget. Kövesd ezt
   a lépésről‑lépésre útmutatót.
-draft: false
 keywords:
 - how to edit html
 - change page header
@@ -287,6 +287,6 @@ Próbáld ki, finomítsd a paramétereket, és hagyd, hogy az automatizálás v�
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan szerkesszük a HTML‑dokumentum fát Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Hogyan szerkesszük a HTML‑t Aspose.HTML for Java‑val](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Hogyan adjunk hozzá CSS‑t – Inline CSS‑t HTML‑dokumentumokhoz Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hogyan szerkesszük a HTML‑dokumentum fát Aspose.HTML for Java‑ban](/html/hu/java/editing-html-documents/edit-html-document-tree/)
+- [Hogyan szerkesszük a HTML‑t Aspose.HTML for Java‑val](/html/hu/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Hogyan adjunk hozzá CSS‑t – Inline CSS‑t HTML‑dokumentumokhoz Aspose.HTML for Java‑ban](/html/hu/java/editing-html-documents/add-inline-css-html-documents/)

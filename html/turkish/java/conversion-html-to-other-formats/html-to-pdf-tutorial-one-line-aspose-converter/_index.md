@@ -235,6 +235,6 @@ Kodlamaktan keyif alın ve PDF'leriniz her zaman HTML'niz kadar pürüzsüz gör
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Java'da HTML'den PDF'ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Java'da HTML'den PDF'ye Dönüştürme – Aspose.HTML'de Ortamı Yapılandırma](/html/english/java/configuring-environment/)
-- [HTML'den PDF'ye Dönüştürme – Aspose.HTML for Java'da Web İsteği Çalıştırma](/html/english/java/message-handling-networking/web-request-execution/)
+- [Java'da HTML'den PDF'ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Java'da HTML'den PDF'ye Dönüştürme – Aspose.HTML'de Ortamı Yapılandırma](/html/tr/java/configuring-environment/)
+- [HTML'den PDF'ye Dönüştürme – Aspose.HTML for Java'da Web İsteği Çalıştırma](/html/tr/java/message-handling-networking/web-request-execution/)

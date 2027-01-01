@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: 快速将 HTML 生成 Markdown。学习如何在 Python 中将 HTML 转换为 Markdown，导出 HTML 为 Markdown
   并处理边缘情况。
-draft: false
 keywords:
 - create markdown from html
 - convert html to markdown
@@ -301,6 +301,6 @@ html = load_html(input_html).encode("utf-8", errors="ignore").decode()
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown 转 HTML（Java）——使用 Aspose.HTML 进行转换](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/zh/java/saving-html-documents/convert-html-to-markdown/)
+- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/zh/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown 转 HTML（Java）——使用 Aspose.HTML 进行转换](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html/)

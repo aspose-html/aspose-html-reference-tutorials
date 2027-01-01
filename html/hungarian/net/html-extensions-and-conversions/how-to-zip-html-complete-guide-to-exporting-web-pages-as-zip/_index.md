@@ -268,6 +268,6 @@ Nyugodtan kísérletezz, igazítsd a `ZipResourceHandler`‑t a saját névadás
 
 ## Kapcsolódó oktatóanyagok
 
-- [HTML ZIP‑elése C#‑ban – HTML mentése ZIP‑be](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML mentése ZIP‑ként – Teljes C# oktatóanyag](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [HTML mentése ZIP‑be C#‑ban – Teljes memóriában futó példa](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [HTML ZIP‑elése C#‑ban – HTML mentése ZIP‑be](/html/hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML mentése ZIP‑ként – Teljes C# oktatóanyag](/html/hu/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [HTML mentése ZIP‑be C#‑ban – Teljes memóriában futó példa](/html/hu/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

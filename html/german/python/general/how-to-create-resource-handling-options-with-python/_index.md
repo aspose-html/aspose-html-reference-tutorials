@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: Erfahren Sie, wie Sie Optionen zur Ressourcenverwaltung erstellen und
   die maximale Verarbeitungstiefe für das Speichern von Markdown in Python festlegen.
   Folgen Sie einer Schritt‑für‑Schritt‑Anleitung.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -178,6 +178,6 @@ Passen Sie die Code‑Snippets gern an Ihren eigenen Workflow an und teilen Sie 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [How to Zip HTML in C# – Custom Resource Handler Tutorial](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
-- [How to create custom schema handler with Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Zip HTML in C# – Custom Resource Handler Tutorial](/html/de/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
+- [How to create custom schema handler with Aspose.HTML for Java](/html/de/java/custom-schema-message-handling/custom-schema-message-handler/)

@@ -247,6 +247,6 @@ Haben Sie ein kniffliges HTML‑Snippet, das Sie nicht parsen können? Hinterlas
 
 ## Verwandte Tutorials
 
-- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/de/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/de/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

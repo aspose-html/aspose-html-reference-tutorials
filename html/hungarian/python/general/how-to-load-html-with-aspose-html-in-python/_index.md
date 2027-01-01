@@ -267,6 +267,6 @@ Ebben a bemutatóban áttekintettük a **how to load html** használatát a **As
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [How to Parse HTML Java – Load, Query & Count Elements](/html/hu/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/hu/java/editing-html-documents/edit-html-document-tree/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/hu/java/creating-managing-html-documents/handle-document-load-events/)

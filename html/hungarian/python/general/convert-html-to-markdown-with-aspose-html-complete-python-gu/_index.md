@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-27
 description: HTML konvertálása Markdown formátumba az Aspose.HTML segítségével Pythonban.
   Tanulja meg, hogyan engedélyezheti a GitLab‑stílusú Markdown-t, mentheti az HTML-t
   Markdownként, és könnyedén generálhat Markdown-t HTML‑ből.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -260,6 +260,6 @@ Próbáld ki, finomhangold a beállításokat, és hagyd, hogy a könyvtár a r�
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása Markdown-re az Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML konvertálása Markdown-re .NET‑ben az Aspose.HTML‑al](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown HTML-re Java - Konvertálás az Aspose.HTML‑el](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML konvertálása Markdown-re az Aspose.HTML for Java‑ban](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML konvertálása Markdown-re .NET‑ben az Aspose.HTML‑al](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown HTML-re Java - Konvertálás az Aspose.HTML‑el](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)

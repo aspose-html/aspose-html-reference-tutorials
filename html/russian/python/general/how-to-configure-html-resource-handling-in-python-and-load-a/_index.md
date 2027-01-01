@@ -184,6 +184,6 @@ Happy coding!
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы реализации в ваших проектах.
 
-- [Как отобразить HTML – Полное руководство с пользовательским обработчиком ресурсов](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Создание HTML‑документа с Aspose.HTML – Пошаговое руководство](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [Создание HTML из строки в C# – Руководство по пользовательскому обработчику ресурсов](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Как отобразить HTML – Полное руководство с пользовательским обработчиком ресурсов](/html/ru/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Создание HTML‑документа с Aspose.HTML – Пошаговое руководство](/html/ru/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Создание HTML из строки в C# – Руководство по пользовательскому обработчику ресурсов](/html/ru/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

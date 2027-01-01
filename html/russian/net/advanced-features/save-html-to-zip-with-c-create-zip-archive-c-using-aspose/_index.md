@@ -319,6 +319,6 @@ var entry = _zip.CreateEntry($"assets/{info.ResourceName}");
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Сохранить HTML как ZIP – Полный C# учебник](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Сохранить HTML в ZIP в C# – Полный пример в памяти](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Сохранить HTML как ZIP – Полный C# учебник](/html/ru/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Сохранить HTML в ZIP в C# – Полный пример в памяти](/html/ru/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

@@ -295,6 +295,6 @@ namespace HtmlToPdfDemo
 
 ## संबंधित ट्यूटोरियल
 
-- [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [स्टाइल्ड टेक्स्ट के साथ HTML डॉक्यूमेंट बनाएं और PDF में एक्सपोर्ट करें – पूर्ण गाइड](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनीपुलेशन गाइड](/html/english/)
+- [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [स्टाइल्ड टेक्स्ट के साथ HTML डॉक्यूमेंट बनाएं और PDF में एक्सपोर्ट करें – पूर्ण गाइड](/html/hi/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनीपुलेशन गाइड](/html/hi/)

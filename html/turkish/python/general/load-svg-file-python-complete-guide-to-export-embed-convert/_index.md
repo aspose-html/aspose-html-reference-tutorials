@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Python'da SVG dosyasını hızlıca yükleyin ve HTML'den SVG dışa aktarmayı,
   HTML'ye SVG gömmeyi, HTML'yi SVG'ye dönüştürmeyi ve Aspose ile Python'da SVG'yi
   PNG'ye dönüştürmeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -236,6 +236,6 @@ Paylaşmak istediğiniz bir farklılık ya da takıldığınız bir nokta var m�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.HTML ile .NET'te SVG'yi Görüntüye Dönüştür](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Aspose.HTML ile .NET'te SVG'yi PDF'ye Dönüştür](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Aspose.HTML ile .NET'te SVG'yi XPS'ye Dönüştür](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
+- [Aspose.HTML ile .NET'te SVG'yi Görüntüye Dönüştür](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Aspose.HTML ile .NET'te SVG'yi PDF'ye Dönüştür](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML ile .NET'te SVG'yi XPS'ye Dönüştür](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-xps/)

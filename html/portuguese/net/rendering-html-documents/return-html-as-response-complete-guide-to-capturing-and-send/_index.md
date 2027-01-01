@@ -238,6 +238,6 @@ Feliz codificação, e sinta‑se à vontade para deixar um comentário se encon
 
 ## Tutoriais Relacionados
 
-- [Como usar Aspose para renderizar HTML em PNG – Guia passo a passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Como renderizar HTML em PNG com Aspose – Guia completo](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Manipulação de Dados e Gerenciamento de Streams no Aspose.HTML para Java](/html/english/java/data-handling-stream-management/)
+- [Como usar Aspose para renderizar HTML em PNG – Guia passo a passo](/html/pt/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Como renderizar HTML em PNG com Aspose – Guia completo](/html/pt/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Manipulação de Dados e Gerenciamento de Streams no Aspose.HTML para Java](/html/pt/java/data-handling-stream-management/)

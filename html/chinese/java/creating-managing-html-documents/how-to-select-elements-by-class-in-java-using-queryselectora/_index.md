@@ -235,6 +235,6 @@ External link: https://openai.com
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Java 中查询 HTML – 选择元素、按属性过滤并获取文本](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [遍历 NodeList Java – 读取 HTML 并获取 Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [如何在 Java 中查询 HTML – 选择元素、按属性过滤并获取文本](/html/zh/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [遍历 NodeList Java – 读取 HTML 并获取 Image src](/html/zh/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/zh/java/creating-managing-html-documents/load-html-documents-from-file/)

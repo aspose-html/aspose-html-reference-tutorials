@@ -262,6 +262,6 @@ Nu när du har bemästrat hur man **create PNG from HTML**, kanske du vill utfor
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Hur man renderar HTML som PNG – Komplett C#‑guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Skapa PNG från HTML – Fullständig C#‑renderingsguide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/sv/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Hur man renderar HTML som PNG – Komplett C#‑guide](/html/sv/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Skapa PNG från HTML – Fullständig C#‑renderingsguide](/html/sv/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

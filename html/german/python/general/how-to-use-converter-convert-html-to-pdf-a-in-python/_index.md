@@ -238,6 +238,6 @@ Fühlen Sie sich frei zu experimentieren – ändern Sie das Konformitätslevel,
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML mit Aspose.HTML in PDF konvertieren – Vollständiger Manipulationsleitfaden](/html/english/)
-- [Wie man HTML in PDF mit Java konvertiert – Verwendung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Wie man Aspose.HTML verwendet, um Schriftarten für HTML‑zu‑PDF in Java zu konfigurieren](/html/english/java/configuring-environment/configure-fonts/)
+- [HTML mit Aspose.HTML in PDF konvertieren – Vollständiger Manipulationsleitfaden](/html/de/)
+- [Wie man HTML in PDF mit Java konvertiert – Verwendung von Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Wie man Aspose.HTML verwendet, um Schriftarten für HTML‑zu‑PDF in Java zu konfigurieren](/html/de/java/configuring-environment/configure-fonts/)

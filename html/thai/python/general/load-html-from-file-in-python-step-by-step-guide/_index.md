@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: โหลด HTML จากไฟล์ใน Python อย่างรวดเร็ว เรียนรู้วิธีอ่านไฟล์ HTML ด้วย
   Python, โหลด HTML จาก URL, และสร้าง htmldocument จากสตริงในบทเรียนเดียว
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -196,6 +196,6 @@ print("String heading:", string_doc.find("h2").text)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [โหลดเอกสาร HTML จาก URL ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [โหลดเอกสาร HTML จากสตรีมด้วย Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [บันทึกเอกสาร HTML ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [โหลดเอกสาร HTML จาก URL ใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [โหลดเอกสาร HTML จากสตรีมด้วย Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [บันทึกเอกสาร HTML ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/th/java/saving-html-documents/save-html-to-file/)

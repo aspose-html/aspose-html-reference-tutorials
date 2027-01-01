@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: Naučte se, jak vytvořit možnosti zpracování zdrojů a jak nastavit maximální
   hloubku zpracování při ukládání Markdownu v Pythonu. Postupujte podle krok‑za‑krokem
   průvodce.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -178,6 +178,6 @@ Neváhejte přizpůsobit ukázkové kódy svému vlastnímu workflow a sdílet s
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Jak zkomprimovat HTML v C# – Tutoriál pro vlastní správce zdrojů](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
-- [Jak vytvořit vlastní správce schématu s Aspose.HTML pro Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
+- [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Jak zkomprimovat HTML v C# – Tutoriál pro vlastní správce zdrojů](/html/cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
+- [Jak vytvořit vlastní správce schématu s Aspose.HTML pro Java](/html/cs/java/custom-schema-message-handling/custom-schema-message-handler/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: 使用 Python 為 HTML 標題添加前綴。學習如何選取多個標題、修改 HTML 標題文字，並高效儲存已修改的 HTML。
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings
@@ -257,6 +257,6 @@ for html_path in source_dir.glob("*.html"):
 
 以下教學涵蓋與本指南技術密切相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose.HTML for Java 編輯 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [如何在 Aspose.HTML for Java 中添加 CSS – 內嵌 CSS 到 HTML 文件](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [如何在 Java 中查詢 HTML – 完整教學](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [如何使用 Aspose.HTML for Java 編輯 HTML](/html/zh-hant/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [如何在 Aspose.HTML for Java 中添加 CSS – 內嵌 CSS 到 HTML 文件](/html/zh-hant/java/editing-html-documents/add-inline-css-html-documents/)
+- [如何在 Java 中查詢 HTML – 完整教學](/html/zh-hant/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

@@ -259,6 +259,6 @@ Got questions or a tricky CSP scenario? Drop a comment below, and let’s troubl
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Java için Aspose.HTML’de HTML’den PDF Oluşturma – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Java için Aspose.HTML’de Boş HTML Belgeleri Oluşturma](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Java için Aspose.HTML’de Dizeden HTML Belgeleri Oluşturma](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Java için Aspose.HTML’de HTML’den PDF Oluşturma – Sandbox](/html/tr/java/configuring-environment/implement-sandboxing/)
+- [Java için Aspose.HTML’de Boş HTML Belgeleri Oluşturma](/html/tr/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Java için Aspose.HTML’de Dizeden HTML Belgeleri Oluşturma](/html/tr/java/creating-managing-html-documents/create-html-documents-from-string/)

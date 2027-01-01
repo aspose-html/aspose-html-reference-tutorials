@@ -294,5 +294,5 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 ## Tutoriales relacionados
 
 - [Convertir HTML a PDF Java – Configuración del entorno en Aspose.HTML](/html/java/configuring-environment/)
-- [Convertir Html a Pdf en Java con guía de pool de hilos fijo paralelo](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Convertir Html a Pdf en Java con guía de pool de hilos fijo paralelo
 - [Crear pool de hilos fijo para conversión paralela de Html a Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

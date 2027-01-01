@@ -246,6 +246,6 @@ A: 完全に動作します。サンドボックスはメモリ上だけで実�
 
 ## 関連チュートリアル
 
-- [HTML to PNG Java - Aspose.HTML を使用した HTML の PNG 変換](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Aspose.HTML for Java を使用した HTML の PNG 変換](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Aspose.HTML メッセージハンドラを使用した Java の HTML to PNG 変換](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML to PNG Java - Aspose.HTML を使用した HTML の PNG 変換](/html/ja/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Aspose.HTML for Java を使用した HTML の PNG 変換](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Aspose.HTML メッセージハンドラを使用した Java の HTML to PNG 変換](/html/ja/java/configuring-environment/use-message-handlers/)

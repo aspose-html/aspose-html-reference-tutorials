@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: เรนเดอร์ HTML เป็น PNG ใน Java อย่างรวดเร็วโดยจำลองอุปกรณ์มือถือ เรียนรู้วิธีตั้งขนาด
   viewport, ตั้ง user agent และแปลง HTML เป็นภาพด้วย Aspose.HTML.
-draft: false
 keywords:
 - render html to png
 - convert html to image

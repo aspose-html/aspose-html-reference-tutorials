@@ -308,5 +308,5 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 ## Hướng dẫn liên quan
 
 - [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/java/configuring-environment/)
-- [Chuyển đổi Html Sang Pdf Trong Java Với Thread Pool Cố Định Song Song](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Chuyển đổi Html Sang Pdf Trong Java Với Thread Pool Cố Định Song Song
 - [Tạo Fixed Thread Pool cho Chuyển đổi Html Sang Pdf Song Song](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

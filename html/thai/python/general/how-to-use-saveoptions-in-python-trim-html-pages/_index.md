@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: เรียนรู้วิธีใช้ SaveOptions เพื่อตัดแต่งหน้า HTML ใน Python คู่มือแบบขั้นตอนนี้ยังอธิบายวิธีโหลดเอกสาร
   HTML และลบทรัพยากรที่ซ้อนกันอย่างมีประสิทธิภาพ
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document
@@ -223,6 +223,6 @@ if __name__ == "__main__":
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [วิธีแปลง HTML เป็น PNG – คู่มือ C# เต็มรูปแบบ](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [วิธีบีบอัด HTML เป็น Zip ใน C# – บันทึก HTML เป็น Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/th/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [วิธีแปลง HTML เป็น PNG – คู่มือ C# เต็มรูปแบบ](/html/th/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [วิธีบีบอัด HTML เป็น Zip ใน C# – บันทึก HTML เป็น Zip](/html/th/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

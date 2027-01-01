@@ -190,6 +190,6 @@ Selanjutnya, jelajahi topik terkait seperti **stream html output** ke penyimpana
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengaktifkan Streaming di Aspose HTML untuk Python – Panduan Lengkap](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
-- [Cara Menggunakan SaveOptions di Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
-- [Cara memuat lisensi di Aspose.HTML Python – Panduan Langkah‑per‑Langkah Lengkap](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Cara Mengaktifkan Streaming di Aspose HTML untuk Python – Panduan Lengkap](/html/id/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
+- [Cara Menggunakan SaveOptions di Aspose.HTML (Python)](/html/id/python/general/how-to-use-saveoptions-in-aspose-html-python/)
+- [Cara memuat lisensi di Aspose.HTML Python – Panduan Langkah‑per‑Langkah Lengkap](/html/id/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)

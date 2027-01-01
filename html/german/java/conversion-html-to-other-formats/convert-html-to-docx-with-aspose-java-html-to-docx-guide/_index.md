@@ -199,6 +199,6 @@ Haben Sie ein kniffliges HTML‑Snippet, das die Rundreise nicht überstanden ha
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man HTML zu PDF in Java konvertiert – mit Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Wie man HTML zu MHTML mit Aspose.HTML für Java konvertiert](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Wie man HTML zu JPEG mit Aspose.HTML für Java konvertiert](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Wie man HTML zu PDF in Java konvertiert – mit Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Wie man HTML zu MHTML mit Aspose.HTML für Java konvertiert](/html/de/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Wie man HTML zu JPEG mit Aspose.HTML für Java konvertiert](/html/de/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

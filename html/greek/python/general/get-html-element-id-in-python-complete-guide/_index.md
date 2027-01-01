@@ -245,6 +245,6 @@ elements = [document.get_element_by_id(i) for i in ids if document.get_element_b
 
 ## Σχετικές Οδηγίες
 
-- [Προσθήκη Στοιχείου στο Body με Aspose.HTML για Java χρησιμοποιώντας DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Πώς να Μετατρέψετε HTML σε JPEG Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Προσθήκη Στοιχείου στο Body με Aspose.HTML για Java χρησιμοποιώντας DOM Mutation Observer](/html/el/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Πώς να Μετατρέψετε HTML σε JPEG Χρησιμοποιώντας Aspose.HTML για Java](/html/el/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

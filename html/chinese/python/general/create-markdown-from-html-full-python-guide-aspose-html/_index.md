@@ -303,6 +303,6 @@ A: 库可处理高达数百兆字节的文档，主要受限于机器内存。�
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索项目中的其他实现方式。
 
-- [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown 转 HTML（Java）— 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/zh/java/saving-html-documents/convert-html-to-markdown/)
+- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/zh/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown 转 HTML（Java）— 使用 Aspose.HTML](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html/)

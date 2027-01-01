@@ -215,6 +215,6 @@ Kodlamaktan keyif alın ve filigransız belge üretiminin tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.HTML ile .NET'te Ölçümlü Lisans Uygulama](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose ile HTML'yi PNG'ye Render Etme – Adım Adım Rehber](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose.Html ile HTML Kaydetme – Tam C# Rehberi](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Aspose.HTML ile .NET'te Ölçümlü Lisans Uygulama](/html/tr/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Adım Adım Rehber](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.Html ile HTML Kaydetme – Tam C# Rehberi](/html/tr/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)

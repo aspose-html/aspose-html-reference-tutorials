@@ -270,6 +270,6 @@ Vad blir nästa steg? Försök komprimera flera sidor i ett enda arkiv, lägg ti
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man zippar HTML i C# – Spara HTML till Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Spara HTML som ZIP – Komplett C#‑handledning](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Spara HTML till ZIP i C# – Komplett exempel i minnet](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Hur man zippar HTML i C# – Spara HTML till Zip](/html/sv/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Spara HTML som ZIP – Komplett C#‑handledning](/html/sv/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Spara HTML till ZIP i C# – Komplett exempel i minnet](/html/sv/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

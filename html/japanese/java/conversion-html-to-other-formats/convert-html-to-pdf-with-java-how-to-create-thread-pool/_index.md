@@ -283,6 +283,6 @@ All conversions completed.
 
 ## 関連チュートリアル
 
-- [Java で並列固定スレッドプールガイドによる HTML から PDF への変換](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Java で並列固定スレッドプールガイドによる HTML から PDF への変換
 - [固定スレッドプール Java を使用した HTML から PDF へのステップバイステップ変換](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [並列 HTML から PDF 変換のための固定スレッドプール作成](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

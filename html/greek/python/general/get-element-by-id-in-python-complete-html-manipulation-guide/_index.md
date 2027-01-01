@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Μάθετε πώς να παίρνετε στοιχείο με βάση το id, να αλλάζετε το χρώμα φόντου
   HTML, να διαβάζετε κείμενο HTML και να ορίζετε χαρακτηριστικό HTML χρησιμοποιώντας
   Python. Βήμα‑βήμα οδηγός.
-draft: false
 keywords:
 - get element by id
 - change background colour html
@@ -274,6 +274,6 @@ if __name__ == "__main__":
 
 ## What Should You Learn Next?
 
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/el/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Query HTML in Java – Complete Tutorial](/html/el/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)

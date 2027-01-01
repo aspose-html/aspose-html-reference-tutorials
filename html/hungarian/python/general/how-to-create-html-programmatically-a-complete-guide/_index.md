@@ -191,6 +191,6 @@ Boldog kódolást!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML létrehozása és CSS stíluselem hozzáadása – Lépésről‑lépésre útmutató](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
-- [CSS hozzáadása – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Gyermek elem hozzáadása Java DOM-ban – Teljes Aspose.HTML útmutató](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [HTML létrehozása és CSS stíluselem hozzáadása – Lépésről‑lépésre útmutató](/html/hu/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
+- [CSS hozzáadása – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/add-inline-css-html-documents/)
+- [Gyermek elem hozzáadása Java DOM-ban – Teljes Aspose.HTML útmutató](/html/hu/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)

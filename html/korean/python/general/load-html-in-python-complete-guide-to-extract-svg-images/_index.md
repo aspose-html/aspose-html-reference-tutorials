@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Python으로 HTML을 로드하여 페이지에서 SVG 이미지를 추출하기— 단계별 코드, 팁, 그리고 예외 상황 처리.
-draft: false
 keywords:
 - load html python
 - extract svg images
@@ -233,6 +233,6 @@ Saved inline SVG #3 to inline_svg_3.svg
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/ko/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convert SVG to Image in .NET with Aspose.HTML](/html/ko/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/ko/java/conversion-html-to-other-formats/convert-svg-to-xps/)

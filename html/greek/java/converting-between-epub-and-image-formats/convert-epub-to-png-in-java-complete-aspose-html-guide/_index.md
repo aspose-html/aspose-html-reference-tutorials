@@ -214,6 +214,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή EPUB σε Εικόνα Χρησιμοποιώντας Aspose.HTML for Java – Ορισμός Προσαρμοσμένου Μεγέθους Σελίδας](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-- [Πώς να Μετατρέψετε EPUB σε PDF με Java – Χρησιμοποιώντας Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Πώς να Μετατρέψετε EPUB σε XPS χρησιμοποιώντας Aspose.HTML for Java](/html/english/java/converting-epub-to-xps/)
+- [Μετατροπή EPUB σε Εικόνα Χρησιμοποιώντας Aspose.HTML for Java – Ορισμός Προσαρμοσμένου Μεγέθους Σελίδας](/html/el/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [Πώς να Μετατρέψετε EPUB σε PDF με Java – Χρησιμοποιώντας Aspose.HTML](/html/el/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Πώς να Μετατρέψετε EPUB σε XPS χρησιμοποιώντας Aspose.HTML for Java](/html/el/java/converting-epub-to-xps/)

@@ -226,6 +226,6 @@ public class CustomSandboxDemo {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как выполнять запрос HTML в Java – Полный учебник](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [select element by class in Java – Полное руководство](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Как редактировать дерево HTML‑документа в Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Как выполнять запрос HTML в Java – Полный учебник](/html/ru/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [select element by class in Java – Полное руководство](/html/ru/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Как редактировать дерево HTML‑документа в Aspose.HTML for Java](/html/ru/java/editing-html-documents/edit-html-document-tree/)

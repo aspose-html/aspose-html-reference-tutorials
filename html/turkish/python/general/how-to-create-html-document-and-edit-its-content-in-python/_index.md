@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: Basit bir Python betiği kullanarak HTML belgesi oluşturmayı, element
   CSS seçmeyi, HTML metnini düzenlemeyi ve HTML dosyasını kaydetmeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -225,6 +225,6 @@ Sonra, XPath ifadeleriyle **how to edit html**, Jinja2 ile tam HTML sayfaları o
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar içeren tam çalışan kod örnekleri sunar; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.HTML ile HTML Belgesi Oluşturma – Adım Adım Kılavuz](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [Aspose.HTML for Java'da HTML Belge Ağacını Düzenleme](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java'da HTML Belgesini Kaydet](/html/english/java/saving-html-documents/save-html-document/)
+- [Aspose.HTML ile HTML Belgesi Oluşturma – Adım Adım Kılavuz](/html/tr/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Aspose.HTML for Java'da HTML Belge Ağacını Düzenleme](/html/tr/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java'da HTML Belgesini Kaydet](/html/tr/java/saving-html-documents/save-html-document/)

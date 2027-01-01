@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: PythonでMarkdownを保存する際のリソース処理オプションの作成方法と、最大処理深度の設定方法を学びましょう。ステップバイステップのガイドに従ってください。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -174,6 +174,6 @@ viewer.set_logging(True)  # Enable detailed logs
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [C#でHTMLを保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [C#でHTMLをZIPする方法 – カスタムリソースハンドラチュートリアル](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
-- [Aspose.HTML for Javaでカスタムスキーマハンドラを作成する方法](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
+- [C#でHTMLを保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [C#でHTMLをZIPする方法 – カスタムリソースハンドラチュートリアル](/html/ja/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
+- [Aspose.HTML for Javaでカスタムスキーマハンドラを作成する方法](/html/ja/java/custom-schema-message-handling/custom-schema-message-handler/)

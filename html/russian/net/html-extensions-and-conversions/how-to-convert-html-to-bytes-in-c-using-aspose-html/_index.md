@@ -242,6 +242,6 @@ Byte array written to output.html (10234 bytes)
 
 Следующие учебные материалы охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Пользовательский обработчик ресурсов в C# – Учебник по преобразованию HTML в ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [Как сохранить HTML в C# – Полное руководство с пользовательским обработчиком ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Как отрендерить HTML – Полное руководство с пользовательским обработчиком ресурсов](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Пользовательский обработчик ресурсов в C# – Учебник по преобразованию HTML в ZIP](/html/ru/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [Как сохранить HTML в C# – Полное руководство с пользовательским обработчиком ресурсов](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Как отрендерить HTML – Полное руководство с пользовательским обработчиком ресурсов](/html/ru/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)

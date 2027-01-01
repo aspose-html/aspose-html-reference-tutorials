@@ -258,6 +258,6 @@ public class ParallelConversion {
 
 ## Kapcsolódó oktatóanyagok
 
-- [HTML PDF-re konvertálása Java párhuzamos fix szálkészlettel útmutató](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- HTML PDF-re konvertálása Java párhuzamos fix szálkészlettel útmutató
 - [Java szálkészlet oktatóanyag: több HTML-fájl PDF-re konvertálása](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Fix szálkészlet létrehozása kötegelt HTML PDF konverzióhoz](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)

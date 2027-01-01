@@ -261,6 +261,6 @@ N'hésitez pas à expérimenter, à casser des choses, puis à revenir à ce gui
 
 ## Tutoriels associés
 
-- [Comment convertir HTML en JPEG avec Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Comment convertir HTML en PDF Java – En utilisant Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Comment convertir HTML en PDF Java - Définir les marges de page avec Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Comment convertir HTML en JPEG avec Aspose.HTML for Java](/html/fr/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Comment convertir HTML en PDF Java – En utilisant Aspose.HTML for Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Comment convertir HTML en PDF Java - Définir les marges de page avec Aspose.HTML](/html/fr/java/advanced-usage/css-extensions-adding-title-page-number/)

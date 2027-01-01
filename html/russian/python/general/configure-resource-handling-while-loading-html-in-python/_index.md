@@ -173,6 +173,6 @@ print("HTML processing complete. Output saved to output.html")
 
 Следующие учебные материалы охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как использовать параметры ресурсов с Aspose.HTML для Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
-- [Как сохранить HTML‑документ с ограничениями ресурсов – Полное руководство по Python](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
-- [Как установить max_handling_depth в Aspose.HTML Python – Полное руководство](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Как использовать параметры ресурсов с Aspose.HTML для Python](/html/ru/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
+- [Как сохранить HTML‑документ с ограничениями ресурсов – Полное руководство по Python](/html/ru/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
+- [Как установить max_handling_depth в Aspose.HTML Python – Полное руководство](/html/ru/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)

@@ -223,6 +223,6 @@ Running this script will:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.HTML を使用した .NET の従量課金ライセンスの適用](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose HTML を使用して HTML を PDF に変換する方法 – 非同期 Java ガイド](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [Aspose.HTML を使用した .NET の従量課金ライセンスの適用](/html/ja/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose HTML を使用して HTML を PDF に変換する方法 – 非同期 Java ガイド](/html/ja/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)

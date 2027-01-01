@@ -241,6 +241,6 @@ Nyugodtan kísérletezzen különböző `HtmlSaveOptions` beállításokkal, pé
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [hogyan használjunk kezelőt az Aspose.HTML‑ben – HTML betöltése, mentés ZIP‑be](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-- [Hogyan zip‑eljük a HTML‑t C#‑ban – Weboldal exportálása ZIP‑be az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
-- [Hogyan mentsünk HTML‑t C#‑ban – Egyedi erőforráskezelők és ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [hogyan használjunk kezelőt az Aspose.HTML‑ben – HTML betöltése, mentés ZIP‑be](/html/hu/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [Hogyan zip‑eljük a HTML‑t C#‑ban – Weboldal exportálása ZIP‑be az Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
+- [Hogyan mentsünk HTML‑t C#‑ban – Egyedi erőforráskezelők és ZIP](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)

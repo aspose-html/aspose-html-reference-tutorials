@@ -180,6 +180,6 @@ Siéntete libre de experimentar con diferentes ubicaciones de licencia e integra
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Aplicar licencia medida en .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aplicar licencia medida en .NET usando Aspose.HTML](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [Usar licencia medida en .NET con Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Aplicar licencia medida en .NET con Aspose.HTML](/html/es/net/licensing-and-initialization/apply-metered-license/)
+- [Aplicar licencia medida en .NET usando Aspose.HTML](/html/es/net/licensing-and-initialization/apply-metered-license/)
+- [Usar licencia medida en .NET con Aspose.HTML](/html/es/net/licensing-and-initialization/apply-metered-license/)

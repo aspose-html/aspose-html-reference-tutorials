@@ -240,6 +240,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تطبيق ترخيص مقاس في .NET باستخدام Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [دروس وأمثلة كاملة لـ Aspose.HTML لـ .NET](/html/indonesian/net/)
-- [دروس كاملة وأمثلة لـ Aspose.HTML لـ .NET](/html/italian/net/)
+- [تطبيق ترخيص مقاس في .NET باستخدام Aspose.HTML](/html/ar/net/licensing-and-initialization/apply-metered-license/)
+- [دروس وأمثلة كاملة لـ Aspose.HTML لـ .NET](/html/ar/net/)
+- [دروس كاملة وأمثلة لـ Aspose.HTML لـ .NET](/html/ar/net/)

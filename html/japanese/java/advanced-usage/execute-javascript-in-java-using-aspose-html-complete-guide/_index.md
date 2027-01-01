@@ -252,6 +252,6 @@ Aspose.HTML を使用して **execute JavaScript in Java** するために必要
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [JavaでHTMLをクエリする方法 – 完全チュートリアル](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Javaを使用したHTML編集方法](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [JavaでHTMLをクエリする方法 – 完全チュートリアル](/html/ja/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/ja/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Javaを使用したHTML編集方法](/html/ja/java/editing-html-documents/advanced-html-document-tree-editing/)

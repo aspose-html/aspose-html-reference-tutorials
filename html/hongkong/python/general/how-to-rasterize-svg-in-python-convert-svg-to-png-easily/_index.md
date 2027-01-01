@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: 學習如何在 Python 中光柵化 SVG，並使用 CairoSVG 的簡單腳本將 SVG 轉換為 PNG。只需幾秒鐘即可將 SVG 儲存為
   PNG。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -221,6 +221,6 @@ Running `python svg_to_png
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與步驟說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何在 Python 中光柵化 SVG – 完整指南](/html/english/python/general/how-to-rasterize-svg-in-python-complete-guide/)
-- [在 Python 中將 SVG 轉換為 PNG – 高解析度匯出指南](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
-- [在 Python 中建立 SVG 文件 – SVG 轉 PNG 指南](/html/english/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)
+- [如何在 Python 中光柵化 SVG – 完整指南](/html/zh-hant/python/general/how-to-rasterize-svg-in-python-complete-guide/)
+- [在 Python 中將 SVG 轉換為 PNG – 高解析度匯出指南](/html/zh-hant/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
+- [在 Python 中建立 SVG 文件 – SVG 轉 PNG 指南](/html/zh-hant/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Python ile HTML dosyasını maksimum derinlik sınırıyla yükleyerek büyük
   HTML dosyasını verimli bir şekilde ayrıştırın. ResourceHandlingOptions ve akış tabanlı
   ayrıştırma kullanarak adım adım kılavuz.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,6 +222,6 @@ class HTMLDocument:
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.HTML for Java'da Dosyadan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for Java'da HTML Belgeleri için Gelişmiş Dosya Yükleme](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-- [Aspose.HTML for Java'da HTML Belgesini Dosyaya Kaydetme](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Aspose.HTML for Java'da Dosyadan HTML Belgeleri Yükleme](/html/tr/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for Java'da HTML Belgeleri için Gelişmiş Dosya Yükleme](/html/tr/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Aspose.HTML for Java'da HTML Belgesini Dosyaya Kaydetme](/html/tr/java/saving-html-documents/save-html-to-file/)

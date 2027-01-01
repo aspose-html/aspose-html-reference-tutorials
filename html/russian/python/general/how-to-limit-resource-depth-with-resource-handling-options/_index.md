@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Узнайте, как ограничить глубину ресурсов и применить обработку ресурсов
   при сохранении больших HTML‑файлов с помощью Python. Следуйте этому пошаговому руководству
   для надёжных результатов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -180,6 +180,6 @@ else:
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как установить max_handling_depth в Aspose.HTML Python – Полное руководство](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-- [Создать параметры обработки ресурсов и загрузить HTML‑документ в Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
-- [Как сохранить HTML с контролируемой глубиной – Пошаговое руководство на Python](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
+- [Как установить max_handling_depth в Aspose.HTML Python – Полное руководство](/html/ru/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Создать параметры обработки ресурсов и загрузить HTML‑документ в Python](/html/ru/python/general/create-resource-handling-options-and-load-an-html-document-i/)
+- [Как сохранить HTML с контролируемой глубиной – Пошаговое руководство на Python](/html/ru/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)

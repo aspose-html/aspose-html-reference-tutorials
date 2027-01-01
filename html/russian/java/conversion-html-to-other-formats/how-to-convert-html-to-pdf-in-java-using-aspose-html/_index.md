@@ -213,6 +213,6 @@ Converter.convert(sourceUrl, pdfOptions, destinationPath);
 
 Следующие учебные материалы охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Конвертация HTML в PDF Java – Настройка окружения в Aspose.HTML](/html/english/java/configuring-environment/)
-- [Конвертация HTML в PDF в Java – Полное руководство с внедрением шрифтов](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [Как конвертировать HTML в PDF Java – Установка полей страницы с Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Конвертация HTML в PDF Java – Настройка окружения в Aspose.HTML](/html/ru/java/configuring-environment/)
+- [Конвертация HTML в PDF в Java – Полное руководство с внедрением шрифтов](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [Как конвертировать HTML в PDF Java – Установка полей страницы с Aspose.HTML](/html/ru/java/advanced-usage/css-extensions-adding-title-page-number/)

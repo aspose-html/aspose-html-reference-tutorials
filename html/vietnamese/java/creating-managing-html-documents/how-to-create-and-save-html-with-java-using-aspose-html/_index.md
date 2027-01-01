@@ -205,6 +205,6 @@ Tiếp theo, khám phá các chủ đề liên quan như **how to generate HTML 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các phương pháp triển khai thay thế trong dự án của mình.
 
-- [Tạo HTML từ mã với Aspose.HTML cho Java và Lưu](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Cách Lưu Tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Tạo phần tử HTML mới với Java – Hướng dẫn đầy đủ Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Tạo HTML từ mã với Aspose.HTML cho Java và Lưu](/html/vi/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Cách Lưu Tài liệu HTML trong Aspose.HTML cho Java](/html/vi/java/saving-html-documents/save-html-document/)
+- [Tạo phần tử HTML mới với Java – Hướng dẫn đầy đủ Aspose.HTML](/html/vi/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

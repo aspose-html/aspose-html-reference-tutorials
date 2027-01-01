@@ -232,6 +232,6 @@ Spróbuj, dostosuj viewport lub user‑agent do swojej grupy docelowej i pozwól
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Javie](/html/english/java/configuring-environment/configure-fonts/)
-- [Utwórz PDF z HTML – Ustaw arkusz stylów użytkownika w Aspose.HTML dla Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Javie](/html/pl/java/configuring-environment/configure-fonts/)
+- [Utwórz PDF z HTML – Ustaw arkusz stylów użytkownika w Aspose.HTML dla Java](/html/pl/java/configuring-environment/set-user-style-sheet/)
+- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Java](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)

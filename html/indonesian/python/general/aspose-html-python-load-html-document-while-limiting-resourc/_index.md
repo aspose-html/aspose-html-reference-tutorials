@@ -169,6 +169,6 @@ Silakan sesuaikan kode dengan kebutuhan proyek Anda, dan bagikan hasil Anda di k
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Muat Dokumen HTML dari URL di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Muat Dokumen HTML dari Stream dengan Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Muat Dokumen HTML dari URL di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Muat Dokumen HTML dari Stream dengan Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-stream/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Java에서 Aspose를 사용해 HTML을 PDF로 변환하면서 PDF에 폰트를 포함시키세요. PDF/A‑2b 준수와 폰트
   포함을 통한 Java HTML‑to‑PDF 변환을 배워보세요.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf
@@ -246,6 +246,6 @@ public class HtmlToPdfAExample {
 
 ## 관련 튜토리얼
 
-- [Aspose.HTML를 사용하여 HTML‑to‑PDF Java용 폰트 구성 방법](/html/english/java/configuring-environment/configure-fonts/)
-- [HTML을 PDF Java로 변환하는 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Java에서 EPUB를 PDF로 변환할 때 폰트 포함 방법](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Aspose.HTML를 사용하여 HTML‑to‑PDF Java용 폰트 구성 방법](/html/ko/java/configuring-environment/configure-fonts/)
+- [HTML을 PDF Java로 변환하는 방법 – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Java에서 EPUB를 PDF로 변환할 때 폰트 포함 방법](/html/ko/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

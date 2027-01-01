@@ -261,6 +261,6 @@ Miłego kodowania i niech Twoje przetwarzanie HTML pozostanie szybkie i bezpiecz
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Obsługa wiadomości i sieci w Aspose.HTML dla Java](/html/english/java/message-handling-networking/)
-- [Jak dodać obsługę w Aspose.HTML dla Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Obsługa danych i zarządzanie strumieniami w Aspose.HTML dla Java](/html/english/java/data-handling-stream-management/)
+- [Obsługa wiadomości i sieci w Aspose.HTML dla Java](/html/pl/java/message-handling-networking/)
+- [Jak dodać obsługę w Aspose.HTML dla Java](/html/pl/java/message-handling-networking/custom-message-handler/)
+- [Obsługa danych i zarządzanie strumieniami w Aspose.HTML dla Java](/html/pl/java/data-handling-stream-management/)

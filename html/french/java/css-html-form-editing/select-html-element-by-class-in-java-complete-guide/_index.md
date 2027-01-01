@@ -297,6 +297,6 @@ Computed color: rgb(34, 34, 34)
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Charger des documents HTML depuis un fichier avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Comment modifier l'arborescence d'un document HTML avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Comment ajouter du CSS – CSS en ligne aux documents HTML avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Charger des documents HTML depuis un fichier avec Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Comment modifier l'arborescence d'un document HTML avec Aspose.HTML pour Java](/html/fr/java/editing-html-documents/edit-html-document-tree/)
+- [Comment ajouter du CSS – CSS en ligne aux documents HTML avec Aspose.HTML pour Java](/html/fr/java/editing-html-documents/add-inline-css-html-documents/)

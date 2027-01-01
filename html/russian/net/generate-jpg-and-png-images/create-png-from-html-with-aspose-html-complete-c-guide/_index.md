@@ -263,6 +263,6 @@ htmlDoc.Save(outputPath, new JpegSaveOptions(imageOptions) { Quality = 90 });
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как отрендерить HTML в PNG с Aspose – Полное руководство](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Как отрендерить HTML как PNG – Полное руководство на C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Создание PNG из HTML – Полное руководство по рендерингу на C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Как отрендерить HTML в PNG с Aspose – Полное руководство](/html/ru/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Как отрендерить HTML как PNG – Полное руководство на C#](/html/ru/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Создание PNG из HTML – Полное руководство по рендерингу на C#](/html/ru/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

@@ -284,6 +284,6 @@ java -cp ".;path/to/aspose-html.jar" ComputedStyleExample
 
 以下教程与本指南紧密相关，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇都包含完整的可运行代码示例和逐步解释。
 
-- [如何在 Aspose.HTML for Java 中向 HTML 文档添加内联 CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [如何编辑 CSS - 使用 Aspose.HTML for Java 进行高级外部 CSS 编辑](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [使用 Aspose.HTML 在 Java 中创建带内部 CSS 的 HTML 文档](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [如何在 Aspose.HTML for Java 中向 HTML 文档添加内联 CSS](/html/zh/java/editing-html-documents/add-inline-css-html-documents/)
+- [如何编辑 CSS - 使用 Aspose.HTML for Java 进行高级外部 CSS 编辑](/html/zh/java/editing-html-documents/advanced-external-css-editing/)
+- [使用 Aspose.HTML 在 Java 中创建带内部 CSS 的 HTML 文档](/html/zh/java/editing-html-documents/implement-internal-css-html-documents/)

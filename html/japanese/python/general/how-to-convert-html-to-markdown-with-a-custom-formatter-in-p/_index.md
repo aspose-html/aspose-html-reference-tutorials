@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: GitLab 風フォーマッタを使用して HTML を Markdown に変換し、HTML を Markdown としてエクスポートする方法を学びましょう。フル
   Python コード付きのステップバイステップガイド。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -151,6 +151,6 @@ for filename in os.listdir(source_dir):
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java 用 Aspose.HTML で HTML を Markdown に変換する](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET 用 Aspose.HTML で HTML を Markdown に変換する](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Java 用 Markdown を HTML に変換 - Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Java 用 Aspose.HTML で HTML を Markdown に変換する](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET 用 Aspose.HTML で HTML を Markdown に変換する](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Java 用 Markdown を HTML に変換 - Aspose.HTML で変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: 即時示範中展示頂層 await 範例，包含 await 延遲 JavaScript、遞增計數器類別與公共類別欄位 JavaScript。
-draft: false
 keywords:
 - top level await example
 - await delay javascript

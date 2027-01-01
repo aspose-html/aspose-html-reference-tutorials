@@ -289,4 +289,4 @@ A: 公式の Aspose.HTML for Java API ドキュメントは、Aspose のウェ�
 
 - [HTML を PNG に変換 バッチ変換ガイド](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Aspose Html を使用した HTML から WebP への完全 Java ガイド](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [Java で HTML を PDF に変換する並列固定スレッドプールガイド](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Java で HTML を PDF に変換する並列固定スレッドプールガイド

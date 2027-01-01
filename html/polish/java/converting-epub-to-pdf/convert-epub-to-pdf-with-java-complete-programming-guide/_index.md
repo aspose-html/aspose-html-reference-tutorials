@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Konwertuj EPUB na PDF przy użyciu Javy i Aspose.HTML. Dowiedz się, jak
   generować PDF z EPUB, obsługiwać konwersję z wiersza poleceń i automatyzować przepływy
   pracy cyfrowych książek.
-draft: false
 keywords:
 - convert epub to pdf
 - generate pdf from epub
@@ -296,6 +296,6 @@ Jeśli chcesz udostępnić to jako pojedynczy uruchamialny JAR (bez Maven na mas
 
 ## Powiązane samouczki
 
-- [Konwertuj EPUB do PDF i obrazów przy użyciu Aspose.HTML dla Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-- [Jak osadzić czcionki przy konwertowaniu EPUB do PDF w Javie](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Konwertuj EPUB do PDF i obrazów przy użyciu Aspose.HTML dla Java](/html/pl/java/conversion-epub-to-image-and-pdf/)
+- [Jak osadzić czcionki przy konwertowaniu EPUB do PDF w Javie](/html/pl/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Java](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)

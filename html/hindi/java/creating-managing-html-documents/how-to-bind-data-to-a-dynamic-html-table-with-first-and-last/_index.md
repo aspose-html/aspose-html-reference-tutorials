@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: डायनेमिक HTML टेबल में डेटा को बाइंड कैसे करें – टेबल की पंक्तियों को
   जेनरेट करना और प्रथम एवं अंतिम नाम फ़ील्ड को कुशलतापूर्वक भरना सीखें.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -311,6 +311,6 @@ if (items.length === 0) {
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधी विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [कैसे जोड़ें CSS – Aspose.HTML for Java में HTML दस्तावेज़ों में इनलाइन CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [कैसे संपादित करें HTML दस्तावेज़ ट्री को Aspose.HTML for Java में](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [कैसे सक्षम करें JavaScript को Aspose HTML में – HTML लोड करें और टेक्स्ट प्राप्त करें](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [कैसे जोड़ें CSS – Aspose.HTML for Java में HTML दस्तावेज़ों में इनलाइन CSS](/html/hi/java/editing-html-documents/add-inline-css-html-documents/)
+- [कैसे संपादित करें HTML दस्तावेज़ ट्री को Aspose.HTML for Java में](/html/hi/java/editing-html-documents/edit-html-document-tree/)
+- [कैसे सक्षम करें JavaScript को Aspose HTML में – HTML लोड करें और टेक्स्ट प्राप्त करें](/html/hi/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Incrustar fuentes en PDF mientras se realiza la conversión de HTML a
   PDF con Aspose en Java. Aprende la conversión de HTML a PDF en Java con cumplimiento
   PDF/A‑2b e incrustación de fuentes.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf
@@ -217,6 +217,6 @@ La misma lógica de **aspose convert html to pdf** se aplica; las fuentes perman
 
 ## Tutoriales relacionados
 
-- [Cómo usar Aspose.HTML para configurar fuentes para HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cómo incrustar fuentes al convertir EPUB a PDF en Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Cómo usar Aspose.HTML para configurar fuentes para HTML‑to‑PDF Java](/html/es/java/configuring-environment/configure-fonts/)
+- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cómo incrustar fuentes al convertir EPUB a PDF en Java](/html/es/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

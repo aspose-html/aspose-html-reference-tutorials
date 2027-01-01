@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Aspose.HTML을 사용하여 C#에서 메모리 내 HTML 문서를 생성하고 HTML을 스트림으로 변환합니다. 단계별 코드와
   설명.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -202,6 +202,6 @@ Console.WriteLine(resultHtml);
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [Aspose.HTML을 사용한 .NET 메모리 스트림 제공자](/html/english/net/advanced-features/memory-stream-provider/)
-- [Aspose.HTML을 사용한 .NET 스트림 제공자 만들기](/html/english/net/advanced-features/create-stream-provider/)
-- [스타일 텍스트가 포함된 HTML 문서 생성 및 PDF로 내보내기 – 전체 가이드](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Aspose.HTML을 사용한 .NET 메모리 스트림 제공자](/html/ko/net/advanced-features/memory-stream-provider/)
+- [Aspose.HTML을 사용한 .NET 스트림 제공자 만들기](/html/ko/net/advanced-features/create-stream-provider/)
+- [스타일 텍스트가 포함된 HTML 문서 생성 및 PDF로 내보내기 – 전체 가이드](/html/ko/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

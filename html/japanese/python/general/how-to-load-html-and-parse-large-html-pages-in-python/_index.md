@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: リソースを制限しながらPythonでHTMLを読み込み、大きなHTMLページを効率的に解析する方法。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -276,6 +276,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [PythonでHTMLリソース処理を設定し、HTMLドキュメントをロードする方法](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [HTMLファイルをPythonでロード – 最大深さ設定と大きなファイルの解析](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [Aspose.HTML Pythonでリソースを制限する方法](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [PythonでHTMLリソース処理を設定し、HTMLドキュメントをロードする方法](/html/ja/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [HTMLファイルをPythonでロード – 最大深さ設定と大きなファイルの解析](/html/ja/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [Aspose.HTML Pythonでリソースを制限する方法](/html/ja/python/general/how-to-limit-resources-in-aspose-html-python/)

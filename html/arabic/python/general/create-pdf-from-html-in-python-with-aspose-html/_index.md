@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-15
 description: إنشاء PDF من HTML في بايثون باستخدام Aspose.HTML. تعلم تحويل HTML إلى
   PDF، حفظ HTML كملف PDF، وتعامل مع الحالات الطرفية الشائعة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -250,6 +250,6 @@ Converter.convert(html_doc, "output.pdf")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء PDF من HTML في جافا – دليل خطوة بخطوة كامل](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [إنشاء PDF من HTML – دليل خطوة بخطوة لـ C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [كيفية تحويل HTML إلى PDF في جافا – باستخدام Aspose.HTML للجافا](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [إنشاء PDF من HTML في جافا – دليل خطوة بخطوة كامل](/html/ar/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [إنشاء PDF من HTML – دليل خطوة بخطوة لـ C#](/html/ar/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [كيفية تحويل HTML إلى PDF في جافا – باستخدام Aspose.HTML للجافا](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)

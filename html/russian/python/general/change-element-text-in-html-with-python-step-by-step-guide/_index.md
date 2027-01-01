@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-23
 description: Измените текст элемента в HTML‑файле с помощью Python. Узнайте, как загрузить
   HTML‑файл, отредактировать тег <title> и эффективно обновить заголовок HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -215,6 +215,6 @@ doc.write(destination, encoding="utf-8")
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Загрузка HTML‑документов из файла в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Как парсить HTML в Java – загрузка, запрос и подсчёт элементов](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Загрузка HTML‑документов из файла в Aspose.HTML для Java](/html/ru/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/ru/java/editing-html-documents/edit-html-document-tree/)
+- [Как парсить HTML в Java – загрузка, запрос и подсчёт элементов](/html/ru/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)

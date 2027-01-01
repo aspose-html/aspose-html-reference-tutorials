@@ -217,6 +217,6 @@ Neváhejte experimentovat s různými selektory nebo výstupními formáty a sd�
 
 Následující tutoriály se věnují úzce souvisejícím tématům, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak používat CSS v Javě – načíst HTML, spočítat odkazy a vyhodnotit XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
-- [Jak parsovat HTML v Javě – extrahovat text z HTML článků](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Vytvořit nový HTML prvek v Javě – kompletní průvodce Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Jak používat CSS v Javě – načíst HTML, spočítat odkazy a vyhodnotit XPath](/html/cs/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
+- [Jak parsovat HTML v Javě – extrahovat text z HTML článků](/html/cs/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Vytvořit nový HTML prvek v Javě – kompletní průvodce Aspose.HTML](/html/cs/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

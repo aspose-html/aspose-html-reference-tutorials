@@ -216,6 +216,6 @@ if __name__ == "__main__":
 
 以下教學與本篇內容密切相關，能進一步延伸本指南所示的技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，助您掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/zh-hant/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/zh-hant/net/licensing-and-initialization/apply-metered-license/)
+- [Använd Metered License i .NET med Aspose.HTML](/html/zh-hant/net/licensing-and-initialization/apply-metered-license/)

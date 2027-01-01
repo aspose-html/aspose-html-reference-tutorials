@@ -235,6 +235,6 @@ HTMLDocument doc = new HTMLDocument(new MemoryStream(System.Text.Encoding.UTF8.G
 
 以下教學與本指南的技巧密切相關，能進一步提升你的開發能力。每篇資源都提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 C# 中儲存 HTML – 使用自訂 Resource Handler 的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [如何在 C# 中壓縮 HTML 為 Zip – 儲存 HTML 為 Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何在 C# 中儲存 HTML – 使用自訂 Resource Handler 的完整指南](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [如何在 C# 中壓縮 HTML 為 Zip – 儲存 HTML 為 Zip](/html/zh-hant/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明指南](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

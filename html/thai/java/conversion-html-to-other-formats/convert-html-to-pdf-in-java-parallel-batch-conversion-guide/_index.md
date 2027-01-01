@@ -212,6 +212,6 @@ All conversions completed successfully.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [แปลง HTML เป็น PDF ด้วย Java – การกำหนดสภาพแวดล้อมใน Aspose.HTML](/html/english/java/configuring-environment/)
-- [วิธีแปลง HTML เป็น PDF ด้วย Java - ตั้งค่าขอบหน้าด้วย Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Fixed thread pool java – ทำความสะอาด HTML แบบขนานด้วย ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [แปลง HTML เป็น PDF ด้วย Java – การกำหนดสภาพแวดล้อมใน Aspose.HTML](/html/th/java/configuring-environment/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java - ตั้งค่าขอบหน้าด้วย Aspose.HTML](/html/th/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Fixed thread pool java – ทำความสะอาด HTML แบบขนานด้วย ExecutorService](/html/th/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

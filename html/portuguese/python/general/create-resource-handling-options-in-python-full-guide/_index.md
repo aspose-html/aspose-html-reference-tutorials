@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Crie opções de manipulação de recursos em Python e aprenda como definir
   a profundidade máxima de manipulação para a análise de HTML. Siga este tutorial
   passo a passo para um gerenciamento de recursos confiável.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -235,6 +235,6 @@ Tem perguntas ou uma página complicada que ainda te confunde? Deixe um comentá
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar HTML a partir de String em C# – Guia de Manipulador de Recursos Personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Como Salvar HTML em C# – Guia Completo Usando um Manipulador de Recursos Personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Criar sandbox para HTML em Java – Guia Passo a Passo](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Criar HTML a partir de String em C# – Guia de Manipulador de Recursos Personalizado](/html/pt/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Como Salvar HTML em C# – Guia Completo Usando um Manipulador de Recursos Personalizado](/html/pt/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Criar sandbox para HTML em Java – Guia Passo a Passo](/html/pt/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

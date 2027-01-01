@@ -286,6 +286,6 @@ All conversions completed.
 
 ## İlgili Öğreticiler
 
-- [Java'da Paralel Sabit İş Parçacığı Havuzu Rehberi ile Html'yi Pdf'ye Dönüştürme](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Java'da Paralel Sabit İş Parçacığı Havuzu Rehberi ile Html'yi Pdf'ye Dönüştürme
 - [Java Sabit İş Parçacığı Havuzu ile Html'yi Pdf'ye Dönüştürme Adım Adım](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [Paralel Html'den Pdf'ye Dönüşüm için Sabit İş Parçacığı Havuzu Oluşturma](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

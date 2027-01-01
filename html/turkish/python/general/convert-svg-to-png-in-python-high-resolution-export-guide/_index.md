@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Python ile SVG'yi PNG'ye dönüştürün ve basit kod kullanarak SVG'yi yüksek
   çözünürlüklü PNG olarak dışa aktarın. Keskin sonuçlar için adım adım rasterleştirmeyi
   öğrenin.
-draft: false
 keywords:
 - convert svg to png
 - export svg as high resolution png
@@ -240,6 +240,6 @@ Keyifli rasterleştirmeler, ve herhangi bir sorunla karşılaşırsanız yorum b
 
 ## İlgili Öğreticiler
 
-- [Aspose.HTML ile .NET'te SVG Belgesini PNG Olarak Renderleme](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Aspose.HTML ile .NET'te SVG Belgelerini PNG Olarak Renderleyin](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Aspose.HTML ile .NET'te SVG Belgesini PNG Formatına Dönüştür](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Aspose.HTML ile .NET'te SVG Belgesini PNG Olarak Renderleme](/html/tr/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Aspose.HTML ile .NET'te SVG Belgelerini PNG Olarak Renderleyin](/html/tr/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Aspose.HTML ile .NET'te SVG Belgesini PNG Formatına Dönüştür](/html/tr/net/rendering-html-documents/render-svg-doc-as-png/)

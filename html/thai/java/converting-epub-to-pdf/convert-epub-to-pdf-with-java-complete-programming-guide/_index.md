@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: แปลง EPUB เป็น PDF ด้วย Java และ Aspose.HTML. เรียนรู้วิธีสร้าง PDF จาก
   EPUB, จัดการการแปลงผ่านบรรทัดคำสั่งและอัตโนมัติขั้นตอนการทำงานของหนังสือดิจิทัล.
-draft: false
 keywords:
 - convert epub to pdf
 - generate pdf from epub
@@ -294,6 +294,6 @@ java -jar epub-to-pdf.jar mybook.epub mybook.pdf
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [แปลง EPUB เป็น PDF และรูปภาพด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-- [วิธีฝังฟอนต์เมื่อแปลง EPUB เป็น PDF ใน Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [แปลง EPUB เป็น PDF และรูปภาพด้วย Aspose.HTML สำหรับ Java](/html/th/java/conversion-epub-to-image-and-pdf/)
+- [วิธีฝังฟอนต์เมื่อแปลง EPUB เป็น PDF ใน Java](/html/th/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)

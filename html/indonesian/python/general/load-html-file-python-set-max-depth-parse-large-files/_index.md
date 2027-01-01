@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Muat file HTML dengan Python dengan batas kedalaman maksimum untuk secara
   efisien mengurai file HTML besar. Panduan langkah demi langkah menggunakan ResourceHandlingOptions
   dan parsing streaming.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -197,6 +197,6 @@ Menggabungkan semuanya, berikut satu file yang dapat Anda salin‑tempel dan jal
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Pemuat File Lanjutan untuk Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-- [Simpan Dokumen HTML ke File di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Pemuat File Lanjutan untuk Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Simpan Dokumen HTML ke File di Aspose.HTML untuk Java](/html/id/java/saving-html-documents/save-html-to-file/)

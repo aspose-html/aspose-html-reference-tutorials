@@ -294,6 +294,6 @@ Ahora dispones de una solución sólida de extremo a extremo que **convert html 
 
 ## Tutoriales relacionados
 
-- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cómo convertir HTML a JPEG usando Aspose.HTML para Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Convertir HTML a PDF con Aspose.HTML – Guía completa de manipulación](/html/english/)
+- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cómo convertir HTML a JPEG usando Aspose.HTML para Java](/html/es/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Convertir HTML a PDF con Aspose.HTML – Guía completa de manipulación](/html/es/)

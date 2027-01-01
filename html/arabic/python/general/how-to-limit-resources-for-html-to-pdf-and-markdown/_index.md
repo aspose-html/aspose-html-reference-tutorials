@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: كيفية تحديد الموارد أثناء تحويل HTML إلى PDF أو Markdown. تعلم تصدير
   PDF، استخراج الروابط من HTML، والتحكم في عمق الموارد.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -179,6 +179,6 @@ else:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من التعليمات البرمجية مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [كيفية تحويل HTML إلى MHTML باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF Java](/html/ar/java/configuring-environment/configure-fonts/)
+- [كيفية تحويل HTML إلى MHTML باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

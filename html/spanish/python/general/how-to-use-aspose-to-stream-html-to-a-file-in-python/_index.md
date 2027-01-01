@@ -187,6 +187,6 @@ A continuación, explora temas relacionados como **stream html output** a almace
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo habilitar la transmisión en Aspose HTML para Python – Guía completa](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
-- [Cómo usar SaveOptions en Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
-- [cómo cargar licencia en Aspose.HTML Python – Guía completa paso a paso](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Cómo habilitar la transmisión en Aspose HTML para Python – Guía completa](/html/es/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
+- [Cómo usar SaveOptions en Aspose.HTML (Python)](/html/es/python/general/how-to-use-saveoptions-in-aspose-html-python/)
+- [cómo cargar licencia en Aspose.HTML Python – Guía completa paso a paso](/html/es/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)

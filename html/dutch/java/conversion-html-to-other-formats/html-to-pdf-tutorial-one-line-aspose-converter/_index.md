@@ -233,6 +233,6 @@ Veel plezier met coderen, en moge je PDF‑bestanden altijd net zo gepolijst zij
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies te beheersen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML naar PDF te converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML naar PDF converteren in Java – Omgeving configureren in Aspose.HTML](/html/english/java/configuring-environment/)
-- [HTML naar PDF – Webverzoekuitvoering in Aspose.HTML voor Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [Hoe HTML naar PDF te converteren in Java – Met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML naar PDF converteren in Java – Omgeving configureren in Aspose.HTML](/html/nl/java/configuring-environment/)
+- [HTML naar PDF – Webverzoekuitvoering in Aspose.HTML voor Java](/html/nl/java/message-handling-networking/web-request-execution/)

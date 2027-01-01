@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Apprenez à analyser le HTML en Python, à charger un document HTML, à
   utiliser les sélecteurs CSS et à extraire rapidement les hyperliens du HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -210,6 +210,6 @@ Happy parsing, and feel free to experiment with different selectors to unlock th
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [How to Parse HTML in Python – Complete Guide](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [How to Load HTML in Python – Step‑by‑Step Guide](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [How to configure HTML resource handling in Python and load an HTML document](/html/fr/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [How to Parse HTML in Python – Complete Guide](/html/fr/python/general/how-to-parse-html-in-python-complete-guide/)
+- [How to Load HTML in Python – Step‑by‑Step Guide](/html/fr/python/general/how-to-load-html-in-python-step-by-step-guide/)

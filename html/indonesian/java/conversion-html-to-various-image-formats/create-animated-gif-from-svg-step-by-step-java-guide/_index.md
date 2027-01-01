@@ -256,6 +256,6 @@ Jika Anda siap menggali lebih dalam, lihat dokumentasi Aspose tentang **convert 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [How to create gif from html using Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-gif/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/id/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/id/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [How to create gif from html using Aspose.HTML for Java](/html/id/java/converting-html-to-various-image-formats/convert-html-to-gif/)

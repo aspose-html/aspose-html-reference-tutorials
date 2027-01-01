@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Phân tích tệp HTML trong Python, tải tài liệu HTML từ tệp và tạo tài
   liệu HTML từ chuỗi với mã đơn giản, sẵn sàng chạy.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,6 +212,6 @@ Dưới đây là một script tự chứa thể hiện mọi bước đã thả
 
 Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu tài liệu HTML vào tệp trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Tạo tài liệu HTML với Aspose.HTML – Hướng dẫn từng bước](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Lưu tài liệu HTML vào tệp trong Aspose.HTML cho Java](/html/vi/java/saving-html-documents/save-html-to-file/)
+- [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Tạo tài liệu HTML với Aspose.HTML – Hướng dẫn từng bước](/html/vi/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

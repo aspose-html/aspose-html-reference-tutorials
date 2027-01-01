@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: วิธีผูกข้อมูลในตาราง HTML แบบไดนามิก – เรียนรู้วิธีสร้างแถวตารางและเติมข้อมูลชื่อและนามสกุลอย่างมีประสิทธิภาพ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -308,6 +308,6 @@ if (items.length === 0) {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [วิธีเปิดใช้งาน JavaScript ใน Aspose HTML – โหลด HTML & ดึงข้อความ](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/editing-html-documents/add-inline-css-html-documents/)
+- [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/editing-html-documents/edit-html-document-tree/)
+- [วิธีเปิดใช้งาน JavaScript ใน Aspose HTML – โหลด HTML & ดึงข้อความ](/html/th/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

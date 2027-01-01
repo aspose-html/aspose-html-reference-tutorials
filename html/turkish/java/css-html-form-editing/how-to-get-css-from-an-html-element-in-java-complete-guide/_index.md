@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: 'Java’da CSS elde etme: küçük bir örnekle nasıl yapılır. HTML belgesini
   yüklemeyi, ID ile öğe seçmeyi, öğenin stil özniteliğini almayı ve hesaplanmış stili
   elde etmeyi öğrenin.'
-draft: false
 keywords:
 - how to get css
 - select element by id
@@ -199,6 +199,6 @@ Her şeyi bir araya getirdiğimizde, işte tamamen çalıştırılabilir program
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini hâkim olabilecek ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebileceksiniz.
 
-- [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [select element by class in Java – Complete How‑To Guide](/html/tr/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/tr/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/tr/java/editing-html-documents/advanced-external-css-editing/)

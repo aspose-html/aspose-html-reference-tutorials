@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: كيفية تغيير حجم SVG في بايثون بسرعة – تحميل ملف SVG بايثون، تعديل ملف
   SVG بايثون، وحتى تغيير حجم ملفات SVG دفعةً واحدةً باستخدام سكريبت صغير.
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files
@@ -235,6 +235,6 @@ batch_resize("assets/icons", "assets/icons_resized", 64)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل SVG إلى صورة باستخدام Aspose.HTML في .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [تحويل SVG إلى PDF باستخدام Aspose.HTML في .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [عرض مستند SVG كـ PNG باستخدام Aspose.HTML في .NET](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [تحويل SVG إلى صورة باستخدام Aspose.HTML في .NET](/html/ar/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [تحويل SVG إلى PDF باستخدام Aspose.HTML في .NET](/html/ar/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [عرض مستند SVG كـ PNG باستخدام Aspose.HTML في .NET](/html/ar/net/rendering-html-documents/render-svg-doc-as-png/)

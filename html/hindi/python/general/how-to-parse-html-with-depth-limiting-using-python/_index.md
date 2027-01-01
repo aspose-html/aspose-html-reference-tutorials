@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Python में अनंत पुनरावृत्ति को रोकने के लिए गहराई सीमित करते हुए HTML
   को पार्स करना और HTML दस्तावेज़ लोड करना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -209,6 +209,6 @@ python parse_report.py
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [HTML Java कैसे पार्स करें – लोड, क्वेरी और एलिमेंट्स गिनें](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Java में HTML क्वेरी कैसे करें – HTML लोड करें, CSS सेलेक्टर, और हेडिंग्स निकालें](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
-- [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को कैसे संपादित करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [HTML Java कैसे पार्स करें – लोड, क्वेरी और एलिमेंट्स गिनें](/html/hi/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Java में HTML क्वेरी कैसे करें – HTML लोड करें, CSS सेलेक्टर, और हेडिंग्स निकालें](/html/hi/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
+- [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को कैसे संपादित करें](/html/hi/java/editing-html-documents/edit-html-document-tree/)

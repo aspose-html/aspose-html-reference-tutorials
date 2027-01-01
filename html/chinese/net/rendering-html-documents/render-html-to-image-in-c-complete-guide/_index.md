@@ -209,6 +209,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索替代实现方案。
 
-- [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [如何将 HTML 渲染为 PNG – 完整 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [在 .NET 中使用 Aspose.HTML 将 HTML 渲染为 PNG](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/zh/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何将 HTML 渲染为 PNG – 完整 C# 指南](/html/zh/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [在 .NET 中使用 Aspose.HTML 将 HTML 渲染为 PNG](/html/zh/net/rendering-html-documents/render-html-as-png/)

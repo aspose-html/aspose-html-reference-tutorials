@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: 如何在 C# 中使用 Aspose.PDF 將 HTML 檔案轉換為 PDF。學習批次轉換、PDF 選項，並透過清晰的程式碼範例從 HTML
   文件產生 PDF。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -301,6 +301,6 @@ class Program
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [在 .NET 中使用 Aspose.HTML 將 HTML 轉換為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [在 .NET 中使用 Aspose.HTML 將 EPUB 轉換為 PDF](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [在 .NET 中使用 Aspose.HTML 將 SVG 轉換為 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [在 .NET 中使用 Aspose.HTML 將 HTML 轉換為 PDF](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [在 .NET 中使用 Aspose.HTML 將 EPUB 轉換為 PDF](/html/zh-hant/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [在 .NET 中使用 Aspose.HTML 將 SVG 轉換為 PDF](/html/zh-hant/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

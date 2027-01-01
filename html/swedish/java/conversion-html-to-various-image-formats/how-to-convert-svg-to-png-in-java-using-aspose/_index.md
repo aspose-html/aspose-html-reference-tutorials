@@ -187,6 +187,6 @@ Nästa steg är att utforska andra Aspose‑konverteringsscenarier såsom **SVG 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [svg to png java – Konvertera SVG till bild med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Konvertera SVG till PNG i Java – Guide för batch‑konvertering](/html/english/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-batch-conversion-guide/)
-- [Konvertera SVG till PNG i Python med Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [svg to png java – Konvertera SVG till bild med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Konvertera SVG till PNG i Java – Guide för batch‑konvertering](/html/sv/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-batch-conversion-guide/)
+- [Konvertera SVG till PNG i Python med Aspose.HTML](/html/sv/python/general/convert-svg-to-png-in-python-using-aspose-html/)

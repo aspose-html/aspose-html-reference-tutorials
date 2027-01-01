@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: 学习快速将 HTML 转换为 Markdown，使用简易的 Python 脚本导出 HTML 为 Markdown 并保持图片完整。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -215,6 +215,6 @@ Conversion complete! Markdown saved to: YOUR_DIRECTORY/page.md
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 的其他功能，并在项目中尝试不同的实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown 转 HTML（Java）- 使用 Aspose.HTML 转换](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/zh/java/saving-html-documents/convert-html-to-markdown/)
+- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/zh/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown 转 HTML（Java）- 使用 Aspose.HTML 转换](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html/)

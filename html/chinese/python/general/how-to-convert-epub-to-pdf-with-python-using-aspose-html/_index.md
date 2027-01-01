@@ -198,6 +198,6 @@ Converted: book2.epub → book2.pdf
 
 以下教程涵盖与本指南紧密相关的主题，基于本指南展示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 Java 将 EPUB 转换为 PDF – 使用 Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [使用 .NET 将 EPUB 转换为 PDF – Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [使用 Java 的 Aspose.HTML 将 EPUB 转换为 PDF 和图像](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [如何使用 Java 将 EPUB 转换为 PDF – 使用 Aspose.HTML](/html/zh/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [使用 .NET 将 EPUB 转换为 PDF – Aspose.HTML](/html/zh/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [使用 Java 的 Aspose.HTML 将 EPUB 转换为 PDF 和图像](/html/zh/java/conversion-epub-to-image-and-pdf/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: HTML을 PDF 또는 Markdown으로 변환할 때 리소스를 제한하는 방법. PDF 내보내기, HTML에서 링크 추출, 그리고
   리소스 깊이 제어를 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -178,6 +178,6 @@ else:
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java에서 Aspose.HTML을 사용하여 HTML을 PDF로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Java용 HTML‑to‑PDF에서 폰트를 구성하기 위해 Aspose.HTML 사용 방법](/html/english/java/configuring-environment/configure-fonts/)
-- [Java용 Aspose.HTML으로 HTML을 MHTML로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Java에서 Aspose.HTML을 사용하여 HTML을 PDF로 변환하는 방법](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Java용 HTML‑to‑PDF에서 폰트를 구성하기 위해 Aspose.HTML 사용 방법](/html/ko/java/configuring-environment/configure-fonts/)
+- [Java용 Aspose.HTML으로 HTML을 MHTML로 변환하는 방법](/html/ko/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

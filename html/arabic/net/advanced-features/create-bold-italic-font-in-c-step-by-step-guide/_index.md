@@ -244,6 +244,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم استعراضها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/ar/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/ar/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [convert docx to png – create zip archive c# tutorial](/html/ar/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

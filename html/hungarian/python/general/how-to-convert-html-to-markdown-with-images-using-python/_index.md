@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: Tanulja meg gyorsan átalakítani a HTML-t markdown formátumba, exportálja
   a HTML-t markdownként, és tartsa meg a képeket érintetlenül egy egyszerű Python
   szkripttel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -217,6 +217,6 @@ Ezután érdemes megvizsgálni a kapcsolódó témákat, például a **hogyan ko
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [HTML konvertálása Markdownra Aspose.HTML Java verzióban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET-ben HTML konvertálása Markdownra Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown HTML-re Java - konvertálás Aspose.HTML segítségével](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML konvertálása Markdownra Aspose.HTML Java verzióban](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET-ben HTML konvertálása Markdownra Aspose.HTML használatával](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown HTML-re Java - konvertálás Aspose.HTML segítségével](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)

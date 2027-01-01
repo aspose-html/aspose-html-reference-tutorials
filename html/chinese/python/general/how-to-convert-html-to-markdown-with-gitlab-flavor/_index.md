@@ -236,6 +236,6 @@ print(md_file.read_text().splitlines()[:10])  # Show first 10 lines
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步深化对 API 功能的掌握，并在项目中探索替代实现方案。每个资源均提供完整可运行的代码示例和逐步解释。
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/zh/java/saving-html-documents/convert-html-to-markdown/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/zh/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Convert markdown to html – Java guide with PDF output](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

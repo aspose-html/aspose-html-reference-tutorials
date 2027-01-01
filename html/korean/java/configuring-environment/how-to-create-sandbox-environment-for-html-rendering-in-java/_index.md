@@ -189,6 +189,6 @@ Rendered image size: 1024×768
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제들을 다룹니다. 각 리소스는 완전한 코드 예시와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [샌드박스 사용 방법 – 사용자 에이전트 설정 및 뷰포트 크기 가져오기](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-- [Aspose 샌드박스 Java 만들기 – 완전 가이드](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
-- [HTML to PDF Java용 샌드박스 사용 – 단계별 가이드](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
+- [샌드박스 사용 방법 – 사용자 에이전트 설정 및 뷰포트 크기 가져오기](/html/ko/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
+- [Aspose 샌드박스 Java 만들기 – 완전 가이드](/html/ko/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
+- [HTML to PDF Java용 샌드박스 사용 – 단계별 가이드](/html/ko/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)

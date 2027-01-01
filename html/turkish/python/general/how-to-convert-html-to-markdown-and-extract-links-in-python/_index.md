@@ -231,6 +231,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [HTML'i Markdown'e Dönüştürme Python – Bağlantıları ve Paragrafları Çıkarma](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
-- [Python'da HTML'i Markdown'e Dönüştürme – GitLab Tarzı Kılavuz](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
-- [Python ile HTML'i Markdown'e Dönüştürme – Tam Kılavuz](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- HTML'i Markdown'e Dönüştürme Python – Bağlantıları ve Paragrafları Çıkarma
+- Python'da HTML'i Markdown'e Dönüştürme – GitLab Tarzı Kılavuz
+- [Python ile HTML'i Markdown'e Dönüştürme – Tam Kılavuz](/html/tr/python/general/convert-html-to-markdown-with-python-complete-guide/)

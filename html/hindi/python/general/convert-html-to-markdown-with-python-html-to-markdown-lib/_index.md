@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: हल्के वजन वाले HTML‑to‑Markdown लाइब्रेरी का उपयोग करके HTML को Markdown
   में बदलें। सीखें कि केवल कुछ लाइनों में Markdown फ़ाइल को HTML आउटपुट के रूप में
   कैसे सहेजा जाए।
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

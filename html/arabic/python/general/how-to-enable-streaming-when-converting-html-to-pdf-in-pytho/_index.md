@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: كيفية تمكين البث لتحويل HTML كبير إلى PDF في بايثون، مما يقلل من استهلاك
   الذاكرة ويسرّع عملية إنشاء المخرجات.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,6 +212,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML لـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [إنشاء مجموعة خيوط ثابتة للتحويل المتوازي من HTML إلى PDF](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-- [كيفية تمكين JavaScript في Aspose HTML – تحميل HTML والحصول على النص](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML لـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [إنشاء مجموعة خيوط ثابتة للتحويل المتوازي من HTML إلى PDF](/html/ar/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
+- [كيفية تمكين JavaScript في Aspose HTML – تحميل HTML والحصول على النص](/html/ar/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

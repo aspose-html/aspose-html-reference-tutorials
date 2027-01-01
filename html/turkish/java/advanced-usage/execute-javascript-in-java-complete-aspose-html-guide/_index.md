@@ -200,6 +200,6 @@ Sorularınız mı var ya da ilginç bir kullanım senaryosu paylaşmak mı istiy
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da JavaScript Çalıştırma – Tam Rehber](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [CSS Ekleme – Aspose.HTML for Java'da HTML Belgelerine Satır İçi CSS Ekleme](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Aspose.HTML for Java ile Handler Ekleme](/html/english/java/message-handling-networking/custom-message-handler/)
+- [Java'da JavaScript Çalıştırma – Tam Rehber](/html/tr/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [CSS Ekleme – Aspose.HTML for Java'da HTML Belgelerine Satır İçi CSS Ekleme](/html/tr/java/editing-html-documents/add-inline-css-html-documents/)
+- [Aspose.HTML for Java ile Handler Ekleme](/html/tr/java/message-handling-networking/custom-message-handler/)

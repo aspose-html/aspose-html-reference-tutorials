@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: Apprenez à créer un document HTML, sélectionner un élément CSS, modifier
   le texte HTML et enregistrer le fichier HTML à l'aide d'un script Python simple.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -226,6 +226,6 @@ Ensuite, explorez des sujets connexes comme **how to edit html** avec des expres
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un document HTML avec Aspose.HTML – Guide étape par étape](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [Comment modifier l'arbre du document HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Enregistrer le document HTML dans Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Créer un document HTML avec Aspose.HTML – Guide étape par étape](/html/fr/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Comment modifier l'arbre du document HTML dans Aspose.HTML pour Java](/html/fr/java/editing-html-documents/edit-html-document-tree/)
+- [Enregistrer le document HTML dans Aspose.HTML pour Java](/html/fr/java/saving-html-documents/save-html-document/)

@@ -269,6 +269,6 @@ Siéntete libre de experimentar, adaptar el `ZipResourceHandler` a tus convencio
 
 ## Tutoriales relacionados
 
-- [Cómo comprimir HTML en C# – Guardar HTML en Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Guardar HTML como ZIP – Tutorial completo en C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Guardar HTML en ZIP en C# – Ejemplo completo en memoria](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Cómo comprimir HTML en C# – Guardar HTML en Zip](/html/es/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Guardar HTML como ZIP – Tutorial completo en C#](/html/es/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Guardar HTML en ZIP en C# – Ejemplo completo en memoria](/html/es/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: Python में HTML दस्तावेज़ को जल्दी पढ़ें। जानें कि Python में HTML फ़ाइल
   को कैसे पार्स करें, वेबसाइट से HTML कैसे प्राप्त करें, और तैयार‑से‑चलाने वाले उदाहरणों
   के साथ Python में HTML कैसे लोड करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -260,6 +260,6 @@ python example.py
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का पता लगा सकें।
 
-- [फ़ाइल से HTML दस्तावेज़ लोड करना Aspose.HTML for Java में](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को संपादित करना](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java में HTML दस्तावेज़ को फ़ाइल में सहेजना](/html/english/java/saving-html-documents/save-html-to-file/)
+- [फ़ाइल से HTML दस्तावेज़ लोड करना Aspose.HTML for Java में](/html/hi/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को संपादित करना](/html/hi/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java में HTML दस्तावेज़ को फ़ाइल में सहेजना](/html/hi/java/saving-html-documents/save-html-to-file/)

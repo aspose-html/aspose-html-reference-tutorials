@@ -312,6 +312,6 @@ Ge det ett försök, justera namn på posterna eller lägg till kryptering—din
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Spara HTML som ZIP – Komplett C#‑handledning](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Spara HTML till ZIP i C# – Komplett minnesexempel](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Spara HTML som ZIP – Komplett C#‑handledning](/html/sv/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Spara HTML till ZIP i C# – Komplett minnesexempel](/html/sv/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hanterare](/html/sv/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

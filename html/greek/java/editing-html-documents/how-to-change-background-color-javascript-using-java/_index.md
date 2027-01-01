@@ -232,6 +232,6 @@ Background color changed to 'lightblue' and saved to YOUR_DIRECTORY/js_modified.
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποκτήστε Υπολογιζόμενο Στυλ Java – Εξαγωγή Χρώματος Φόντου από HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-- [Πώς να φορτώσετε HTML, ορίσετε DPI Συσκευής & διαβάσετε το χρώμα φόντου](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Δημιουργία HTML από JavaScript σε Java – Πλήρης Οδηγός βήμα‑βήμα](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
+- [Αποκτήστε Υπολογιζόμενο Στυλ Java – Εξαγωγή Χρώματος Φόντου από HTML](/html/el/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [Πώς να φορτώσετε HTML, ορίσετε DPI Συσκευής & διαβάσετε το χρώμα φόντου](/html/el/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Δημιουργία HTML από JavaScript σε Java – Πλήρης Οδηγός βήμα‑βήμα](/html/el/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)

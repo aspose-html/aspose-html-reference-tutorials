@@ -197,6 +197,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Load HTML Document Java – Complete gids met XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Iterate NodeList Java – HTML lezen & afbeelding src ophalen](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Hoe XPath te gebruiken in Java – HTML lezen en tekst extraheren](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [Load HTML Document Java – Complete gids met XPath & CSS](/html/nl/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Iterate NodeList Java – HTML lezen & afbeelding src ophalen](/html/nl/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Hoe XPath te gebruiken in Java – HTML lezen en tekst extraheren](/html/nl/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

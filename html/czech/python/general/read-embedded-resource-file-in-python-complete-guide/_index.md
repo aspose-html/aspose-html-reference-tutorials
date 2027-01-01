@@ -291,6 +291,6 @@ Máte další otázky ohledně vložených zdrojů nebo licencování? Zanechte 
 
 ## Související tutoriály
 
-- [Použít měřenou licenci v .NET s Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Vytvořit HTML ze stringu v C# – Průvodce vlastním správcem zdrojů](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Použít měřenou licenci v .NET s Aspose.HTML](/html/cs/net/licensing-and-initialization/apply-metered-license/)
+- [Vytvořit HTML ze stringu v C# – Průvodce vlastním správcem zdrojů](/html/cs/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-file/)

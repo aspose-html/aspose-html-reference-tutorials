@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Dowiedz się, jak włączyć Clear Type w .NET i włączyć tryb wygładzania,
   aby uzyskać ostrzejszy tekst i płynniejsze grafiki. Postępuj zgodnie z tym przewodnikiem
   krok po kroku z pełnym kodem.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode
@@ -205,6 +205,6 @@ Poniżej znajduje się samodzielny fragment projektu WinForms, który możesz wk
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak włączyć antyaliasing w C# – wygładzone krawędzie](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [Jak włączyć antyaliasing przy konwertowaniu DOCX do PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Jak renderować HTML jako PNG – kompletny przewodnik C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Jak włączyć antyaliasing w C# – wygładzone krawędzie](/html/pl/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [Jak włączyć antyaliasing przy konwertowaniu DOCX do PNG/JPG](/html/pl/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Jak renderować HTML jako PNG – kompletny przewodnik C#](/html/pl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

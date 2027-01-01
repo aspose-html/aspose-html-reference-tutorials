@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: De Html naar markdown c# conversiegids laat zien hoe je een HTML-document
   laadt, frontmatter toevoegt en schone markdown opslaat met Aspose.HTML in .NET.
-draft: false
 keywords:
 - html to markdown c#
 - how to add frontmatter

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Erstelle schnell ein SVG-Dokument in Python. Lerne, wie man SVG erstellt,
   ein SVG‑Bild exportiert und eine SVG‑Datei mit einem klaren, ausführbaren Beispiel
   speichert.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -228,6 +228,6 @@ Fühlen Sie sich frei, mit verschiedenen Formen, Farben und Größen zu experime
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [SVG-Dokumente in Aspose.HTML für Java erstellen und verwalten](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [SVG-Dokument in Aspose.HTML für Java speichern](/html/english/java/saving-html-documents/save-svg-document/)
-- [Wie man SVG konvertiert – Komplettanleitung mit Aspose HTML Converter](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
+- [SVG-Dokumente in Aspose.HTML für Java erstellen und verwalten](/html/de/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [SVG-Dokument in Aspose.HTML für Java speichern](/html/de/java/saving-html-documents/save-svg-document/)
+- [Wie man SVG konvertiert – Komplettanleitung mit Aspose HTML Converter](/html/de/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)

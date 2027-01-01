@@ -334,6 +334,6 @@ The following tutorials cover closely related topics that build on the technique
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 다양한 구현 방식을 탐색할 수 있습니다.
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
-- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/italian/net/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/ko/net/licensing-and-initialization/apply-metered-license/)
+- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/ko/net/)
+- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/ko/net/)

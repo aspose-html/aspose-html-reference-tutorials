@@ -207,6 +207,6 @@ Kodlamanın tadını çıkarın ve bir sorunla karşılaşırsanız yorum bırak
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [HTML'yi WebP'ye Dönüştür – Aspose.HTML ile Tam Java Rehberi](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [Aspose.HTML for Java Kullanarak HTML'yi JPEG'ye Dönüştürme](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML'den Görüntü Java – Aspose.HTML ile HTML'yi TIFF'e Dönüştürme](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [HTML'yi WebP'ye Dönüştür – Aspose.HTML ile Tam Java Rehberi](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
+- [Aspose.HTML for Java Kullanarak HTML'yi JPEG'ye Dönüştürme](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML'den Görüntü Java – Aspose.HTML ile HTML'yi TIFF'e Dönüştürme](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)

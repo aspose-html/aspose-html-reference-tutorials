@@ -191,6 +191,6 @@ Generated HTML:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Stream Provider σε .NET με Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Memory Stream Provider σε .NET με Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Φόρτωση εγγράφων HTML από Stream με Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Δημιουργία Stream Provider σε .NET με Aspose.HTML](/html/el/net/advanced-features/create-stream-provider/)
+- [Memory Stream Provider σε .NET με Aspose.HTML](/html/el/net/advanced-features/memory-stream-provider/)
+- [Φόρτωση εγγράφων HTML από Stream με Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-stream/)

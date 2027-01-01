@@ -255,6 +255,6 @@ Als je `data.xml` vervangt door een JSON‑bestand met dezelfde sleutels, is het
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Genereer nieuwe HTML‑documenten met Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
-- [Hoe HTML naar PDF te converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hoe HTML naar JPEG te converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Genereer nieuwe HTML‑documenten met Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/generate-new-html-documents/)
+- [Hoe HTML naar PDF te converteren in Java – Met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hoe HTML naar JPEG te converteren met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

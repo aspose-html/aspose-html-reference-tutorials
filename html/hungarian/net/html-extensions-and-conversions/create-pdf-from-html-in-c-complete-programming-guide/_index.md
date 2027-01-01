@@ -234,6 +234,6 @@ A minta futtatása után nyisd meg az `output.pdf`‑t bármely PDF‑olvasóval
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF létrehozása HTML‑ből – C# lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF‑re – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [PDF létrehozása HTML‑ből – C# lépésről‑lépésre útmutató](/html/hu/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF‑re – Teljes útmutató](/html/hu/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

@@ -226,6 +226,6 @@ Uruchomienie tego skryptu spowoduje:
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zastosuj licencję metrową w .NET z Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Jak konwertować HTML do PDF przy użyciu Aspose HTML – przewodnik Async Java](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [Zastosuj licencję metrową w .NET z Aspose.HTML](/html/pl/net/licensing-and-initialization/apply-metered-license/)
+- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/pl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Jak konwertować HTML do PDF przy użyciu Aspose HTML – przewodnik Async Java](/html/pl/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)

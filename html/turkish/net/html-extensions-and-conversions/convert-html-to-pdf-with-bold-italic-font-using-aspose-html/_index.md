@@ -230,6 +230,6 @@ Buradan itibaren ek özelleştirmeler keşfedebilirsiniz—örneğin özel yazı
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java'da HTML'yi PDF'ye Dönüştürme – Yazı Tipi Gömme ile Tam Kılavuz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [Java'da HTML'yi PDF'ye Dönüştürme – PDF Sayfa Boyutu, Çözünürlük Ayarlama ve HTML'yi Kaydet](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [Aspose Kullanımı – Java'da HTML'yi Toplu Olarak PDF'ye Dönüştürme](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Java'da HTML'yi PDF'ye Dönüştürme – Yazı Tipi Gömme ile Tam Kılavuz](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [Java'da HTML'yi PDF'ye Dönüştürme – PDF Sayfa Boyutu, Çözünürlük Ayarlama ve HTML'yi Kaydet](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [Aspose Kullanımı – Java'da HTML'yi Toplu Olarak PDF'ye Dönüştürme](/html/tr/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

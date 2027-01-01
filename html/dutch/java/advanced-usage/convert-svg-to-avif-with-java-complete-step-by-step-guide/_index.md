@@ -265,6 +265,6 @@ Voel je vrij om een reactie achter te laten als je ergens tegenaan loopt of een 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [svg naar png java – SVG naar afbeelding converteren met Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Hoe SVG naar XPS te converteren met Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [HTML naar webp converteren – Complete Java‑gids met Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
+- [svg naar png java – SVG naar afbeelding converteren met Aspose.HTML for Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Hoe SVG naar XPS te converteren met Aspose.HTML for Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [HTML naar webp converteren – Complete Java‑gids met Aspose.HTML](/html/nl/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)

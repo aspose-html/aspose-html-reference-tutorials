@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-26
 description: Příklad top‑level await ukazující await delay v JavaScriptu, třídu pro
   inkrementaci čítače a veřejná pole třídy v JavaScriptu v živé demonstraci.
-draft: false
 keywords:
 - top level await example
 - await delay javascript

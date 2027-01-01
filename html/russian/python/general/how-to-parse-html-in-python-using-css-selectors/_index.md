@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Узнайте, как парсить HTML в Python, загружать HTML‑документ, использовать
   CSS‑селекторы и быстро извлекать гиперссылки из HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -209,6 +209,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [How to Parse HTML in Python – Complete Guide](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [How to Load HTML in Python – Step‑by‑Step Guide](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [How to configure HTML resource handling in Python and load an HTML document](/html/ru/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [How to Parse HTML in Python – Complete Guide](/html/ru/python/general/how-to-parse-html-in-python-complete-guide/)
+- [How to Load HTML in Python – Step‑by‑Step Guide](/html/ru/python/general/how-to-load-html-in-python-step-by-step-guide/)

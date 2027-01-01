@@ -293,6 +293,6 @@ Tem mais perguntas sobre recursos incorporados ou licenciamento? Deixe um coment
 
 ## Tutoriais Relacionados
 
-- [Aplicar Licença Medida em .NET com Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Criar HTML a partir de String em C# – Guia de Manipulador de Recurso Personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Carregar Documentos HTML a partir de Arquivo no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aplicar Licença Medida em .NET com Aspose.HTML](/html/pt/net/licensing-and-initialization/apply-metered-license/)
+- [Criar HTML a partir de String em C# – Guia de Manipulador de Recurso Personalizado](/html/pt/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Carregar Documentos HTML a partir de Arquivo no Aspose.HTML para Java](/html/pt/java/creating-managing-html-documents/load-html-documents-from-file/)

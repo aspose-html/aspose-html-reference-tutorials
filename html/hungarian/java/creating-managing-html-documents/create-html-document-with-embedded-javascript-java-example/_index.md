@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: HTML dokumentum létrehozása Java-ban, és JavaScript beágyazása a számláló
   növeléséhez. Tanulj meg egy script‑engine példát, szerezz elem‑innerHTML-et, és
   még sok mást.
-draft: false
 keywords:
 - create html document
 - embed javascript html
@@ -299,6 +299,6 @@ public class HtmlJsDemo {
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Üres HTML dokumentumok létrehozása Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [HTML dokumentumok létrehozása karakterláncból Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [HTML dokumentum mentése Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-html-document/)
+- [Üres HTML dokumentumok létrehozása Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/create-empty-html-documents/)
+- [HTML dokumentumok létrehozása karakterláncból Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [HTML dokumentum mentése Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/save-html-document/)

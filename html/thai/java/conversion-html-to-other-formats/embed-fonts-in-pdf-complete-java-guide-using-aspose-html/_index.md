@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: ฝังฟอนต์ใน PDF ระหว่างการแปลง HTML เป็น PDF ด้วย Aspose ใน Java. เรียนรู้การแปลง
   HTML เป็น PDF ด้วย Java พร้อมการปฏิบัติตามมาตรฐาน PDF/A‑2b และการฝังฟอนต์.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf
@@ -214,6 +214,6 @@ byte[] pdfBytes = outputStream.toByteArray();
 
 ## Related Tutorials
 
-- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าแบบอักษรสำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [วิธีฝังฟอนต์เมื่อแปลง EPUB เป็น PDF ใน Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าแบบอักษรสำหรับ HTML‑to‑PDF Java](/html/th/java/configuring-environment/configure-fonts/)
+- [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [วิธีฝังฟอนต์เมื่อแปลง EPUB เป็น PDF ใน Java](/html/th/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

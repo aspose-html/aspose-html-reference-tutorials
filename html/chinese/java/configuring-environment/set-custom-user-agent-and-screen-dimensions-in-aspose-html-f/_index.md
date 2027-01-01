@@ -175,6 +175,6 @@ public class SandboxDemo {
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [Java 中的高 DPI 渲染 – 使用自定义用户代理捕获网页截图](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [如何加载 HTML、设置设备 DPI 并读取背景颜色](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [创建 HTML 文件（Java）并设置网络服务 (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Java 中的高 DPI 渲染 – 使用自定义用户代理捕获网页截图](/html/zh/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [如何加载 HTML、设置设备 DPI 并读取背景颜色](/html/zh/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [创建 HTML 文件（Java）并设置网络服务 (Aspose.HTML)](/html/zh/java/configuring-environment/setup-network-service/)

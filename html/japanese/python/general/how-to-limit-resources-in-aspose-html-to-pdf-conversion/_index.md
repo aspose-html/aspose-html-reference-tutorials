@@ -231,6 +231,6 @@ else:
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.HTML を使用して HTML‑to‑PDF Java のフォントを設定する方法](/html/english/java/configuring-environment/configure-fonts/)
-- [HTML を PDF に変換する Java – Aspose.HTML for Java を使用する方法](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Java で HTML を PDF に変換する – ページサイズ設定付きステップバイステップガイド](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Aspose.HTML を使用して HTML‑to‑PDF Java のフォントを設定する方法](/html/ja/java/configuring-environment/configure-fonts/)
+- [HTML を PDF に変換する Java – Aspose.HTML for Java を使用する方法](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Java で HTML を PDF に変換する – ページサイズ設定付きステップバイステップガイド](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

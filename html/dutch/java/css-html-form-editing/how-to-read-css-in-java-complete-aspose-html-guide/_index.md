@@ -226,6 +226,6 @@ Al deze uitbreidingen bouwen voort op dezelfde kernconcepten die we hebben behan
 
 ## Gerelateerde tutorials
 
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/nl/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/nl/java/editing-html-documents/advanced-external-css-editing/)
+- [How to Query HTML in Java – Complete Tutorial](/html/nl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

@@ -222,6 +222,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML mit einem Remote‑Server in .NET mit Aspose.HTML laden](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [HTML über URL in .NET mit Aspose.HTML laden](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Wie man HTML in C# speichert – Komplett‑Leitfaden mit benutzerdefiniertem Resource‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML mit einem Remote‑Server in .NET mit Aspose.HTML laden](/html/de/net/html-document-manipulation/load-html-using-remote-server/)
+- [HTML über URL in .NET mit Aspose.HTML laden](/html/de/net/html-document-manipulation/load-html-using-url/)
+- [Wie man HTML in C# speichert – Komplett‑Leitfaden mit benutzerdefiniertem Resource‑Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

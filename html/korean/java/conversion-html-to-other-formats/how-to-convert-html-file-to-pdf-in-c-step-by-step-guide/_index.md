@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Aspose.PDF를 사용하여 C#에서 HTML 파일을 PDF로 변환하는 방법. 배치 변환, PDF 옵션을 배우고 명확한 코드
   예제로 HTML 문서에서 PDF를 생성하세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -301,6 +301,6 @@ class Program
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.HTML를 사용한 .NET에서 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML를 사용한 .NET에서 EPUB을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Aspose.HTML를 사용한 .NET에서 SVG를 PDF로 변환](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML를 사용한 .NET에서 HTML을 PDF로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML를 사용한 .NET에서 EPUB을 PDF로 변환](/html/ko/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Aspose.HTML를 사용한 .NET에서 SVG를 PDF로 변환](/html/ko/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

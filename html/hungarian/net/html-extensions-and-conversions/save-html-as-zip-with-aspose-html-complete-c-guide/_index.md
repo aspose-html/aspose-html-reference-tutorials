@@ -334,6 +334,6 @@ Következő lépések? Próbáld meg a `MemoryStream`‑et `FileStream`‑re cse
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási módokat felfedezhess.
 
-- [HTML mentése ZIP‑ként – Teljes C# tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [HTML mentése C#‑ban – Teljes útmutató egyedi resource handler használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML mentése ZIP‑be C#‑ban – Teljes memória‑beli példa](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [HTML mentése ZIP‑ként – Teljes C# tutorial](/html/hu/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [HTML mentése C#‑ban – Teljes útmutató egyedi resource handler használatával](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML mentése ZIP‑be C#‑ban – Teljes memória‑beli példa](/html/hu/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

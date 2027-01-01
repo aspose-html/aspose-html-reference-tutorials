@@ -183,6 +183,6 @@ Ahora sabes cómo **configurar el manejo de recursos HTML** en Python y la forma
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo renderizar HTML – Guía completa con manejador de recursos personalizado](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Crear documento HTML con Aspose.HTML – Guía paso a paso](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [Crear HTML a partir de una cadena en C# – Guía de manejador de recursos personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Cómo renderizar HTML – Guía completa con manejador de recursos personalizado](/html/es/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Crear documento HTML con Aspose.HTML – Guía paso a paso](/html/es/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Crear HTML a partir de una cadena en C# – Guía de manejador de recursos personalizado](/html/es/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

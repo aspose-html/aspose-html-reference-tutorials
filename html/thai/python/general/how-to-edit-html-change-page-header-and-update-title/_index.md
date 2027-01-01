@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: วิธีแก้ไข HTML อย่างรวดเร็วโดยค้นหาองค์ประกอบด้วย id เพื่อเปลี่ยนส่วนหัวของหน้า
   ปรับปรุงชื่อเรื่อง HTML และเปลี่ยนข้อความ HTML ทำตามคู่มือขั้นตอนต่อขั้นตอนนี้.
-draft: false
 keywords:
 - how to edit html
 - change page header
@@ -286,6 +286,6 @@ python edit_html.py page.html page_updated.html --header "Updated title" --title
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ.
 
-- [วิธีแก้ไขโครงสร้างต้นไม้ HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [วิธีแก้ไข HTML ด้วย Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [วิธีแก้ไขโครงสร้างต้นไม้ HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/editing-html-documents/edit-html-document-tree/)
+- [วิธีแก้ไข HTML ด้วย Aspose.HTML สำหรับ Java](/html/th/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/editing-html-documents/add-inline-css-html-documents/)

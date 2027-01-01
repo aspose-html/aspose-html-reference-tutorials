@@ -177,6 +177,6 @@ Happy coding!
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโครงการของคุณเอง
 
-- [การเรนเดอร์ DPI สูงใน Java – ถ่ายภาพหน้าเว็บด้วย User Agent แบบกำหนดเอง](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [วิธีโหลด HTML, ตั้งค่า DPI ของอุปกรณ์ & อ่านสีพื้นหลัง](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [สร้างไฟล์ HTML ด้วย Java & ตั้งค่า Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [การเรนเดอร์ DPI สูงใน Java – ถ่ายภาพหน้าเว็บด้วย User Agent แบบกำหนดเอง](/html/th/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [วิธีโหลด HTML, ตั้งค่า DPI ของอุปกรณ์ & อ่านสีพื้นหลัง](/html/th/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [สร้างไฟล์ HTML ด้วย Java & ตั้งค่า Network Service (Aspose.HTML)](/html/th/java/configuring-environment/setup-network-service/)

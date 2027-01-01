@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Python を使用して HTML ファイルからアイコンを抽出する方法。Python で HTML ファイルを読み込み、HTML ドキュメントを解析し、href
   属性を抽出して favicon の URL を取得する方法を学びます。
-draft: false
 keywords:
 - how to extract icons
 - read html file python
@@ -233,6 +233,6 @@ Pythonを使って任意の静的HTMLから **アイコンを抽出する方法*
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [JavaでHTMLをクエリする方法 – 完全チュートリアル](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for JavaでHTMLドキュメントをファイルに保存する方法](/html/english/java/saving-html-documents/save-html-to-file/)
+- [JavaでHTMLをクエリする方法 – 完全チュートリアル](/html/ja/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/ja/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for JavaでHTMLドキュメントをファイルに保存する方法](/html/ja/java/saving-html-documents/save-html-to-file/)

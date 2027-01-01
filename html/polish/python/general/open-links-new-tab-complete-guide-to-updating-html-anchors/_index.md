@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Otwieraj linki w nowej karcie przy użyciu Pythona – dowiedz się, jak
   dodać target='_blank', zmienić docelowy adres linku, używać selektora zawierającego
   atrybut oraz łatwo zapisywać zmodyfikowany HTML.
-draft: false
 keywords:
 - open links new tab
 - add target blank
@@ -261,5 +261,5 @@ Wypróbuj to na stronie testowej, a potem zastosuj na całej witrynie. Potrzebuj
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak edytować HTML przy użyciu Aspose.HTML dla Javy](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Jak dodać CSS – CSS inline do dokumentów HTML w Aspose.HTML dla Javy](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Jak edytować HTML przy użyciu Aspose.HTML dla Javy](/html/pl/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Jak dodać CSS – CSS inline do dokumentów HTML w Aspose.HTML dla Javy](/html/pl/java/editing-html-documents/add-inline-css-html-documents/)

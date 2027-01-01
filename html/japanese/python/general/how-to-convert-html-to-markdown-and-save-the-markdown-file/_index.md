@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: HTML を Markdown に変換し、短い Python スクリプトで Markdown ファイルを保存します。組み込みの変換オプションを使用して、HTML
   を Markdown にエクスポートする方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -190,6 +190,6 @@ print("Conversion verified.")
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java 用 Aspose.HTML で HTML を Markdown に変換する](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET 用 Aspose.HTML で HTML を Markdown に変換する](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown を HTML に変換 – PDF 出力付き Java ガイド](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Java 用 Aspose.HTML で HTML を Markdown に変換する](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET 用 Aspose.HTML で HTML を Markdown に変換する](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown を HTML に変換 – PDF 出力付き Java ガイド](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Maak opties voor resourcebeheer om grote HTML‑paginabestanden efficiënt
   te laden, terwijl je de diepte en het geheugenverbruik beheerst.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -179,6 +179,6 @@ Vervolgens kun je **HTML document parsing**‑technieken verkennen, zoals XPath�
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML te renderen – Complete gids met aangepaste resource handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Hoe HTML op te slaan in C# – Complete gids met een aangepaste resource handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Aangepaste resource handler in Aspose HTML – Opslaan naar stream gids](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Hoe HTML te renderen – Complete gids met aangepaste resource handler](/html/nl/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Hoe HTML op te slaan in C# – Complete gids met een aangepaste resource handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Aangepaste resource handler in Aspose HTML – Opslaan naar stream gids](/html/nl/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-23
 description: Html to markdown c# dönüşüm rehberi, bir HTML belgesini nasıl yükleyeceğinizi,
   frontmatter ekleyeceğinizi ve .NET'te Aspose.HTML kullanarak temiz markdown kaydedeceğinizi
   gösterir.
-draft: false
 keywords:
 - html to markdown c#
 - how to add frontmatter

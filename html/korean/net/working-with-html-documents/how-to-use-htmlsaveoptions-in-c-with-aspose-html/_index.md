@@ -296,6 +296,6 @@ HTML saved successfully to 'YOUR_DIRECTORY/output.html'.
 
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색할 수 있습니다.
 
-- [Aspose.Html으로 HTML 저장하기 – 완전한 C# 가이드](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [C#에서 Aspose를 사용해 HTML을 PNG로 렌더링하는 방법](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Aspose를 사용해 HTML을 PNG로 렌더링하기 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.Html으로 HTML 저장하기 – 완전한 C# 가이드](/html/ko/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [C#에서 Aspose를 사용해 HTML을 PNG로 렌더링하는 방법](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Aspose를 사용해 HTML을 PNG로 렌더링하기 – 단계별 가이드](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

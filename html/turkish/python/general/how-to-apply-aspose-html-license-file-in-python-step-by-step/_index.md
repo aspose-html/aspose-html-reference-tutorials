@@ -222,6 +222,6 @@ Buradan, DOM manipülasyonu, PDF dönüşümü ve CSS render’ı gibi daha geli
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.HTML ile .NET’te Ölçülen Lisans Uygulama](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML을 사용하여 .NET에서 Ölçülen Lisans Uygulama](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML ile .NET’te Ölçülen Lisans Kullanımı](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML ile .NET’te Ölçülen Lisans Uygulama](/html/tr/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML을 사용하여 .NET에서 Ölçülen Lisans Uygulama](/html/tr/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML ile .NET’te Ölçülen Lisans Kullanımı](/html/tr/net/licensing-and-initialization/apply-metered-license/)

@@ -190,6 +190,6 @@ Desde aquí puedes integrar el stream en APIs web, incrustarlo en correos electr
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear proveedor de flujo en .NET con Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Proveedor de Memory Stream en .NET con Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Cargar documentos HTML desde Stream con Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Crear proveedor de flujo en .NET con Aspose.HTML](/html/es/net/advanced-features/create-stream-provider/)
+- [Proveedor de Memory Stream en .NET con Aspose.HTML](/html/es/net/advanced-features/memory-stream-provider/)
+- [Cargar documentos HTML desde Stream con Aspose.HTML para Java](/html/es/java/creating-managing-html-documents/load-html-documents-from-stream/)

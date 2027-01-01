@@ -216,6 +216,6 @@ Tyto rozšíření vám umožní vytvořit plnohodnotné dokumentové pipeline, 
 
 ## Co byste se měli naučit dál?
 
-- [Použít měřenou licenci v .NET s Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [Použít měřenou licenci v .NET s Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Použít měřenou licenci v .NET s Aspose.HTML](/html/cs/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/cs/net/licensing-and-initialization/apply-metered-license/)
+- [Použít měřenou licenci v .NET s Aspose.HTML](/html/cs/net/licensing-and-initialization/apply-metered-license/)

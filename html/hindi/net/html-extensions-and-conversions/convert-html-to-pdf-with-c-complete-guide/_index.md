@@ -244,6 +244,6 @@ class Program
 
 ## संबंधित ट्यूटोरियल
 
-- [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML के साथ .NET में EPUB को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML के साथ .NET में EPUB को PDF में बदलें](/html/hi/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

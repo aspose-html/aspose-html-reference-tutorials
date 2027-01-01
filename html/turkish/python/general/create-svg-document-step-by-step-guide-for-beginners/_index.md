@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Python ile SVG belgesini hızlıca oluşturun. SVG dosyasını kaydetmeyi,
   temel bir SVG görüntüsü üretmeyi ve koddan sadece birkaç satırla SVG dışa aktarmayı
   öğrenin.
-draft: false
 keywords:
 - create svg document
 - save svg file
@@ -274,6 +274,6 @@ Tam bir uçtan uca örnek üzerinden **SVG belgesi oluşturma**, **SVG dosyasın
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikleri temel alarak yakından ilgili konuları ele alıyor. Her kaynak, adım‑adım açıklamalar ve çalışan kod örnekleri içererek ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olur.
 
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Save SVG Document in Aspose.HTML for Java](/html/tr/java/saving-html-documents/save-svg-document/)
+- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/tr/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-image/)

@@ -182,6 +182,6 @@ for html_file in source_dir.glob("*.html"):
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.HTML を使用した .NET での HTML から Markdown への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Aspose.HTML for Java での HTML から Markdown への変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown から HTML へ（Java） - Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML を使用した .NET での HTML から Markdown への変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Aspose.HTML for Java での HTML から Markdown への変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown から HTML へ（Java） - Aspose.HTML で変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)

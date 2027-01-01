@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Läs in HTML‑fil i Python med en maxdjupgräns för att effektivt parsra
   stora HTML‑filer. Steg‑för‑steg‑guide som använder ResourceHandlingOptions och strömmande
   parsning.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -219,6 +219,6 @@ class HTMLDocument:
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/sv/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/sv/java/saving-html-documents/save-html-to-file/)

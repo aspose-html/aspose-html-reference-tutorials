@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Vytvořte HTML dokument v Javě a vložte JavaScript pro inkrementaci čítače.
   Naučte se příklad skriptového enginu, získejte innerHTML elementu a další.
-draft: false
 keywords:
 - create html document
 - embed javascript html
@@ -231,6 +231,6 @@ Spojením všech částí získáte kompletní, připravenou ke spuštění Java
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Vytvořit prázdné HTML dokumenty v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Vytvořit HTML dokumenty ze řetězce v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Uložit HTML dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Vytvořit prázdné HTML dokumenty v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Vytvořit HTML dokumenty ze řetězce v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Uložit HTML dokument v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-html-document/)

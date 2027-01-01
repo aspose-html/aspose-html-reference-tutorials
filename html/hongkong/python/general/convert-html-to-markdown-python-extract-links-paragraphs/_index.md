@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-03
 description: 使用 Python 將 HTML 轉換為 Markdown。學習如何一次性高效地從 HTML 中提取連結與段落。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -162,6 +162,6 @@ md_options.features = link_only_features
 
 以下教學涵蓋與本指南緊密相關的主題，進一步闡述本篇示範的技巧。每個資源皆提供完整可執行的程式碼範例，並附有逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)

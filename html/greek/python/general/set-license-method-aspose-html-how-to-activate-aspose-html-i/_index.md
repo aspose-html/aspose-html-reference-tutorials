@@ -241,6 +241,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
-- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/italian/net/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/el/net/licensing-and-initialization/apply-metered-license/)
+- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/el/net/)
+- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/el/net/)

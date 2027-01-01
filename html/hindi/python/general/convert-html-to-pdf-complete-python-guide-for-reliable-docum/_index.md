@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Python के साथ HTML को जल्दी PDF में बदलें। इस चरण‑दर‑चरण ट्यूटोरियल में
   जानें कि HTML को कैसे बदलें, नेस्टिंग की गहराई को सीमित करें, और अनंत लूप को रोकें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -270,6 +270,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करती हैं।
 
-- [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनिपुलेशन गाइड](/html/english/)
-- [HTML को PDF में बदलने का तरीका Java – Aspose.HTML for Java का उपयोग](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [.NET में Aspose.HTML के साथ HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनिपुलेशन गाइड](/html/hi/)
+- [HTML को PDF में बदलने का तरीका Java – Aspose.HTML for Java का उपयोग](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [.NET में Aspose.HTML के साथ HTML को PDF में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-pdf/)

@@ -264,6 +264,6 @@ Boldog kódolást! 🚀
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML betöltése URL‑ről .NET‑ben az Aspose.HTML‑el](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [HTML betöltése távoli szerverről .NET‑ben az Aspose.HTML‑el](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [HTML dokumentumok aszinkron betöltése .NET‑ben az Aspose.HTML‑el](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
+- [HTML betöltése URL‑ről .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-document-manipulation/load-html-using-url/)
+- [HTML betöltése távoli szerverről .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-document-manipulation/load-html-using-remote-server/)
+- [HTML dokumentumok aszinkron betöltése .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-document-manipulation/load-html-doc-asynchronously/)

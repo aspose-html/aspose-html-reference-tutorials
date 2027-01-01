@@ -237,6 +237,6 @@ Ensuite, explorez des sujets connexes tels que **l’analyse de contenu dynamiqu
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment interroger le HTML en Java – Sélectionner des éléments, filtrer par attribut et obtenir le texte](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [Parcourir NodeList Java – Lire le HTML et obtenir le src des images](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Charger des documents HTML depuis un fichier avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Comment interroger le HTML en Java – Sélectionner des éléments, filtrer par attribut et obtenir le texte](/html/fr/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [Parcourir NodeList Java – Lire le HTML et obtenir le src des images](/html/fr/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Charger des documents HTML depuis un fichier avec Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/load-html-documents-from-file/)

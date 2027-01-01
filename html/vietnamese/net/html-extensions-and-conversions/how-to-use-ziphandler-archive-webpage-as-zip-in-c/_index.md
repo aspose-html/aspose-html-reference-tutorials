@@ -236,6 +236,6 @@ Happy coding, and may your ZIP archives always be clean and complete!
 
 ## What Should You Learn Next?
 
-- [Cách Nén HTML trong C# – Lưu HTML vào ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Cách Lưu HTML trong C# – Hướng Dẫn Toàn Diện Sử Dụng Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Cách Render HTML thành PNG – Hướng Dẫn C# Toàn Diện](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Cách Nén HTML trong C# – Lưu HTML vào ZIP](/html/vi/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Cách Lưu HTML trong C# – Hướng Dẫn Toàn Diện Sử Dụng Custom Resource Handler](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cách Render HTML thành PNG – Hướng Dẫn C# Toàn Diện](/html/vi/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

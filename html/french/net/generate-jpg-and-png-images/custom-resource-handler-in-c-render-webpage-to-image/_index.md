@@ -235,6 +235,6 @@ N’hésitez pas à laisser un commentaire si vous rencontrez un problème ou d�
 
 ## Tutoriels associés
 
-- [Comment enregistrer du HTML en C# – Guide complet avec un Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Créer du HTML à partir d’une chaîne en C# – Guide du Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Comment rendre du HTML en PNG – Guide complet C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Comment enregistrer du HTML en C# – Guide complet avec un Custom Resource Handler](/html/fr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Créer du HTML à partir d’une chaîne en C# – Guide du Custom Resource Handler](/html/fr/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Comment rendre du HTML en PNG – Guide complet C#](/html/fr/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

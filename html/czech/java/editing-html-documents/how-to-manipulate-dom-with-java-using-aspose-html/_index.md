@@ -253,6 +253,6 @@ Neváhejte experimentovat s různými DOM API, načítat externí skripty nebo k
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak přidat potomka v Java DOM – Kompletní průvodce Aspose.HTML](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-- [Jak povolit JavaScript v Javě – Kompletní průvodce Aspose.HTML](/html/english/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
-- [Jak upravit HTML pomocí Aspose.HTML pro Javu](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Jak přidat potomka v Java DOM – Kompletní průvodce Aspose.HTML](/html/cs/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [Jak povolit JavaScript v Javě – Kompletní průvodce Aspose.HTML](/html/cs/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
+- [Jak upravit HTML pomocí Aspose.HTML pro Javu](/html/cs/java/editing-html-documents/advanced-html-document-tree-editing/)

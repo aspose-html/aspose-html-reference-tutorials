@@ -224,6 +224,6 @@ Most, hogy **HTML-t PDF-re tud konvertálni** egyedi betűtípus beállításokk
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [HTML konvertálása PDF-re .NET-ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF-re – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [SVG konvertálása PDF-re .NET-ben az Aspose.HTML segítségével](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [HTML konvertálása PDF-re .NET-ben az Aspose.HTML segítségével](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF-re – Teljes útmutató](/html/hu/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [SVG konvertálása PDF-re .NET-ben az Aspose.HTML segítségével](/html/hu/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

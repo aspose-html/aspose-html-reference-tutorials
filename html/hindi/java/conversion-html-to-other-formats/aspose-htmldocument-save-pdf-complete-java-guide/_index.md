@@ -252,6 +252,6 @@ document.save("C:/output/custom.pdf", pdfOptions);
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [HTML को PDF में जावा के साथ कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java में HTML दस्तावेज़ को सहेजें](/html/english/java/saving-html-documents/save-html-document/)
-- [HTML‑to‑PDF जावा के लिए फ़ॉन्ट कॉन्फ़िगर करने हेतु Aspose.HTML का उपयोग कैसे करें](/html/english/java/configuring-environment/configure-fonts/)
+- [HTML को PDF में जावा के साथ कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java में HTML दस्तावेज़ को सहेजें](/html/hi/java/saving-html-documents/save-html-document/)
+- [HTML‑to‑PDF जावा के लिए फ़ॉन्ट कॉन्फ़िगर करने हेतु Aspose.HTML का उपयोग कैसे करें](/html/hi/java/configuring-environment/configure-fonts/)

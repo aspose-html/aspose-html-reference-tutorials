@@ -275,6 +275,6 @@ Masz teraz solidne podstawy do zadań **convert HTML template** w Javie. Ekspery
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z krok‑po‑kroku wyjaśnieniami, pomagając Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz dokument HTML w Javie – pobierz JSON i generuj zawartość](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Jak przekonwertować HTML na PDF w Javie – używając Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Konwertuj HTML na String przy użyciu Aspose.HTML dla Javy](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Utwórz dokument HTML w Javie – pobierz JSON i generuj zawartość](/html/pl/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Jak przekonwertować HTML na PDF w Javie – używając Aspose.HTML dla Javy](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Konwertuj HTML na String przy użyciu Aspose.HTML dla Javy](/html/pl/java/editing-html-documents/manage-inner-outer-html-properties/)

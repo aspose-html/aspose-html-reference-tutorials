@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: تعلم كيفية تحليل HTML في بايثون، تحميل مستند HTML، استخدام محددات CSS،
   واستخراج الروابط التشعبية من HTML بسرعة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -207,6 +207,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تكوين معالجة موارد HTML في Python وتحميل مستند HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [كيفية تحليل HTML في Python – دليل كامل](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [كيفية تحميل HTML في Python – دليل خطوة بخطوة](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [كيفية تكوين معالجة موارد HTML في Python وتحميل مستند HTML](/html/ar/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [كيفية تحليل HTML في Python – دليل كامل](/html/ar/python/general/how-to-parse-html-in-python-complete-guide/)
+- [كيفية تحميل HTML في Python – دليل خطوة بخطوة](/html/ar/python/general/how-to-load-html-in-python-step-by-step-guide/)

@@ -255,6 +255,6 @@ Następnie rozważ eksplorację zaawansowanych funkcji **aspose html pdf convers
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować HTML do PDF w Javie – Ustawianie marginesów strony przy użyciu Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Konwersja HTML do PDF w Javie – Przewodnik krok po kroku z ustawieniami rozmiaru strony](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Konwersja HTML do PDF w Javie – Konfigurowanie środowiska w Aspose.HTML](/html/english/java/configuring-environment/)
+- [Jak konwertować HTML do PDF w Javie – Ustawianie marginesów strony przy użyciu Aspose.HTML](/html/pl/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Konwersja HTML do PDF w Javie – Przewodnik krok po kroku z ustawieniami rozmiaru strony](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Konwersja HTML do PDF w Javie – Konfigurowanie środowiska w Aspose.HTML](/html/pl/java/configuring-environment/)

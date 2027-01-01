@@ -294,5 +294,5 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 
 ## 관련 튜토리얼
 - [HTML을 PDF로 변환 Java – Aspose.HTML 환경 구성](/html/java/configuring-environment/)
-- [Java에서 병렬 고정 스레드 풀을 이용한 HTML to PDF 변환 가이드](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Java에서 병렬 고정 스레드 풀을 이용한 HTML to PDF 변환 가이드
 - [병렬 HTML to PDF 변환을 위한 고정 스레드 풀 생성](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

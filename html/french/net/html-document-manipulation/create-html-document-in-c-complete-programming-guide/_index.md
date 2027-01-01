@@ -263,6 +263,6 @@ Quelle est la suite ? Essayez de remplacer le CSS en ligne par un
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer du HTML à partir d'une chaîne en C# – Guide du gestionnaire de ressources personnalisé](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Créer un document HTML avec texte stylisé et exporter en PDF – Guide complet](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Créer un PDF à partir de HTML – Guide C# étape par étape](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Créer du HTML à partir d'une chaîne en C# – Guide du gestionnaire de ressources personnalisé](/html/fr/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Créer un document HTML avec texte stylisé et exporter en PDF – Guide complet](/html/fr/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Créer un PDF à partir de HTML – Guide C# étape par étape](/html/fr/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

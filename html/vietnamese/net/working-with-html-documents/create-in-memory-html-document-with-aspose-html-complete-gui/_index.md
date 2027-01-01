@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Tạo tài liệu HTML trong bộ nhớ và chuyển đổi HTML thành luồng bằng Aspose.HTML
   trong C#. Mã và giải thích từng bước.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -251,6 +251,6 @@ namespace InMemoryHtmlDemo
 
 Các hướng dẫn dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Bộ Cung Cấp Memory Stream trong .NET với Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Tạo Stream Provider trong .NET với Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Tạo Tài Liệu HTML với Văn Bản Định Dạng và Xuất ra PDF – Hướng Dẫn Toàn Diện](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Bộ Cung Cấp Memory Stream trong .NET với Aspose.HTML](/html/vi/net/advanced-features/memory-stream-provider/)
+- [Tạo Stream Provider trong .NET với Aspose.HTML](/html/vi/net/advanced-features/create-stream-provider/)
+- [Tạo Tài Liệu HTML với Văn Bản Định Dạng và Xuất ra PDF – Hướng Dẫn Toàn Diện](/html/vi/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

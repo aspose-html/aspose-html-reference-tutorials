@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: تحويل HTML إلى PDF باستخدام مجموعة خيوط ثابتة في Java. تعلّم كيفية تحويل
   ملفات HTML دفعيًا بكفاءة باستخدام معالجة الملفات المتوازية في Java وإغلاق ExecutorService
   بشكل صحيح.
-draft: false
 keywords:
 - convert html to pdf
 - fixed thread pool java
@@ -213,6 +213,6 @@ Generated PDF files:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى PDF Java – تكوين البيئة في Aspose.HTML](/html/english/java/configuring-environment/)
-- [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Fixed thread pool java – تنظيف HTML المتوازي باستخدام ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [تحويل HTML إلى PDF Java – تكوين البيئة في Aspose.HTML](/html/ar/java/configuring-environment/)
+- [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Fixed thread pool java – تنظيف HTML المتوازي باستخدام ExecutorService](/html/ar/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

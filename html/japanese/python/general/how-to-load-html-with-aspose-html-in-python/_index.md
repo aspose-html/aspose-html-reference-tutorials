@@ -264,6 +264,6 @@ python load_html_demo.py
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [HTML を Java で解析する方法 – ロード、クエリ、要素カウント](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Aspose.HTML for Java で HTML ドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java でドキュメントロードイベントを処理する方法](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [HTML を Java で解析する方法 – ロード、クエリ、要素カウント](/html/ja/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Aspose.HTML for Java で HTML ドキュメントツリーを編集する方法](/html/ja/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java でドキュメントロードイベントを処理する方法](/html/ja/java/creating-managing-html-documents/handle-document-load-events/)

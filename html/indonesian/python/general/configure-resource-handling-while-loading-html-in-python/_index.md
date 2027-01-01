@@ -176,6 +176,6 @@ Silakan bereksperimen dengan nilai kedalaman dan batas sumber daya yang berbeda 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menggunakan opsi sumber daya dengan Aspose.HTML untuk Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
-- [Cara Menyimpan Dokumen HTML dengan Batas Sumber Daya – Panduan Python Lengkap](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
-- [Cara Menetapkan max_handling_depth di Aspose.HTML Python – Panduan Lengkap](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Cara menggunakan opsi sumber daya dengan Aspose.HTML untuk Python](/html/id/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
+- [Cara Menyimpan Dokumen HTML dengan Batas Sumber Daya – Panduan Python Lengkap](/html/id/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
+- [Cara Menetapkan max_handling_depth di Aspose.HTML Python – Panduan Lengkap](/html/id/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)

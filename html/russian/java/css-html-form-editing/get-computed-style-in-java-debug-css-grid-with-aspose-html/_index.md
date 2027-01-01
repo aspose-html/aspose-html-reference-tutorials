@@ -266,6 +266,6 @@ Row gap     : 10px
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как добавить CSS — встроенный CSS в HTML‑документы в Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Как редактировать дерево HTML‑документа в Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Как редактировать CSS — продвинутое внешнее редактирование CSS с Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Как добавить CSS — встроенный CSS в HTML‑документы в Aspose.HTML for Java](/html/ru/java/editing-html-documents/add-inline-css-html-documents/)
+- [Как редактировать дерево HTML‑документа в Aspose.HTML for Java](/html/ru/java/editing-html-documents/edit-html-document-tree/)
+- [Как редактировать CSS — продвинутое внешнее редактирование CSS с Aspose.HTML for Java](/html/ru/java/editing-html-documents/advanced-external-css-editing/)

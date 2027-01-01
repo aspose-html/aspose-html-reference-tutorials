@@ -220,6 +220,6 @@ public class ConvertHtmlToWebP {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [HTML σε Εικόνα Java – Μετατροπή HTML σε TIFF με Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [svg σε png java – Μετατροπή SVG σε Εικόνα με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Μετατροπή EPUB σε Εικόνα Χρησιμοποιώντας Aspose.HTML για Java – Ορισμός Προσαρμοσμένου Μεγέθους Σελίδας](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [HTML σε Εικόνα Java – Μετατροπή HTML σε TIFF με Aspose.HTML](/html/el/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [svg σε png java – Μετατροπή SVG σε Εικόνα με Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Μετατροπή EPUB σε Εικόνα Χρησιμοποιώντας Aspose.HTML για Java – Ορισμός Προσαρμοσμένου Μεγέθους Σελίδας](/html/el/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)

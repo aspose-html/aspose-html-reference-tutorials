@@ -261,6 +261,6 @@ java -cp ".:path/to/aspose-html.jar" CssExtraction
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [วิธีรับ CSS ใน Java – ดึง Computed Style ด้วย Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
-- [how to read css in Java – คู่มือฉบับสมบูรณ์ด้วย Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
-- [Get Computed Style Java – ดึงสีพื้นหลังจาก HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [วิธีรับ CSS ใน Java – ดึง Computed Style ด้วย Aspose.HTML](/html/th/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
+- [how to read css in Java – คู่มือฉบับสมบูรณ์ด้วย Aspose.HTML](/html/th/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
+- [Get Computed Style Java – ดึงสีพื้นหลังจาก HTML](/html/th/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)

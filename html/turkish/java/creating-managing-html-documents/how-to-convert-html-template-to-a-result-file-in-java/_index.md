@@ -276,6 +276,6 @@ Artık Java’da **HTML şablonunu dönüştürme** görevleri için sağlam bir
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Java ile HTML Belgesi Oluşturma – JSON Getir ve İçerik Üret](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Java’da HTML’yi PDF’ye Dönüştürme – Aspose.HTML for Java Kullanımı](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java ile HTML’yi String’e Dönüştürme](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [Java ile HTML Belgesi Oluşturma – JSON Getir ve İçerik Üret](/html/tr/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Java’da HTML’yi PDF’ye Dönüştürme – Aspose.HTML for Java Kullanımı](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java ile HTML’yi String’e Dönüştürme](/html/tr/java/editing-html-documents/manage-inner-outer-html-properties/)

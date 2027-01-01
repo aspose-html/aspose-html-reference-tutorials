@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Python을 사용하여 HTML 헤딩에 접두사를 추가하는 방법. 여러 헤딩을 선택하고, HTML 제목을 변경하며, 수정된 HTML을
   효율적으로 저장하는 방법을 배워보세요.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings
@@ -242,6 +242,6 @@ for html_path in source_dir.glob("*.html"):
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.HTML for Java를 사용한 HTML 편집 방법](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Aspose.HTML for Java에서 HTML 문서에 CSS – 인라인 CSS 추가 방법](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Java에서 HTML 쿼리하기 – 완전 튜토리얼](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Aspose.HTML for Java를 사용한 HTML 편집 방법](/html/ko/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Aspose.HTML for Java에서 HTML 문서에 CSS – 인라인 CSS 추가 방법](/html/ko/java/editing-html-documents/add-inline-css-html-documents/)
+- [Java에서 HTML 쿼리하기 – 완전 튜토리얼](/html/ko/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: Modifica SVG con Python rapidamente. Scopri come caricare un documento
   SVG in Python, cambiare il riempimento SVG programmaticamente e impostare l'attributo
   fill dell'SVG in poche righe.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically
@@ -230,6 +230,6 @@ Sentiti libero di sperimentare, condividere i tuoi risultati o porre domande nei
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci alternativi nei tuoi progetti.
 
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
-- [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Save SVG Document in Aspose.HTML for Java](/html/it/java/saving-html-documents/save-svg-document/)
+- [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/it/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/it/java/conversion-html-to-other-formats/convert-svg-to-image/)

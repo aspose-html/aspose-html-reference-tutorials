@@ -232,6 +232,6 @@ python convert_html_to_markdown.py
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή HTML σε Markdown Python – εξαγωγή συνδέσμων & παραγράφων](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
-- [Μετατροπή HTML σε Markdown σε Python – Οδηγός τύπου GitLab](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
-- [Μετατροπή HTML σε Markdown με Python – Πλήρης Οδηγός](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- Μετατροπή HTML σε Markdown Python – εξαγωγή συνδέσμων & παραγράφων
+- Μετατροπή HTML σε Markdown σε Python – Οδηγός τύπου GitLab
+- [Μετατροπή HTML σε Markdown με Python – Πλήρης Οδηγός](/html/el/python/general/convert-html-to-markdown-with-python-complete-guide/)

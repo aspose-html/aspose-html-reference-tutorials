@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Cách chỉnh sửa HTML nhanh chóng bằng cách tìm phần tử theo id để thay
   đổi tiêu đề trang, cập nhật tiêu đề HTML và thay đổi nội dung văn bản HTML. Hãy
   làm theo hướng dẫn từng bước này.
-draft: false
 keywords:
 - how to edit html
 - change page header
@@ -288,6 +288,6 @@ Hãy thử nghiệm, điều chỉnh các tham số, và để tự động hoá
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh kèm theo giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Cách Chỉnh Sửa HTML Sử Dụng Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/edit-html-document-tree/)
+- [Cách Chỉnh Sửa HTML Sử Dụng Aspose.HTML cho Java](/html/vi/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/add-inline-css-html-documents/)

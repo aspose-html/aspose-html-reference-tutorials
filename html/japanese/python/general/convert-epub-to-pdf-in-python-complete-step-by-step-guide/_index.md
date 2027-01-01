@@ -258,6 +258,6 @@ A: はい。ライブラリは純粋なPythonで、ファイルI/Oは基盤と�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [カスタムPDFページサイズ - EPUBからPDFへのPDF保存オプションの指定](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [JavaでEPUBをPDFに変換する際のフォント埋め込み方法](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [Aspose.HTML for JavaでEPUBをPDFおよび画像に変換](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [カスタムPDFページサイズ - EPUBからPDFへのPDF保存オプションの指定](/html/ja/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [JavaでEPUBをPDFに変換する際のフォント埋め込み方法](/html/ja/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Aspose.HTML for JavaでEPUBをPDFおよび画像に変換](/html/ja/java/conversion-epub-to-image-and-pdf/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: كيفية ربط البيانات في جدول HTML ديناميكي – تعلم كيفية إنشاء صفوف الجدول
   وتعبئة حقول الاسم الأول والاسم الأخير بكفاءة
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -309,6 +309,6 @@ if (items.length === 0) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [كيفية تحرير شجرة مستند HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [كيفية تمكين JavaScript في Aspose HTML – تحميل HTML والحصول على النص](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML للـ Java](/html/ar/java/editing-html-documents/add-inline-css-html-documents/)
+- [كيفية تحرير شجرة مستند HTML في Aspose.HTML للـ Java](/html/ar/java/editing-html-documents/edit-html-document-tree/)
+- [كيفية تمكين JavaScript في Aspose HTML – تحميل HTML والحصول على النص](/html/ar/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

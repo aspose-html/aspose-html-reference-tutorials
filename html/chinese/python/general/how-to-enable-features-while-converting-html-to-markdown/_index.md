@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: 如何在使用 Python 将 HTML 转换为 Markdown 时启用功能。学习将 HTML 文档转换并将其保存为 Markdown，精确控制功能。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -203,6 +203,6 @@ Another paragraph follows without any images or tables.
 
 以下教程涵盖与本指南技术紧密相关的主题，每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方式。
 
-- [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown 转 HTML Java - 使用 Aspose.HTML 转换](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [如何在 Aspose HTML 中启用 JavaScript – 加载 HTML 并获取文本](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/zh/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown 转 HTML Java - 使用 Aspose.HTML 转换](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [如何在 Aspose HTML 中启用 JavaScript – 加载 HTML 并获取文本](/html/zh/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

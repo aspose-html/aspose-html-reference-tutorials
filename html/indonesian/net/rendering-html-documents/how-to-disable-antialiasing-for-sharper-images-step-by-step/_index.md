@@ -214,6 +214,6 @@ Jika Anda menemukan panduan ini berguna, beri jempol, bagikan kepada rekan tim, 
 
 ## Tutorial Terkait
 
-- [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML5 dan Rendering Canvas dengan Aspose.HTML untuk Java](/html/english/java/html5-canvas-rendering/)
-- [Cara Menggunakan Aspose.HTML untuk Java - Menguasai Rendering Canvas HTML5](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/id/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML5 dan Rendering Canvas dengan Aspose.HTML untuk Java](/html/id/java/html5-canvas-rendering/)
+- [Cara Menggunakan Aspose.HTML untuk Java - Menguasai Rendering Canvas HTML5](/html/id/java/html5-canvas-rendering/html5-canvas/)

@@ -190,6 +190,6 @@ Feliz codificação, e que seus PDFs permaneçam livres de marcas d’água!
 
 ## Tutoriais Relacionados
 
-- [Aplicar Licença Métrica em .NET com Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Como Usar Aspose para Renderizar HTML em PNG – Guia Passo a Passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Como Definir Tempo Limite no Aspose.HTML para Serviço de Runtime Java](/html/english/java/configuring-environment/configure-runtime-service/)
+- [Aplicar Licença Métrica em .NET com Aspose.HTML](/html/pt/net/licensing-and-initialization/apply-metered-license/)
+- [Como Usar Aspose para Renderizar HTML em PNG – Guia Passo a Passo](/html/pt/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Como Definir Tempo Limite no Aspose.HTML para Serviço de Runtime Java](/html/pt/java/configuring-environment/configure-runtime-service/)

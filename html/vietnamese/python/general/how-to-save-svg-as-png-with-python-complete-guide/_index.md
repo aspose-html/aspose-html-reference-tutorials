@@ -244,6 +244,6 @@ Tiếp theo, khám phá các chủ đề liên quan như **lưu SVG thành PNG**
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [svg sang png java – Chuyển đổi SVG thành hình ảnh với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Hiển thị tài liệu SVG dưới dạng PNG trong .NET với Aspose.HTML](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Cách đặt DPI khi chuyển đổi SVG sang PNG bằng Java](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)
+- [svg sang png java – Chuyển đổi SVG thành hình ảnh với Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Hiển thị tài liệu SVG dưới dạng PNG trong .NET với Aspose.HTML](/html/vi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Cách đặt DPI khi chuyển đổi SVG sang PNG bằng Java](/html/vi/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)

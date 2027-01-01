@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: Leer hoe je SVG uit HTML kunt opslaan, HTML naar SVG kunt converteren
   en SVG uit een webpagina kunt extraheren met een beknopt Python‑script.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -246,6 +246,6 @@ Experimenteer met die variaties, en je zult snel meester worden in het werken me
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code-voorbeelden met stap-voor-stap-uitleg om je te helpen extra API-functies onder de knie te krijgen en alternatieve implementatie-benaderingen in je eigen projecten te verkennen.
 
-- [SVG-document opslaan in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg naar png java – Converteer SVG naar afbeelding met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Hoe SVG naar XPS te converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [SVG-document opslaan in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/save-svg-document/)
+- [svg naar png java – Converteer SVG naar afbeelding met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Hoe SVG naar XPS te converteren met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-xps/)

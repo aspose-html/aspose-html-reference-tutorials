@@ -310,6 +310,6 @@ A: Aspose.HTML 23.12 及之後的版本支援 .NET 6、.NET 7，以及 .NET�
 
 以下教學與本指南緊密相關，能進一步深化您對相關技術的掌握。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您在專案中探索更多 API 功能與替代實作方式。
 
-- [自訂資源處理程式（C#） – HTML 轉 ZIP 教學](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [如何在 C# 中儲存 HTML – 自訂資源處理程式與 ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [如何在 C# 中壓縮 HTML – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [自訂資源處理程式（C#） – HTML 轉 ZIP 教學](/html/zh-hant/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [如何在 C# 中儲存 HTML – 自訂資源處理程式與 ZIP](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [如何在 C# 中壓縮 HTML – Save HTML to Zip](/html/zh-hant/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

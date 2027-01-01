@@ -200,6 +200,6 @@ Ada pertanyaan atau ingin berbagi kasus penggunaan menarik? Tinggalkan komentar 
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menjalankan JavaScript di Java – Panduan Lengkap](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML dalam Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cara Menambahkan Handler dengan Aspose.HTML untuk Java](/html/english/java/message-handling-networking/custom-message-handler/)
+- [Cara Menjalankan JavaScript di Java – Panduan Lengkap](/html/id/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML dalam Aspose.HTML untuk Java](/html/id/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cara Menambahkan Handler dengan Aspose.HTML untuk Java](/html/id/java/message-handling-networking/custom-message-handler/)

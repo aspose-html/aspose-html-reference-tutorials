@@ -305,6 +305,6 @@ Có thêm câu hỏi về tài nguyên nhúng hoặc giấy phép? Hãy để l�
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Áp Dụng Giấy Phép Được Định Mức trong .NET với Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Tạo HTML từ Chuỗi trong C# – Hướng Dẫn Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Tải Tài Liệu HTML từ Tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Áp Dụng Giấy Phép Được Định Mức trong .NET với Aspose.HTML](/html/vi/net/licensing-and-initialization/apply-metered-license/)
+- [Tạo HTML từ Chuỗi trong C# – Hướng Dẫn Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/vi/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Tải Tài Liệu HTML từ Tệp trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/load-html-documents-from-file/)

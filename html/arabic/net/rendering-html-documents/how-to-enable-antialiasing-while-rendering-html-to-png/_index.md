@@ -227,6 +227,6 @@ ConvertHtmlToPng("sample.html", "output.png");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصيير HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [كيفية تصيير HTML إلى PNG – دليل خطوة‑بخطوة كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-- [كيفية ضبط DPI عند تحويل HTML إلى PNG – دليل كامل](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
+- [كيفية تصيير HTML إلى PNG باستخدام Aspose – دليل كامل](/html/ar/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [كيفية تصيير HTML إلى PNG – دليل خطوة‑بخطوة كامل](/html/ar/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [كيفية ضبط DPI عند تحويل HTML إلى PNG – دليل كامل](/html/ar/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)

@@ -223,6 +223,6 @@ Boldog kódolást, és élvezze a pontos **egyedi erőforrás-kezelés** nyújto
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeiben.
 
-- [Egyedi erőforrás-kezelő az Aspose HTML‑ben – Mentés streambe útmutató](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [HTML tömörítése C#‑ban – HTML betöltése és egyedi kezelő használata](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
-- [HTML betöltése URL‑ről .NET‑ben az Aspose.HTML‑el](/html/english/net/html-document-manipulation/load-html-using-url/)
+- [Egyedi erőforrás-kezelő az Aspose HTML‑ben – Mentés streambe útmutató](/html/hu/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [HTML tömörítése C#‑ban – HTML betöltése és egyedi kezelő használata](/html/hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
+- [HTML betöltése URL‑ről .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-document-manipulation/load-html-using-url/)

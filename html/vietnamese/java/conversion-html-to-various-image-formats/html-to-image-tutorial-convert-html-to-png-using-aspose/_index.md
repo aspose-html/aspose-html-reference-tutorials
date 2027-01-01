@@ -207,6 +207,6 @@ Chạy lệnh này với `mvn compile exec:java -Dexec.mainClass=com.example.asp
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [HTML sang PNG Java - Chuyển HTML sang PNG với Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [HTML sang Hình Ảnh Java – Chuyển HTML sang TIFF với Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [Cách Sử Dụng Aspose để Render HTML sang PNG – Hướng Dẫn Từng Bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML sang PNG Java - Chuyển HTML sang PNG với Aspose.HTML](/html/vi/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [HTML sang Hình Ảnh Java – Chuyển HTML sang TIFF với Aspose.HTML](/html/vi/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Cách Sử Dụng Aspose để Render HTML sang PNG – Hướng Dẫn Từng Bước](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

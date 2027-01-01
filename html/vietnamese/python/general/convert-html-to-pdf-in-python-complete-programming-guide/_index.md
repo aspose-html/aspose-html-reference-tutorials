@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-12
 description: Chuyển đổi HTML sang PDF trong Python bằng GroupDocs.Viewer. Tìm hiểu
   cách lưu HTML dưới dạng PDF với các tùy chọn chuyển đổi HTML sang PDF linh hoạt
   để kiểm soát chính xác.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -198,6 +198,6 @@ Bạn giờ đã có một phương pháp hoàn chỉnh, sẵn sàng sản xuấ
 
 Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ và xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Chuyển Đổi HTML Sang PDF Java – Sử Dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Chuyển Đổi HTML Sang PDF Java – Cấu Hình Môi Trường trong Aspose.HTML](/html/english/java/configuring-environment/)
-- [Chuyển Đổi HTML Sang PDF – Thực Thi Yêu Cầu Web trong Aspose.HTML cho Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [Cách Chuyển Đổi HTML Sang PDF Java – Sử Dụng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Chuyển Đổi HTML Sang PDF Java – Cấu Hình Môi Trường trong Aspose.HTML](/html/vi/java/configuring-environment/)
+- [Chuyển Đổi HTML Sang PDF – Thực Thi Yêu Cầu Web trong Aspose.HTML cho Java](/html/vi/java/message-handling-networking/web-request-execution/)

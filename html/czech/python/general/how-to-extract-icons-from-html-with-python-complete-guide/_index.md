@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Jak extrahovat ikony z HTML souboru pomocí Pythonu. Naučte se číst HTML
   soubor v Pythonu, parsovat HTML dokument a extrahovat atribut href pro získání URL
   favikonů.
-draft: false
 keywords:
 - how to extract icons
 - read html file python
@@ -236,6 +236,6 @@ Klidně experimentujte, a pokud narazíte na podivnosti, zanechte komentář ní
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak dotazovat HTML v Javě – Kompletní tutoriál](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Uložit HTML dokument do souboru v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Jak dotazovat HTML v Javě – Kompletní tutoriál](/html/cs/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/cs/java/editing-html-documents/edit-html-document-tree/)
+- [Uložit HTML dokument do souboru v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-html-to-file/)

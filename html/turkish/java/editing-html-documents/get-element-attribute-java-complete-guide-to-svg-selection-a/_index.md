@@ -241,6 +241,6 @@ Sorularınız veya paylaşmak istediğiniz zor bir SVG örneğiniz mi var? Aşa�
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Java'da sınıfa göre öğe seçme – Tam How‑To Kılavuzu](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Aspose.HTML for Java ile DOM Mutation Observer kullanarak Element'i Body'ye Ekle](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Aspose.HTML for Java ile SVG'yi XPS'ye Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Java'da sınıfa göre öğe seçme – Tam How‑To Kılavuzu](/html/tr/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Aspose.HTML for Java ile DOM Mutation Observer kullanarak Element'i Body'ye Ekle](/html/tr/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Aspose.HTML for Java ile SVG'yi XPS'ye Dönüştürme](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-xps/)

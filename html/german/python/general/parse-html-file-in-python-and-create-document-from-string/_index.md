@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: HTML-Datei in Python parsen, HTML-Dokument aus einer Datei laden und
   HTML-Dokument aus einem String erstellen – mit einfachem, sofort ausführbarem Code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -212,6 +212,6 @@ Unten finden Sie ein eigenständiges Skript, das jeden besprochenen Schritt demo
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML-Dokument in Aspose.HTML für Java speichern](/html/english/java/saving-html-documents/save-html-to-file/)
-- [HTML-Dokumente aus Datei in Aspose.HTML für Java laden](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [HTML-Dokument mit Aspose.HTML erstellen – Schritt‑für‑Schritt‑Anleitung](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [HTML-Dokument in Aspose.HTML für Java speichern](/html/de/java/saving-html-documents/save-html-to-file/)
+- [HTML-Dokumente aus Datei in Aspose.HTML für Java laden](/html/de/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [HTML-Dokument mit Aspose.HTML erstellen – Schritt‑für‑Schritt‑Anleitung](/html/de/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

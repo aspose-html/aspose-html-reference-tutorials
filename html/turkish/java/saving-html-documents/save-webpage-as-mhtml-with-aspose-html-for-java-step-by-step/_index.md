@@ -238,6 +238,6 @@ Deneyin, seçenekleri özelleştirin ve kullanım senaryonuzda nasıl çalışt�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Save HTML to MHTML in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-mhtml/)
-- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Save HTML to MHTML in Aspose.HTML for Java](/html/tr/java/saving-html-documents/save-html-to-mhtml/)
+- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/tr/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Save HTML Document in Aspose.HTML for Java](/html/tr/java/saving-html-documents/save-html-document/)

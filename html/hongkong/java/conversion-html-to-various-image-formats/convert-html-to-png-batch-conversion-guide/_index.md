@@ -288,4 +288,4 @@ A: 官方的 Aspose.HTML for Java API 文件可在 Aspose 網站的「Documentat
 
 - [Convert Html To Png 批次轉換指南](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Convert Html To Webp 完整 Java 指南（使用 Aspose Html）](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [Convert Html To Pdf 在 Java 中的平行固定執行緒池指南](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Convert Html To Pdf 在 Java 中的平行固定執行緒池指南

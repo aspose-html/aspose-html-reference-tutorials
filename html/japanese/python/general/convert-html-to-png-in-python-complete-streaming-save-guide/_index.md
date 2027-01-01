@@ -191,6 +191,6 @@ file YOUR_DIRECTORY/huge-page.png
 
 このガイドで示したテクニックを応用できる、関連トピックのチュートリアルを以下に紹介します。各リソースは完全なコード例とステップバイステップの解説を含んでおり、追加の API 機能を習得したり、独自プロジェクトで代替実装を試したりするのに役立ちます。
 
-- [Asposeを使用してHTMLをPNGにレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML to PNG Java - Aspose.HTMLでHTMLをPNGに変換](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [AsposeでHTMLをPNGにレンダリングする方法 – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Asposeを使用してHTMLをPNGにレンダリングする方法 – ステップバイステップガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML to PNG Java - Aspose.HTMLでHTMLをPNGに変換](/html/ja/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [AsposeでHTMLをPNGにレンダリングする方法 – 完全ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

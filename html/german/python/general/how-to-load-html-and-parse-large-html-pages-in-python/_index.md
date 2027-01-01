@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Wie man HTML in Python lädt, dabei Ressourcen begrenzt und große HTML‑Seiten
   effizient parst.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -236,6 +236,6 @@ Experimentieren Sie mit diesen Variationen, um die Lösung an Ihre spezifischen 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man HTML‑Ressourcen‑Handling in Python konfiguriert und ein HTML‑Dokument lädt](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [HTML‑Datei in Python laden – Maximal‑Tiefe festlegen & große Dateien parsen](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [Wie man Ressourcen in Aspose.HTML Python begrenzt](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [Wie man HTML‑Ressourcen‑Handling in Python konfiguriert und ein HTML‑Dokument lädt](/html/de/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [HTML‑Datei in Python laden – Maximal‑Tiefe festlegen & große Dateien parsen](/html/de/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [Wie man Ressourcen in Aspose.HTML Python begrenzt](/html/de/python/general/how-to-limit-resources-in-aspose-html-python/)

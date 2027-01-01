@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: シンプルなJavaの例を使って、HTMLからPDFを生成する方法を学びましょう。このHTMLからPDFへのチュートリアルでは、OpenHTMLtoPDFを使用してHTMLファイルをPDFに変換する方法を示します。
-draft: false
 keywords:
 - html to pdf tutorial
 - generate pdf from html
@@ -255,6 +255,6 @@ public static void convertUrl(String url, String pdfPath) throws IOException {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースは完全な動作コード例とステップバイステップの解説を含んでおり、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML を PDF に変換する（Java） – Aspose.HTML の環境設定](/html/english/java/configuring-environment/)
-- [Java で HTML を PDF に変換 – ページサイズ設定付きステップバイステップガイド](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML を PDF に変換する（Java） – Aspose.HTML の環境設定](/html/ja/java/configuring-environment/)
+- [Java で HTML を PDF に変換 – ページサイズ設定付きステップバイステップガイド](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

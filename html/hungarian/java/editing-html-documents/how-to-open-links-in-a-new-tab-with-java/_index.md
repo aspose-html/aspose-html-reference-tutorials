@@ -217,6 +217,6 @@ Nyugodtan kísérletezz különböző szelektorokkal vagy kimeneti formátumokka
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjunk CSS-t Java-ban – HTML betöltése, linkek számlálása és XPath kiértékelése](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
-- [Hogyan parse-oljuk a HTML-t Java-ban – Szöveg kinyerése HTML cikkekből](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Új HTML elem létrehozása Java-val – Teljes Aspose.HTML útmutató](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Hogyan használjunk CSS-t Java-ban – HTML betöltése, linkek számlálása és XPath kiértékelése](/html/hu/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
+- [Hogyan parse-oljuk a HTML-t Java-ban – Szöveg kinyerése HTML cikkekből](/html/hu/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Új HTML elem létrehozása Java-val – Teljes Aspose.HTML útmutató](/html/hu/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

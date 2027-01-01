@@ -260,6 +260,6 @@ public class ParallelConversion {
 
 ## دروس ذات صلة
 
-- [تحويل Html إلى Pdf في Java باستخدام مجموعة خيوط ثابتة متوازية دليل](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- تحويل Html إلى Pdf في Java باستخدام مجموعة خيوط ثابتة متوازية دليل
 - [دورة مجموعة خيوط Java تحويل ملفات Html متعددة إلى Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [إنشاء مجموعة خيوط ثابتة لتحويل دفعة Html إلى Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)

@@ -247,6 +247,6 @@ Az `output.html` fájl az eredeti markupot fogja tartalmazni; a külső CSS és 
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan mentsünk HTML‑t C#‑ban – Teljes útmutató egyedi Resource Handler használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML létrehozása stringből C#‑ban – Egyedi Resource Handler útmutató](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [HTML konvertálása PDF‑re Aspose.HTML‑del – Teljes manipulációs útmutató](/html/english/)
+- [Hogyan mentsünk HTML‑t C#‑ban – Teljes útmutató egyedi Resource Handler használatával](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML létrehozása stringből C#‑ban – Egyedi Resource Handler útmutató](/html/hu/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [HTML konvertálása PDF‑re Aspose.HTML‑del – Teljes manipulációs útmutató](/html/hu/)

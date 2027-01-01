@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Μετατρέψτε το HTML σε Markdown χρησιμοποιώντας μια ελαφριά βιβλιοθήκη
   HTML‑σε‑Markdown. Μάθετε πώς να αποθηκεύετε το αρχείο Markdown με έξοδο HTML σε
   λίγες μόνο γραμμές.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

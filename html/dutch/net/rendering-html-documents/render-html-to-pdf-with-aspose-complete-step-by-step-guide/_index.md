@@ -222,6 +222,6 @@ Heb je vragen of een lastig layout‑probleem dat je niet kunt oplossen? Laat ee
 
 ## Wat moet je hierna leren?
 
-- [HTML naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [SVG naar PDF converteren in .NET met Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Hoe Aspose.HTML te gebruiken om lettertypen te configureren voor HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [HTML naar PDF converteren in .NET met Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [SVG naar PDF converteren in .NET met Aspose.HTML](/html/nl/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Hoe Aspose.HTML te gebruiken om lettertypen te configureren voor HTML‑to‑PDF Java](/html/nl/java/configuring-environment/configure-fonts/)

@@ -254,6 +254,6 @@ print(f"Conversion complete: '{OUTPUT_PATH}' has been created.")
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.HTML を使用した HTML から PDF への変換 – 完全ステップバイステップガイド](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Aspose.HTML を使用した HTML から PDF への変換 – 完全操作ガイド](/html/english/)
-- [.NET で Aspose.HTML を使用した HTML から PDF への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML を使用した HTML から PDF への変換 – 完全ステップバイステップガイド](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Aspose.HTML を使用した HTML から PDF への変換 – 完全操作ガイド](/html/ja/)
+- [.NET で Aspose.HTML を使用した HTML から PDF への変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf/)

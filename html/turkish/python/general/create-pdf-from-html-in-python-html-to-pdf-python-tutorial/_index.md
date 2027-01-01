@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-15
 description: Python kullanarak HTML'den PDF oluşturun. Basit bir script ve net adımlarla
   HTML'yi hızlıca PDF'ye dönüştürmeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -220,6 +220,6 @@ Happy coding, and enjoy turning those web pages into sleek PDFs!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.HTML ile HTML'yi PDF'ye Dönüştür – Tam Manipülasyon Kılavuzu](/html/english/)
-- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML'den PDF Oluştur – C# Adım‑Adım Kılavuzu](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Aspose.HTML ile HTML'yi PDF'ye Dönüştür – Tam Manipülasyon Kılavuzu](/html/tr/)
+- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML'den PDF Oluştur – C# Adım‑Adım Kılavuzu](/html/tr/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

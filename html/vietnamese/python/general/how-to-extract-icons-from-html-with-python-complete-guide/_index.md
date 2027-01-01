@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Cách trích xuất biểu tượng từ tệp HTML bằng Python. Học cách đọc tệp
   HTML bằng Python, phân tích tài liệu HTML và trích xuất thuộc tính href để lấy URL
   của favicon.
-draft: false
 keywords:
 - how to extract icons
 - read html file python
@@ -240,6 +240,6 @@ Hãy thoải mái thử nghiệm, và nếu bạn gặp bất kỳ vấn đề n
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Truy Vấn HTML trong Java – Hướng Dẫn Toàn Diện](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Lưu Tài Liệu HTML vào Tệp trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Cách Truy Vấn HTML trong Java – Hướng Dẫn Toàn Diện](/html/vi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/edit-html-document-tree/)
+- [Lưu Tài Liệu HTML vào Tệp trong Aspose.HTML cho Java](/html/vi/java/saving-html-documents/save-html-to-file/)

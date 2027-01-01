@@ -233,6 +233,6 @@ Efter att ha kört exemplet, öppna `output.pdf` med någon PDF‑visare. Du bö
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa PDF från HTML – C# steg‑för‑steg‑guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [Konvertera HTML till PDF i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Skapa HTML‑dokument med formaterad text och exportera till PDF – Fullständig guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Skapa PDF från HTML – C# steg‑för‑steg‑guide](/html/sv/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Konvertera HTML till PDF i .NET med Aspose.HTML](/html/sv/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Skapa HTML‑dokument med formaterad text och exportera till PDF – Fullständig guide](/html/sv/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

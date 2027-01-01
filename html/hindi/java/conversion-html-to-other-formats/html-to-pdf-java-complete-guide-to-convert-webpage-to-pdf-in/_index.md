@@ -262,6 +262,6 @@ public class ConvertHtmlToPdfOneLine {
 
 ## संबंधित ट्यूटोरियल
 
-- [Convert HTML to PDF Java – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/english/java/configuring-environment/)
-- [HTML को PDF Java में कैसे बदलें - Aspose.HTML के साथ पेज मार्जिन सेट करें](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Java में HTML को PDF में बदलें – पेज साइज सेटिंग्स के साथ चरण‑बद्ध गाइड](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Convert HTML to PDF Java – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/hi/java/configuring-environment/)
+- [HTML को PDF Java में कैसे बदलें - Aspose.HTML के साथ पेज मार्जिन सेट करें](/html/hi/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Java में HTML को PDF में बदलें – पेज साइज सेटिंग्स के साथ चरण‑बद्ध गाइड](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Δημιουργήστε επιλογές διαχείρισης πόρων στην Python και μάθετε πώς να
   ορίζετε το μέγιστο βάθος διαχείρισης για την ανάλυση HTML. Ακολουθήστε αυτό το βήμα‑βήμα
   οδηγό για αξιόπιστη διαχείριση πόρων.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -235,6 +235,6 @@ Loaded 'YOUR_DIRECTORY/preview_page.html' with max depth 1.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία HTML από String σε C# – Οδηγός Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Πώς να αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Χρήση Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Δημιουργία sandbox για HTML σε Java – Οδηγός βήμα‑βήμα](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Δημιουργία HTML από String σε C# – Οδηγός Προσαρμοσμένου Διαχειριστή Πόρων](/html/el/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Πώς να αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Χρήση Προσαρμοσμένου Διαχειριστή Πόρων](/html/el/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Δημιουργία sandbox για HTML σε Java – Οδηγός βήμα‑βήμα](/html/el/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

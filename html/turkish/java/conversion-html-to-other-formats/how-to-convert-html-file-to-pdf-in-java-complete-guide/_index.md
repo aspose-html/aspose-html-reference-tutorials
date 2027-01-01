@@ -234,6 +234,6 @@ Sorularınız mı var ya da akıllı bir ayarlama paylaşmak mı istiyorsunuz? A
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [HTML’yi PDF’e Dönüştürme Java – Aspose.HTML’de Ortamı Yapılandırma](/html/english/java/configuring-environment/)
-- [HTML’den PDF Oluştur – Aspose.HTML for Java’da Kullanıcı Stil Sayfası Ayarlama](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [PDF Sayfa Boyutunu Ayarla - Java’da HTML’yi PDF’e Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [HTML’yi PDF’e Dönüştürme Java – Aspose.HTML’de Ortamı Yapılandırma](/html/tr/java/configuring-environment/)
+- [HTML’den PDF Oluştur – Aspose.HTML for Java’da Kullanıcı Stil Sayfası Ayarlama](/html/tr/java/configuring-environment/set-user-style-sheet/)
+- [PDF Sayfa Boyutunu Ayarla - Java’da HTML’yi PDF’e Dönüştürme](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: فتح الروابط في تبويب جديد باستخدام بايثون – تعلم كيفية إضافة target="_blank"،
   تغيير هدف الرابط، استخدام محدد يحتوي على السمة، وحفظ الـ HTML المعدل بسهولة.
-draft: false
 keywords:
 - open links new tab
 - add target blank
@@ -258,5 +258,5 @@ anchors = soup.select(selector)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تعديل HTML باستخدام Aspose.HTML للـ Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [كيفية تعديل HTML باستخدام Aspose.HTML للـ Java](/html/ar/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML للـ Java](/html/ar/java/editing-html-documents/add-inline-css-html-documents/)

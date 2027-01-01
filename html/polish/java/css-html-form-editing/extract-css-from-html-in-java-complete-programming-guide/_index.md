@@ -204,6 +204,6 @@ Got questions or a tricky HTML snippet you can’t crack? Drop a comment below, 
 
 ## Powiązane samouczki
 
-- [Jak zapytać HTML w Javie – Kompletny samouczek](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Jak edytować CSS – Zaawansowana edycja zewnętrznego CSS w Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Jak zapytać HTML w Javie – Kompletny samouczek](/html/pl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML for Java](/html/pl/java/editing-html-documents/add-inline-css-html-documents/)
+- [Jak edytować CSS – Zaawansowana edycja zewnętrznego CSS w Aspose.HTML for Java](/html/pl/java/editing-html-documents/advanced-external-css-editing/)

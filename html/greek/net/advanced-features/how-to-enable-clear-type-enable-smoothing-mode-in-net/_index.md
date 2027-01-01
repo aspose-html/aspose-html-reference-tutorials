@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: Μάθετε πώς να ενεργοποιήσετε το Clear Type στο .NET και τη λειτουργία
   εξομάλυνσης για πιο ευκρινές κείμενο και πιο ομαλή γραφική απεικόνιση. Ακολουθήστε
   αυτόν τον οδηγό βήμα‑βήμα με πλήρη κώδικα.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode
@@ -207,6 +207,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Ενεργοποιήσετε το Antialiasing σε C# – Ομαλές Άκρες](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [Πώς να Ενεργοποιήσετε το Antialiasing Κατά τη Μετατροπή DOCX σε PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Πώς να Αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Πώς να Ενεργοποιήσετε το Antialiasing σε C# – Ομαλές Άκρες](/html/el/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [Πώς να Ενεργοποιήσετε το Antialiasing Κατά τη Μετατροπή DOCX σε PNG/JPG](/html/el/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Πώς να Αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/el/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

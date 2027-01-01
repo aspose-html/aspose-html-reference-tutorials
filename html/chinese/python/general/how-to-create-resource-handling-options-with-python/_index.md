@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: 学习如何创建资源处理选项以及如何为 Python 中的 Markdown 保存设置最大处理深度。请按照一步一步的指南进行。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -174,6 +174,6 @@ viewer.set_logging(True)  # Enable detailed logs
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方案，每个资源均提供完整可运行的代码示例和逐步说明。
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [How to Zip HTML in C# – Custom Resource Handler Tutorial](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
-- [How to create custom schema handler with Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Zip HTML in C# – Custom Resource Handler Tutorial](/html/zh/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
+- [How to create custom schema handler with Aspose.HTML for Java](/html/zh/java/custom-schema-message-handling/custom-schema-message-handler/)

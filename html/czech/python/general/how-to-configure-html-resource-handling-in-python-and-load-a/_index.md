@@ -184,6 +184,6 @@ Nyní víte, jak **nakonfigurovat zpracování HTML zdrojů** v Pythonu a jak sp
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak renderovat HTML – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Vytvoření HTML dokumentu s Aspose.HTML – Krok za krokem](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [Vytvoření HTML ze řetězce v C# – Průvodce vlastním správcem zdrojů](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Jak renderovat HTML – Kompletní průvodce s vlastním správcem zdrojů](/html/cs/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Vytvoření HTML dokumentu s Aspose.HTML – Krok za krokem](/html/cs/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Vytvoření HTML ze řetězce v C# – Průvodce vlastním správcem zdrojů](/html/cs/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

@@ -197,6 +197,6 @@ Készen áll a további felfedezésre? Próbálja meg kombinálni a mélységkor
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Egyéni erőforráskezelő az Aspose HTML‑ben – Mentés streambe útmutató](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [HTML mentése C#‑ben – Teljes útmutató egy egyéni erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Üzenetkezelés és hálózatkezelés az Aspose.HTML‑ben Java számára](/html/english/java/message-handling-networking/)
+- [Egyéni erőforráskezelő az Aspose HTML‑ben – Mentés streambe útmutató](/html/hu/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [HTML mentése C#‑ben – Teljes útmutató egy egyéni erőforráskezelő használatával](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Üzenetkezelés és hálózatkezelés az Aspose.HTML‑ben Java számára](/html/hu/java/message-handling-networking/)

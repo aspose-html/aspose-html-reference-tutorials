@@ -238,6 +238,6 @@ A: For multi‑page HTML, the library automatically paginates. However, you may 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [スタイル付きテキストで HTML ドキュメントを作成し PDF にエクスポートする – 完全ガイド](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Aspose.HTML を使用した HTML から PDF への変換 – 完全操作ガイド](/html/english/)
-- [Java 用 Aspose.HTML で HTML を PDF に変換する方法](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [スタイル付きテキストで HTML ドキュメントを作成し PDF にエクスポートする – 完全ガイド](/html/ja/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Aspose.HTML を使用した HTML から PDF への変換 – 完全操作ガイド](/html/ja/)
+- [Java 用 Aspose.HTML で HTML を PDF に変換する方法](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)

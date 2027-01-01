@@ -225,6 +225,6 @@ public class PdfConversionExample {
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как конвертировать HTML в PDF Java — установить поля страницы с Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Как использовать Aspose.HTML для настройки шрифтов при конвертации HTML‑в‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Создать PDF из HTML — установить пользовательскую таблицу стилей в Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Как конвертировать HTML в PDF Java — установить поля страницы с Aspose.HTML](/html/ru/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Как использовать Aspose.HTML для настройки шрифтов при конвертации HTML‑в‑PDF Java](/html/ru/java/configuring-environment/configure-fonts/)
+- [Создать PDF из HTML — установить пользовательскую таблицу стилей в Aspose.HTML for Java](/html/ru/java/configuring-environment/set-user-style-sheet/)

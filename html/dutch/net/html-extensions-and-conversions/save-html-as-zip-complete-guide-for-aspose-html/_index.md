@@ -215,6 +215,6 @@ Voel je vrij om te experimenteren: vervang de `MyResourceHandler` door een compr
 
 ## Gerelateerde tutorials
 
-- [Hoe HTML zippen in C# – HTML opslaan naar Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML opslaan als ZIP – Complete C#‑tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [HTML opslaan naar ZIP in C# – Volledig in‑memory voorbeeld](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Hoe HTML zippen in C# – HTML opslaan naar Zip](/html/nl/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML opslaan als ZIP – Complete C#‑tutorial](/html/nl/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [HTML opslaan naar ZIP in C# – Volledig in‑memory voorbeeld](/html/nl/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

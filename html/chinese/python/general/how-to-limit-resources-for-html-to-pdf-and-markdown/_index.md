@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: 如何在将 HTML 转换为 PDF 或 Markdown 时限制资源。学习导出 PDF、从 HTML 中提取链接以及控制资源深度。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -176,6 +176,6 @@ else:
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [如何使用 Aspose.HTML for Java 将 HTML 转 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose.HTML 为 HTML‑to‑PDF 配置字体（Java）](/html/english/java/configuring-environment/configure-fonts/)
-- [如何使用 Aspose.HTML for Java 将 HTML 转 MHTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转 PDF](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML 为 HTML‑to‑PDF 配置字体（Java）](/html/zh/java/configuring-environment/configure-fonts/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转 MHTML](/html/zh/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

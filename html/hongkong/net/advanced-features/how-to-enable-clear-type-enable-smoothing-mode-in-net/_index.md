@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-25
 description: 學習如何在 .NET 中啟用 ClearType，並開啟平滑模式以呈現更銳利的文字與更平滑的圖形。跟隨本一步步指引，完整程式碼一應俱全。
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode
@@ -202,6 +202,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技巧。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 C# 中啟用 Antialiasing – 平滑邊緣](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [將 DOCX 轉換為 PNG/JPG 時如何啟用 Antialiasing](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [如何將 HTML 渲染為 PNG – 完整 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [如何在 C# 中啟用 Antialiasing – 平滑邊緣](/html/zh-hant/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [將 DOCX 轉換為 PNG/JPG 時如何啟用 Antialiasing](/html/zh-hant/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [如何將 HTML 渲染為 PNG – 完整 C# 指南](/html/zh-hant/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

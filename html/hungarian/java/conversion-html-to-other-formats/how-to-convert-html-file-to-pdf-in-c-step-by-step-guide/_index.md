@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Hogyan konvertáljunk HTML fájlt PDF-re C#-ban az Aspose.PDF használatával.
   Ismerje meg a kötegelt konvertálást, a PDF beállításokat, és generáljon PDF-et HTML
   dokumentumból világos kódrészletekkel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -303,6 +303,6 @@ class Program
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [EPUB konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [SVG konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [EPUB konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/hu/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [SVG konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/hu/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

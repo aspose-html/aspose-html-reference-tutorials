@@ -179,6 +179,6 @@ License applied successfully – Aspose.HTML is fully functional.
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每个资源均包含完整可运行的代码示例和逐步解释。
 
-- [在 .NET 中使用 Aspose.HTML 应用计量许可证](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [使用 Aspose.HTML 在 .NET 中应用计量许可证](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [在 .NET 中使用 Aspose.HTML 的计量许可证](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [在 .NET 中使用 Aspose.HTML 应用计量许可证](/html/zh/net/licensing-and-initialization/apply-metered-license/)
+- [使用 Aspose.HTML 在 .NET 中应用计量许可证](/html/zh/net/licensing-and-initialization/apply-metered-license/)
+- [在 .NET 中使用 Aspose.HTML 的计量许可证](/html/zh/net/licensing-and-initialization/apply-metered-license/)

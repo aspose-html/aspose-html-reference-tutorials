@@ -303,6 +303,6 @@ Hãy tự do điều chỉnh các đường dẫn, thử các phần tử khác,
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chỉnh sửa cây tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Thêm phần tử vào Body với Aspose.HTML cho Java sử dụng DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Cách chỉnh sửa cây tài liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/edit-html-document-tree/)
+- [Thêm phần tử vào Body với Aspose.HTML cho Java sử dụng DOM Mutation Observer](/html/vi/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/load-html-documents-from-file/)

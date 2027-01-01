@@ -234,6 +234,6 @@ Converter.convert(sourceHtml, device);
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Конвертировать HTML в PDF на Java – Настройка окружения в Aspose.HTML](/html/english/java/configuring-environment/)
-- [Создать PDF из HTML – Установить пользовательскую таблицу стилей в Aspose.HTML для Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Установить размер страницы PDF — Конвертировать HTML в PDF на Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Конвертировать HTML в PDF на Java – Настройка окружения в Aspose.HTML](/html/ru/java/configuring-environment/)
+- [Создать PDF из HTML – Установить пользовательскую таблицу стилей в Aspose.HTML для Java](/html/ru/java/configuring-environment/set-user-style-sheet/)
+- [Установить размер страницы PDF — Конвертировать HTML в PDF на Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

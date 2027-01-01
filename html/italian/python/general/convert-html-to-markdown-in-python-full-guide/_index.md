@@ -253,6 +253,6 @@ Hai uno snippet HTML complesso che non viene renderizzato come previsto? Lascia 
 
 ## Tutorial correlati
 
-- [Convertire HTML in Markdown con .NET usando Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Convertire HTML in Markdown con Aspose.HTML per Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown in HTML Java - Convertire con Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convertire HTML in Markdown con .NET usando Aspose.HTML](/html/it/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Convertire HTML in Markdown con Aspose.HTML per Java](/html/it/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown in HTML Java - Convertire con Aspose.HTML](/html/it/java/conversion-html-to-other-formats/convert-markdown-to-html/)

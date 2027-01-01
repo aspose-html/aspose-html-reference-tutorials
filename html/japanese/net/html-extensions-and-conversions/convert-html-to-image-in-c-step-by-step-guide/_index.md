@@ -284,6 +284,6 @@ imgOptions.BackgroundColor = System.Drawing.Color.Transparent;
 
 ## 関連チュートリアル
 
-- [HTML to PNG Java - Aspose.HTML を使用した HTML の PNG 変換](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Aspose.HTML を使用した .NET での HTML から PNG への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML to PNG Java - Aspose.HTML を使用した HTML の PNG 変換](/html/ja/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Aspose.HTML を使用した .NET での HTML から PNG への変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

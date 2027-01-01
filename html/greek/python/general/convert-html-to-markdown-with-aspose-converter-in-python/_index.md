@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: Μετατρέψτε το HTML σε Markdown με το Aspose HTML Converter σε Python.
   Μάθετε πώς να εξάγετε το HTML ως Markdown, να διαμορφώσετε τις επιλογές και να αποθηκεύσετε
   το αρχείο markdown αποδοτικά.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -137,6 +137,6 @@ print(f"Conversion finished. Markdown saved to {output_path}")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή HTML σε Markdown στο Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Μετατροπή HTML σε Markdown σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Μετατροπή HTML σε Markdown στο Aspose.HTML για Java](/html/el/java/saving-html-documents/convert-html-to-markdown/)
+- [Μετατροπή HTML σε Markdown σε .NET με Aspose.HTML](/html/el/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/el/java/conversion-html-to-other-formats/convert-markdown-to-html/)

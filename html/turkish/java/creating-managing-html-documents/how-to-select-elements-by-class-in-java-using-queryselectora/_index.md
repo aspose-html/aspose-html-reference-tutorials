@@ -236,6 +236,6 @@ Sonra **HTMLUnit ile dinamik içeriği ayrıştırma**, **değiştirilmiş HTML'
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da HTML sorgulama – Öğeleri seçme, öznitelik ile filtreleme ve metin alma](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [NodeList Java'yı yineleme – HTML oku ve Görsel src al](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Aspose.HTML for Java'da Dosyadan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Java'da HTML sorgulama – Öğeleri seçme, öznitelik ile filtreleme ve metin alma](/html/tr/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [NodeList Java'yı yineleme – HTML oku ve Görsel src al](/html/tr/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Aspose.HTML for Java'da Dosyadan HTML Belgeleri Yükleme](/html/tr/java/creating-managing-html-documents/load-html-documents-from-file/)

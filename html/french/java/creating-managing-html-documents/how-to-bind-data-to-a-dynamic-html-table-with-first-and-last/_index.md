@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: Comment lier des données dans un tableau HTML dynamique – apprenez à
   générer des lignes de tableau et à remplir efficacement les champs prénom et nom.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -311,6 +311,6 @@ Vous savez maintenant **comment lier des données** à un **tableau HTML dynamiq
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités d’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Comment modifier l’arbre du document HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Comment activer JavaScript dans Aspose HTML – Charger le HTML & obtenir le texte](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/fr/java/editing-html-documents/add-inline-css-html-documents/)
+- [Comment modifier l’arbre du document HTML dans Aspose.HTML pour Java](/html/fr/java/editing-html-documents/edit-html-document-tree/)
+- [Comment activer JavaScript dans Aspose HTML – Charger le HTML & obtenir le texte](/html/fr/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

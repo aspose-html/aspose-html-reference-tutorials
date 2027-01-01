@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: जावा में HTML दस्तावेज़ बनाएं और काउंटर को बढ़ाने के लिए जावास्क्रिप्ट
   एम्बेड करें। स्क्रिप्ट इंजन का उदाहरण सीखें, तत्व की innerHTML प्राप्त करें, और
   अधिक।
-draft: false
 keywords:
 - create html document
 - embed javascript html
@@ -295,6 +295,6 @@ public class HtmlJsDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose.HTML for Java में खाली HTML दस्तावेज़ बनाएं](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Aspose.HTML for Java में स्ट्रिंग से HTML दस्तावेज़ बनाएं](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Aspose.HTML for Java में HTML दस्तावेज़ सहेजें](/html/english/java/saving-html-documents/save-html-document/)
+- [Aspose.HTML for Java में खाली HTML दस्तावेज़ बनाएं](/html/hi/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Aspose.HTML for Java में स्ट्रिंग से HTML दस्तावेज़ बनाएं](/html/hi/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Aspose.HTML for Java में HTML दस्तावेज़ सहेजें](/html/hi/java/saving-html-documents/save-html-document/)

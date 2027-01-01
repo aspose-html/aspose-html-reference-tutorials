@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Ενσωμάτωση γραμματοσειρών σε PDF κατά τη μετατροπή HTML σε PDF με Aspose
   σε Java. Μάθετε τη μετατροπή HTML σε PDF με Java, με συμμόρφωση PDF/A‑2b και ενσωμάτωση
   γραμματοσειρών.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf
@@ -219,6 +219,6 @@ byte[] pdfBytes = outputStream.toByteArray();
 
 ## Σχετικά Tutorials
 
-- [Πώς να Χρησιμοποιήσετε το Aspose.HTML για Διαμόρφωση Γραμματοσειρών για HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας το Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Πώς να Ενσωματώσετε Γραμματοσειρές Κατά τη Μετατροπή EPUB σε PDF σε Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Πώς να Χρησιμοποιήσετε το Aspose.HTML για Διαμόρφωση Γραμματοσειρών για HTML‑to‑PDF Java](/html/el/java/configuring-environment/configure-fonts/)
+- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας το Aspose.HTML for Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Πώς να Ενσωματώσετε Γραμματοσειρές Κατά τη Μετατροπή EPUB σε PDF σε Java](/html/el/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

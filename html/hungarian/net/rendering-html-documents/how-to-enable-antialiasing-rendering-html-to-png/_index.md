@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Tanulja meg, hogyan engedélyezheti az antialiasingot, amikor az Aspose
   HTML segítségével HTML-t renderel PNG-be. Ez az útmutató azt is lefedi, hogyan konvertálhatja
   a HTML-t képpé, és hogyan mentheti a HTML-t PNG formátumban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -203,6 +203,6 @@ Az alábbi önálló konzolalkalmazás mindent egy helyre gyűjt. Másold be, á
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel a saját projektjeidben.
 
-- [Hogyan használjuk az Aspose-t HTML PNG-re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML renderelése PNG-re Aspose-szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML renderelése PNG-ként .NET-ben az Aspose.HTML segítségével](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Hogyan használjuk az Aspose-t HTML PNG-re rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML renderelése PNG-re Aspose-szal – Teljes útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML renderelése PNG-ként .NET-ben az Aspose.HTML segítségével](/html/hu/net/rendering-html-documents/render-html-as-png/)

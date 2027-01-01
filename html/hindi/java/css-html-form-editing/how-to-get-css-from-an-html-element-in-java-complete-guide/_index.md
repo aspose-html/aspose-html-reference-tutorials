@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: जावा में CSS प्राप्त करने का एक छोटा उदाहरण। HTML दस्तावेज़ लोड करना,
   ID द्वारा तत्व चुनना, तत्व के style एट्रिब्यूट को प्राप्त करना, और गणना किया गया
   स्टाइल निकालना सीखें।
-draft: false
 keywords:
 - how to get css
 - select element by id
@@ -188,6 +188,6 @@ public class CssInspector {
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में माहिर बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [जावा में क्लास द्वारा एलिमेंट चुनें – पूर्ण How‑To गाइड](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [कैसे जोड़ें CSS – Aspose.HTML for Java में HTML दस्तावेज़ों में Inline CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [कैसे संपादित करें CSS - Aspose.HTML for Java के साथ उन्नत External CSS Editing](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [जावा में क्लास द्वारा एलिमेंट चुनें – पूर्ण How‑To गाइड](/html/hi/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [कैसे जोड़ें CSS – Aspose.HTML for Java में HTML दस्तावेज़ों में Inline CSS](/html/hi/java/editing-html-documents/add-inline-css-html-documents/)
+- [कैसे संपादित करें CSS - Aspose.HTML for Java के साथ उन्नत External CSS Editing](/html/hi/java/editing-html-documents/advanced-external-css-editing/)

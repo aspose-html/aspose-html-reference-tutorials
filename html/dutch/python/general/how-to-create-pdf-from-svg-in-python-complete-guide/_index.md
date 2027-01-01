@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: Maak PDF van SVG met Python in enkele minuten. Leer hoe je SVG naar PDF
   converteert, SVG opslaat als PDF, en gebruik een betrouwbare SVG‑naar‑PDF converter.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -266,6 +266,6 @@ Het uitvoeren van het script levert een **save SVG as PDF**‑operatie op die je
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Convert SVG naar PDF in .NET met Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [svg naar pdf java – Genereer PDF van SVG met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-- [Converteer SVG naar PDF in .NET met Aspose.HTML](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Convert SVG naar PDF in .NET met Aspose.HTML](/html/nl/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [svg naar pdf java – Genereer PDF van SVG met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [Converteer SVG naar PDF in .NET met Aspose.HTML](/html/nl/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

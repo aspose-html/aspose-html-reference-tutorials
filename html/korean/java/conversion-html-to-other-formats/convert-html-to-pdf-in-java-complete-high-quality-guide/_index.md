@@ -224,6 +224,6 @@ Aspose.HTML, PDF/A 준수, 성능 튜닝 등에 대해 궁금한 점이 있으�
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [HTML을 PDF로 변환 Java - Aspose.HTML로 페이지 여백 설정](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Aspose.HTML를 사용해 HTML‑to‑PDF Java용 글꼴 구성하기](/html/english/java/configuring-environment/configure-fonts/)
-- [HTML에서 PDF 만들기 – Aspose.HTML for Java에서 사용자 스타일 시트 설정](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [HTML을 PDF로 변환 Java - Aspose.HTML로 페이지 여백 설정](/html/ko/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Aspose.HTML를 사용해 HTML‑to‑PDF Java용 글꼴 구성하기](/html/ko/java/configuring-environment/configure-fonts/)
+- [HTML에서 PDF 만들기 – Aspose.HTML for Java에서 사용자 스타일 시트 설정](/html/ko/java/configuring-environment/set-user-style-sheet/)

@@ -246,6 +246,6 @@ Ezután fedezze fel a kapcsolódó témákat, például a **SVG PNG‑ként val�
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [svg to png java – SVG kép konvertálása Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [SVG dokumentum PNG-ként való megjelenítése .NET-ben az Aspose.HTML segítségével](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Hogyan állítsuk be a DPI-t SVG PNG-re konvertálásakor Java-val](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)
+- [svg to png java – SVG kép konvertálása Aspose.HTML for Java segítségével](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [SVG dokumentum PNG-ként való megjelenítése .NET-ben az Aspose.HTML segítségével](/html/hu/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Hogyan állítsuk be a DPI-t SVG PNG-re konvertálásakor Java-val](/html/hu/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)

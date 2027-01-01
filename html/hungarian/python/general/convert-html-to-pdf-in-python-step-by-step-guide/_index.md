@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-06
 description: HTML konvertálása PDF-be Pythonban egy teljes példával. Tanulja meg,
   hogyan generáljon PDF-et HTML-ből, hogyan mentse el a HTML-t PDF-ként, és hogyan
   kezelje a gyakori szélhelyzeteket.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -242,6 +242,6 @@ OPTIONS = {
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML használata Java‑hoz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Oldalmargók beállítása Aspose.HTML‑el](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML használata Java‑hoz](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Oldalmargók beállítása Aspose.HTML‑el](/html/hu/java/advanced-usage/css-extensions-adding-title-page-number/)

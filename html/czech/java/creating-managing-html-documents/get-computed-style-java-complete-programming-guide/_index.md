@@ -224,6 +224,6 @@ Happy coding!
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Zpracování událostí načítání dokumentu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Uložení HTML dokumentu v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/cs/java/editing-html-documents/edit-html-document-tree/)
+- [Zpracování událostí načítání dokumentu v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/handle-document-load-events/)
+- [Uložení HTML dokumentu v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-html-document/)

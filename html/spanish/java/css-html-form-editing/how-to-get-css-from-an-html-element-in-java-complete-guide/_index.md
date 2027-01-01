@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Cómo obtener CSS en Java usando un pequeño ejemplo. Aprende a cargar
   un documento HTML, seleccionar un elemento por ID, obtener el atributo de estilo
   del elemento y recuperar el estilo computado.
-draft: false
 keywords:
 - how to get css
 - select element by id
@@ -188,6 +188,6 @@ Juntando todo, aquí tienes el programa completo, listo para ejecutar. Pégalo e
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [seleccionar elemento por clase en Java – Guía completa How‑To](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Cómo agregar CSS – CSS inline a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cómo editar CSS - Edición avanzada de CSS externo con Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [seleccionar elemento por clase en Java – Guía completa How‑To](/html/es/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Cómo agregar CSS – CSS inline a documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cómo editar CSS - Edición avanzada de CSS externo con Aspose.HTML para Java](/html/es/java/editing-html-documents/advanced-external-css-editing/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: เรียนรู้วิธีดาวน์โหลดไอคอนด้วย Python เราจะครอบคลุมวิธีดึง favicon, อ่านเอกสาร
   HTML ด้วย Python, และเขียนไฟล์ไบนารีด้วย Python ในบทเรียนเดียวกัน
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon
@@ -235,6 +235,6 @@ for index, href in enumerate(icon_hrefs):
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [วิธีแก้ไขโครงสร้างต้นไม้เอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [วิธีแปลง HTML เป็น PDF Java – ด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [วิธีแปลง HTML เป็น JPEG ด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [วิธีแก้ไขโครงสร้างต้นไม้เอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/editing-html-documents/edit-html-document-tree/)
+- [วิธีแปลง HTML เป็น PDF Java – ด้วย Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [วิธีแปลง HTML เป็น JPEG ด้วย Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

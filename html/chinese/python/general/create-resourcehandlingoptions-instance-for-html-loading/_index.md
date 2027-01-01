@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: 创建 ResourceHandlingOptions 实例以控制 HTML 资源加载。了解如何限制资源深度并使用自定义选项加载 HTMLDocument。
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth
@@ -161,6 +161,6 @@ if __name__ == "__main__":
 
 ## 接下来你应该学习什么？
 
-- [在 C# 中从字符串创建 HTML – 自定义资源处理程序指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [在 .NET 中使用 Aspose.HTML 创建流提供程序](/html/english/net/advanced-features/create-stream-provider/)
+- [在 C# 中从字符串创建 HTML – 自定义资源处理程序指南](/html/zh/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [在 .NET 中使用 Aspose.HTML 创建流提供程序](/html/zh/net/advanced-features/create-stream-provider/)

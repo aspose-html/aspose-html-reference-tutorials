@@ -280,6 +280,6 @@ Ebben a **HTML‑PDF oktatóban** mi:
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑val – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑PDF Java esetén](/html/english/java/configuring-environment/configure-fonts/)
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Oldalmargók beállítása az Aspose.HTML‑vel](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑val – Aspose.HTML for Java használata](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑PDF Java esetén](/html/hu/java/configuring-environment/configure-fonts/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Oldalmargók beállítása az Aspose.HTML‑vel](/html/hu/java/advanced-usage/css-extensions-adding-title-page-number/)

@@ -211,6 +211,6 @@ file YOUR_DIRECTORY/huge-page.png
 
 以下教學與本指南主題緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式。
 
-- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML 轉 PNG Java - 使用 Aspose.HTML 轉換 HTML 為 PNG](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [如何使用 Aspose 渲染 HTML 為 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML 轉 PNG Java - 使用 Aspose.HTML 轉換 HTML 為 PNG](/html/zh-hant/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [如何使用 Aspose 渲染 HTML 為 PNG – 完整指南](/html/zh-hant/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

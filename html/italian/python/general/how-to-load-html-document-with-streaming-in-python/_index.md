@@ -223,6 +223,6 @@ Buon coding e goditi il modo a basso consumo di memoria per **load html document
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Caricare documento HTML Java – Guida completa con XPath e CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Caricare HTML usando URL in .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Come abilitare JavaScript in Aspose HTML – Caricare HTML e ottenere testo](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Caricare documento HTML Java – Guida completa con XPath e CSS](/html/it/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Caricare HTML usando URL in .NET con Aspose.HTML](/html/it/net/html-document-manipulation/load-html-using-url/)
+- [Come abilitare JavaScript in Aspose HTML – Caricare HTML e ottenere testo](/html/it/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

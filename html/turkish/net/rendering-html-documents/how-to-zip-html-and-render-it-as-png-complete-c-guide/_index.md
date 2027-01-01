@@ -229,6 +229,6 @@ Sorularınız veya paylaşmak istediğiniz ilginç bir kullanım senaryonuz vars
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C#'ta HTML'yi Zipleme – HTML'yi Zip Olarak Kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Aspose ile HTML'yi PNG'ye Render Etme – Adım‑Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML'yi PNG Olarak Render Etme – Tam C# Rehberi](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [C#'ta HTML'yi Zipleme – HTML'yi Zip Olarak Kaydet](/html/tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Adım‑Adım Kılavuz](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML'yi PNG Olarak Render Etme – Tam C# Rehberi](/html/tr/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

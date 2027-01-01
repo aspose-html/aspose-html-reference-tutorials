@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: احصل على النص من ملفات EPUB بسرعة وتعلم كيفية قراءة ملفات EPUB، وتحويل
   EPUB إلى نص، واستخراج الفصول باستخدام بايثون.
-draft: false
 keywords:
 - get text from epub
 - convert epub to text
@@ -251,6 +251,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [Convert EPUB to Images Using Aspose HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/ar/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [Convert EPUB to Images Using Aspose HTML for Java](/html/ar/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/ar/java/conversion-epub-to-image-and-pdf/)

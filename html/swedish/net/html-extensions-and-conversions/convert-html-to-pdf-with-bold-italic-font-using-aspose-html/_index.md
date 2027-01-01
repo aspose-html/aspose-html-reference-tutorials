@@ -229,6 +229,6 @@ Härifrån kan du utforska ytterligare anpassningar—som att bädda in anpassad
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Konvertera HTML till PDF i Java – Komplett guide med teckensnittsinbäddning](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [Konvertera HTML till PDF i Java – Ställ in PDF‑sidstorlek, upplösning och spara HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [Hur man använder Aspose – Batch‑konvertera HTML till PDF i Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Konvertera HTML till PDF i Java – Komplett guide med teckensnittsinbäddning](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [Konvertera HTML till PDF i Java – Ställ in PDF‑sidstorlek, upplösning och spara HTML](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [Hur man använder Aspose – Batch‑konvertera HTML till PDF i Java](/html/sv/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

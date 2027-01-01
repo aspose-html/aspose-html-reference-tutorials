@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-31
 description: Créez une instance de ResourceHandlingOptions pour contrôler le chargement
   des ressources HTML. Apprenez à limiter la profondeur des ressources et à charger
   un HTMLDocument avec des options personnalisées.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth
@@ -164,6 +164,6 @@ Si ce guide vous a été utile, n’hésitez pas à le partager, à étoiler le 
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Créer du HTML à partir d'une chaîne en C# – Guide du gestionnaire de ressources personnalisé](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Créer un fournisseur de flux en .NET avec Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
+- [Créer du HTML à partir d'une chaîne en C# – Guide du gestionnaire de ressources personnalisé](/html/fr/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/fr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Créer un fournisseur de flux en .NET avec Aspose.HTML](/html/fr/net/advanced-features/create-stream-provider/)

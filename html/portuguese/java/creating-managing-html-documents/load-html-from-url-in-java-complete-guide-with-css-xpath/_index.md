@@ -275,6 +275,6 @@ Sinta‑se à vontade para ajustar os seletores
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Carregar Documentos HTML a partir de Stream com Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Carregar Documentos HTML a partir de Arquivo no Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Manipular Eventos de Carregamento de Documento no Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Carregar Documentos HTML a partir de Stream com Aspose.HTML for Java](/html/pt/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Carregar Documentos HTML a partir de Arquivo no Aspose.HTML for Java](/html/pt/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Manipular Eventos de Carregamento de Documento no Aspose.HTML for Java](/html/pt/java/creating-managing-html-documents/handle-document-load-events/)

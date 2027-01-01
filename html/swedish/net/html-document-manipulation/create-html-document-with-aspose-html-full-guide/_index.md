@@ -235,6 +235,6 @@ Lycka till med kodandet! 🚀
 
 ## Vad bör du lära dig härnäst?
 
-- [Skapa html-dokument java med intern CSS med Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [Append Element to Body med Aspose.HTML för Java med en DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Skapa HTML-dokument med stylad text och exportera till PDF – Full guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Skapa html-dokument java med intern CSS med Aspose.HTML](/html/sv/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Append Element to Body med Aspose.HTML för Java med en DOM Mutation Observer](/html/sv/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Skapa HTML-dokument med stylad text och exportera till PDF – Full guide](/html/sv/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

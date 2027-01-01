@@ -231,6 +231,6 @@ Aspose.HTML for Python を使用して **HTML を PNG に変換** する方法�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.HTML を使用した .NET での HTML を PNG に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [HTML を PNG にレンダリングする方法 – 完全ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-- [HTML を PNG に変換 – バッチ変換ガイド](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
+- [Aspose.HTML を使用した .NET での HTML を PNG に変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-png/)
+- [HTML を PNG にレンダリングする方法 – 完全ステップバイステップガイド](/html/ja/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [HTML を PNG に変換 – バッチ変換ガイド](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)

@@ -200,6 +200,6 @@ Máte otázky nebo chcete sdílet zajímavý případ použití? Zanechte koment
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak spustit JavaScript v Javě – Kompletní průvodce](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Jak přidat handler s Aspose.HTML pro Java](/html/english/java/message-handling-networking/custom-message-handler/)
+- [Jak spustit JavaScript v Javě – Kompletní průvodce](/html/cs/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/cs/java/editing-html-documents/add-inline-css-html-documents/)
+- [Jak přidat handler s Aspose.HTML pro Java](/html/cs/java/message-handling-networking/custom-message-handler/)

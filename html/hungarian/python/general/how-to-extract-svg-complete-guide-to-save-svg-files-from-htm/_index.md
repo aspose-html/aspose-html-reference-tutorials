@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Hogyan lehet SVG-t kinyerni HTML-ből és könnyedén SVG-fájlokat menteni.
   Tanulja meg, hogyan konvertálja a HTML SVG-t, töltsön le beágyazott SVG-t, és automatizálja
   a folyamatot.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -268,6 +268,6 @@ We've covered **how to extract SVG** from HTML, **save SVG files**, and even **c
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [Save SVG Document in Aspose.HTML for Java](/html/hu/java/saving-html-documents/save-svg-document/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

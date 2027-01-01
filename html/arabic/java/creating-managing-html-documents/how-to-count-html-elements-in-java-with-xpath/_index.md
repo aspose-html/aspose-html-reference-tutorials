@@ -201,6 +201,6 @@ Found 0 logo images.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيف تحلل HTML في جافا – تحميل، استعلام وعد العناصر](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [كيف تستعلم عن HTML في جافا – اختيار العناصر، تصفية حسب الخاصية، والحصول على النص](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [تحميل مستند HTML في جافا – دليل كامل مع XPath وCSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [كيف تحلل HTML في جافا – تحميل، استعلام وعد العناصر](/html/ar/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [كيف تستعلم عن HTML في جافا – اختيار العناصر، تصفية حسب الخاصية، والحصول على النص](/html/ar/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [تحميل مستند HTML في جافا – دليل كامل مع XPath وCSS](/html/ar/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)

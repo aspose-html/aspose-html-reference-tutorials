@@ -259,6 +259,6 @@ A: 네. 이 라이브러리는 순수 Python이며 파일 I/O를 위해 기본 O
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [맞춤 PDF 페이지 크기 - EPUB to PDF를 위한 PDF 저장 옵션 지정](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [Java에서 EPUB을 PDF로 변환할 때 폰트 임베드하는 방법](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [Aspose.HTML for Java를 사용해 EPUB을 PDF 및 이미지로 변환](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [맞춤 PDF 페이지 크기 - EPUB to PDF를 위한 PDF 저장 옵션 지정](/html/ko/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [Java에서 EPUB을 PDF로 변환할 때 폰트 임베드하는 방법](/html/ko/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Aspose.HTML for Java를 사용해 EPUB을 PDF 및 이미지로 변환](/html/ko/java/conversion-epub-to-image-and-pdf/)

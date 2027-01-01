@@ -231,6 +231,6 @@ Vyzkoušejte je a rychle zjistíte, jak flexibilní je Aspose.HTML pro generová
 
 ## Co byste se měli naučit dál?
 
-- [Vytvořit HTML dokument v Java s interním CSS pomocí Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [Připojit element k tělu s Aspose.HTML pro Java pomocí DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Vytvořit HTML dokument se stylovaným textem a exportovat do PDF – Kompletní průvodce](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Vytvořit HTML dokument v Java s interním CSS pomocí Aspose.HTML](/html/cs/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Připojit element k tělu s Aspose.HTML pro Java pomocí DOM Mutation Observer](/html/cs/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Vytvořit HTML dokument se stylovaným textem a exportovat do PDF – Kompletní průvodce](/html/cs/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

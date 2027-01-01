@@ -257,6 +257,6 @@ Betik çalıştırıldığında aşağıdaki gibi bir başarı mesajı yazdırı
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.HTML ile HTML'yi PDF'e Dönüştür – Tam Manipülasyon Rehberi](/html/english/)
-- [Java ile HTML'yi PDF'e Dönüştür – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Java ile HTML'yi PDF'e Dönüştür – Aspose.HTML'de Ortamı Yapılandırma](/html/english/java/configuring-environment/)
+- [Aspose.HTML ile HTML'yi PDF'e Dönüştür – Tam Manipülasyon Rehberi](/html/tr/)
+- [Java ile HTML'yi PDF'e Dönüştür – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Java ile HTML'yi PDF'e Dönüştür – Aspose.HTML'de Ortamı Yapılandırma](/html/tr/java/configuring-environment/)

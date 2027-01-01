@@ -190,6 +190,6 @@ Rendered image size: 1024×768
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
-- [Sandbox का उपयोग कैसे करें – User Agent सेट करें और Viewport Size प्राप्त करें](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-- [Aspose sandbox java कैसे बनाएं – पूर्ण गाइड](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
-- [HTML to PDF Java के लिए Sandbox का उपयोग – चरण‑दर‑चरण गाइड](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
+- [Sandbox का उपयोग कैसे करें – User Agent सेट करें और Viewport Size प्राप्त करें](/html/hi/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
+- [Aspose sandbox java कैसे बनाएं – पूर्ण गाइड](/html/hi/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
+- [HTML to PDF Java के लिए Sandbox का उपयोग – चरण‑दर‑चरण गाइड](/html/hi/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)

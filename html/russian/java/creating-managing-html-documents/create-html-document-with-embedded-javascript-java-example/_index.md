@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-03
 description: Создайте HTML‑документ в Java и внедрите JavaScript для увеличения счётчика.
   Изучите пример скриптового движка, получите innerHTML элемента и многое другое.
-draft: false
 keywords:
 - create html document
 - embed javascript html
@@ -218,6 +218,6 @@ Putting everything together, here’s the complete, ready‑to‑run Java class:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Создание пустых HTML‑документов в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Создание HTML‑документов из строки в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Сохранение HTML‑документа в Aspose.HTML для Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Создание пустых HTML‑документов в Aspose.HTML для Java](/html/ru/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Создание HTML‑документов из строки в Aspose.HTML для Java](/html/ru/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Сохранение HTML‑документа в Aspose.HTML для Java](/html/ru/java/saving-html-documents/save-html-document/)

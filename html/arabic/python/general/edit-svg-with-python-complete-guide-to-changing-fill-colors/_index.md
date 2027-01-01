@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-26
 description: تحرير SVG باستخدام بايثون بسرعة. تعلّم كيفية تحميل مستند SVG في بايثون،
   وتغيير تعبئة SVG برمجيًا وتعيين خاصية تعبئة SVG في بضع سطور فقط.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically
@@ -227,6 +227,6 @@ for svg_file in svg_folder.glob("*.svg"):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ مستند SVG في Aspose.HTML لـ Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [تحويل مستند SVG إلى PNG في .NET باستخدام Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
-- [svg إلى png java – تحويل SVG إلى صورة باستخدام Aspose.HTML for Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [حفظ مستند SVG في Aspose.HTML لـ Java](/html/ar/java/saving-html-documents/save-svg-document/)
+- [تحويل مستند SVG إلى PNG في .NET باستخدام Aspose.HTML](/html/ar/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg إلى png java – تحويل SVG إلى صورة باستخدام Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-svg-to-image/)

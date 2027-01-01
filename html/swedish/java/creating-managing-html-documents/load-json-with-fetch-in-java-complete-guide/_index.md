@@ -276,6 +276,6 @@ Lycka till med kodandet, och tveka inte att lämna en kommentar om du stöter p�
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Hur man kör JavaScript i Java – Komplett guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Hur man frågar HTML i Java – Komplett handledning](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Ladda HTML‑dokument från URL i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Hur man kör JavaScript i Java – Komplett guide](/html/sv/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Hur man frågar HTML i Java – Komplett handledning](/html/sv/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Ladda HTML‑dokument från URL i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-url/)

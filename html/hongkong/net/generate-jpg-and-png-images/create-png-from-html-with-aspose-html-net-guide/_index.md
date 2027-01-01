@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: 使用 Aspose.HTML 於 .NET 建立 PNG 圖像。學習如何將 HTML 渲染為 PNG、將 HTML 轉換為圖像，並掌握完整程式碼的
   HTML 轉 PNG 渲染技巧。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -245,6 +245,6 @@ using Aspose.Html
 
 以下教學與本指南所示技巧密切相關，並可作為進一步的延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [在 .NET 使用 Aspose.HTML 將 HTML 呈現為 PNG](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [在 .NET 使用 Aspose.HTML 將 HTML 轉換為 PNG](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [如何使用 Aspose 將 HTML 呈現為 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [在 .NET 使用 Aspose.HTML 將 HTML 呈現為 PNG](/html/zh-hant/net/rendering-html-documents/render-html-as-png/)
+- [在 .NET 使用 Aspose.HTML 將 HTML 轉換為 PNG](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-png/)
+- [如何使用 Aspose 將 HTML 呈現為 PNG – 完整指南](/html/zh-hant/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

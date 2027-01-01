@@ -206,8 +206,8 @@ Nếu việc kích hoạt giấy phép thất bại, script sẽ in ra thông b�
 
 ## Các bước tiếp theo và chủ đề liên quan
 
-- [Áp dụng Metered License trong .NET với Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Áp dụng Metered License trong .NET bằng Aspose.HTML](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [Sử dụng Metered License trong .NET với Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Áp dụng Metered License trong .NET với Aspose.HTML](/html/vi/net/licensing-and-initialization/apply-metered-license/)
+- [Áp dụng Metered License trong .NET bằng Aspose.HTML](/html/vi/net/licensing-and-initialization/apply-metered-license/)
+- [Sử dụng Metered License trong .NET với Aspose.HTML](/html/vi/net/licensing-and-initialization/apply-metered-license/)
 
 *Bạn đã có một **aspose html licensing tutorial** hoàn chỉnh cho Python, từ việc cài đặt gói đến việc xác minh giấy phép đã hoạt động. Áp dụng các bước vào dự án của bạn, điều chỉnh đường dẫn giấy phép khi cần, và khám phá các khả năng rộng hơn của Aspose.HTML.*

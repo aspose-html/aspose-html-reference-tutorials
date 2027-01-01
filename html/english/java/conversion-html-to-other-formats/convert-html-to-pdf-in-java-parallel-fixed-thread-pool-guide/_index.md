@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Learn how to convert html to pdf java using a fixed thread pool. This
   guide shows step‑by‑step code to generate PDF from HTML, process files in parallel,
   and optimise performance with Aspose.HTML.
-draft: false
 images:
 - /java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/og-image.png
 keywords:

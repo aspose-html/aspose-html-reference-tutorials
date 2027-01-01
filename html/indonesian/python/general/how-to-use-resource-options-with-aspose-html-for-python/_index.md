@@ -236,6 +236,6 @@ J: Tidak. Sumber daya inline merupakan bagian dari HTML asli dan selalu diproses
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Cara Menambahkan Penangan dengan Aspose.HTML untuk Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Penanganan Data dan Manajemen Stream dalam Aspose.HTML untuk Java](/html/english/java/data-handling-stream-management/)
+- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cara Menambahkan Penangan dengan Aspose.HTML untuk Java](/html/id/java/message-handling-networking/custom-message-handler/)
+- [Penanganan Data dan Manajemen Stream dalam Aspose.HTML untuk Java](/html/id/java/data-handling-stream-management/)

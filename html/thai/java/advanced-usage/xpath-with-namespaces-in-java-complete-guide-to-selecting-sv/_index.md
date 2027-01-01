@@ -238,6 +238,6 @@ java -cp ".:path/to/aspose-html.jar" XPathNamespaceDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจคของคุณ
 
-- [วิธีแก้ไขโครงสร้างต้นไม้ HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [จัดการเหตุการณ์การโหลดเอกสารใน Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [บันทึกเอกสาร SVG ใน Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
+- [วิธีแก้ไขโครงสร้างต้นไม้ HTML ใน Aspose.HTML for Java](/html/th/java/editing-html-documents/edit-html-document-tree/)
+- [จัดการเหตุการณ์การโหลดเอกสารใน Aspose.HTML for Java](/html/th/java/creating-managing-html-documents/handle-document-load-events/)
+- [บันทึกเอกสาร SVG ใน Aspose.HTML for Java](/html/th/java/saving-html-documents/save-svg-document/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Leer hoe je HTML kunt parseren en een HTML‑document kunt laden, terwijl
   je de diepte beperkt om oneindige recursie in Python te voorkomen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -210,6 +210,6 @@ Door deze gids te volgen weet je nu **how to parse html** veilig, hoe je **load 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML te parseren Java – Laden, Queryen & Elementen tellen](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [hoe html te queryen in Java – html laden, CSS‑selector, en koppen extraheren](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
-- [Hoe HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Hoe HTML te parseren Java – Laden, Queryen & Elementen tellen](/html/nl/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [hoe html te queryen in Java – html laden, CSS‑selector, en koppen extraheren](/html/nl/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
+- [Hoe HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/nl/java/editing-html-documents/edit-html-document-tree/)

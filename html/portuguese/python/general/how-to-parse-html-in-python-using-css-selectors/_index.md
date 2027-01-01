@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Aprenda a analisar HTML em Python, carregar um documento HTML, usar seletores
   CSS e extrair hyperlinks de HTML rapidamente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -209,6 +209,6 @@ Boa análise, e sinta-se à vontade para experimentar diferentes seletores para 
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como configurar o manuseio de recursos HTML em Python e carregar um documento HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Como analisar HTML em Python – Guia completo](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [Como carregar HTML em Python – Guia passo a passo](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [Como configurar o manuseio de recursos HTML em Python e carregar um documento HTML](/html/pt/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Como analisar HTML em Python – Guia completo](/html/pt/python/general/how-to-parse-html-in-python-complete-guide/)
+- [Como carregar HTML em Python – Guia passo a passo](/html/pt/python/general/how-to-load-html-in-python-step-by-step-guide/)

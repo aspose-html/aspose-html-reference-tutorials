@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-15
 description: Leer hoe je resource‑verwerkingsopties maakt en hoe je de maximale verwerkingsdiepte
   instelt voor het opslaan van Markdown in Python. Volg een stapsgewijze handleiding.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -177,6 +177,6 @@ Voel je vrij om de code‑fragmenten aan te passen aan je eigen workflow en je b
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML op te slaan in C# – Complete gids met een aangepaste resource handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Hoe HTML te zippen in C# – Tutorial voor aangepaste resource handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
-- [Hoe een aangepaste schemahandler te maken met Aspose.HTML voor Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
+- [Hoe HTML op te slaan in C# – Complete gids met een aangepaste resource handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Hoe HTML te zippen in C# – Tutorial voor aangepaste resource handler](/html/nl/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
+- [Hoe een aangepaste schemahandler te maken met Aspose.HTML voor Java](/html/nl/java/custom-schema-message-handling/custom-schema-message-handler/)

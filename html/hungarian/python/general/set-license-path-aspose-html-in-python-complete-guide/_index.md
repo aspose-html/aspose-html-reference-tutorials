@@ -183,6 +183,6 @@ Nyugodtan kísérletezzen különböző licenchelyekkel, és integrálja a kódr
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Metered licenc alkalmazása .NET‑ben az Aspose.HTML használatával](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Metered licenc alkalmazása .NET‑ben az Aspose.HTML‑el](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [Metered licenc használata .NET‑ben az Aspose.HTML segítségével](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Metered licenc alkalmazása .NET‑ben az Aspose.HTML használatával](/html/hu/net/licensing-and-initialization/apply-metered-license/)
+- [Metered licenc alkalmazása .NET‑ben az Aspose.HTML‑el](/html/hu/net/licensing-and-initialization/apply-metered-license/)
+- [Metered licenc használata .NET‑ben az Aspose.HTML segítségével](/html/hu/net/licensing-and-initialization/apply-metered-license/)

@@ -279,6 +279,6 @@ var document = new Document("protected.docx", loadOptions);
 
 以下教程与本指南紧密相关，帮助你进一步掌握相关 API 功能并探索替代实现方式：
 
-- [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Convert HTML to JPEG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
+- [convert docx to png – create zip archive c# tutorial](/html/zh/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/zh/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Convert HTML to JPEG in .NET with Aspose.HTML](/html/zh/net/html-extensions-and-conversions/convert-html-to-jpeg/)

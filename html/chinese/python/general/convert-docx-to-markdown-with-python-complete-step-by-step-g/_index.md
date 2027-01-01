@@ -229,6 +229,6 @@ A: 将 `convert_docx_to_markdown` 调用包装在 `for` 循环中，遍历 `Path
 
 ## 接下来你可以学习什么？
 
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/zh/java/saving-html-documents/convert-html-to-markdown/)
+- [convert docx to png – create zip archive c# tutorial](/html/zh/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

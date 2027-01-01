@@ -259,6 +259,6 @@ Dans ce guide, nous avons couvert **comment charger du html** en Python avec Asp
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment charger du HTML en Java – Guide étape par étape](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [Comment activer JavaScript dans Aspose HTML – Charger HTML & obtenir le texte](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Créer un document html java avec CSS interne en utilisant Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Comment charger du HTML en Java – Guide étape par étape](/html/fr/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Comment activer JavaScript dans Aspose HTML – Charger HTML & obtenir le texte](/html/fr/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Créer un document html java avec CSS interne en utilisant Aspose.HTML](/html/fr/java/editing-html-documents/implement-internal-css-html-documents/)

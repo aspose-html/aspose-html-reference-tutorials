@@ -199,6 +199,6 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [معالج الموارد المخصص في Aspose HTML – دليل الحفظ إلى التدفق](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [معالجة الرسائل والشبكات في Aspose.HTML للغة Java](/html/english/java/message-handling-networking/)
+- [معالج الموارد المخصص في Aspose HTML – دليل الحفظ إلى التدفق](/html/ar/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/ar/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [معالجة الرسائل والشبكات في Aspose.HTML للغة Java](/html/ar/java/message-handling-networking/)

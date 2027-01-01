@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-02
 description: Học cách tải HTML trong Python, lấy phần tử theo id và trích xuất văn
   bản từ tệp. Bài hướng dẫn thực tế này cho thấy cách đọc các tệp HTML bằng BeautifulSoup.
-draft: false
 keywords:
 - how to load html
 - how to get element
@@ -220,6 +220,6 @@ Chúc lập trình vui vẻ! Nếu bạn gặp khó khăn hoặc có một trư�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Cách truy vấn HTML trong Java – Hướng dẫn đầy đủ](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Cách chỉnh sửa HTML bằng Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Cách truy vấn HTML trong Java – Hướng dẫn đầy đủ](/html/vi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Cách chỉnh sửa HTML bằng Aspose.HTML cho Java](/html/vi/java/editing-html-documents/advanced-html-document-tree-editing/)

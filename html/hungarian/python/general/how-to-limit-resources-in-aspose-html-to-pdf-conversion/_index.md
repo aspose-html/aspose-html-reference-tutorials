@@ -230,6 +230,6 @@ Van egy nehéz HTML‑oldalad, ami még mindig problémát okoz? Írj egy megjeg
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑PDF Java‑ban](/html/english/java/configuring-environment/configure-fonts/)
-- [Hogyan konvertáljuk HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML‑PDF konvertálás Java‑ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑PDF Java‑ban](/html/hu/java/configuring-environment/configure-fonts/)
+- [Hogyan konvertáljuk HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML‑PDF konvertálás Java‑ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

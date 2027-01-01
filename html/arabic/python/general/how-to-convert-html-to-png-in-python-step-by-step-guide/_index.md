@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: تعلم كيفية تحويل HTML إلى PNG بسرعة. يغطي هذا الدرس أيضًا تصدير صفحة
   الويب إلى PNG وتحويل ملف HTML إلى PNG باستخدام بايثون.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -292,6 +292,6 @@ verify_png(png_path)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى PNG – دليل بايثون كامل](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [تحويل HTML إلى PNG في بايثون – دليل حفظ البث الكامل](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [تحويل SVG إلى PNG في بايثون باستخدام Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [تحويل HTML إلى PNG – دليل بايثون كامل](/html/ar/python/general/convert-html-to-png-complete-python-guide/)
+- [تحويل HTML إلى PNG في بايثون – دليل حفظ البث الكامل](/html/ar/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [تحويل SVG إلى PNG في بايثون باستخدام Aspose.HTML](/html/ar/python/general/convert-svg-to-png-in-python-using-aspose-html/)

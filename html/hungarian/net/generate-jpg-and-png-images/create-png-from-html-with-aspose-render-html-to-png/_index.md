@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: png létrehozása html-ből az Aspose HTML segítségével C#-ban. Ismerje
   meg, hogyan renderelhet html-t png formátumba, és hogyan konvertálhatja hatékonyan
   a html-t képpé.
-draft: false
 keywords:
 - create png from html
 - render html to png
@@ -221,6 +221,6 @@ class Program
 
 ## Kapcsolódó útmutatók
 
-- [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML renderelése PNG‑re Aspose‑szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML renderelése PNG‑ként .NET‑ben az Aspose.HTML‑el](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML renderelése PNG‑re Aspose‑szal – Teljes útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML renderelése PNG‑ként .NET‑ben az Aspose.HTML‑el](/html/hu/net/rendering-html-documents/render-html-as-png/)

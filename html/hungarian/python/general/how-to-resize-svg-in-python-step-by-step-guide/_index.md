@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Hogyan méretezzünk SVG-t Pythonban gyorsan – SVG-fájl betöltése Pythonban,
   SVG-fájl szerkesztése Pythonban, és még SVG-fájlok tömeges átméretezése egy apró
   szkripttel.
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files
@@ -237,6 +237,6 @@ Van kérdésed a gradientek, beágyazott betűtípusok kezelése vagy a Flask al
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [SVG képpé konvertálása .NET-ben az Aspose.HTML használatával](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [SVG PDF‑vé konvertálása .NET-ben az Aspose.HTML használatával](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [SVG dokumentum megjelenítése PNG‑ként .NET-ben az Aspose.HTML használatával](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [SVG képpé konvertálása .NET-ben az Aspose.HTML használatával](/html/hu/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [SVG PDF‑vé konvertálása .NET-ben az Aspose.HTML használatával](/html/hu/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [SVG dokumentum megjelenítése PNG‑ként .NET-ben az Aspose.HTML használatával](/html/hu/net/rendering-html-documents/render-svg-doc-as-png/)

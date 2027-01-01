@@ -283,6 +283,6 @@ Bạn giờ đã có một mẫu hoàn chỉnh, sẵn sàng cho môi trường p
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trình xử lý tài nguyên tùy chỉnh trong Aspose HTML – Hướng dẫn lưu vào Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Aspose HTML Save Options: Lưu HTML vào Stream trong C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
-- [Cách lưu HTML trong C# với Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
+- [Trình xử lý tài nguyên tùy chỉnh trong Aspose HTML – Hướng dẫn lưu vào Stream](/html/vi/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Aspose HTML Save Options: Lưu HTML vào Stream trong C#](/html/vi/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
+- [Cách lưu HTML trong C# với Custom Resource Handler](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)

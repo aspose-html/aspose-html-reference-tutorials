@@ -255,6 +255,6 @@ Boldog kódolást, és legyenek a szálaid mindig élőek (amíg le nem állíto
 
 ## Kapcsolódó tutorialok
 
-- [Fixed thread pool java – Párhuzamos HTML tisztítás ExecutorService-szel](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [HTML lekérdezése Java-ban – Teljes tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Aspose.HTML használata Java-hoz – HTML5 Canvas renderelés mestersége](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Fixed thread pool java – Párhuzamos HTML tisztítás ExecutorService-szel](/html/hu/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [HTML lekérdezése Java-ban – Teljes tutorial](/html/hu/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Aspose.HTML használata Java-hoz – HTML5 Canvas renderelés mestersége](/html/hu/java/html5-canvas-rendering/html5-canvas/)

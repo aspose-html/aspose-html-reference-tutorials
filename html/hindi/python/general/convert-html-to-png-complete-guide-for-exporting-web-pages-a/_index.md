@@ -202,6 +202,6 @@ PNG लॉसलेस क्वालिटी देता है, जो स�
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लैनेशन है, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकते हैं।
 
-- [HTML to PNG Java - Aspose.HTML के साथ HTML को PNG में बदलें](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [HTML to Image Java – Aspose.HTML के साथ HTML को TIFF में बदलें](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [Java में Aspose.HTML मैसेज हैंडलर्स के साथ HTML को PNG में बदलें](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML to PNG Java - Aspose.HTML के साथ HTML को PNG में बदलें](/html/hi/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [HTML to Image Java – Aspose.HTML के साथ HTML को TIFF में बदलें](/html/hi/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Java में Aspose.HTML मैसेज हैंडलर्स के साथ HTML को PNG में बदलें](/html/hi/java/configuring-environment/use-message-handlers/)

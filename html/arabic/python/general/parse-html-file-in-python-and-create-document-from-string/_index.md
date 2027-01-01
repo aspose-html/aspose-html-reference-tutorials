@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-16
 description: تحليل ملف HTML في بايثون، تحميل مستند HTML من ملف، وإنشاء مستند HTML
   من سلسلة باستخدام كود بسيط وجاهز للتنفيذ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -269,6 +269,6 @@ def main():
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ مستند HTML إلى ملف في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [إنشاء مستند HTML باستخدام Aspose.HTML – دليل خطوة‑بخطوة](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [حفظ مستند HTML إلى ملف في Aspose.HTML للـ Java](/html/ar/java/saving-html-documents/save-html-to-file/)
+- [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [إنشاء مستند HTML باستخدام Aspose.HTML – دليل خطوة‑بخطوة](/html/ar/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

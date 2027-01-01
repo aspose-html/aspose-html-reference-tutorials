@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: convert html to markdown using a lightweight html to markdown library.
   Learn how to save markdown file html output in just a few lines.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

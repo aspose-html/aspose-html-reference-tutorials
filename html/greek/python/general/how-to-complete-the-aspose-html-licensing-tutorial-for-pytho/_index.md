@@ -219,6 +219,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εφαρμογή Μετρημένης Άδειας σε .NET με Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Εφαρμογή Μετρημένης Άδειας σε .NET χρησιμοποιώντας Aspose.HTML](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [Χρήση Μετρημένης Άδειας σε .NET με Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Εφαρμογή Μετρημένης Άδειας σε .NET με Aspose.HTML](/html/el/net/licensing-and-initialization/apply-metered-license/)
+- [Εφαρμογή Μετρημένης Άδειας σε .NET χρησιμοποιώντας Aspose.HTML](/html/el/net/licensing-and-initialization/apply-metered-license/)
+- [Χρήση Μετρημένης Άδειας σε .NET με Aspose.HTML](/html/el/net/licensing-and-initialization/apply-metered-license/)

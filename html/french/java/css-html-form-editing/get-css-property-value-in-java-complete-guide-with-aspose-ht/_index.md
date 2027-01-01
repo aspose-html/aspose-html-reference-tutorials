@@ -283,6 +283,6 @@ Essayez, modifiez le CSS, et observez les changements de valeurs. Si vous rencon
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Comment éditer le CSS - Édition avancée de CSS externe avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Créer un document HTML java avec CSS interne en utilisant Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/fr/java/editing-html-documents/add-inline-css-html-documents/)
+- [Comment éditer le CSS - Édition avancée de CSS externe avec Aspose.HTML pour Java](/html/fr/java/editing-html-documents/advanced-external-css-editing/)
+- [Créer un document HTML java avec CSS interne en utilisant Aspose.HTML](/html/fr/java/editing-html-documents/implement-internal-css-html-documents/)

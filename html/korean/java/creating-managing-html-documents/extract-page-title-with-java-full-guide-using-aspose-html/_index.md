@@ -233,6 +233,6 @@ Java와 Aspose.HTML을 사용해 **어떤 URL이든 페이지 제목을 추출**
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.HTML for Java에서 URL로 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Aspose.HTML for Java에서 문서 로드 이벤트 처리](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Java에서 HTML 샌드박스 만들기 – 단계별 가이드](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Aspose.HTML for Java에서 URL로 HTML 문서 로드](/html/ko/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Aspose.HTML for Java에서 문서 로드 이벤트 처리](/html/ko/java/creating-managing-html-documents/handle-document-load-events/)
+- [Java에서 HTML 샌드박스 만들기 – 단계별 가이드](/html/ko/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Hogyan engedélyezzünk funkciókat HTML‑ról Markdown‑re konvertáláskor
   Python használatával. Tanulja meg, hogyan konvertáljon HTML‑dokumentumot, és mentse
   el azt Markdown formátumban pontos funkcióvezérléssel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -206,6 +206,6 @@ Nyugodtan kísérletezz különböző funkciókészletekkel, és oszd meg eredm�
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása Markdown‑ra Aspose.HTML‑ben Java‑hoz](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown HTML‑re Java - Konvertálás Aspose.HTML‑del](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Hogyan engedélyezzük a JavaScript‑et az Aspose HTML‑ben – HTML betöltése és szöveg lekérése](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [HTML konvertálása Markdown‑ra Aspose.HTML‑ben Java‑hoz](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown HTML‑re Java - Konvertálás Aspose.HTML‑del](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Hogyan engedélyezzük a JavaScript‑et az Aspose HTML‑ben – HTML betöltése és szöveg lekérése](/html/hu/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

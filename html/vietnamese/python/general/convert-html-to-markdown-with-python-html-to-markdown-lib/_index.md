@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Chuyển đổi HTML sang Markdown bằng một thư viện HTML‑to‑Markdown nhẹ.
   Tìm hiểu cách lưu tệp Markdown và xuất HTML chỉ trong vài dòng.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

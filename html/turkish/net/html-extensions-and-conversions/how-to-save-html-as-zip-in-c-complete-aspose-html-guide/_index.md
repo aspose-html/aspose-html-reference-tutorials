@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-04-11
 description: Aspose.HTML kullanarak C#’ta HTML’yi zip olarak kaydetme – tam kod, açıklamalar
   ve bellek içi zip arşivi oluşturma ipuçlarıyla adım adım rehber.
-draft: false
 keywords:
 - how to save html as zip
 - Aspose HTML save options

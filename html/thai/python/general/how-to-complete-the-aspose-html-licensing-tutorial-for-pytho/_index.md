@@ -216,6 +216,6 @@ if __name__ == "__main__":
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [ใช้ Metered License ใน .NET กับ Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [ใช้ Aspose.HTML เพื่อปรับใช้ Metered License ใน .NET](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [ใช้ Metered License ใน .NET กับ Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [ใช้ Metered License ใน .NET กับ Aspose.HTML](/html/th/net/licensing-and-initialization/apply-metered-license/)
+- [ใช้ Aspose.HTML เพื่อปรับใช้ Metered License ใน .NET](/html/th/net/licensing-and-initialization/apply-metered-license/)
+- [ใช้ Metered License ใน .NET กับ Aspose.HTML](/html/th/net/licensing-and-initialization/apply-metered-license/)

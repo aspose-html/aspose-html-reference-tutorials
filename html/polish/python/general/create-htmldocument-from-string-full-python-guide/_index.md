@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Szybko utwórz HTMLDocument z łańcucha znaków w Pythonie. Poznaj wbudowane
   SVG w HTML, zapisz plik HTML w stylu Pythona i unikaj typowych pułapek.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -244,6 +244,6 @@ Masz pytania dotyczące obsługi większych szablonów lub integracji z Jinja2? 
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz dokument HTML do pliku w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Tworzenie i zarządzanie dokumentami SVG w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Tworzenie dokumentów HTML z ciągu znaków w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Zapisz dokument HTML do pliku w Aspose.HTML dla Java](/html/pl/java/saving-html-documents/save-html-to-file/)
+- [Tworzenie i zarządzanie dokumentami SVG w Aspose.HTML dla Java](/html/pl/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Tworzenie dokumentów HTML z ciągu znaków w Aspose.HTML dla Java](/html/pl/java/creating-managing-html-documents/create-html-documents-from-string/)

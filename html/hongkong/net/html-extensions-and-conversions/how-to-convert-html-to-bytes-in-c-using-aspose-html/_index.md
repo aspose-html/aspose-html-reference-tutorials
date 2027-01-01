@@ -236,6 +236,6 @@ Byte array written to output.html (10234 bytes)
 
 以下教學涵蓋與本指南示範技術密切相關的主題。每個資源皆包含完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [C# 自訂資源處理程式 – 將 HTML 轉換為 ZIP 教學](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [如何在 C# 中儲存 HTML – 使用自訂資源處理程式的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [如何渲染 HTML – 搭配自訂資源處理程式的完整指南](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [C# 自訂資源處理程式 – 將 HTML 轉換為 ZIP 教學](/html/zh-hant/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [如何在 C# 中儲存 HTML – 使用自訂資源處理程式的完整指南](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [如何渲染 HTML – 搭配自訂資源處理程式的完整指南](/html/zh-hant/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)

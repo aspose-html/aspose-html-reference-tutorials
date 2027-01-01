@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Wczytaj plik HTML w Pythonie z maksymalnym limitem głębokości, aby efektywnie
   parsować duży plik HTML. Przewodnik krok po kroku z użyciem ResourceHandlingOptions
   i parsowania strumieniowego.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -220,6 +220,6 @@ class HTMLDocument:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Zaawansowane ładowanie plików dla dokumentów HTML w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-- [Zapis dokumentu HTML do pliku w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Zaawansowane ładowanie plików dla dokumentów HTML w Aspose.HTML dla Java](/html/pl/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Zapis dokumentu HTML do pliku w Aspose.HTML dla Java](/html/pl/java/saving-html-documents/save-html-to-file/)

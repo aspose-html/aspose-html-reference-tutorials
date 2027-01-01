@@ -216,6 +216,6 @@ Tóm lại, câu trả lời cốt lõi là: *sử dụng `Converter.convert` t�
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [svg to png java – Chuyển Đổi SVG sang Hình Ảnh với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Cách Chuyển Đổi SVG sang XPS với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Cách Chuyển Đổi HTML sang JPEG Sử Dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [svg to png java – Chuyển Đổi SVG sang Hình Ảnh với Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Cách Chuyển Đổi SVG sang XPS với Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Cách Chuyển Đổi HTML sang JPEG Sử Dụng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

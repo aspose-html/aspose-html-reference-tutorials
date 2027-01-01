@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-01
 description: C# में जल्दी से HTML को ZIP में सहेजें – साथ ही Linux पर HTML को इमेज
   में रेंडर करना, HTML को ZIP के रूप में सहेजना, और एक ट्यूटोरियल में दस्तावेज़ को
   मेमोरी में सहेजना सीखें।
-draft: false
 keywords:
 - save html to zip
 - render html to image

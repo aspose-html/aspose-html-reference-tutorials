@@ -234,6 +234,6 @@ Heb je vragen of wil je een slimme aanpassing delen? Laat een reactie achter –
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML naar PDF converteren in Java – Omgeving configureren in Aspose.HTML](/html/english/java/configuring-environment/)
-- [PDF maken vanuit HTML – Gebruikers‑stijlblad instellen in Aspose.HTML voor Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [PDF-paginagrootte instellen – HTML naar PDF converteren in Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [HTML naar PDF converteren in Java – Omgeving configureren in Aspose.HTML](/html/nl/java/configuring-environment/)
+- [PDF maken vanuit HTML – Gebruikers‑stijlblad instellen in Aspose.HTML voor Java](/html/nl/java/configuring-environment/set-user-style-sheet/)
+- [PDF-paginagrootte instellen – HTML naar PDF converteren in Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

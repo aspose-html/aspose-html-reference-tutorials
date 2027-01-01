@@ -214,6 +214,6 @@ Selamat coding, dan nikmati mengubah e‑book menjadi gambar yang tajam!
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Mengonversi EPUB ke Gambar Menggunakan Aspose.HTML for Java – Atur Ukuran Halaman Kustom](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-- [Cara Mengonversi EPUB ke PDF dengan Java – Menggunakan Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Cara Mengonversi EPUB ke XPS menggunakan Aspose.HTML for Java](/html/english/java/converting-epub-to-xps/)
+- [Mengonversi EPUB ke Gambar Menggunakan Aspose.HTML for Java – Atur Ukuran Halaman Kustom](/html/id/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [Cara Mengonversi EPUB ke PDF dengan Java – Menggunakan Aspose.HTML](/html/id/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Cara Mengonversi EPUB ke XPS menggunakan Aspose.HTML for Java](/html/id/java/converting-epub-to-xps/)

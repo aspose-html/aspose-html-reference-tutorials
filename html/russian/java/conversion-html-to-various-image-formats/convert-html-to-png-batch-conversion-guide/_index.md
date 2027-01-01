@@ -289,4 +289,4 @@ A: Официальная документация API Aspose.HTML for Java до
 
 - [Руководство по пакетной конвертации Html в Png](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Полное руководство по конвертации Html в Webp на Java с Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [Руководство по конвертации Html в Pdf в Java с параллельным фиксированным пулом потоков](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Руководство по конвертации Html в Pdf в Java с параллельным фиксированным пулом потоков

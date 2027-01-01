@@ -203,6 +203,6 @@ print(f"Loaded pages: {len(doc.pages)}")
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να ορίσετε χρονικό όριο – Διαχείριση χρονικού ορίου δικτύου στο Aspose.HTML για Java](/html/english/java/message-handling-networking/network-timeout/)
-- [Πώς να ορίσετε χρονικό όριο στο Aspose.HTML για Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
-- [Πώς να ορίσετε κωδικοσετ στο Aspose.HTML για Java](/html/english/java/configuring-environment/set-character-set/)
+- [Πώς να ορίσετε χρονικό όριο – Διαχείριση χρονικού ορίου δικτύου στο Aspose.HTML για Java](/html/el/java/message-handling-networking/network-timeout/)
+- [Πώς να ορίσετε χρονικό όριο στο Aspose.HTML για Java Runtime Service](/html/el/java/configuring-environment/configure-runtime-service/)
+- [Πώς να ορίσετε κωδικοσετ στο Aspose.HTML για Java](/html/el/java/configuring-environment/set-character-set/)

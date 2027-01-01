@@ -276,6 +276,6 @@ Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz problemy!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak uruchomić JavaScript w Java – Kompletny przewodnik](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Jak zapytać HTML w Java – Kompletny samouczek](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Ładowanie dokumentów HTML z URL w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Jak uruchomić JavaScript w Java – Kompletny przewodnik](/html/pl/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Jak zapytać HTML w Java – Kompletny samouczek](/html/pl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Ładowanie dokumentów HTML z URL w Aspose.HTML dla Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-url/)

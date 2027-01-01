@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: สร้างตัวเลือกการจัดการทรัพยากรใน Python และเรียนรู้วิธีตั้งค่าความลึกสูงสุดของการจัดการสำหรับการแยกวิเคราะห์
   HTML ทำตามบทแนะนำขั้นตอนต่อขั้นตอนนี้เพื่อการจัดการทรัพยากรที่เชื่อถือได้
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -232,6 +232,6 @@ Loaded 'YOUR_DIRECTORY/preview_page.html' with max depth 1.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [สร้าง HTML จากสตริงใน C# – คู่มือ Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [สร้าง sandbox สำหรับ HTML ใน Java – คู่มือขั้นตอนโดยขั้นตอน](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [สร้าง HTML จากสตริงใน C# – คู่มือ Custom Resource Handler](/html/th/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/th/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [สร้าง sandbox สำหรับ HTML ใน Java – คู่มือขั้นตอนโดยขั้นตอน](/html/th/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

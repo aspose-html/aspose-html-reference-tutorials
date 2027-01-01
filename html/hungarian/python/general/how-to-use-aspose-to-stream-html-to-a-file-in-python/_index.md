@@ -187,6 +187,6 @@ Ezután fedezd fel a kapcsolódó témákat, például a **stream html output** 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan engedélyezzük a streaminget az Aspose HTML for Python‑ban – Teljes útmutató](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
-- [SaveOptions használata az Aspose.HTML‑ben (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
-- [Licenc betöltése az Aspose.HTML Python‑ban – Teljes lépésről‑lépésre útmutató](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Hogyan engedélyezzük a streaminget az Aspose HTML for Python‑ban – Teljes útmutató](/html/hu/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
+- [SaveOptions használata az Aspose.HTML‑ben (Python)](/html/hu/python/general/how-to-use-saveoptions-in-aspose-html-python/)
+- [Licenc betöltése az Aspose.HTML Python‑ban – Teljes lépésről‑lépésre útmutató](/html/hu/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)

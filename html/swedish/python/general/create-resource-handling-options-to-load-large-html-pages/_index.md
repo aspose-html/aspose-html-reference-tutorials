@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Skapa resurshanteringsalternativ för att effektivt ladda stora HTML‑sidfiler
   samtidigt som du kontrollerar djup och minnesanvändning.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -179,6 +179,6 @@ Nästa steg, överväg att utforska **HTML document parsing**‑tekniker såsom 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man renderar HTML – Komplett guide med anpassad resurshanterare](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Hur man sparar HTML i C# – Komplett guide med en anpassad resurshanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Anpassad resurshanterare i Aspose HTML – Guide för att spara till stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Hur man renderar HTML – Komplett guide med anpassad resurshanterare](/html/sv/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Hur man sparar HTML i C# – Komplett guide med en anpassad resurshanterare](/html/sv/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Anpassad resurshanterare i Aspose HTML – Guide för att spara till stream](/html/sv/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

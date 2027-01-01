@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Come aggiungere un prefisso alle intestazioni HTML usando Python. Impara
   a selezionare più intestazioni, modificare i titoli HTML e salvare l'HTML modificato
   in modo efficiente.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings
@@ -246,6 +246,6 @@ Prossimi passi? Prova ad aggiungere timestamp invece di un tag statico, o genera
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come modificare HTML usando Aspose.HTML per Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Come aggiungere CSS – CSS inline ai documenti HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Come interrogare HTML in Java – Tutorial completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Come modificare HTML usando Aspose.HTML per Java](/html/it/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Come aggiungere CSS – CSS inline ai documenti HTML in Aspose.HTML per Java](/html/it/java/editing-html-documents/add-inline-css-html-documents/)
+- [Come interrogare HTML in Java – Tutorial completo](/html/it/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

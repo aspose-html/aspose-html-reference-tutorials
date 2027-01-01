@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Hoe HTML snel te parseren in Python—HTML‑bestand laden, CSS‑selector
   gebruiken en href‑attributen extraheren met een XPath‑contains‑voorbeeld.
-draft: false
 keywords:
 - how to parse html
 - get href attribute
@@ -246,6 +246,6 @@ Veel plezier met parseren, en onthoud—als je deze basis onder de knie hebt, wo
 
 ## Gerelateerde tutorials
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/nl/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/nl/java/editing-html-documents/edit-html-document-tree/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/nl/java/editing-html-documents/add-inline-css-html-documents/)

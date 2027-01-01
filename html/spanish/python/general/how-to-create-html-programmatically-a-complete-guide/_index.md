@@ -191,6 +191,6 @@ A continuación, explora temas relacionados como **cómo agregar elementos head*
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear HTML y agregar un elemento de estilo CSS – Guía paso a paso](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
-- [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cómo anexar hijo en Java DOM – Guía completa de Aspose.HTML](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [Cómo crear HTML y agregar un elemento de estilo CSS – Guía paso a paso](/html/es/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
+- [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cómo anexar hijo en Java DOM – Guía completa de Aspose.HTML](/html/es/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)

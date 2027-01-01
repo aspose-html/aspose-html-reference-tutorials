@@ -220,6 +220,6 @@ public class ComputedStyleExample {
 
 ## 相关教程
 
-- [如何在 Aspose.HTML for Java 中添加 CSS – 将内联 CSS 添加到 HTML 文档](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [如何编辑 CSS - 使用 Aspose.HTML for Java 进行高级外部 CSS 编辑](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [如何在 Java 中查询 HTML – 完整教程](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [如何在 Aspose.HTML for Java 中添加 CSS – 将内联 CSS 添加到 HTML 文档](/html/zh/java/editing-html-documents/add-inline-css-html-documents/)
+- [如何编辑 CSS - 使用 Aspose.HTML for Java 进行高级外部 CSS 编辑](/html/zh/java/editing-html-documents/advanced-external-css-editing/)
+- [如何在 Java 中查询 HTML – 完整教程](/html/zh/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

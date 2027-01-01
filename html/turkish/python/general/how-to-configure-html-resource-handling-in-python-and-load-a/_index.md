@@ -183,6 +183,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [HTML Render Etme – Özel Kaynak İşleyici ile Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Aspose.HTML ile HTML Belgesi Oluşturma – Adım‑Adım Kılavuz](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [C#'ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Kılavuzu](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [HTML Render Etme – Özel Kaynak İşleyici ile Tam Kılavuz](/html/tr/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Aspose.HTML ile HTML Belgesi Oluşturma – Adım‑Adım Kılavuz](/html/tr/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [C#'ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Kılavuzu](/html/tr/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-21
 description: Naučte se, jak v Pythonu parsovat HTML, načíst HTML dokument, používat
   CSS selektory a rychle extrahovat hypertextové odkazy z HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -209,6 +209,6 @@ Další kroky, které můžete prozkoumat, zahrnují:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak nakonfigurovat zpracování HTML zdrojů v Pythonu a načíst HTML dokument](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Jak parsovat HTML v Pythonu – Kompletní průvodce](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [Jak načíst HTML v Pythonu – Krok za krokem průvodce](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [Jak nakonfigurovat zpracování HTML zdrojů v Pythonu a načíst HTML dokument](/html/cs/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Jak parsovat HTML v Pythonu – Kompletní průvodce](/html/cs/python/general/how-to-parse-html-in-python-complete-guide/)
+- [Jak načíst HTML v Pythonu – Krok za krokem průvodce](/html/cs/python/general/how-to-load-html-in-python-step-by-step-guide/)

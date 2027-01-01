@@ -206,6 +206,6 @@ Känn dig fri att experimentera med olika HTML‑källor, kodningsalternativ och
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man använder Aspose för att rendera HTML till PNG – steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [hur man använder handler i Aspose.HTML – Ladda HTML, spara som ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-- [Hur man aktiverar JavaScript i Aspose HTML – Ladda HTML & hämta text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Hur man använder Aspose för att rendera HTML till PNG – steg‑för‑steg‑guide](/html/sv/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [hur man använder handler i Aspose.HTML – Ladda HTML, spara som ZIP](/html/sv/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [Hur man aktiverar JavaScript i Aspose HTML – Ladda HTML & hämta text](/html/sv/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

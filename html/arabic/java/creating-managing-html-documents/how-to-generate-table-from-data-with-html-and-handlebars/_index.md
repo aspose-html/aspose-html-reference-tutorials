@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: تعلم كيفية إنشاء جدول من البيانات وتعبئته من JSON باستخدام Handlebars.
   دليل خطوة بخطوة لتكرار صفوف الجدول في جداول HTML الديناميكية.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -369,6 +369,6 @@ fetch('/api/persons')
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند HTML باستخدام Java – جلب JSON وإنشاء محتوى](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [معالجة البيانات وإدارة التدفقات في Aspose.HTML للـ Java](/html/english/java/data-handling-stream-management/)
-- [كيفية تحميل HTML في Java – دليل خطوة بخطوة](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [إنشاء مستند HTML باستخدام Java – جلب JSON وإنشاء محتوى](/html/ar/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [معالجة البيانات وإدارة التدفقات في Aspose.HTML للـ Java](/html/ar/java/data-handling-stream-management/)
+- [كيفية تحميل HTML في Java – دليل خطوة بخطوة](/html/ar/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)

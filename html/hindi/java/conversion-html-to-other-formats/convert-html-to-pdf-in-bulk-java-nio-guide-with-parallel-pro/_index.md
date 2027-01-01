@@ -331,5 +331,5 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 ## संबंधित ट्यूटोरियल
 
 - [HTML को PDF जावा में बदलें – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/java/configuring-environment/)
-- [जावा में समानांतर फिक्स्ड थ्रेड पूल गाइड के साथ Html को Pdf में बदलें](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- जावा में समानांतर फिक्स्ड थ्रेड पूल गाइड के साथ Html को Pdf में बदलें
 - [समानांतर Html‑to‑Pdf रूपांतरण के लिए फिक्स्ड थ्रेड पूल बनाएं](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

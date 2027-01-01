@@ -188,6 +188,6 @@ Kodlamanın tadını çıkarın, PDF’leriniz filigransız kalsın!
 
 ## İlgili Eğitimler
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/tr/net/licensing-and-initialization/apply-metered-license/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/tr/java/configuring-environment/configure-runtime-service/)

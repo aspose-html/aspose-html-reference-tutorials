@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-13
 description: Rychle vytvořte SVG dokument v Pythonu. Naučte se, jak vytvořit SVG,
   exportovat SVG obrázek a uložit SVG soubor s jasným, spustitelným příkladem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -223,6 +223,6 @@ Nyní víte, jak **create SVG document** v Pythonu, **how to create SVG** elemen
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření a správa SVG dokumentů v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Uložení SVG dokumentu v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Jak převést SVG – Kompletní průvodce pomocí Aspose HTML Converter](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
+- [Vytvoření a správa SVG dokumentů v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Uložení SVG dokumentu v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-svg-document/)
+- [Jak převést SVG – Kompletní průvodce pomocí Aspose HTML Converter](/html/cs/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: HTML mentése ZIP-be az Aspose.HTML és egy egyéni erőforráskezelő használatával.
   Ismerje meg, hogyan konvertálhatja az HTML-t ZIP-be, mentheti az HTML-t ZIP-ként,
   és hozhat létre ZIP-et HTML-ből néhány lépésben.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -251,6 +251,6 @@ Az alábbi egy egyfájlos konzolprogram, amelyet másolhat, beilleszthet és fut
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan mentse a HTML-t C#‑ban – Teljes útmutató egyedi erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Hogyan zip‑eljük a HTML-t C#‑ban – HTML mentése ZIP‑be](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML mentése ZIP‑ként – Teljes C# tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Hogyan mentse a HTML-t C#‑ban – Teljes útmutató egyedi erőforráskezelő használatával](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Hogyan zip‑eljük a HTML-t C#‑ban – HTML mentése ZIP‑be](/html/hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML mentése ZIP‑ként – Teljes C# tutorial](/html/hu/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

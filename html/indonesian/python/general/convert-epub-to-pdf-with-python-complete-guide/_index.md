@@ -264,6 +264,6 @@ Jika Anda mengalami kendala atau memiliki ide untuk ekstensi, tinggalkan komenta
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi EPUB ke PDF dengan Java – Menggunakan Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Mengonversi EPUB ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Cara Mengonversi EPUB ke PNG menggunakan Aspose.HTML untuk Java](/html/english/java/converting-epub-to-pdf/convert-epub-to-png/)
+- [Cara Mengonversi EPUB ke PDF dengan Java – Menggunakan Aspose.HTML](/html/id/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Mengonversi EPUB ke PDF di .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Cara Mengonversi EPUB ke PNG menggunakan Aspose.HTML untuk Java](/html/id/java/converting-epub-to-pdf/convert-epub-to-png/)

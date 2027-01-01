@@ -284,6 +284,6 @@ Ora disponi di un modello completo, pronto per la produzione, per **convertire H
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Gestore di risorse personalizzato in Aspose HTML – Guida al salvataggio su stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Opzioni di salvataggio Aspose HTML: salva HTML su stream in C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
-- [Come salvare HTML in C# con gestore di risorse personalizzato](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
+- [Gestore di risorse personalizzato in Aspose HTML – Guida al salvataggio su stream](/html/it/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Opzioni di salvataggio Aspose HTML: salva HTML su stream in C#](/html/it/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
+- [Come salvare HTML in C# con gestore di risorse personalizzato](/html/it/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)

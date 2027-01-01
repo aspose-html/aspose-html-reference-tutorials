@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: Python kullanarak HTML başlıklarına ön ek ekleme. Birden fazla başlığı
   seçmeyi, HTML başlıklarını değiştirmeyi ve değiştirilen HTML'yi verimli bir şekilde
   kaydetmeyi öğrenin.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings
@@ -262,6 +262,6 @@ Sonraki adımlar? Statik bir etiket yerine zaman damgası ekleyin, dokunduğunuz
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/tr/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/tr/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Query HTML in Java – Complete Tutorial](/html/tr/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

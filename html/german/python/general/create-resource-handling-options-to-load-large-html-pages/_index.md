@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: Erstellen Sie Optionen zur Ressourcenverwaltung, um große HTML‑Seiten‑Dateien
   effizient zu laden und dabei Tiefe sowie Speicherverbrauch zu steuern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -179,6 +179,6 @@ Als Nächstes können Sie **HTML‑Dokument‑Parsing**‑Techniken wie XPath‑
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man HTML rendert – Komplett‑Guide mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Wie man HTML in C# speichert – Komplett‑Guide mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Benutzerdefinierter Ressourcen‑Handler in Aspose HTML – Save to Stream‑Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Wie man HTML rendert – Komplett‑Guide mit benutzerdefiniertem Ressourcen‑Handler](/html/de/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Wie man HTML in C# speichert – Komplett‑Guide mit benutzerdefiniertem Ressourcen‑Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Benutzerdefinierter Ressourcen‑Handler in Aspose HTML – Save to Stream‑Guide](/html/de/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

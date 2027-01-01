@@ -262,6 +262,6 @@ O: Absolutnie. Sandbox działa wyłącznie w pamięci; nie wymaga interfejsu gra
 
 ## Powiązane tutoriale
 
-- [HTML to PNG Java – Konwertuj HTML do PNG przy użyciu Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Konwertuj HTML do PNG z Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Konwertuj HTML do PNG z obsługą Message Handlers w Aspose.HTML for Java](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML to PNG Java – Konwertuj HTML do PNG przy użyciu Aspose.HTML](/html/pl/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Konwertuj HTML do PNG z Aspose.HTML for Java](/html/pl/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Konwertuj HTML do PNG z obsługą Message Handlers w Aspose.HTML for Java](/html/pl/java/configuring-environment/use-message-handlers/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Aspose.HTML を使用して C# でインメモリ HTML ドキュメントを作成し、HTML をストリームに変換する。ステップバイステップのコードと解説。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -198,6 +198,6 @@ Console.WriteLine(resultHtml);
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全に動作するコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.HTML を使用した .NET のメモリストリームプロバイダー](/html/english/net/advanced-features/memory-stream-provider/)
-- [Aspose.HTML を使用した .NET のストリームプロバイダーの作成](/html/english/net/advanced-features/create-stream-provider/)
-- [スタイル付きテキストで HTML ドキュメントを作成し PDF にエクスポート – 完全ガイド](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Aspose.HTML を使用した .NET のメモリストリームプロバイダー](/html/ja/net/advanced-features/memory-stream-provider/)
+- [Aspose.HTML を使用した .NET のストリームプロバイダーの作成](/html/ja/net/advanced-features/create-stream-provider/)
+- [スタイル付きテキストで HTML ドキュメントを作成し PDF にエクスポート – 完全ガイド](/html/ja/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

@@ -262,6 +262,6 @@ Ezek a témák mind a másodlagos kulcsszavainkat érintik – **read HTML docum
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Rendre un document SVG au format PNG dans .NET avec Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Save SVG Document in Aspose.HTML for Java](/html/hu/java/saving-html-documents/save-svg-document/)
+- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Rendre un document SVG au format PNG dans .NET avec Aspose.HTML](/html/hu/net/rendering-html-documents/render-svg-doc-as-png/)

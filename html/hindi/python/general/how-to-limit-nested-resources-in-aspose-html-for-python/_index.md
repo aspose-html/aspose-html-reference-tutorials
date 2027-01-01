@@ -227,6 +227,6 @@ options.resource_handling_event_handler = lambda sender, args: \
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [Aspose HTML में कस्टम रिसोर्स हैंडलर – स्ट्रीम में सेव गाइड](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [जावास्क्रिप्ट को सैंडबॉक्स कैसे करें – पूर्ण Aspose.HTML गाइड](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [Aspose.HTML के साथ HTML को PDF में रेंडर करें – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Aspose HTML में कस्टम रिसोर्स हैंडलर – स्ट्रीम में सेव गाइड](/html/hi/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [जावास्क्रिप्ट को सैंडबॉक्स कैसे करें – पूर्ण Aspose.HTML गाइड](/html/hi/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [Aspose.HTML के साथ HTML को PDF में रेंडर करें – चरण‑दर‑चरण गाइड](/html/hi/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

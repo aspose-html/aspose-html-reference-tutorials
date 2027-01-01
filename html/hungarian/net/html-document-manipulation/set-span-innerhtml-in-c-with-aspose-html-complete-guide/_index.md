@@ -251,6 +251,6 @@ Van még kérdésed az Aspose.HTML‑ről vagy a .NET‑es HTML‑manipulációr
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Elem hozzáfűzése a body‑hoz Aspose.HTML for Java használatával DOM Mutation Observer segítségével](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Hogyan adjunk hozzá CSS – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [HTML szerkesztése Aspose.HTML for Java használatával](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Elem hozzáfűzése a body‑hoz Aspose.HTML for Java használatával DOM Mutation Observer segítségével](/html/hu/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Hogyan adjunk hozzá CSS – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/add-inline-css-html-documents/)
+- [HTML szerkesztése Aspose.HTML for Java használatával](/html/hu/java/editing-html-documents/advanced-html-document-tree-editing/)

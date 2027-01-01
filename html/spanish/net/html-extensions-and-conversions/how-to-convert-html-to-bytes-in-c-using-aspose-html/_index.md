@@ -240,6 +240,6 @@ Ahora sabe cómo **convertir HTML a bytes** en C# con Aspose.Html, cómo **guard
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Manejador de recursos personalizado en C# – Tutorial para convertir HTML a ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [Cómo guardar HTML en C# – Guía completa usando un manejador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Cómo renderizar HTML – Guía completa con manejador de recursos personalizado](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Manejador de recursos personalizado en C# – Tutorial para convertir HTML a ZIP](/html/es/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [Cómo guardar HTML en C# – Guía completa usando un manejador de recursos personalizado](/html/es/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cómo renderizar HTML – Guía completa con manejador de recursos personalizado](/html/es/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)

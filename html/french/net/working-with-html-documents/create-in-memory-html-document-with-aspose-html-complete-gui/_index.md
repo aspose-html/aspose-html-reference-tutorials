@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: Créer un document HTML en mémoire et convertir le HTML en flux à l'aide
   d'Aspose.HTML en C#. Code et explication étape par étape.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -203,6 +203,6 @@ Voici un programme autonome que vous pouvez copier‑coller dans une application
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Fournisseur de flux mémoire en .NET avec Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Créer un fournisseur de flux en .NET avec Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Créer un document HTML avec texte stylisé et exporter en PDF – Guide complet](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Fournisseur de flux mémoire en .NET avec Aspose.HTML](/html/fr/net/advanced-features/memory-stream-provider/)
+- [Créer un fournisseur de flux en .NET avec Aspose.HTML](/html/fr/net/advanced-features/create-stream-provider/)
+- [Créer un document HTML avec texte stylisé et exporter en PDF – Guide complet](/html/fr/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

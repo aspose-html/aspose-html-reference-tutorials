@@ -255,6 +255,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lấy thuộc tính CSS trong Java – Đọc màu nền của phần tử](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
-- [cách sử dụng getcomputedstyle trong Java – Trích xuất màu nền và các CSS khác](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
-- [Cách đọc CSS trong Java – Trích xuất các style đã tính toán từng bước](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
+- [Cách lấy thuộc tính CSS trong Java – Đọc màu nền của phần tử](/html/vi/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
+- [cách sử dụng getcomputedstyle trong Java – Trích xuất màu nền và các CSS khác](/html/vi/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
+- [Cách đọc CSS trong Java – Trích xuất các style đã tính toán từng bước](/html/vi/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)

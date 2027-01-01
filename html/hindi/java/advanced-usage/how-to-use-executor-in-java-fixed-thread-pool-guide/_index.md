@@ -255,6 +255,6 @@ YOUR_DIRECTORY/d.html → 1120 chars
 
 ## संबंधित ट्यूटोरियल्स
 
-- [Fixed thread pool java – ExecutorService के साथ समानांतर HTML क्लीनिंग](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [जावा में HTML क्वेरी कैसे करें – पूर्ण ट्यूटोरियल](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [जावा के लिए Aspose.HTML का उपयोग कैसे करें - HTML5 कैनवास रेंडरिंग में महारत](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Fixed thread pool java – ExecutorService के साथ समानांतर HTML क्लीनिंग](/html/hi/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [जावा में HTML क्वेरी कैसे करें – पूर्ण ट्यूटोरियल](/html/hi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [जावा के लिए Aspose.HTML का उपयोग कैसे करें - HTML5 कैनवास रेंडरिंग में महारत](/html/hi/java/html5-canvas-rendering/html5-canvas/)

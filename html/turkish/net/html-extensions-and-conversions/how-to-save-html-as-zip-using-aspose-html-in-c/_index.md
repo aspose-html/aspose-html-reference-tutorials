@@ -242,6 +242,6 @@ Farklı `HtmlSaveOptions` ayarlarıyla, örneğin `EmbeddingMode.Base64` veya `C
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.HTML’de işleyici nasıl kullanılır – HTML yükle, ZIP olarak kaydet](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-- [C#’ta HTML’yi ZIP’e nasıl sıkıştırılır – Aspose.HTML ile web sayfasını ZIP’e dışa aktar](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
-- [C#’ta HTML nasıl kaydedilir – Özel Kaynak İşleyicileri & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [Aspose.HTML’de işleyici nasıl kullanılır – HTML yükle, ZIP olarak kaydet](/html/tr/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [C#’ta HTML’yi ZIP’e nasıl sıkıştırılır – Aspose.HTML ile web sayfasını ZIP’e dışa aktar](/html/tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
+- [C#’ta HTML nasıl kaydedilir – Özel Kaynak İşleyicileri & ZIP](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)

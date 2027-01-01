@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Comment rendre le HTML en C# avec Aspose.Html. Apprenez à traiter le
   HTML et le CSS, enregistrer le HTML, convertir le HTML en flux et charger le document
   HTML dans .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -288,6 +288,6 @@ namespace HtmlRenderDemo
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer du HTML avec Aspose.Html – Guide complet C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Comment utiliser Aspose pour rendre du HTML en PNG en C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Comment enregistrer du HTML avec Aspose.Html – Guide complet C#](/html/fr/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Comment utiliser Aspose pour rendre du HTML en PNG en C#](/html/fr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/fr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

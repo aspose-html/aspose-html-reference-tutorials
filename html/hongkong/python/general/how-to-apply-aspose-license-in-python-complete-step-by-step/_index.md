@@ -262,6 +262,6 @@ if __name__ == "__main__":
 
 以下教學與本指南緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [在 .NET 中套用計量授權 – Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [使用 Aspose 將 HTML 轉為 PNG – 步驟指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [使用 Aspose 完整教學：將 HTML 轉為 PNG](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [在 .NET 中套用計量授權 – Aspose.HTML](/html/zh-hant/net/licensing-and-initialization/apply-metered-license/)
+- [使用 Aspose 將 HTML 轉為 PNG – 步驟指南](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [使用 Aspose 完整教學：將 HTML 轉為 PNG](/html/zh-hant/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

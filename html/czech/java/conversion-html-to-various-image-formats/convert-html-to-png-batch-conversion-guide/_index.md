@@ -289,4 +289,4 @@ Pokud jste narazili na nějaké potíže nebo máte nápady na další vylepšen
 
 - [Průvodce hromadným převodem Html na Png](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Kompletní Java průvodce převodem Html na Webp s Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [Průvodce převodem Html na Pdf v Javě s paralelním fixním thread poolem](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Průvodce převodem Html na Pdf v Javě s paralelním fixním thread poolem

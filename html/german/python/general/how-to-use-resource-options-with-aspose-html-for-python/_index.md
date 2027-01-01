@@ -236,6 +236,6 @@ A: Nein. Inline‑Ressourcen sind Teil des ursprünglichen HTML und werden immer
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man HTML in C# speichert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Wie man einen Handler mit Aspose.HTML für Java hinzufügt](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Datenverarbeitung und Stream‑Management in Aspose.HTML für Java](/html/english/java/data-handling-stream-management/)
+- [Wie man HTML in C# speichert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Wie man einen Handler mit Aspose.HTML für Java hinzufügt](/html/de/java/message-handling-networking/custom-message-handler/)
+- [Datenverarbeitung und Stream‑Management in Aspose.HTML für Java](/html/de/java/data-handling-stream-management/)

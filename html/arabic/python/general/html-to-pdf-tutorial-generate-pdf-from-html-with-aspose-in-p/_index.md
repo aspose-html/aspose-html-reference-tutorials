@@ -225,6 +225,6 @@ python html_to_pdf.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل شامل للتلاعب](/html/english/)
-- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للغة Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [إنشاء PDF من HTML – دليل خطوة بخطوة لـ C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل شامل للتلاعب](/html/ar/)
+- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للغة Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [إنشاء PDF من HTML – دليل خطوة بخطوة لـ C#](/html/ar/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

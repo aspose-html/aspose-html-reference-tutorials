@@ -297,6 +297,6 @@ Most már demystifikáltuk a **convert html to markdown** folyamatát Python‑n
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [HTML konvertálása Markdown‑re .NET‑ben az Aspose.HTML‑vel](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [HTML konvertálása Markdown‑re Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown‑ból HTML Java – Konvertálás az Aspose.HTML‑vel](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML konvertálása Markdown‑re .NET‑ben az Aspose.HTML‑vel](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [HTML konvertálása Markdown‑re Aspose.HTML for Java‑ban](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown‑ból HTML Java – Konvertálás az Aspose.HTML‑vel](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)

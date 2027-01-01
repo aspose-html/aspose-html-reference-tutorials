@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-09
 description: اقرأ مستند HTML في بايثون بسرعة. تعلم كيفية تحليل ملف HTML باستخدام بايثون،
   وجلب HTML من موقع ويب باستخدام بايثون، وكيفية تحميل HTML في بايثون مع أمثلة جاهزة
   للتنفيذ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -260,6 +260,6 @@ python example.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [كيفية تعديل شجرة مستند HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [حفظ مستند HTML إلى ملف في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/ar/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [كيفية تعديل شجرة مستند HTML في Aspose.HTML للـ Java](/html/ar/java/editing-html-documents/edit-html-document-tree/)
+- [حفظ مستند HTML إلى ملف في Aspose.HTML للـ Java](/html/ar/java/saving-html-documents/save-html-to-file/)

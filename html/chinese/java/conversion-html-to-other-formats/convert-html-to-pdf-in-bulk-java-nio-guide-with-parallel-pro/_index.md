@@ -329,5 +329,5 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 ## 相关教程
 
 - [在 Aspose.HTML 中配置环境的 Java HTML 转 PDF](/html/java/configuring-environment/)
-- [Java 并行固定线程池转换 HTML 为 PDF 指南](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Java 并行固定线程池转换 HTML 为 PDF 指南
 - [为并行 HTML 转 PDF 创建固定线程池](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)

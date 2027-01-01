@@ -194,6 +194,6 @@ Dengan mengikuti langkah‑langkah ini Anda menghilangkan batasan evaluasi dan m
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Terapkan Lisensi Metered di .NET dengan Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Menggunakan Template HTML di .NET dengan Aspose.HTML](/html/english/net/advanced-features/using-html-templates/)
-- [Muat HTML Menggunakan Server Remote di .NET dengan Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Terapkan Lisensi Metered di .NET dengan Aspose.HTML](/html/id/net/licensing-and-initialization/apply-metered-license/)
+- [Menggunakan Template HTML di .NET dengan Aspose.HTML](/html/id/net/advanced-features/using-html-templates/)
+- [Muat HTML Menggunakan Server Remote di .NET dengan Aspose.HTML](/html/id/net/html-document-manipulation/load-html-using-remote-server/)

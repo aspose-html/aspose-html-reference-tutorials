@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Φόρτωση αρχείου HTML με Python με όριο μέγιστου βάθους για αποδοτική
   ανάλυση μεγάλου αρχείου HTML. Οδηγός βήμα‑βήμα χρησιμοποιώντας ResourceHandlingOptions
   και αποσπασματική ανάλυση.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,6 +222,6 @@ class HTMLDocument:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Προχωρημένη Φόρτωση Αρχείων για Εγγράφους HTML στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-- [Αποθήκευση Εγγράφου HTML σε Αρχείο στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Προχωρημένη Φόρτωση Αρχείων για Εγγράφους HTML στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Αποθήκευση Εγγράφου HTML σε Αρχείο στο Aspose.HTML για Java](/html/el/java/saving-html-documents/save-html-to-file/)

@@ -271,6 +271,6 @@ Känn dig fri att justera koden, lägga till loggning, eller integrera den i en 
 
 ## Relaterade handledningar
 
-- [Hur man konverterar HTML till PDF Java – Använder Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hur man använder Aspose.HTML för att konfigurera typsnitt för HTML‑till‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Konvertera HTML till PDF – Webbförfrågningsutförande i Aspose.HTML för Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [Hur man konverterar HTML till PDF Java – Använder Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hur man använder Aspose.HTML för att konfigurera typsnitt för HTML‑till‑PDF Java](/html/sv/java/configuring-environment/configure-fonts/)
+- [Konvertera HTML till PDF – Webbförfrågningsutförande i Aspose.HTML för Java](/html/sv/java/message-handling-networking/web-request-execution/)

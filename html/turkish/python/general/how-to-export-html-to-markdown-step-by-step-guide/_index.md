@@ -255,6 +255,6 @@ Kodlamaktan keyif alın ve Markdown'ınız her zaman temiz olsun!
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.HTML ile .NET'te HTML'yi Markdown'e Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Aspose.HTML for Java ile HTML'yi Markdown'e Dönüştürme](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML ile .NET'te HTML'yi Markdown'e Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Aspose.HTML for Java ile HTML'yi Markdown'e Dönüştürme](/html/tr/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

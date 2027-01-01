@@ -225,6 +225,6 @@ class Program
 
 以下教學涵蓋與本指南技術密切相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [將 HTML 轉換為 PDF（Java） – 完整字型嵌入指南](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [將 HTML 轉換為 PDF（Java） – 設定 PDF 頁面大小、解析度與儲存 HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [如何使用 Aspose – 批次將 HTML 轉換為 PDF（Java）](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [將 HTML 轉換為 PDF（Java） – 完整字型嵌入指南](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [將 HTML 轉換為 PDF（Java） – 設定 PDF 頁面大小、解析度與儲存 HTML](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [如何使用 Aspose – 批次將 HTML 轉換為 PDF（Java）](/html/zh-hant/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

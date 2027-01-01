@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Pythonでインメモリストリームを使用してHTMLからPDFを作成します。HTMLからPDFへのPython変換、HTMLバイトからPDFへの処理をマスターし、HTMLから高速にPDFを生成します。
-draft: false
 keywords:
 - create pdf from html
 - html to pdf python
@@ -217,6 +217,6 @@ print(f"✅ PDF saved to {output_path}")
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するテーマを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API機能の習得や代替実装アプローチの探求に役立ちます。
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/ja/)
+- [Create PDF from HTML – C# Step‑by‑Step Guide](/html/ja/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)

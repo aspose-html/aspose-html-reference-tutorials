@@ -251,6 +251,6 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [CSSの追加方法 – Aspose.HTML for JavaでHTMLドキュメントにインラインCSSを追加する](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [CSSの編集方法 - Aspose.HTML for Javaで高度な外部CSS編集](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [HTMLドキュメントツリーの編集方法 – Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [CSSの追加方法 – Aspose.HTML for JavaでHTMLドキュメントにインラインCSSを追加する](/html/ja/java/editing-html-documents/add-inline-css-html-documents/)
+- [CSSの編集方法 - Aspose.HTML for Javaで高度な外部CSS編集](/html/ja/java/editing-html-documents/advanced-external-css-editing/)
+- [HTMLドキュメントツリーの編集方法 – Aspose.HTML for Java](/html/ja/java/editing-html-documents/edit-html-document-tree/)

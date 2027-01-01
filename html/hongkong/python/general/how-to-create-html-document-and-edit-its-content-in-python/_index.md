@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-25
 description: 學習如何使用簡單的 Python 程式碼建立 HTML 文件、選取元素的 CSS、修改 HTML 文字，並儲存 HTML 檔案。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -222,6 +222,6 @@ output_path = "/home/user/updated.html"  # Linux/macOS
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [使用 Aspose.HTML 建立 HTML 文件 – 步驟說明指南](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [在 Aspose.HTML for Java 中儲存 HTML 文件](/html/english/java/saving-html-documents/save-html-document/)
+- [使用 Aspose.HTML 建立 HTML 文件 – 步驟說明指南](/html/zh-hant/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/zh-hant/java/editing-html-documents/edit-html-document-tree/)
+- [在 Aspose.HTML for Java 中儲存 HTML 文件](/html/zh-hant/java/saving-html-documents/save-html-document/)

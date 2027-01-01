@@ -266,6 +266,6 @@ Bu adımların her biri aynı temel fikir üzerine kuruludur: **execute async ja
 
 ## İlgili Öğreticiler
 
-- [Java’da JavaScript Çalıştırma – Tam Kılavuz](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Aspose.HTML for Java ile DOM Mutation Observer Kullanarak Element’i Body’ye Ekle](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Zaman Aşımını Ayarlama – Aspose.HTML for Java’da Ağ Zaman Aşımını Yönetme](/html/english/java/message-handling-networking/network-timeout/)
+- [Java’da JavaScript Çalıştırma – Tam Kılavuz](/html/tr/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Aspose.HTML for Java ile DOM Mutation Observer Kullanarak Element’i Body’ye Ekle](/html/tr/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Zaman Aşımını Ayarlama – Aspose.HTML for Java’da Ağ Zaman Aşımını Yönetme](/html/tr/java/message-handling-networking/network-timeout/)

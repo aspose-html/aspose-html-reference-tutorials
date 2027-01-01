@@ -261,6 +261,6 @@ Probeer het, pas de styling aan, en laat de bibliotheek het zware werk doen.
 
 ## Gerelateerde tutorials
 
-- [HTML naar PDF Java converteren – Omgeving configureren in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Hoe HTML naar PDF Java converteren - Paginamarges instellen met Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [HTML naar PDF converteren in Java – Stapsgewijze gids met paginagrootte‑instellingen](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [HTML naar PDF Java converteren – Omgeving configureren in Aspose.HTML](/html/nl/java/configuring-environment/)
+- [Hoe HTML naar PDF Java converteren - Paginamarges instellen met Aspose.HTML](/html/nl/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [HTML naar PDF converteren in Java – Stapsgewijze gids met paginagrootte‑instellingen](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

@@ -226,6 +226,6 @@ Happy coding, and enjoy the memory‑friendly way to **load html document** at s
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Ładowanie dokumentu HTML w Javie – Kompletny przewodnik z XPath i CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Ładowanie HTML przy użyciu URL w .NET z Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Jak włączyć JavaScript w Aspose HTML – Ładowanie HTML i pobieranie tekstu](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Ładowanie dokumentu HTML w Javie – Kompletny przewodnik z XPath i CSS](/html/pl/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Ładowanie HTML przy użyciu URL w .NET z Aspose.HTML](/html/pl/net/html-document-manipulation/load-html-using-url/)
+- [Jak włączyć JavaScript w Aspose HTML – Ładowanie HTML i pobieranie tekstu](/html/pl/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

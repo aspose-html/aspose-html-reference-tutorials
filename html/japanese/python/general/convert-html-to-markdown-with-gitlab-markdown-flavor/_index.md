@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-07
 description: GitLab のマークダウンフレーバーを使用して HTML を Markdown に変換します。このガイドに従って GitLab のマークダウン機能を有効にし、Python
   で HTML ファイルを変換してください。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -244,6 +244,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.HTML for Java で HTML を Markdown に変換する](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML を使用した .NET で HTML を Markdown に変換する](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown から HTML へ（Java） - Aspose.HTML で変換する](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java で HTML を Markdown に変換する](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML を使用した .NET で HTML を Markdown に変換する](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown から HTML へ（Java） - Aspose.HTML で変換する](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: 如何在 C# 中使用 Aspose.Html 渲染 HTML。学习处理 HTML 与 CSS、保存 HTML、将 HTML 转换为流以及在
   .NET 中加载 HTML 文档。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -286,6 +286,6 @@ namespace HtmlRenderDemo
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每篇资源都提供了完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.Html 保存 HTML – 完整 C# 指南](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [如何使用 Aspose 在 C# 中将 HTML 渲染为 PNG](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何使用 Aspose.Html 保存 HTML – 完整 C# 指南](/html/zh/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [如何使用 Aspose 在 C# 中将 HTML 渲染为 PNG](/html/zh/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/zh/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

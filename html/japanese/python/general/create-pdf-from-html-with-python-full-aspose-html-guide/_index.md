@@ -270,6 +270,6 @@ A: もちろん可能です。`input_path` を URL 文字列に置き換える�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.HTML を使用した .NET での HTML から PDF への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML を使用して HTML‑to‑PDF 用フォントを設定する方法（Java）](/html/english/java/configuring-environment/configure-fonts/)
-- [HTML から PDF を作成 – Aspose.HTML for Java でユーザースタイルシートを設定](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Aspose.HTML を使用した .NET での HTML から PDF への変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML を使用して HTML‑to‑PDF 用フォントを設定する方法（Java）](/html/ja/java/configuring-environment/configure-fonts/)
+- [HTML から PDF を作成 – Aspose.HTML for Java でユーザースタイルシートを設定](/html/ja/java/configuring-environment/set-user-style-sheet/)

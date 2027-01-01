@@ -273,6 +273,6 @@ Nyugodtan módosítsd a szelektorokat
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML dokumentumok betöltése streamből az Aspose.HTML for Java használatával](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Dokumentum betöltési események kezelése az Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [HTML dokumentumok betöltése streamből az Aspose.HTML for Java használatával](/html/hu/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Dokumentum betöltési események kezelése az Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/handle-document-load-events/)

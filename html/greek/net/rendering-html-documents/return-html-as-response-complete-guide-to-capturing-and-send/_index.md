@@ -238,6 +238,6 @@ A: Απόλυτα. Οι ίδιες κλάσεις υπάρχουν στην πλ
 
 ## Σχετικά Μαθήματα
 
-- [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Πώς να Αποδώσετε HTML σε PNG με το Aspose – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Διαχείριση Δεδομένων και Ροής σε Aspose.HTML για Java](/html/english/java/data-handling-stream-management/)
+- [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑βήμα](/html/el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Πώς να Αποδώσετε HTML σε PNG με το Aspose – Πλήρης Οδηγός](/html/el/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Διαχείριση Δεδομένων και Ροής σε Aspose.HTML για Java](/html/el/java/data-handling-stream-management/)

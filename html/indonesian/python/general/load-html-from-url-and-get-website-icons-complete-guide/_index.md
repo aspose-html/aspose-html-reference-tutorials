@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-10
 description: Muat HTML dari URL untuk mendapatkan ikon situs web dengan cepat. Pelajari
   cara mengekstrak favicon, mengambil URL favicon situs web, dan menangani kasus khusus
   dalam Python.
-draft: false
 keywords:
 - load html from url
 - get website icons
@@ -197,6 +197,6 @@ Punya pertanyaan tentang kasus tepi, atau ingin berbagi trik cerdas? Tinggalkan 
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Muat Dokumen HTML dari Stream dengan Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Tangani Peristiwa Muat Dokumen di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Muat Dokumen HTML dari Stream dengan Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Tangani Peristiwa Muat Dokumen di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/handle-document-load-events/)

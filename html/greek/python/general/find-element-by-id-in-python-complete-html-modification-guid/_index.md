@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Βρείτε στοιχείο με id χρησιμοποιώντας Python για να αλλάξετε τον τίτλο
   του HTML, να τροποποιήσετε το στοιχείο HTML και να γράψετε γρήγορα αρχείο HTML με
   Python. Μάθετε βήμα‑βήμα.
-draft: false
 keywords:
 - find element by id
 - change html title
@@ -270,6 +270,6 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Αποθήκευση Εγγράφου HTML σε Αρχείο στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Προηγμένη Φόρτωση Αρχείων για Έγγραφα HTML στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Αποθήκευση Εγγράφου HTML σε Αρχείο στο Aspose.HTML για Java](/html/el/java/saving-html-documents/save-html-to-file/)
+- [Προηγμένη Φόρτωση Αρχείων για Έγγραφα HTML στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

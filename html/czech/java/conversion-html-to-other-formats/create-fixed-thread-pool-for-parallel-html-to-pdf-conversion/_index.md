@@ -258,6 +258,6 @@ public class ParallelConversion {
 
 ## Související tutoriály
 
-- [Převod HTML do PDF v Javě s paralelním fixním vláknovým fondem – průvodce](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
+- Převod HTML do PDF v Javě s paralelním fixním vláknovým fondem – průvodce
 - [Java Thread Pool tutoriál – převod více HTML souborů do PDF](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Vytvoření fixního vláknového fondu pro dávkovou konverzi HTML do PDF](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)

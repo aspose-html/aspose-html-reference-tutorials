@@ -243,6 +243,6 @@ Kodlamaktan keyif alın ve PDF'leriniz her zaman beklediğiniz gibi render olsun
 
 ## İlgili Öğreticiler
 
-- [Aspose.HTML ile HTML‑to‑PDF Java için Yazı Tiplerini Yapılandırma](/html/english/java/configuring-environment/configure-fonts/)
-- [Zaman Aşımını Ayarlama – Aspose.HTML for Java'da Ağ Zaman Aşımını Yönetme](/html/english/java/message-handling-networking/network-timeout/)
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanımı](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML ile HTML‑to‑PDF Java için Yazı Tiplerini Yapılandırma](/html/tr/java/configuring-environment/configure-fonts/)
+- [Zaman Aşımını Ayarlama – Aspose.HTML for Java'da Ağ Zaman Aşımını Yönetme](/html/tr/java/message-handling-networking/network-timeout/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanımı](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

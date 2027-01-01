@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-21
 description: Python을 사용하여 SVG 파일을 편집하는 방법. SVG를 로드하고, SVG 채우기 색상을 변경하며, 몇 분 안에 Python
   SVG 조작을 마스터하세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -271,6 +271,6 @@ Python을 이용해 **how to edit SVG**하는 전체 과정을 다루었습니�
 
 다음 튜토리얼들은 이번 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Aspose.HTML for Java를 사용하여 SVG를 XPS로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Aspose.HTML을 사용해 .NET에서 SVG를 PDF로 변환하기](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Aspose.HTML을 사용해 .NET에서 SVG 문서를 PNG로 렌더링하기](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Aspose.HTML for Java를 사용하여 SVG를 XPS로 변환하는 방법](/html/ko/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Aspose.HTML을 사용해 .NET에서 SVG를 PDF로 변환하기](/html/ko/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML을 사용해 .NET에서 SVG 문서를 PNG로 렌더링하기](/html/ko/net/rendering-html-documents/render-svg-doc-as-png/)

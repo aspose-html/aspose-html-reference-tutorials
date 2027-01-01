@@ -228,6 +228,6 @@ public class PdfConversionExample {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Πώς να Μετατρέψετε HTML σε PDF Java - Ορισμός Περιθωρίων Σελίδας με Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Πώς να Χρησιμοποιήσετε Aspose.HTML για Διαμόρφωση Γραμματοσειρών για HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Δημιουργία PDF από HTML – Ορισμός Χρήστης Φύλλου Στυλ στο Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Πώς να Μετατρέψετε HTML σε PDF Java - Ορισμός Περιθωρίων Σελίδας με Aspose.HTML](/html/el/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Πώς να Χρησιμοποιήσετε Aspose.HTML για Διαμόρφωση Γραμματοσειρών για HTML‑to‑PDF Java](/html/el/java/configuring-environment/configure-fonts/)
+- [Δημιουργία PDF από HTML – Ορισμός Χρήστης Φύλλου Στυλ στο Aspose.HTML for Java](/html/el/java/configuring-environment/set-user-style-sheet/)

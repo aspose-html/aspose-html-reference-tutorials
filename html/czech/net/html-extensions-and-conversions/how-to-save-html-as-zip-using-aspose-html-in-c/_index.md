@@ -239,6 +239,6 @@ Neváhejte experimentovat s různými nastaveními `HtmlSaveOptions`, jako je `E
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [jak použít handler v Aspose.HTML – Načíst HTML, uložit jako ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-- [Jak zipovat HTML v C# – Exportovat webovou stránku do ZIP s Aspose.HTML](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
-- [Jak uložit HTML v C# – Vlastní Resource Handlers & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [jak použít handler v Aspose.HTML – Načíst HTML, uložit jako ZIP](/html/cs/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [Jak zipovat HTML v C# – Exportovat webovou stránku do ZIP s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
+- [Jak uložit HTML v C# – Vlastní Resource Handlers & ZIP](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)

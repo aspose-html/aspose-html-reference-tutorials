@@ -215,6 +215,6 @@ Ahora sabes cómo **enable javascript execution aspose** en un proyecto Java, ca
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear PDF desde HTML usando Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Convertir HTML a PDF – Ejecución de solicitudes web en Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
-- [HTML5 y renderizado de Canvas con Aspose.HTML para Java](/html/swedish/java/html5-canvas-rendering/)
+- [Crear PDF desde HTML usando Aspose.HTML for Java – Sandbox](/html/es/java/configuring-environment/implement-sandboxing/)
+- [Convertir HTML a PDF – Ejecución de solicitudes web en Aspose.HTML for Java](/html/es/java/message-handling-networking/web-request-execution/)
+- [HTML5 y renderizado de Canvas con Aspose.HTML para Java](/html/es/java/html5-canvas-rendering/)

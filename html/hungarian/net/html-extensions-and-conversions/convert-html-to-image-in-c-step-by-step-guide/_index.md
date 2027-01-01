@@ -286,6 +286,6 @@ Ha elakadsz, vagy van egy menő felhasználási eset, oszd meg a megjegyzésben.
 
 ## Kapcsolódó bemutatók
 
-- [HTML to PNG Java – HTML konvertálása PNG‑be Aspose.HTML‑el](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [HTML konvertálása PNG‑be .NET‑ben Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [Hogyan renderelj HTML‑t PNG‑be Aspose‑al – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML to PNG Java – HTML konvertálása PNG‑be Aspose.HTML‑el](/html/hu/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [HTML konvertálása PNG‑be .NET‑ben Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Hogyan renderelj HTML‑t PNG‑be Aspose‑al – Teljes útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

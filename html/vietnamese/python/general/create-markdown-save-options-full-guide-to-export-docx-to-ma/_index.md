@@ -222,6 +222,6 @@ Có thêm câu hỏi hoặc một tệp DOCX khó chuyển đổi? Hãy để l�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
-- [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/vi/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
+- [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/vi/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/vi/net/html-extensions-and-conversions/convert-html-to-markdown/)

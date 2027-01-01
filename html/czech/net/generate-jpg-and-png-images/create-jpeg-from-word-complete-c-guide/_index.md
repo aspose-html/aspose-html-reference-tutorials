@@ -268,6 +268,6 @@ Máte další otázky nebo zajímavý případ použití? Zanechte komentář n�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [převést docx na png – vytvořit zip archiv c# tutoriál](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [Jak povolit antialiasing při převodu DOCX na PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Převést HTML na JPEG v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
+- [převést docx na png – vytvořit zip archiv c# tutoriál](/html/cs/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Jak povolit antialiasing při převodu DOCX na PNG/JPG](/html/cs/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Převést HTML na JPEG v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-jpeg/)

@@ -245,6 +245,6 @@ Farklı HTML girdileriyle deney yapın, CSS ekleyin veya dönüşümü bir Flask
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
-- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/italian/net/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/tr/net/licensing-and-initialization/apply-metered-license/)
+- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/tr/net/)
+- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/tr/net/)

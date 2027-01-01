@@ -231,6 +231,6 @@ Kodunuzu Aspose.HTML tarafından desteklenen diğer diller (C#, Java vb.) için 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, projelerinizde ek API özelliklerini öğrenmenize ve alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.HTML for Java ile HTML'yi GIF olarak Kaydetme](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
-- [Aspose.HTML for Java ile HTML'yi JPEG'e Dönüştürme](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Aspose.HTML for Java ile HTML'yi PDF'e Dönüştürme – Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java ile HTML'yi GIF olarak Kaydetme](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
+- [Aspose.HTML for Java ile HTML'yi JPEG'e Dönüştürme](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Aspose.HTML for Java ile HTML'yi PDF'e Dönüştürme – Java](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

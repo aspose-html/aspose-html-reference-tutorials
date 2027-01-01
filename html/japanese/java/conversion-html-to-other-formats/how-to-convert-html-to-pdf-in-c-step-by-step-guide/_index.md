@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-26
 description: C#でHTMLをPDFに変換する完全な例。HTMLをPDFとして保存する方法、C#でHTMLからPDFを作成する方法、HTMLファイルからPDFを生成する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -259,6 +259,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、代替実装アプローチを探求したりするのに役立ちます。
 
-- [C# で HTML から PDF を作成 – 完全ステップバイステップガイド](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [Aspose.HTML を使用した HTML から PDF への変換 – 完全ステップバイステップガイド](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Aspose.HTML を使用した HTML から PDF への変換 – 完全操作ガイド](/html/english/)
+- [C# で HTML から PDF を作成 – 完全ステップバイステップガイド](/html/ja/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [Aspose.HTML を使用した HTML から PDF への変換 – 完全ステップバイステップガイド](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Aspose.HTML を使用した HTML から PDF への変換 – 完全操作ガイド](/html/ja/)

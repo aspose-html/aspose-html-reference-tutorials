@@ -232,6 +232,6 @@ Expérimentez avec différentes valeurs de profondeur et observez comment le nom
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Gestion des messages et du réseau dans Aspose.HTML pour Java](/html/english/java/message-handling-networking/)
-- [Filtre de schéma personnalisé et gestion des messages dans Aspose.HTML pour Java](/html/english/java/custom-schema-message-handling/)
-- [Gestion des données et gestion des flux dans Aspose.HTML pour Java](/html/english/java/data-handling-stream-management/)
+- [Gestion des messages et du réseau dans Aspose.HTML pour Java](/html/fr/java/message-handling-networking/)
+- [Filtre de schéma personnalisé et gestion des messages dans Aspose.HTML pour Java](/html/fr/java/custom-schema-message-handling/)
+- [Gestion des données et gestion des flux dans Aspose.HTML pour Java](/html/fr/java/data-handling-stream-management/)

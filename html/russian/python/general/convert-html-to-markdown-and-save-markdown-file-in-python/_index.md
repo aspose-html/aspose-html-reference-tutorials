@@ -188,6 +188,6 @@ print(html_from_md[:200])
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Convert HTML to Markdown – пошаговое руководство Python](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
-- [Convert HTML to Markdown с Python – полное руководство](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-- [Convert HTML to Markdown в Python – сохранить HTML как Markdown с Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
+- [Convert HTML to Markdown – пошаговое руководство Python](/html/ru/python/general/convert-html-to-markdown-step-by-step-python-guide/)
+- [Convert HTML to Markdown с Python – полное руководство](/html/ru/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- [Convert HTML to Markdown в Python – сохранить HTML как Markdown с Aspose.HTML](/html/ru/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)

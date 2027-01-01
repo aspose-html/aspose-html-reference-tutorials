@@ -262,6 +262,6 @@ Har du frågor om edge‑cases, licensiering eller prestanda? lämna en kommenta
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar HTML till PDF i Java – med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Skapa PDF från HTML med Aspose.HTML för Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Skapa PDF från HTML – Ställ in användar‑stilmall i Aspose.HTML för Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Hur man konverterar HTML till PDF i Java – med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Skapa PDF från HTML med Aspose.HTML för Java – Sandbox](/html/sv/java/configuring-environment/implement-sandboxing/)
+- [Skapa PDF från HTML – Ställ in användar‑stilmall i Aspose.HTML för Java](/html/sv/java/configuring-environment/set-user-style-sheet/)

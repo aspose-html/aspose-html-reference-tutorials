@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-24
 description: สร้างเอกสาร HTML ในหน่วยความจำและแปลง HTML เป็นสตรีมโดยใช้ Aspose.HTML
   ใน C# โค้ดและคำอธิบายแบบขั้นตอนต่อขั้นตอน
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -202,6 +202,6 @@ Console.WriteLine(resultHtml);
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณเอง
 
-- [Memory Stream Provider ใน .NET ด้วย Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [สร้าง Stream Provider ใน .NET ด้วย Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [สร้างเอกสาร HTML พร้อมข้อความจัดรูปแบบและส่งออกเป็น PDF – คู่มือเต็ม](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Memory Stream Provider ใน .NET ด้วย Aspose.HTML](/html/th/net/advanced-features/memory-stream-provider/)
+- [สร้าง Stream Provider ใน .NET ด้วย Aspose.HTML](/html/th/net/advanced-features/create-stream-provider/)
+- [สร้างเอกสาร HTML พร้อมข้อความจัดรูปแบบและส่งออกเป็น PDF – คู่มือเต็ม](/html/th/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

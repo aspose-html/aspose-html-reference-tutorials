@@ -198,6 +198,6 @@ Converter.convert_html(html_doc, pdf_save_options, "YOUR_DIRECTORY/output.pdf")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Δημιουργία PDF από HTML χρησιμοποιώντας Aspose.HTML για Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Δημιουργία PDF από HTML – Ορισμός Φύλλου Στυλ Χρήστη σε Aspose.HTML για Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Δημιουργία PDF από HTML χρησιμοποιώντας Aspose.HTML για Java – Sandbox](/html/el/java/configuring-environment/implement-sandboxing/)
+- [Δημιουργία PDF από HTML – Ορισμός Φύλλου Στυλ Χρήστη σε Aspose.HTML για Java](/html/el/java/configuring-environment/set-user-style-sheet/)

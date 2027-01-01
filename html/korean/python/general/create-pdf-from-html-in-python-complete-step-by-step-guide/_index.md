@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Python에서 메모리 스트림을 사용해 HTML을 PDF로 생성합니다. HTML을 PDF로 변환하는 파이썬 기술을 마스터하고,
   HTML 바이트를 PDF로 처리하며, HTML에서 빠르게 PDF를 생성합니다.
-draft: false
 keywords:
 - create pdf from html
 - html to pdf python
@@ -217,6 +217,6 @@ print(f"✅ PDF saved to {output_path}")
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.HTML을 사용한 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
-- [HTML에서 PDF 만들기 – C# 단계별 가이드](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [HTML을 PDF로 변환하는 방법 Java – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML을 사용한 HTML을 PDF로 변환 – 전체 조작 가이드](/html/ko/)
+- [HTML에서 PDF 만들기 – C# 단계별 가이드](/html/ko/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [HTML을 PDF로 변환하는 방법 Java – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)

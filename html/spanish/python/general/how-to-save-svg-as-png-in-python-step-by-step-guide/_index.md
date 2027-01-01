@@ -238,6 +238,6 @@ Al dominar el flujo de trabajo **save svg as png**, puedes automatizar pipelines
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir SVG a PNG en Python – Guía de Exportación de Alta Resolución](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
-- [Convertir SVG a PNG en Python – Guía Completa Paso a Paso](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
-- [Convertir SVG a PNG en Python usando Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- Convertir SVG a PNG en Python – Guía de Exportación de Alta Resolución
+- Convertir SVG a PNG en Python – Guía Completa Paso a Paso
+- [Convertir SVG a PNG en Python usando Aspose.HTML](/html/es/python/general/convert-svg-to-png-in-python-using-aspose-html/)

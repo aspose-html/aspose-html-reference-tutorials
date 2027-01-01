@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-08
 description: Python에서 Aspose.HTML을 사용하여 HTML을 DOCX로 변환 – 또한 HTML을 PNG로 내보내고 HTML을
   손쉽게 DOCX로 저장하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -188,6 +188,6 @@ Aspose.HTML은 풍부한 설정 옵션을 제공합니다:
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.HTML을 사용한 .NET에서 HTML을 PNG로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose.HTML for Java를 사용한 HTML을 PDF로 변환하는 방법 (Java)](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML을 사용한 .NET에서 HTML을 PNG로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.HTML for Java를 사용한 HTML을 PDF로 변환하는 방법 (Java)](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)

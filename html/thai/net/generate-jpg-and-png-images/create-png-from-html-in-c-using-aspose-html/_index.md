@@ -276,6 +276,6 @@ namespace HtmlToPngDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานอื่น ๆ ในโครงการของคุณ
 
-- [เรนเดอร์ HTML เป็น PNG ใน .NET ด้วย Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [วิธีเรนเดอร์ HTML เป็น PNG – คู่มือ C# ฉบับสมบูรณ์](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [สร้าง PNG จาก HTML – คู่มือการเรนเดอร์ C# ฉบับเต็ม](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [เรนเดอร์ HTML เป็น PNG ใน .NET ด้วย Aspose.HTML](/html/th/net/rendering-html-documents/render-html-as-png/)
+- [วิธีเรนเดอร์ HTML เป็น PNG – คู่มือ C# ฉบับสมบูรณ์](/html/th/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [สร้าง PNG จาก HTML – คู่มือการเรนเดอร์ C# ฉบับเต็ม](/html/th/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

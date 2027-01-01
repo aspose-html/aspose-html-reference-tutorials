@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-25
 description: Zjistěte, jak převést html na pdf java pomocí fixed thread pool. Tento
   průvodce ukazuje krok za krokem kód pro generování PDF z HTML, zpracování souborů
   paralelně a optimalizaci výkonu s Aspose.HTML.
-draft: false
 keywords:
 - html to pdf java
 - fixed thread pool java

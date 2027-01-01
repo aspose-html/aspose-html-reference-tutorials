@@ -238,6 +238,6 @@ A: बिल्कुल। वही क्लासेज़ फुल फ़�
 
 ## Related Tutorials
 
-- [Aspose का उपयोग करके HTML को PNG में रेंडर करने की स्टेप‑बाय‑स्टेप गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose के साथ HTML को PNG में रेंडर करने की पूरी गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Aspose.HTML for Java में डेटा हैंडलिंग और स्ट्रीम मैनेजमेंट](/html/english/java/data-handling-stream-management/)
+- [Aspose का उपयोग करके HTML को PNG में रेंडर करने की स्टेप‑बाय‑स्टेप गाइड](/html/hi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose के साथ HTML को PNG में रेंडर करने की पूरी गाइड](/html/hi/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose.HTML for Java में डेटा हैंडलिंग और स्ट्रीम मैनेजमेंट](/html/hi/java/data-handling-stream-management/)

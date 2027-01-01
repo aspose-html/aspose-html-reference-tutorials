@@ -242,6 +242,6 @@ class Program
 
 以下教學與本指南的技術緊密相關，能在此基礎上延伸更多 API 功能，並提供完整的程式碼範例與逐步說明，協助你在專案中探索不同的實作方式。
 
-- [在 C# 中以程式方式合併字型 – 步驟指南](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [建立具樣式文字的 HTML 文件並匯出為 PDF – 完整指南](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [將 docx 轉換為 png – 建立 zip 壓縮檔的 C# 教學](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [在 C# 中以程式方式合併字型 – 步驟指南](/html/zh-hant/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [建立具樣式文字的 HTML 文件並匯出為 PDF – 完整指南](/html/zh-hant/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [將 docx 轉換為 png – 建立 zip 壓縮檔的 C# 教學](/html/zh-hant/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

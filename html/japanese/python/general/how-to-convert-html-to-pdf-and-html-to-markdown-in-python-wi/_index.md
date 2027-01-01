@@ -270,5 +270,5 @@ Happy coding, and enjoy the simplicity of converting HTML with Aspose.HTML in Py
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、関連するトピックを深く掘り下げたものです。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Convert HTML to PDF in Python – complete guide with Markdown export](/html/english/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
-- [Convert HTML to PDF in Python using Aspose HTML Converter](/html/english/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)
+- [Convert HTML to PDF in Python – complete guide with Markdown export](/html/ja/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
+- [Convert HTML to PDF in Python using Aspose HTML Converter](/html/ja/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)

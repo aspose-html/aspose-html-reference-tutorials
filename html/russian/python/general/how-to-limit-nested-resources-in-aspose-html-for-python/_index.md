@@ -227,6 +227,6 @@ options.resource_handling_event_handler = lambda sender, args: \
 
 Следующие учебные материалы охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Пользовательский обработчик ресурсов в Aspose HTML – руководство по сохранению в поток](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Как изолировать JavaScript – полное руководство Aspose.HTML](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [Рендеринг HTML в PDF с Aspose.HTML – пошаговое руководство](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Пользовательский обработчик ресурсов в Aspose HTML – руководство по сохранению в поток](/html/ru/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Как изолировать JavaScript – полное руководство Aspose.HTML](/html/ru/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [Рендеринг HTML в PDF с Aspose.HTML – пошаговое руководство](/html/ru/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

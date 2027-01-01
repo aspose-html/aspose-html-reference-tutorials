@@ -197,6 +197,6 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 동작 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose HTML에서 사용자 정의 리소스 핸들러 – 스트림 저장 가이드](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [C#에서 HTML 저장 방법 – 사용자 정의 리소스 핸들러 사용 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Java용 Aspose.HTML의 메시지 처리 및 네트워킹](/html/english/java/message-handling-networking/)
+- [Aspose HTML에서 사용자 정의 리소스 핸들러 – 스트림 저장 가이드](/html/ko/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [C#에서 HTML 저장 방법 – 사용자 정의 리소스 핸들러 사용 완전 가이드](/html/ko/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Java용 Aspose.HTML의 메시지 처리 및 네트워킹](/html/ko/java/message-handling-networking/)

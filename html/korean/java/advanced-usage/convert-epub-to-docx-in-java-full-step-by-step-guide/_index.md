@@ -214,6 +214,6 @@ Word 파일을 열고 `Ctrl+End`를 누르면 마지막 챕터의 끝으로 바�
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Java와 Aspose.HTML를 사용하여 EPUB을 PDF로 변환하는 방법](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Aspose HTML Java – EPUB을 XPS로 변환하는 튜토리얼](/html/english/java/converting-epub-to-xps/)
-- [Java용 Aspose HTML을 사용하여 EPUB을 이미지로 변환](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Java와 Aspose.HTML를 사용하여 EPUB을 PDF로 변환하는 방법](/html/ko/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Aspose HTML Java – EPUB을 XPS로 변환하는 튜토리얼](/html/ko/java/converting-epub-to-xps/)
+- [Java용 Aspose HTML을 사용하여 EPUB을 이미지로 변환](/html/ko/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

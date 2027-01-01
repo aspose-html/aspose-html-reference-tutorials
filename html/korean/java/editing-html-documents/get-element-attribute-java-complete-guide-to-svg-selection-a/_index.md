@@ -245,6 +245,6 @@ Second rect width: 200
 
 ## 다음에 배울 내용
 
-- [Java에서 클래스별 요소 선택 – 완전 가이드](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [DOM Mutation Observer를 사용해 Aspose.HTML for Java로 요소를 Body에 추가](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Aspose.HTML for Java로 SVG를 XPS로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Java에서 클래스별 요소 선택 – 완전 가이드](/html/ko/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [DOM Mutation Observer를 사용해 Aspose.HTML for Java로 요소를 Body에 추가](/html/ko/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Aspose.HTML for Java로 SVG를 XPS로 변환하는 방법](/html/ko/java/conversion-html-to-other-formats/convert-svg-to-xps/)

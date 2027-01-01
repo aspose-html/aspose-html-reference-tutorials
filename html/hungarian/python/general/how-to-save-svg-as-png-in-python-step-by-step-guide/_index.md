@@ -240,6 +240,6 @@ A **save svg as png** munkafolyamat elsajátításával automatizálhatod az ass
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [SVG PNG konvertálása Pythonban – Magas felbontású export útmutató](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
-- [SVG PNG konvertálása Pythonban – Teljes lépésről‑lépésre útmutató](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
-- [SVG PNG konvertálása Pythonban az Aspose.HTML használatával](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- SVG PNG konvertálása Pythonban – Magas felbontású export útmutató
+- SVG PNG konvertálása Pythonban – Teljes lépésről‑lépésre útmutató
+- [SVG PNG konvertálása Pythonban az Aspose.HTML használatával](/html/hu/python/general/convert-svg-to-png-in-python-using-aspose-html/)

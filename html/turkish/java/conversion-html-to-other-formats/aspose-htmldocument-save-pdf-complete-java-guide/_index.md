@@ -253,6 +253,6 @@ Bir sorunla karşılaşırsanız, aşağıya yorum bırakın veya resmi Aspose.H
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java'da HTML Belgesini Kaydetme](/html/english/java/saving-html-documents/save-html-document/)
-- [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Fontları Yapılandırma](/html/english/java/configuring-environment/configure-fonts/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java'da HTML Belgesini Kaydetme](/html/tr/java/saving-html-documents/save-html-document/)
+- [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Fontları Yapılandırma](/html/tr/java/configuring-environment/configure-fonts/)

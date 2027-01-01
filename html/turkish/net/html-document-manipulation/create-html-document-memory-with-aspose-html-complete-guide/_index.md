@@ -176,6 +176,6 @@ Sorularınız veya paylaşmak istediğiniz ilginç bir kullanım senaryonuz var 
 
 Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.HTML ile .NET'te Akış Sağlayıcı Oluşturma](/html/english/net/advanced-features/create-stream-provider/)
-- [Aspose.HTML ile .NET'te Bellek Akışı Sağlayıcı](/html/english/net/advanced-features/memory-stream-provider/)
-- [Aspose.HTML for Java ile Akıştan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Aspose.HTML ile .NET'te Akış Sağlayıcı Oluşturma](/html/tr/net/advanced-features/create-stream-provider/)
+- [Aspose.HTML ile .NET'te Bellek Akışı Sağlayıcı](/html/tr/net/advanced-features/memory-stream-provider/)
+- [Aspose.HTML for Java ile Akıştan HTML Belgeleri Yükleme](/html/tr/java/creating-managing-html-documents/load-html-documents-from-stream/)

@@ -232,6 +232,6 @@ python convert_html_to_png.py
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现方式：
 
-- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PNG](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [如何渲染 HTML 为 PNG – 完整分步指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-- [HTML 转 PNG – 批量转换指南](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
+- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PNG](/html/zh/net/html-extensions-and-conversions/convert-html-to-png/)
+- [如何渲染 HTML 为 PNG – 完整分步指南](/html/zh/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [HTML 转 PNG – 批量转换指南](/html/zh/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)

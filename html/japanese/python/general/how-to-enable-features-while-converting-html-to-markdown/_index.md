@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-19
 description: Python を使用して HTML を Markdown に変換する際に機能を有効にする方法。HTML ドキュメントを変換し、機能を正確に制御しながら
   HTML を Markdown として保存する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -204,6 +204,6 @@ Another paragraph follows without any images or tables.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java 用 Aspose.HTML で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown を HTML に変換（Java） - Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Aspose HTML で JavaScript を有効化 – HTML を読み込みテキスト取得](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Java 用 Aspose.HTML で HTML を Markdown に変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown を HTML に変換（Java） - Aspose.HTML で変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose HTML で JavaScript を有効化 – HTML を読み込みテキスト取得](/html/ja/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

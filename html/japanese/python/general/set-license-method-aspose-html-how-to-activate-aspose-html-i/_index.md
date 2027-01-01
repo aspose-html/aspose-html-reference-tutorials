@@ -242,6 +242,6 @@ A: デプロイパッケージにライセンスファイルを含め、関数�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
-- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/italian/net/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/ja/net/licensing-and-initialization/apply-metered-license/)
+- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/ja/net/)
+- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/ja/net/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-07-05
 description: Öppna länkar i ny flik med Python – lär dig hur du lägger till target
   blank, ändrar länkmålet, använder en attribut‑innehåller‑väljare och sparar modifierad
   HTML utan ansträngning.
-draft: false
 keywords:
 - open links new tab
 - add target blank
@@ -259,5 +259,5 @@ Känn dig fri att lämna en kommentar om du stöter på märkligheter, eller del
 
 Följande tutorials täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/sv/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/sv/java/editing-html-documents/add-inline-css-html-documents/)

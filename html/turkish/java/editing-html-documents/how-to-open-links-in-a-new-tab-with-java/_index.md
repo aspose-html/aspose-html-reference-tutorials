@@ -219,6 +219,6 @@ Farklı seçiciler veya çıktı formatlarıyla denemeler yapmaktan çekinmeyin 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın konuları kapsayan içerikler sunar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Java'da CSS Kullanımı – HTML Yükleme, Bağlantı Sayma ve XPath Değerlendirme](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
-- [Java'da HTML Ayrıştırma – HTML Makalelerinden Metin Çıkarma](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Java ile yeni HTML öğesi oluşturma – Tam Aspose.HTML Kılavuzu](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Java'da CSS Kullanımı – HTML Yükleme, Bağlantı Sayma ve XPath Değerlendirme](/html/tr/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
+- [Java'da HTML Ayrıştırma – HTML Makalelerinden Metin Çıkarma](/html/tr/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Java ile yeni HTML öğesi oluşturma – Tam Aspose.HTML Kılavuzu](/html/tr/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

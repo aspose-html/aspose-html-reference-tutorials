@@ -258,6 +258,6 @@ A: Aspose はフル機能の 30 日間トライアルを提供しています。
 
 ## 関連チュートリアル
 
-- [Aspose.HTML for Java を使用した SVG から画像への変換](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [.NET で Aspose.HTML を使用して SVG ドキュメントを PNG にレンダリング](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [.NET で Aspose.HTML を使用して SVG を PDF に変換](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML for Java を使用した SVG から画像への変換](/html/ja/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [.NET で Aspose.HTML を使用して SVG ドキュメントを PNG にレンダリング](/html/ja/net/rendering-html-documents/render-svg-doc-as-png/)
+- [.NET で Aspose.HTML を使用して SVG を PDF に変換](/html/ja/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

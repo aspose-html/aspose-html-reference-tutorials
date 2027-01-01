@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-28
 description: Dowiedz się, jak rasteryzować SVG w Pythonie i konwertować SVG na PNG
   za pomocą prostego skryptu wykorzystującego CairoSVG. Zapisz SVG jako PNG w kilka
   sekund.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -223,6 +223,6 @@ Running `python svg_to_png
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak rasteryzować SVG w Pythonie – Kompletny przewodnik](/html/english/python/general/how-to-rasterize-svg-in-python-complete-guide/)
-- [Konwertuj SVG na PNG w Pythonie – Przewodnik po eksporcie wysokiej rozdzielczości](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
-- [Utwórz dokument SVG w Pythonie – Przewodnik konwersji SVG na PNG](/html/english/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)
+- [Jak rasteryzować SVG w Pythonie – Kompletny przewodnik](/html/pl/python/general/how-to-rasterize-svg-in-python-complete-guide/)
+- [Konwertuj SVG na PNG w Pythonie – Przewodnik po eksporcie wysokiej rozdzielczości](/html/pl/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
+- [Utwórz dokument SVG w Pythonie – Przewodnik konwersji SVG na PNG](/html/pl/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-22
 description: hoe streaming in te schakelen voor grote HTML-naar-PDF-conversie in Python,
   waardoor het geheugenverbruik wordt verminderd en de outputgeneratie wordt versneld.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -213,6 +213,6 @@ Voel je vrij om te experimenteren met verschillende HTML‑bronnen, paginagroott
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Maak een vaste thread‑pool voor parallelle HTML‑naar‑PDF‑conversie](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-- [Hoe JavaScript in te schakelen in Aspose HTML – HTML laden & tekst ophalen](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Maak een vaste thread‑pool voor parallelle HTML‑naar‑PDF‑conversie](/html/nl/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
+- [Hoe JavaScript in te schakelen in Aspose HTML – HTML laden & tekst ophalen](/html/nl/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-10
 description: Jak renderovat HTML v C# pomocí Aspose.Html. Naučte se zpracovávat HTML
   a CSS, ukládat HTML, převádět HTML do proudu a načítat HTML dokument v .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -287,6 +287,6 @@ namespace HtmlRenderDemo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak uložit HTML s Aspose.Html – kompletní C# průvodce](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Jak použít Aspose k renderování HTML do PNG v C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Jak použít Aspose k renderování HTML do PNG – krok za krokem průvodce](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Jak uložit HTML s Aspose.Html – kompletní C# průvodce](/html/cs/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Jak použít Aspose k renderování HTML do PNG v C#](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Jak použít Aspose k renderování HTML do PNG – krok za krokem průvodce](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

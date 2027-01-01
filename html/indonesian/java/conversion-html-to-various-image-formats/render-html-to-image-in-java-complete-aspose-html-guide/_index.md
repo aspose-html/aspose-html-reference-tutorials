@@ -210,6 +210,6 @@ Cobalah, sesuaikan viewport, mainkan DPI, dan Anda akan cepat melihat mengapa pe
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Konversi HTML ke PNG dengan Aspose.HTML untuk Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Konversi HTML ke PNG dengan Aspose.HTML Message Handlers di Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [HTML ke Gambar Java – Konversi HTML ke TIFF dengan Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Konversi HTML ke PNG dengan Aspose.HTML untuk Java](/html/id/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Konversi HTML ke PNG dengan Aspose.HTML Message Handlers di Java](/html/id/java/configuring-environment/use-message-handlers/)
+- [HTML ke Gambar Java – Konversi HTML ke TIFF dengan Aspose.HTML](/html/id/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)

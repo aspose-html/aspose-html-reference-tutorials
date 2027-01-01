@@ -270,6 +270,6 @@ options.pdf_security.user_password = "user456"
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่า Fonts สำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [แปลง HTML เป็น PDF – การดำเนินการ Web Request ใน Aspose.HTML สำหรับ Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่า Fonts สำหรับ HTML‑to‑PDF Java](/html/th/java/configuring-environment/configure-fonts/)
+- [แปลง HTML เป็น PDF – การดำเนินการ Web Request ใน Aspose.HTML สำหรับ Java](/html/th/java/message-handling-networking/web-request-execution/)

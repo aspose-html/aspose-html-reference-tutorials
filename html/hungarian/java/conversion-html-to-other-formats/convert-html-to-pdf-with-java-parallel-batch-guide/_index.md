@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-07
 description: HTML konvertálása PDF-be a Java ExecutorService használatával. Tanulja
   meg, hogyan lehet kötegelt módon HTML-fájlokat konvertálni, HTML-dokumentumot PDF-be
   menteni, és az ExecutorService-t elegánsan leállítani.
-draft: false
 keywords:
 - convert html to pdf
 - save html document as pdf
@@ -200,6 +200,6 @@ Az alábbiakban a teljes program található, amelyet egy `HtmlToPdfBatch.java` 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML PDF-re konvertálás Java‑ban – Környezet beállítása az Aspose.HTML-ben](/html/english/java/configuring-environment/)
-- [HTML PDF-re konvertálás Java‑ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML PDF-re konvertálás Java‑ban – Környezet beállítása az Aspose.HTML-ben](/html/hu/java/configuring-environment/)
+- [HTML PDF-re konvertálás Java‑ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

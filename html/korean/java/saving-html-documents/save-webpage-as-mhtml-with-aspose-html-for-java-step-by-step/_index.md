@@ -235,6 +235,6 @@ Give it a try, tweak the options, and let us know how it works for your use case
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.HTML for Java에서 HTML을 MHTML로 저장](/html/english/java/saving-html-documents/save-html-to-mhtml/)
-- [Aspose.HTML for Java로 HTML을 MHTML로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Aspose.HTML for Java에서 HTML 문서 저장](/html/english/java/saving-html-documents/save-html-document/)
+- [Aspose.HTML for Java에서 HTML을 MHTML로 저장](/html/ko/java/saving-html-documents/save-html-to-mhtml/)
+- [Aspose.HTML for Java로 HTML을 MHTML로 변환하는 방법](/html/ko/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Aspose.HTML for Java에서 HTML 문서 저장](/html/ko/java/saving-html-documents/save-html-document/)

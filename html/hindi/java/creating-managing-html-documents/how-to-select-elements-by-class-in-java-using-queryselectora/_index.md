@@ -237,6 +237,6 @@ A: प्रत्येक `Element` प्राप्त करने के 
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [Java में HTML क्वेरी कैसे करें – एलिमेंट्स का चयन, एट्रिब्यूट द्वारा फ़िल्टर, और टेक्स्ट प्राप्त करें](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [NodeList Java को इटरेट करें – HTML पढ़ें और इमेज src प्राप्त करें](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Aspose.HTML for Java में फ़ाइल से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Java में HTML क्वेरी कैसे करें – एलिमेंट्स का चयन, एट्रिब्यूट द्वारा फ़िल्टर, और टेक्स्ट प्राप्त करें](/html/hi/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [NodeList Java को इटरेट करें – HTML पढ़ें और इमेज src प्राप्त करें](/html/hi/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Aspose.HTML for Java में फ़ाइल से HTML दस्तावेज़ लोड करें](/html/hi/java/creating-managing-html-documents/load-html-documents-from-file/)

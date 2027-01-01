@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-07-18
 description: Python’da dizeden hızlıca HTMLDocument oluştur. HTML’de satır içi SVG
   öğren, Python tarzında HTML dosyası kaydet ve yaygın hatalardan kaçın.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -245,6 +245,6 @@ Daha büyük şablonları yönetmek veya Jinja2 ile bütünleştirmek hakkında 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java için Aspose.HTML'de HTML Belgesini Dosyaya Kaydet](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Java için Aspose.HTML'de SVG Belgeleri Oluşturma ve Yönetme](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Java için Aspose.HTML'de String'den HTML Belgeleri Oluşturma](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Java için Aspose.HTML'de HTML Belgesini Dosyaya Kaydet](/html/tr/java/saving-html-documents/save-html-to-file/)
+- [Java için Aspose.HTML'de SVG Belgeleri Oluşturma ve Yönetme](/html/tr/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Java için Aspose.HTML'de String'den HTML Belgeleri Oluşturma](/html/tr/java/creating-managing-html-documents/create-html-documents-from-string/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-29
 description: สร้างตัวเลือกการจัดการทรัพยากรเพื่อโหลดไฟล์หน้า HTML ขนาดใหญ่อย่างมีประสิทธิภาพพร้อมควบคุมความลึกและการใช้หน่วยความจำ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -177,6 +177,6 @@ Root children count: 42
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [วิธีการเรนเดอร์ HTML – คู่มือฉบับเต็มกับ Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [วิธีบันทึก HTML ใน C# – คู่มือฉบับเต็มโดยใช้ Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Custom Resource Handler ใน Aspose HTML – คู่มือการบันทึกเป็น Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [วิธีการเรนเดอร์ HTML – คู่มือฉบับเต็มกับ Custom Resource Handler](/html/th/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [วิธีบันทึก HTML ใน C# – คู่มือฉบับเต็มโดยใช้ Custom Resource Handler](/html/th/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Custom Resource Handler ใน Aspose HTML – คู่มือการบันทึกเป็น Stream](/html/th/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

@@ -261,6 +261,6 @@ Modified document saved to output/modified_index.html
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [วิธีโหลด HTML ใน Java – คู่มือขั้นตอนต่อขั้นตอน](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [วิธีเปิดใช้งาน JavaScript ใน Aspose HTML – โหลด HTML & ดึงข้อความ](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [สร้างเอกสาร html java ด้วย CSS ภายในโดยใช้ Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [วิธีโหลด HTML ใน Java – คู่มือขั้นตอนต่อขั้นตอน](/html/th/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [วิธีเปิดใช้งาน JavaScript ใน Aspose HTML – โหลด HTML & ดึงข้อความ](/html/th/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [สร้างเอกสาร html java ด้วย CSS ภายในโดยใช้ Aspose.HTML](/html/th/java/editing-html-documents/implement-internal-css-html-documents/)

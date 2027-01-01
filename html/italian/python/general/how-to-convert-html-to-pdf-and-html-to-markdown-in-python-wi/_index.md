@@ -274,5 +274,5 @@ Buon coding, e goditi la semplicità di convertire HTML con Aspose.HTML in Pytho
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti HTML in PDF in Python – guida completa con esportazione Markdown](/html/english/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
-- [Converti HTML in PDF in Python usando Aspose HTML Converter](/html/english/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)
+- [Converti HTML in PDF in Python – guida completa con esportazione Markdown](/html/it/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
+- [Converti HTML in PDF in Python usando Aspose HTML Converter](/html/it/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)

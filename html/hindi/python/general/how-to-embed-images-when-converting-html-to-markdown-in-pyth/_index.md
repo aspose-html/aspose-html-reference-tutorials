@@ -211,6 +211,6 @@ for filename in os.listdir(input_dir):
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [HTML को Markdown में परिवर्तित करते समय ऑफ़सेट सेट कैसे करें Java में](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-- [Markdown को HTML में परिवर्तित करें – Java गाइड PDF आउटपुट के साथ](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-- [Markdown से HTML Java - Aspose.HTML के साथ रूपांतरण](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML को Markdown में परिवर्तित करते समय ऑफ़सेट सेट कैसे करें Java में](/html/hi/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Markdown को HTML में परिवर्तित करें – Java गाइड PDF आउटपुट के साथ](/html/hi/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Markdown से HTML Java - Aspose.HTML के साथ रूपांतरण](/html/hi/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -252,6 +252,6 @@ document.save("C:/output/custom.pdf", pdfOptions);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [حفظ مستند HTML في Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [كيفية استخدام Aspose.HTML لتكوين الخطوط لـ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [حفظ مستند HTML في Aspose.HTML for Java](/html/ar/java/saving-html-documents/save-html-document/)
+- [كيفية استخدام Aspose.HTML لتكوين الخطوط لـ HTML‑to‑PDF Java](/html/ar/java/configuring-environment/configure-fonts/)

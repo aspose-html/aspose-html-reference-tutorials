@@ -200,6 +200,6 @@ Found 0 logo images.
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 전체 작동 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [HTML Java 파싱 방법 – 로드, 쿼리 및 요소 카운트](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Java에서 HTML 쿼리 방법 – 요소 선택, 속성 필터링 및 텍스트 가져오기](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [HTML 문서 로드 Java – XPath 및 CSS와 함께하는 완전 가이드](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [HTML Java 파싱 방법 – 로드, 쿼리 및 요소 카운트](/html/ko/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Java에서 HTML 쿼리 방법 – 요소 선택, 속성 필터링 및 텍스트 가져오기](/html/ko/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [HTML 문서 로드 Java – XPath 및 CSS와 함께하는 완전 가이드](/html/ko/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)

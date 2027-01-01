@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Jak rychle změnit velikost SVG v Pythonu – načíst SVG soubor v Pythonu,
   upravit SVG soubor v Pythonu a dokonce hromadně změnit velikost SVG souborů pomocí
   malého skriptu.
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files
@@ -237,6 +237,6 @@ Máte otázky ohledně zpracování gradientů, vložených fontů nebo integrac
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Převod SVG na obrázek v .NET pomocí Aspose.HTML](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Převod SVG na PDF v .NET pomocí Aspose.HTML](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Zobrazení SVG dokumentu jako PNG v .NET pomocí Aspose.HTML](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Převod SVG na obrázek v .NET pomocí Aspose.HTML](/html/cs/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Převod SVG na PDF v .NET pomocí Aspose.HTML](/html/cs/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Zobrazení SVG dokumentu jako PNG v .NET pomocí Aspose.HTML](/html/cs/net/rendering-html-documents/render-svg-doc-as-png/)

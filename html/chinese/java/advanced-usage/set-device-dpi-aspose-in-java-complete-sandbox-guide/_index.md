@@ -194,6 +194,6 @@ public class SandboxExample {
 
 以下教程与本指南紧密相关，进一步扩展所学技术。每篇资源都包含完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.HTML for Java 创建 PDF – 沙盒](/html/english/java/configuring-environment/implement-sandboxing/)
-- [使用 Aspose.HTML for Java 创建 PDF – 设置用户样式表](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [如何在 Aspose.HTML for Java 中设置字符集](/html/english/java/configuring-environment/set-character-set/)
+- [使用 Aspose.HTML for Java 创建 PDF – 沙盒](/html/zh/java/configuring-environment/implement-sandboxing/)
+- [使用 Aspose.HTML for Java 创建 PDF – 设置用户样式表](/html/zh/java/configuring-environment/set-user-style-sheet/)
+- [如何在 Aspose.HTML for Java 中设置字符集](/html/zh/java/configuring-environment/set-character-set/)

@@ -210,6 +210,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل EPUB إلى صورة باستخدام Aspose.HTML for Java – تعيين حجم صفحة مخصص](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-- [كيفية تحويل EPUB إلى PDF باستخدام Java – باستخدام Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [كيفية تحويل EPUB إلى XPS باستخدام Aspose.HTML for Java](/html/english/java/converting-epub-to-xps/)
+- [تحويل EPUB إلى صورة باستخدام Aspose.HTML for Java – تعيين حجم صفحة مخصص](/html/ar/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [كيفية تحويل EPUB إلى PDF باستخدام Java – باستخدام Aspose.HTML](/html/ar/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [كيفية تحويل EPUB إلى XPS باستخدام Aspose.HTML for Java](/html/ar/java/converting-epub-to-xps/)

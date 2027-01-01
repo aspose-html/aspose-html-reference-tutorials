@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-25
 description: Конвертировать HTML в Markdown с помощью легковесной библиотеки HTML‑to‑Markdown.
   Узнайте, как сохранить вывод HTML в файл Markdown всего за несколько строк.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

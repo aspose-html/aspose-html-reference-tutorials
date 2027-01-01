@@ -230,5 +230,5 @@ A tutorial követésével megtanulta, hogyan **save HTML as PDF Python** az Aspo
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [HTML konvertálása PDF-re Pythonban – nagy HTML konvertálása PDF-re](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
-- [hogyan használjuk a konvertert – HTML PDF/A konvertálása Pythonban](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
+- [HTML konvertálása PDF-re Pythonban – nagy HTML konvertálása PDF-re](/html/hu/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
+- [hogyan használjuk a konvertert – HTML PDF/A konvertálása Pythonban](/html/hu/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)

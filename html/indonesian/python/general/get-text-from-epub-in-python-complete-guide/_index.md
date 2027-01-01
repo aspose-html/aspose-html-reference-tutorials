@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-06-04
 description: Dapatkan teks dari EPUB dengan cepat dan pelajari cara membaca file EPUB,
   mengonversi EPUB ke teks, serta mengekstrak bab menggunakan Python.
-draft: false
 keywords:
 - get text from epub
 - convert epub to text
@@ -252,6 +252,6 @@ Selamat coding, dan jangan ragu meninggalkan komentar jika Anda menemui kendala!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi EPUB ke PDF dengan Java – Menggunakan Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [Mengonversi EPUB ke Gambar Menggunakan Aspose HTML untuk Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Mengonversi EPUB ke PDF dan Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Cara Mengonversi EPUB ke PDF dengan Java – Menggunakan Aspose.HTML](/html/id/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [Mengonversi EPUB ke Gambar Menggunakan Aspose HTML untuk Java](/html/id/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Mengonversi EPUB ke PDF dan Gambar dengan Aspose.HTML untuk Java](/html/id/java/conversion-epub-to-image-and-pdf/)

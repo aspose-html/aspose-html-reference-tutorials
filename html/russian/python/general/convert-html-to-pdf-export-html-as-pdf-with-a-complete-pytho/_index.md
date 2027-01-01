@@ -200,6 +200,6 @@ merged.save("final_output.pdf")
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Преобразование HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/english/)
-- [Как конвертировать HTML в PDF на Java – с использованием Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Преобразование HTML в PDF в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Преобразование HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/ru/)
+- [Как конвертировать HTML в PDF на Java – с использованием Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Преобразование HTML в PDF в .NET с Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-pdf/)

@@ -259,6 +259,6 @@ public class WebpExportExample {
 
 ## 関連チュートリアル
 
-- [Aspose.HTML for Java を使用して HTML を JPEG に変換する方法](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Aspose.HTML for Java を使用して HTML を PDF に変換する方法（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML を使用して HTML を PDF に変換する方法 - ページ余白の設定（Java）](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Aspose.HTML for Java を使用して HTML を JPEG に変換する方法](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Aspose.HTML for Java を使用して HTML を PDF に変換する方法（Java）](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML を使用して HTML を PDF に変換する方法 - ページ余白の設定（Java）](/html/ja/java/advanced-usage/css-extensions-adding-title-page-number/)

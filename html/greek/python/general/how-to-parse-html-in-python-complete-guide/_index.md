@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-05-28
 description: Πώς να αναλύσετε HTML σε Python γρήγορα—φορτώστε το αρχείο HTML, χρησιμοποιήστε
   CSS selector και εξάγετε τα χαρακτηριστικά href με ένα παράδειγμα XPath contains.
-draft: false
 keywords:
 - how to parse html
 - get href attribute
@@ -247,6 +247,6 @@ if __name__ == "__main__":
 
 ## Σχετικά Tutorials
 
-- [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Πώς να Επεξεργαστείτε το Δέντρο Εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Πώς να Προσθέσετε CSS – Inline CSS σε Έγγραφα HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Πώς να Επεξεργαστείτε το Δέντρο Εγγράφου HTML στο Aspose.HTML για Java](/html/el/java/editing-html-documents/edit-html-document-tree/)
+- [Πώς να Προσθέσετε CSS – Inline CSS σε Έγγραφα HTML στο Aspose.HTML για Java](/html/el/java/editing-html-documents/add-inline-css-html-documents/)

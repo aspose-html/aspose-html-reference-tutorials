@@ -171,6 +171,6 @@ Dále prozkoumejte související témata jako **úprava atributů**, **odstraňo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobným vysvětlením krok za krokem, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-- [append child to body in Java – Full Aspose.HTML Tutorial](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
-- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Create new html element with Java – Full Aspose.HTML Guide](/html/cs/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [append child to body in Java – Full Aspose.HTML Tutorial](/html/cs/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
+- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/cs/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

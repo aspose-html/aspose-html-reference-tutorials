@@ -216,6 +216,6 @@ Masz pytania lub napotkałeś problem? zostaw komentarz poniżej i szczęśliweg
 
 ## Powiązane samouczki
 
-- [Zastosuj licencję rozliczaną w .NET z Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Wczytaj HTML przy użyciu URL w .NET z Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Jak renderować HTML do PNG z Aspose – Kompletny przewodnik](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Zastosuj licencję rozliczaną w .NET z Aspose.HTML](/html/pl/net/licensing-and-initialization/apply-metered-license/)
+- [Wczytaj HTML przy użyciu URL w .NET z Aspose.HTML](/html/pl/net/html-document-manipulation/load-html-using-url/)
+- [Jak renderować HTML do PNG z Aspose – Kompletny przewodnik](/html/pl/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

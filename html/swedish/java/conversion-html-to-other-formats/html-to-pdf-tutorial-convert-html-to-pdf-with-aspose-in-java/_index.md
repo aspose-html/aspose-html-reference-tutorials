@@ -208,6 +208,6 @@ Lycka till med kodandet, och må dina PDF‑filer alltid se exakt ut som du tän
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man konverterar HTML till PDF i Java – Använder Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Konvertera HTML till PDF i Java – Steg‑för‑steg‑guide med sidstorleksinställningar](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Hur man använder Aspose.HTML för att konfigurera typsnitt för HTML‑till‑PDF i Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Hur man konverterar HTML till PDF i Java – Använder Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Konvertera HTML till PDF i Java – Steg‑för‑steg‑guide med sidstorleksinställningar](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Hur man använder Aspose.HTML för att konfigurera typsnitt för HTML‑till‑PDF i Java](/html/sv/java/configuring-environment/configure-fonts/)

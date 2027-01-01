@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-16
 description: Come ridimensionare rapidamente SVG in Python – carica file SVG con Python,
   modifica file SVG con Python e persino ridimensiona in batch file SVG con un piccolo
   script.
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files
@@ -237,6 +237,6 @@ Hai domande su come gestire gradienti, font incorporati, o integrare tutto in un
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Converti SVG in immagine con Aspose.HTML in .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Converti SVG in PDF con Aspose.HTML in .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Rendi documento SVG come PNG con Aspose.HTML in .NET](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Converti SVG in immagine con Aspose.HTML in .NET](/html/it/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Converti SVG in PDF con Aspose.HTML in .NET](/html/it/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Rendi documento SVG come PNG con Aspose.HTML in .NET](/html/it/net/rendering-html-documents/render-svg-doc-as-png/)

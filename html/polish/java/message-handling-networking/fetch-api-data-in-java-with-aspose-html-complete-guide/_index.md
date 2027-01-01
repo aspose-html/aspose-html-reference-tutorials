@@ -266,6 +266,6 @@ Każdy z nich opiera się na tych samych podstawowych pomysłach: **execute asyn
 
 ## Powiązane tutoriale
 
-- [Jak uruchomić JavaScript w Javie – Kompletny przewodnik](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Dodaj element do ciała za pomocą Aspose.HTML dla Javy używając obserwatora mutacji DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Jak ustawić timeout – Zarządzanie timeoutem sieciowym w Aspose.HTML dla Javy](/html/english/java/message-handling-networking/network-timeout/)
+- [Jak uruchomić JavaScript w Javie – Kompletny przewodnik](/html/pl/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Dodaj element do ciała za pomocą Aspose.HTML dla Javy używając obserwatora mutacji DOM](/html/pl/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Jak ustawić timeout – Zarządzanie timeoutem sieciowym w Aspose.HTML dla Javy](/html/pl/java/message-handling-networking/network-timeout/)

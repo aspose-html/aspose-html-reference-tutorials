@@ -273,5 +273,5 @@ Veel plezier met coderen, en geniet van de eenvoud van HTML‑conversie met Aspo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML naar PDF converteren in Python – volledige gids met Markdown‑export](/html/english/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
-- [HTML naar PDF converteren in Python met Aspose HTML Converter](/html/english/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)
+- [HTML naar PDF converteren in Python – volledige gids met Markdown‑export](/html/nl/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
+- [HTML naar PDF converteren in Python met Aspose HTML Converter](/html/nl/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)

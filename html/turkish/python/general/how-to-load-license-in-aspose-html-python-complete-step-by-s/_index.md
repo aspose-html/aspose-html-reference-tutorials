@@ -233,6 +233,6 @@ Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya yorum
 
 ## İlgili Öğreticiler
 
-- [Aspose.HTML ile .NET'te Ölçülen Lisans Uygulama](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML ile .NET'te URL Kullanarak HTML Yükleme](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose.HTML ile .NET'te Ölçülen Lisans Uygulama](/html/tr/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML ile .NET'te URL Kullanarak HTML Yükleme](/html/tr/net/html-document-manipulation/load-html-using-url/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/tr/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

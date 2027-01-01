@@ -254,6 +254,6 @@ Farklı DOM API'lerini denemekten, harici betikler yüklemekten veya bu yaklaş�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java DOM'da Çocuk Ekleme – Tam Aspose.HTML Rehberi](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-- [Java'da JavaScript Etkinleştirme – Tam Aspose.HTML Rehberi](/html/english/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
-- [Aspose.HTML for Java ile HTML Düzenleme](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Java DOM'da Çocuk Ekleme – Tam Aspose.HTML Rehberi](/html/tr/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [Java'da JavaScript Etkinleştirme – Tam Aspose.HTML Rehberi](/html/tr/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
+- [Aspose.HTML for Java ile HTML Düzenleme](/html/tr/java/editing-html-documents/advanced-html-document-tree-editing/)

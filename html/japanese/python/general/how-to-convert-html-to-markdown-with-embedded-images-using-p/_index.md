@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-12
 description: HTMLをMarkdownに素早く変換し、Markdownで画像を埋め込む方法を学びましょう。このガイドでは、Pythonを使用したHTMLからMarkdownへの変換をフルコード付きで解説します。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -195,6 +195,6 @@ code YOUR_DIRECTORY/page.md   # VS Code preview
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.HTML を使用した .NET で HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose HTML Converter (Java) を使用して Markdown から PDF を作成](/html/english/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)
+- [Aspose.HTML を使用した .NET で HTML を Markdown に変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Aspose.HTML for Java で HTML を Markdown に変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose HTML Converter (Java) を使用して Markdown から PDF を作成](/html/ja/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)

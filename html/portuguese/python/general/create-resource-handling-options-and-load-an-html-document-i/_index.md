@@ -221,6 +221,6 @@ Sinta-se à vontade para experimentar diferentes valores de profundidade, manipu
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Renderizar HTML – Guia Completo com Manipulador de Recursos Personalizado](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Carregar HTML Usando URL em .NET com Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Carregar HTML Usando um Servidor Remoto em .NET com Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Como Renderizar HTML – Guia Completo com Manipulador de Recursos Personalizado](/html/pt/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Carregar HTML Usando URL em .NET com Aspose.HTML](/html/pt/net/html-document-manipulation/load-html-using-url/)
+- [Carregar HTML Usando um Servidor Remoto em .NET com Aspose.HTML](/html/pt/net/html-document-manipulation/load-html-using-remote-server/)

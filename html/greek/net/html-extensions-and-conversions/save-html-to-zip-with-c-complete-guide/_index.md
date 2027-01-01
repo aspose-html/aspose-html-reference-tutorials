@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-04-01
 description: Αποθήκευση HTML σε zip σε C# γρήγορα – μάθετε επίσης πώς να αποδίδετε
   HTML σε εικόνα σε Linux, να αποθηκεύετε HTML ως zip και να αποθηκεύετε έγγραφο στη
   μνήμη σε ένα μόνο οδηγό.
-draft: false
 keywords:
 - save html to zip
 - render html to image

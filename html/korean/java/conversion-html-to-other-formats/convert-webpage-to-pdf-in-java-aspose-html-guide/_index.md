@@ -253,6 +253,6 @@ public class ConvertWithOptions {
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 자세히 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [HTML을 PDF로 변환하는 Java - Aspose.HTML으로 페이지 여백 설정](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Java에서 HTML을 PDF로 변환 – 페이지 크기 설정이 포함된 단계별 가이드](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Java에서 HTML을 PDF로 변환 – Aspose.HTML 환경 구성](/html/english/java/configuring-environment/)
+- [HTML을 PDF로 변환하는 Java - Aspose.HTML으로 페이지 여백 설정](/html/ko/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Java에서 HTML을 PDF로 변환 – 페이지 크기 설정이 포함된 단계별 가이드](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Java에서 HTML을 PDF로 변환 – Aspose.HTML 환경 구성](/html/ko/java/configuring-environment/)

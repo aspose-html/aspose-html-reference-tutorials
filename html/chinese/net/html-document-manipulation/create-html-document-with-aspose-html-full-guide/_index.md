@@ -229,6 +229,6 @@ class Program
 
 ## 接下来你应该学习什么？
 
-- [使用 Aspose.HTML 在 Java 中创建带内部 CSS 的 HTML 文档](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [使用 DOM Mutation Observer 在 Java 中通过 Aspose.HTML 将元素追加到 Body](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [使用 Aspose.HTML 创建带样式文本的 HTML 文档并导出为 PDF – 完整指南](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [使用 Aspose.HTML 在 Java 中创建带内部 CSS 的 HTML 文档](/html/zh/java/editing-html-documents/implement-internal-css-html-documents/)
+- [使用 DOM Mutation Observer 在 Java 中通过 Aspose.HTML 将元素追加到 Body](/html/zh/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [使用 Aspose.HTML 创建带样式文本的 HTML 文档并导出为 PDF – 完整指南](/html/zh/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

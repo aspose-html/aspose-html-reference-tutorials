@@ -242,6 +242,6 @@ Byte array written to output.html (10234 bytes)
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण कर सकें।
 
-- [C# में कस्टम रिसोर्स हैंडलर – HTML को ZIP में बदलने का ट्यूटोरियल](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [C# में HTML को सहेजना – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML को रेंडर करना – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [C# में कस्टम रिसोर्स हैंडलर – HTML को ZIP में बदलने का ट्यूटोरियल](/html/hi/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [C# में HTML को सहेजना – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड](/html/hi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML को रेंडर करना – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड](/html/hi/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)

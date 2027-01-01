@@ -237,6 +237,6 @@ Boldog kódolást! 🚀
 
 A következő oktatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML mentése ZIP‑ként – Teljes C# oktató](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Hogyan zip‑elj HTML‑t C#‑ban – HTML mentése ZIP‑be](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Hogyan mentse el a HTML‑t C#‑ban – Teljes útmutató egy egyéni erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML mentése ZIP‑ként – Teljes C# oktató](/html/hu/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Hogyan zip‑elj HTML‑t C#‑ban – HTML mentése ZIP‑be](/html/hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Hogyan mentse el a HTML‑t C#‑ban – Teljes útmutató egy egyéni erőforráskezelő használatával](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

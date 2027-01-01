@@ -248,6 +248,6 @@ Passen Sie das Snippet gern an, teilen Sie Ihre Erfahrungen in den Kommentaren o
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Features zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man die Lizenz in Aspose.HTML Python lädt – Vollständige Schritt‑für‑Schritt‑Anleitung](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [Wie man die Aspose‑Lizenz setzt – Vollständiger Python‑Leitfaden](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [Konfigurieren der Aspose HTML‑Lizenzierung in Python – Vollständige Anleitung](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [Wie man die Lizenz in Aspose.HTML Python lädt – Vollständige Schritt‑für‑Schritt‑Anleitung](/html/de/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Wie man die Aspose‑Lizenz setzt – Vollständiger Python‑Leitfaden](/html/de/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [Konfigurieren der Aspose HTML‑Lizenzierung in Python – Vollständige Anleitung](/html/de/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

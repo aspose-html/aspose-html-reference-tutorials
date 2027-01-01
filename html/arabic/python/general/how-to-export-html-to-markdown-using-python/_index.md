@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-09
 description: كيفية تصدير HTML إلى Markdown باستخدام بايثون. تعلم تحويل HTML إلى Markdown،
   تضمين الروابط في Markdown، وإتقان تحويل Markdown باستخدام بايثون في دقائق.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -243,6 +243,6 @@ test_conversion()
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى Markdown في Aspose.HTML للغة Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [تحويل HTML إلى Markdown – دليل C# الكامل](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- [تحويل HTML إلى Markdown في Aspose.HTML للغة Java](/html/ar/java/saving-html-documents/convert-html-to-markdown/)
+- [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/ar/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [تحويل HTML إلى Markdown – دليل C# الكامل](/html/ar/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)

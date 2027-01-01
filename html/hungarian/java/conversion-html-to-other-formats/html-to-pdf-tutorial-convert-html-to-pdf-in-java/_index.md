@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-06-19
 description: Tanulja meg, hogyan generáljon PDF-et HTML-ből egy egyszerű Java példával.
   Ez az HTML‑PDF oktató bemutatja, hogyan konvertálhat HTML fájlt PDF‑be az OpenHTMLtoPDF
   segítségével.
-draft: false
 keywords:
 - html to pdf tutorial
 - generate pdf from html
@@ -259,6 +259,6 @@ Call it like:
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk HTML‑t PDF‑vé Java‑ban – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML PDF‑vé konvertálása Java‑ban – Környezet beállítása az Aspose.HTML‑ben](/html/english/java/configuring-environment/)
-- [HTML PDF‑vé konvertálása Java‑ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Hogyan konvertáljunk HTML‑t PDF‑vé Java‑ban – Aspose.HTML for Java használata](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML PDF‑vé konvertálása Java‑ban – Környezet beállítása az Aspose.HTML‑ben](/html/hu/java/configuring-environment/)
+- [HTML PDF‑vé konvertálása Java‑ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

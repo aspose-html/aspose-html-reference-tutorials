@@ -265,6 +265,6 @@ Happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML te laden in Java – Stapsgewijze gids](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [Hoe JavaScript in te schakelen in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Hoe HTML te laden in Java – Stapsgewijze gids](/html/nl/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Hoe JavaScript in te schakelen in Aspose HTML – Load HTML & Get Text](/html/nl/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Create html document java with internal CSS using Aspose.HTML](/html/nl/java/editing-html-documents/implement-internal-css-html-documents/)
