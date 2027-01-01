@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: tìm phần tử theo id bằng Python để thay đổi tiêu đề HTML, chỉnh sửa phần
   tử HTML và ghi file HTML bằng Python nhanh chóng. Học từng bước.
-draft: false
 keywords:
 - find element by id
 - change html title

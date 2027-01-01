@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Tạo một thể hiện ResourceHandlingOptions để kiểm soát việc tải tài nguyên
   HTML. Tìm hiểu cách giới hạn độ sâu tài nguyên và tải một HTMLDocument với các tùy
   chọn tùy chỉnh.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: Φορτώστε HTML στην Python για να εξάγετε εικόνες SVG από τις σελίδες
   σας—βήμα‑βήμα κώδικας, συμβουλές και αντιμετώπιση ειδικών περιπτώσεων.
-draft: false
 keywords:
 - load html python
 - extract svg images

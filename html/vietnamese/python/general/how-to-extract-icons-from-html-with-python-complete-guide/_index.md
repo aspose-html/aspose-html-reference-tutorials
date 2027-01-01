@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Cách trích xuất biểu tượng từ tệp HTML bằng Python. Học cách đọc tệp
   HTML bằng Python, phân tích tài liệu HTML và trích xuất thuộc tính href để lấy URL
   của favicon.
-draft: false
 keywords:
 - how to extract icons
 - read html file python

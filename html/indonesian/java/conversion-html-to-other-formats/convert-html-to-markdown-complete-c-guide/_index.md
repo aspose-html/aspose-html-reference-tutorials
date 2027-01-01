@@ -5,7 +5,6 @@ date: 2026-08-23
 description: Panduan konversi Html ke markdown c# menunjukkan cara memuat dokumen
   HTML, menambahkan frontmatter, dan menyimpan markdown bersih menggunakan Aspose.HTML
   di .NET.
-draft: false
 keywords:
 - html to markdown c#
 - how to add frontmatter

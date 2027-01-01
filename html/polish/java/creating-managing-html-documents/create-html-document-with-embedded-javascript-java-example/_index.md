@@ -4,7 +4,6 @@ category: general
 date: 2026-06-03
 description: Utwórz dokument HTML w Javie i osadź JavaScript, aby zwiększyć licznik.
   Poznaj przykład silnika skryptowego, pobierz innerHTML elementu i więcej.
-draft: false
 keywords:
 - create html document
 - embed javascript html

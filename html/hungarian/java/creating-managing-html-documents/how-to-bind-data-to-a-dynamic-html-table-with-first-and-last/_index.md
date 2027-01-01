@@ -5,7 +5,6 @@ date: 2026-09-07
 description: Hogyan kössük össze az adatokat egy dinamikus HTML táblázatban – tanulja
   meg, hogyan generáljon táblázatsorokat, és hogyan töltse fel hatékonyan a keresztnév
   és vezetéknév mezőket.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

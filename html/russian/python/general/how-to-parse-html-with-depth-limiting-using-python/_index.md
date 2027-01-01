@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Изучите, как разбирать HTML и загружать HTML‑документ, ограничивая глубину,
   чтобы предотвратить бесконечную рекурсию в Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-10
 description: วิธีเปิดใช้งานการแอนติอัลไลซิ่งสำหรับการเรนเดอร์ภาพ HTML ใน C# เรียนรู้การเรนเดอร์ภาพคุณภาพสูงด้วย
   Aspose.HTML และแปลง HTML เป็นภาพในไม่กี่ขั้นตอน
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

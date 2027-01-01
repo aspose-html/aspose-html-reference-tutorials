@@ -5,7 +5,6 @@ date: 2026-09-07
 description: Konvertálja a HTML-t Markdown-re a GitLab markdown változat használatával.
   Kövesse ezt az útmutatót a GitLab markdown funkciók engedélyezéséhez és egy HTML
   fájl Pythonban történő konvertálásához.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

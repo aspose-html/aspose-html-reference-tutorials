@@ -4,7 +4,6 @@ category: general
 date: 2026-10-02
 description: Python'da SVG belgesi oluşturmayı, SVG'yi dosyaya kaydetmeyi ve kısa,
   eksiksiz bir betikle SVG görüntüsünü dışa aktarmayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: สร้าง PNG จาก HTML ด้วย Aspose.HTML ใน .NET เรียนรู้วิธีเรนเดอร์ HTML
   เป็น PNG, แปลง HTML เป็นภาพ, และเชี่ยวชาญการเรนเดอร์ HTML เป็น PNG พร้อมโค้ดเต็ม
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-03
 description: บทแนะนำการแปลง HTML เป็น PDF ที่แสดงวิธีการแปลง HTML, สร้าง PDF จาก HTML,
   และสร้าง PDF อย่างโปรแกรมโดยใช้ Aspose.HTML สำหรับ Java.
-draft: false
 keywords:
 - html to pdf tutorial
 - how to convert html

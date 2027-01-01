@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Erstellen Sie eine ResourceHandlingOptions‑Instanz, um das Laden von
   HTML‑Ressourcen zu steuern. Erfahren Sie, wie Sie die Ressourcentiefe begrenzen
   und ein HTMLDocument mit benutzerdefinierten Optionen laden.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

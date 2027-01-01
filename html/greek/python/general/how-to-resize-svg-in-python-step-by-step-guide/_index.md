@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Πώς να αλλάξετε το μέγεθος SVG σε Python γρήγορα – φορτώστε αρχείο SVG
   με Python, επεξεργαστείτε αρχείο SVG με Python και ακόμη να αλλάξετε το μέγεθος
   πολλαπλών αρχείων SVG με ένα μικρό script.
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-13
 description: 學習如何解析 HTML 並載入 HTML 文件，同時限制深度以防止 Python 中的無限遞迴。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

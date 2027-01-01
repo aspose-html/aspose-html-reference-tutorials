@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Pelajari cara mengunduh ikon menggunakan Python. Kami juga akan membahas
   cara mengekstrak favicon, membaca dokumen HTML dengan Python, dan menulis file biner
   dengan Python dalam satu tutorial.
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon

@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Узнайте, как получить элемент по id, изменить цвет фона в HTML, прочитать
   текст HTML и установить атрибут HTML с помощью Python. Пошаговое руководство.
-draft: false
 keywords:
 - get element by id
 - change background colour html

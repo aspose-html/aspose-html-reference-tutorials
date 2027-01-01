@@ -5,7 +5,6 @@ date: 2026-10-25
 description: Aprende a limitar la profundidad de los recursos y a aplicar el manejo
   de recursos al guardar archivos HTML grandes usando Python. Sigue esta guía paso
   a paso para obtener resultados fiables.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: เปิดลิงก์ในแท็บใหม่ด้วย Python – เรียนรู้วิธีเพิ่ม target="_blank", เปลี่ยนเป้าหมายของลิงก์,
   ใช้ตัวเลือก attribute contains selector, และบันทึก HTML ที่แก้ไขแล้วอย่างง่ายดาย.
-draft: false
 keywords:
 - open links new tab
 - add target blank

@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Töltsd be a HTML-t URL-ről, hogy gyorsan megkapd a weboldal ikonokat.
   Tanuld meg, hogyan lehet kinyerni a faviconokat, lekérni a weboldal favicon URL-jeit,
   és kezelni a szélhelyzeteket Pythonban.
-draft: false
 keywords:
 - load html from url
 - get website icons

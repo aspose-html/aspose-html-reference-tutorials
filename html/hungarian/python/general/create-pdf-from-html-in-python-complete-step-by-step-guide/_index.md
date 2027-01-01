@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Készíts PDF-et HTML‑ből Pythonban memóriában lévő adatfolyamok használatával.
   Tanuld meg az HTML‑PDF Python konverziót, az HTML‑bájtok PDF‑re történő kezelését,
   és generálj gyorsan PDF-et HTML‑ből.
-draft: false
 keywords:
 - create pdf from html
 - html to pdf python

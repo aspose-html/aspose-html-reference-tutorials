@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Học cách chuyển đổi HTML sang markdown nhanh chóng, xuất HTML dưới dạng
   markdown và giữ nguyên hình ảnh bằng một script Python đơn giản.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

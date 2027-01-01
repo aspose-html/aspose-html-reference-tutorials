@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: jak powiązać dane w dynamicznej tabeli HTML – dowiedz się, jak generować
   wiersze tabeli i efektywnie wypełniać pola imienia i nazwiska
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

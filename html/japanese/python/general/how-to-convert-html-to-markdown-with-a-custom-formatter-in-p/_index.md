@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: GitLab 風フォーマッタを使用して HTML を Markdown に変換し、HTML を Markdown としてエクスポートする方法を学びましょう。フル
   Python コード付きのステップバイステップガイド。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

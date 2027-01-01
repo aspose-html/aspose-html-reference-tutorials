@@ -5,7 +5,6 @@ date: 2026-08-06
 description: HTML konvertálása PDF-be Pythonban egy teljes példával. Tanulja meg,
   hogyan generáljon PDF-et HTML-ből, hogyan mentse el a HTML-t PDF-ként, és hogyan
   kezelje a gyakori szélhelyzeteket.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-08
 description: HTML konvertálása Markdown formátumba Pythonban az Aspose.HTML használatával,
   GitLab‑stílusú markdown segítségével. Tanulja meg, hogyan menthet HTML‑t markdownként,
   és hogyan exportálhatja a HTML‑t markdownba könnyedén.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-21
 description: 学习如何在 Python 中解析 HTML，加载 HTML 文档，使用 CSS 选择器，并快速提取 HTML 中的超链接。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

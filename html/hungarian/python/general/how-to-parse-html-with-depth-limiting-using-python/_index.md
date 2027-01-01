@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Tanulja meg, hogyan kell HTML-t feldolgozni és HTML-dokumentumot betölteni,
   miközben korlátozza a mélységet az örökös rekurzió elkerülése érdekében Pythonban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

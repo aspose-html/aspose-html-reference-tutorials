@@ -4,7 +4,6 @@ category: general
 date: 2026-06-04
 description: احصل على النص من ملفات EPUB بسرعة وتعلم كيفية قراءة ملفات EPUB، وتحويل
   EPUB إلى نص، واستخراج الفصول باستخدام بايثون.
-draft: false
 keywords:
 - get text from epub
 - convert epub to text

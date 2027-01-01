@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: كيفية تحليل HTML في بايثون بسرعة — تحميل ملف HTML، استخدام محدد CSS،
   واستخراج سمات href باستخدام مثال يحتوي على XPath.
-draft: false
 keywords:
 - how to parse html
 - get href attribute

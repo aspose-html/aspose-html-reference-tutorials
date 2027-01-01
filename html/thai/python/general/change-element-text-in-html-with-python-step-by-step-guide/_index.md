@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: เปลี่ยนข้อความขององค์ประกอบในไฟล์ HTML ด้วย Python เรียนรู้วิธีโหลดไฟล์
   HTML แก้ไขแท็ก title และอัปเดตชื่อเรื่องของ HTML อย่างมีประสิทธิภาพ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

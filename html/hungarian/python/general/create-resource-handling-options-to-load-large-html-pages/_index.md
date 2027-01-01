@@ -4,7 +4,6 @@ category: general
 date: 2026-09-29
 description: Készítsen erőforrás-kezelési opciókat a nagy HTML oldalfájlok hatékony
   betöltéséhez, miközben a mélységet és a memóriahasználatot szabályozza.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

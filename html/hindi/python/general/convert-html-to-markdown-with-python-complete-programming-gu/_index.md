@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Python का उपयोग करके HTML को Markdown में बदलें। वेब पेज को Markdown
   में परिवर्तित करने और दस्तावेज़ीकरण को स्वचालित करने के लिए कमांड‑लाइन वर्कफ़्लो
   सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

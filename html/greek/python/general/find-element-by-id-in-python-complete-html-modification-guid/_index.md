@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Βρείτε στοιχείο με id χρησιμοποιώντας Python για να αλλάξετε τον τίτλο
   του HTML, να τροποποιήσετε το στοιχείο HTML και να γράψετε γρήγορα αρχείο HTML με
   Python. Μάθετε βήμα‑βήμα.
-draft: false
 keywords:
 - find element by id
 - change html title

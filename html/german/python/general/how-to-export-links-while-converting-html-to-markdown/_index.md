@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Wie man Links aus HTML exportiert und in eine Markdown‑Datei konvertiert,
   einschließlich Absätzen. Schritt‑für‑Schritt‑Anleitung zur HTML‑zu‑Markdown‑Konvertierung.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

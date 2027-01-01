@@ -4,7 +4,6 @@ category: general
 date: 2026-07-08
 description: Tải nhanh tệp SVG bằng Python và học cách xuất SVG từ HTML, nhúng SVG
   vào HTML, chuyển đổi HTML sang SVG, và chuyển SVG sang PNG với Aspose trong Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

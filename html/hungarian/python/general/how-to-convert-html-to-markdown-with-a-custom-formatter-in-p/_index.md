@@ -5,7 +5,6 @@ date: 2026-09-23
 description: Tanulja meg, hogyan konvertálja a HTML-t Markdown formátumba, és exportálja
   a HTML-t Markdownként a GitLab‑stílusú formázóval. Lépésről‑lépésre útmutató teljes
   Python kóddal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

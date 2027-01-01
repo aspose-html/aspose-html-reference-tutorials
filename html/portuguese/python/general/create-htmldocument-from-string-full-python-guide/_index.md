@@ -4,7 +4,6 @@ category: general
 date: 2026-07-18
 description: Crie HTMLDocument a partir de uma string em Python rapidamente. Aprenda
   SVG inline em HTML, salve arquivos HTML ao estilo Python e evite armadilhas comuns.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

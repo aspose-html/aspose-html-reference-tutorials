@@ -4,7 +4,6 @@ category: general
 date: 2026-07-18
 description: Быстро преобразуйте HTML в EPUB на Python. Узнайте, как загрузить HTML‑файл
   в Python и также конвертировать HTML в MHTML с помощью простых библиотек.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

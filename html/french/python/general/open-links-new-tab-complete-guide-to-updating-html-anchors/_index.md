@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Ouvrir les liens dans un nouvel onglet avec Python – apprenez comment
   ajouter target="_blank", modifier la cible du lien, utiliser le sélecteur d’attribut
   contenant, et enregistrer le HTML modifié sans effort.
-draft: false
 keywords:
 - open links new tab
 - add target blank

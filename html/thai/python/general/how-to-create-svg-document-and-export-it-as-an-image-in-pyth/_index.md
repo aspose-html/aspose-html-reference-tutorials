@@ -4,7 +4,6 @@ category: general
 date: 2026-10-02
 description: เรียนรู้วิธีสร้างเอกสาร SVG ด้วย Python, บันทึก SVG ลงไฟล์, และส่งออกภาพ
   SVG ด้วยสคริปต์สั้น ๆ ที่ครบถ้วน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

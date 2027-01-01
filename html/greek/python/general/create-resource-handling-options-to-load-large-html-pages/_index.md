@@ -4,7 +4,6 @@ category: general
 date: 2026-09-29
 description: Δημιουργήστε επιλογές διαχείρισης πόρων για την αποδοτική φόρτωση μεγάλων
   αρχείων σελίδων HTML, ελέγχοντας ταυτόχρονα το βάθος και τη χρήση μνήμης.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

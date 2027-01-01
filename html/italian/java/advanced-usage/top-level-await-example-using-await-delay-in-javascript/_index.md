@@ -5,7 +5,6 @@ date: 2026-03-26
 description: Esempio di top‑level await che mostra await delay in JavaScript, classe
   di incremento del contatore e campi pubblici di classe in JavaScript in una demo
   live.
-draft: false
 keywords:
 - top level await example
 - await delay javascript

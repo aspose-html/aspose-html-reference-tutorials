@@ -4,7 +4,6 @@ category: general
 date: 2026-05-25
 description: แปลง HTML เป็น Markdown ด้วยไลบรารีแปลง HTML เป็น Markdown ที่มีน้ำหนักเบา
   เรียนรู้วิธีบันทึกไฟล์ Markdown จากผลลัพธ์ HTML เพียงไม่กี่บรรทัด.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

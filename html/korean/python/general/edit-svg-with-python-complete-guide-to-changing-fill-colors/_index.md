@@ -4,7 +4,6 @@ category: general
 date: 2026-06-26
 description: Python으로 SVG를 빠르게 편집하세요. SVG 문서를 Python으로 로드하고, 프로그래밍 방식으로 SVG 채우기 색을
   변경하며, 몇 줄만으로 SVG fill 속성을 설정하는 방법을 배워보세요.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically

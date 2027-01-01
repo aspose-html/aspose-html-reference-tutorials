@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: تحميل HTML في بايثون لاستخراج صور SVG من صفحاتك — كود خطوة بخطوة، نصائح،
   وتعامل مع الحالات الخاصة.
-draft: false
 keywords:
 - load html python
 - extract svg images

@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Узнайте, как загружать HTML в Python, получать элемент по id и извлекать
   текст из файла. Этот практический учебник показывает, как читать HTML‑файлы с помощью
   BeautifulSoup.
-draft: false
 keywords:
 - how to load html
 - how to get element

@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Hogyan szerkeszd gyorsan a HTML-t az elem azonosítója alapján, hogy megváltoztasd
   az oldal fejléce, frissítsd a HTML címet, és módosítsd a HTML szöveget. Kövesd ezt
   a lépésről‑lépésre útmutatót.
-draft: false
 keywords:
 - how to edit html
 - change page header

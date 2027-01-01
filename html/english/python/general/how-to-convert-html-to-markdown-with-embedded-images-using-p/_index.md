@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: convert HTML to markdown quickly and learn how to embed images in markdown.
   This guide walks through html to markdown conversion python with full code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-09-23
 description: Python’da HTML’den markdown dışa aktarmayı öğrenin. Bu öğreticide HTML’yi
   markdown’a dönüştürme, HTML’yi markdown olarak dışa aktarma ve net kod örnekleriyle
   markdown dosyasını yazma konuları ele alınmaktadır.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

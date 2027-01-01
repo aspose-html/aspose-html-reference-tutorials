@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Impara come generare una tabella dai dati e popolare la tabella da JSON
   usando Handlebars. Guida passo‑passo per ripetere le righe della tabella in tabelle
   HTML dinamiche.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Μάθετε πώς να παίρνετε στοιχείο με βάση το id, να αλλάζετε το χρώμα φόντου
   HTML, να διαβάζετε κείμενο HTML και να ορίζετε χαρακτηριστικό HTML χρησιμοποιώντας
   Python. Βήμα‑βήμα οδηγός.
-draft: false
 keywords:
 - get element by id
 - change background colour html

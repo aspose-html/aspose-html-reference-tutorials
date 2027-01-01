@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Comment analyser rapidement du HTML en Python — charger un fichier HTML,
   utiliser un sélecteur CSS et extraire les attributs href avec un exemple d’XPath
   contenant.
-draft: false
 keywords:
 - how to parse html
 - get href attribute

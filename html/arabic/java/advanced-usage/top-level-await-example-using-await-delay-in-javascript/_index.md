@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: مثال على top level await يُظهر await delay في جافاسكريبت، وفئة زيادة
   العداد، وحقول الفئة العامة في جافاسكريبت في عرض حي.
-draft: false
 keywords:
 - top level await example
 - await delay javascript

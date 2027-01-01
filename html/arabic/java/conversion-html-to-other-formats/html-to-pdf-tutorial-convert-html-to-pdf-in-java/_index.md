@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: تعلم كيفية إنشاء ملف PDF من HTML باستخدام مثال Java بسيط. يوضح لك هذا
   الدرس حول تحويل HTML إلى PDF كيفية تحويل ملف HTML إلى PDF باستخدام OpenHTMLtoPDF.
-draft: false
 keywords:
 - html to pdf tutorial
 - generate pdf from html

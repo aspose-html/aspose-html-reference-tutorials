@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Carica rapidamente file SVG in Python e impara a esportare SVG da HTML,
   incorporare SVG in HTML, convertire HTML in SVG e convertire SVG in PNG con Aspose
   in Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

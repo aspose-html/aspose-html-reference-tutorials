@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Загрузить HTML‑файл в Python с ограничением максимальной глубины для
   эффективного разбора большого HTML‑файла. Пошаговое руководство с использованием
   ResourceHandlingOptions и потокового парсинга.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Convertir HTML a Markdown con Python, extrayendo enlaces del HTML y guardando
   HTML como Markdown. Aprende cómo convertir HTML paso a paso.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

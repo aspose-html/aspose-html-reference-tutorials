@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Enregistrez le HTML au format ZIP à l'aide d'Aspose.HTML et d'un gestionnaire
   de ressources personnalisé. Apprenez comment convertir le HTML en ZIP, enregistrer
   le HTML en tant que ZIP et créer un ZIP à partir du HTML en quelques étapes.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

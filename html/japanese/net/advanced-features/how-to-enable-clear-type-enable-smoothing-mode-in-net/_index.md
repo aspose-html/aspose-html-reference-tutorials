@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-25
 description: .NETでClearTypeを有効にし、スムージングモードを設定してテキストをより鮮明に、グラフィックを滑らかにする方法を学びましょう。完全なコード付きのステップバイステップガイドをご覧ください。
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

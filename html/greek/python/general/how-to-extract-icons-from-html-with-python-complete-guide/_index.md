@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Πώς να εξάγετε εικονίδια από ένα αρχείο HTML χρησιμοποιώντας Python.
   Μάθετε πώς να διαβάζετε αρχείο HTML με Python, να αναλύετε το έγγραφο HTML και να
   εξάγετε το χαρακτηριστικό href για να λάβετε τις διευθύνσεις URL των favicon.
-draft: false
 keywords:
 - how to extract icons
 - read html file python

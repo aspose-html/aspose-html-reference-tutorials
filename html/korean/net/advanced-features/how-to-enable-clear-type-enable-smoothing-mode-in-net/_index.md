@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: .NET에서 Clear Type를 활성화하고 스무딩 모드를 적용해 텍스트를 더욱 선명하고 그래픽을 부드럽게 만드는 방법을 배워보세요.
   전체 코드를 포함한 단계별 가이드를 따라가세요.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

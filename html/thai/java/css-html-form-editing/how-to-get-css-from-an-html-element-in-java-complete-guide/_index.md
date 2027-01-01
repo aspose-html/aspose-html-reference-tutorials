@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: วิธีดึง CSS ใน Java ด้วยตัวอย่างสั้น ๆ เรียนรู้การโหลดเอกสาร HTML, เลือกองค์ประกอบตาม
   ID, ดึงแอตทริบิวต์ style ขององค์ประกอบ, และดึงสไตล์ที่คำนวณแล้ว
-draft: false
 keywords:
 - how to get css
 - select element by id

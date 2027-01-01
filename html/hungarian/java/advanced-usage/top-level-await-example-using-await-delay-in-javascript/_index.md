@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Top‑level await példa, amely élő demóban mutatja be az await delay JavaScriptet,
   a számláló növelő osztályt és a nyilvános osztálymezőket JavaScriptben.
-draft: false
 keywords:
 - top level await example
 - await delay javascript

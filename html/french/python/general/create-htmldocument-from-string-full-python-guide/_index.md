@@ -5,7 +5,6 @@ date: 2026-07-18
 description: Créez un HTMLDocument à partir d’une chaîne en Python rapidement. Apprenez
   le SVG en ligne dans le HTML, enregistrez le fichier HTML à la façon de Python,
   et évitez les pièges courants.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

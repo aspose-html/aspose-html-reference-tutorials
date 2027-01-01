@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: Python으로 SVG 문서를 빠르게 만들세요. SVG 파일 저장, 기본 SVG 이미지 생성, 그리고 몇 줄의 코드만으로 SVG를
   내보내는 방법을 배워보세요.
-draft: false
 keywords:
 - create svg document
 - save svg file

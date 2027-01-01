@@ -4,7 +4,6 @@ category: general
 date: 2026-09-19
 description: Узнайте, как изменить заголовок в HTML‑файле с помощью Python. Это руководство
   охватывает чтение HTML, обновление тега <title> и сохранение изменённого HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

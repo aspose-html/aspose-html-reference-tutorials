@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: เรียนรู้วิธีส่งออก markdown จาก HTML ด้วย Python การสอนนี้ครอบคลุมการแปลง
   HTML เป็น markdown, การส่งออก HTML เป็น markdown, และการเขียนไฟล์ markdown พร้อมตัวอย่างโค้ดที่ชัดเจน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

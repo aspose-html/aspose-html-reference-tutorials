@@ -4,7 +4,6 @@ category: general
 date: 2026-07-08
 description: تحويل HTML إلى Markdown في بايثون باستخدام Aspose.HTML مع تنسيق markdown
   بنكهة GitLab. تعلّم كيفية حفظ HTML كـ markdown وتصدير HTML كـ markdown بسهولة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

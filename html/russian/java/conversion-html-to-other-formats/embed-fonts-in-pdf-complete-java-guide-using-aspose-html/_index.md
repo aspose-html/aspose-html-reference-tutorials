@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Встраивание шрифтов в PDF при выполнении преобразования HTML в PDF с
   помощью Aspose в Java. Изучите преобразование HTML в PDF на Java с соблюдением стандарта
   PDF/A‑2b и встраиванием шрифтов.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

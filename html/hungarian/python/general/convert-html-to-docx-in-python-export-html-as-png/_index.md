@@ -5,7 +5,6 @@ date: 2026-07-08
 description: HTML konvertálása DOCX formátumba az Aspose.HTML segítségével Pythonban
   – tanulja meg, hogyan exportálhatja a HTML-t PNG-ként, és hogyan mentheti a HTML-t
   DOCX-be könnyedén.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

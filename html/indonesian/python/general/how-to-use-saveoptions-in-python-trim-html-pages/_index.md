@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Pelajari cara menggunakan SaveOptions untuk memotong halaman HTML di
   Python. Panduan langkah demi langkah ini juga menjelaskan cara memuat dokumen HTML
   dan secara efisien menghapus sumber daya bersarang.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

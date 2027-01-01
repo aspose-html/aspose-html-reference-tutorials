@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: 使用 Aspose.HTML 及自訂資源處理程式將 HTML 儲存為 ZIP。了解如何將 HTML 轉換為 ZIP、將 HTML 儲存為
   ZIP，以及在幾個步驟內從 HTML 建立 ZIP。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

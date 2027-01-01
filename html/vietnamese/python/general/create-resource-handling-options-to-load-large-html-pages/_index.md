@@ -4,7 +4,6 @@ category: general
 date: 2026-09-29
 description: Tạo các tùy chọn xử lý tài nguyên để tải hiệu quả các tệp trang HTML
   lớn đồng thời kiểm soát độ sâu và việc sử dụng bộ nhớ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

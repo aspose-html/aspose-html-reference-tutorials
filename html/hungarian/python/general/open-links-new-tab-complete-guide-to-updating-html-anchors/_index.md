@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Nyisd meg a linkeket új lapon Python segítségével – tanuld meg, hogyan
   adhatod hozzá a target="_blank" attribútumot, módosíthatod a link célját, használhatod
   az attribútumot tartalmazó szelektort, és könnyedén mentheted a módosított HTML-t.
-draft: false
 keywords:
 - open links new tab
 - add target blank

@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Buat instance ResourceHandlingOptions untuk mengontrol pemuatan sumber
   daya HTML. Pelajari cara membatasi kedalaman sumber daya dan memuat HTMLDocument
   dengan opsi khusus.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

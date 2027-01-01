@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: เรียนรู้วิธีแยกวิเคราะห์ HTML และโหลดเอกสาร HTML โดยจำกัดความลึกเพื่อป้องกันการทำซ้ำแบบไม่มีที่สิ้นสุดใน
   Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

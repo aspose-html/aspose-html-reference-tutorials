@@ -5,7 +5,6 @@ date: 2026-09-26
 description: Учебник по преобразованию HTML в PDF, показывающий, как сохранить HTML
   как PDF, конвертировать HTML в PDF и экспортировать HTML в PDF с вариантами обработки
   ресурсов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

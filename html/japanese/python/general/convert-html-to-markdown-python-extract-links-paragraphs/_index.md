@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-03
 description: Python を使って HTML を Markdown に変換します。HTML からリンクを抽出し、段落を抽出する方法を、1 回の効率的な変換で学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

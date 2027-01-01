@@ -5,7 +5,6 @@ date: 2026-10-15
 description: Aprenda como criar opções de manipulação de recursos e como definir a
   profundidade máxima de manipulação ao salvar Markdown em Python. Siga um guia passo
   a passo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

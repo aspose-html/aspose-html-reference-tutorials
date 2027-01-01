@@ -4,7 +4,6 @@ category: general
 date: 2026-06-03
 description: Tạo tài liệu HTML trong Java và nhúng JavaScript để tăng một bộ đếm.
   Học ví dụ về engine script, lấy innerHTML của phần tử, và nhiều hơn nữa.
-draft: false
 keywords:
 - create html document
 - embed javascript html

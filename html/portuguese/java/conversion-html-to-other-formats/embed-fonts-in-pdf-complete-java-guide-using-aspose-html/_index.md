@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Incorpore fontes em PDF ao executar a conversão de HTML para PDF com
   Aspose em Java. Aprenda a conversão de HTML para PDF em Java com conformidade PDF/A‑2b
   e incorporação de fontes.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

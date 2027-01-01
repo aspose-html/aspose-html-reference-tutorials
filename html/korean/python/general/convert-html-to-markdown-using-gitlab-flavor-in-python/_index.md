@@ -4,7 +4,6 @@ category: general
 date: 2026-10-05
 description: Python을 사용하여 GitLab 마크다운 형식으로 HTML을 마크다운으로 변환합니다. HTML을 마크다운으로 저장하고 HTML을
   마크다운으로 내보내는 방법을 세 단계로 명확하게 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

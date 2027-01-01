@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Преобразуйте HTML в Markdown с помощью Python. Узнайте, как использовать
   командную строку для преобразования веб‑страницы в Markdown и автоматизации документации.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

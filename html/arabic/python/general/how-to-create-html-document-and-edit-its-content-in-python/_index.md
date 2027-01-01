@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: تعلم كيفية إنشاء مستند HTML، اختيار عنصر CSS، تعديل نص HTML وحفظ ملف HTML
   باستخدام سكريبت بايثون بسيط.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

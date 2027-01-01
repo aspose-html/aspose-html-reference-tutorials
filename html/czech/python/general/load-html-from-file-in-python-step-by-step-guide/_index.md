@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Rychle načtěte HTML ze souboru v Pythonu. Naučte se, jak číst HTML soubor
   pomocí Pythonu, načíst HTML z URL a vytvořit htmldokument ze řetězce v jednom tutoriálu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

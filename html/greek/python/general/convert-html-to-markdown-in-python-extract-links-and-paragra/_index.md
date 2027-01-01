@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Μετατρέψτε το HTML σε Markdown με Python, εξάγοντας συνδέσμους από το
   HTML και αποθηκεύοντας το HTML ως Markdown. Μάθετε πώς να μετατρέπετε το HTML βήμα‑βήμα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

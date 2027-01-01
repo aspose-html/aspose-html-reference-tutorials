@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: GitLab 마크다운 형식을 사용하여 HTML을 마크다운으로 변환합니다. 이 가이드를 따라 GitLab 마크다운 기능을 활성화하고
   Python에서 HTML 파일을 변환하세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

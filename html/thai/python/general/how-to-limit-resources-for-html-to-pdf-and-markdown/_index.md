@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: วิธีจำกัดทรัพยากรขณะแปลง HTML เป็น PDF หรือ Markdown. เรียนรู้การส่งออก
   PDF, การดึงลิงก์จาก HTML, และการควบคุมความลึกของทรัพยากร.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Analyzujte HTML soubor v Pythonu, načtěte HTML dokument ze souboru a
   vytvořte HTML dokument ze řetězce pomocí jednoduchého, připraveného k spuštění kódu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

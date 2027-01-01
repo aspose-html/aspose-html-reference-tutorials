@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Aspose.HTML ve özel bir kaynak işleyicisi kullanarak HTML'yi ZIP olarak
   kaydedin. HTML'yi ZIP'e dönüştürmeyi, HTML'yi ZIP olarak kaydetmeyi ve HTML'den
   ZIP oluşturmayı birkaç adımda öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

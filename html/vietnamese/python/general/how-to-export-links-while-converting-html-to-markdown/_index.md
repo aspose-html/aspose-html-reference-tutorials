@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Cách xuất liên kết từ HTML và chuyển đổi thành tệp markdown, bao gồm
   cả đoạn văn. Hướng dẫn từng bước chuyển đổi HTML sang markdown.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

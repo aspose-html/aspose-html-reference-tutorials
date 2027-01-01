@@ -4,7 +4,6 @@ category: general
 date: 2026-06-03
 description: Create HTML document in Java and embed JavaScript to increment a counter.
   Learn a script engine example, get element innerHTML, and more.
-draft: false
 keywords:
 - create html document
 - embed javascript html

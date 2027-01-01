@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Python kullanarak HTML'yi Markdown'a dönüştürün. Web sayfasını Markdown'a
   dönüştürmek ve belgeleri otomatikleştirmek için bir komut satırı iş akışını öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

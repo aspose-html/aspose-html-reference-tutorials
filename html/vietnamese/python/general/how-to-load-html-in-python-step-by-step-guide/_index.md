@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: Học cách tải HTML trong Python, lấy phần tử theo id và trích xuất văn
   bản từ tệp. Bài hướng dẫn thực tế này cho thấy cách đọc các tệp HTML bằng BeautifulSoup.
-draft: false
 keywords:
 - how to load html
 - how to get element

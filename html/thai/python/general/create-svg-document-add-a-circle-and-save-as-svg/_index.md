@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: เรียนรู้วิธีสร้างเอกสาร SVG, เพิ่มวงกลม, และบันทึกไฟล์ SVG อย่างรวดเร็ว
   ส่งออกกราฟิกเป็น SVG ด้วยโค้ด Python เพียงไม่กี่บรรทัด
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

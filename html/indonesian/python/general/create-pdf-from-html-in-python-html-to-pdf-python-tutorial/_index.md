@@ -4,7 +4,6 @@ category: general
 date: 2026-07-15
 description: Buat PDF dari HTML menggunakan Python. Pelajari cara mengonversi HTML
   ke PDF dengan cepat menggunakan skrip sederhana dan langkah‑langkah yang jelas.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

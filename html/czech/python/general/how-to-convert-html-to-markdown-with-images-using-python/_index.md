@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Naučte se rychle převádět HTML na markdown, exportovat HTML jako markdown
   a zachovat obrázky v původní podobě pomocí jednoduchého Python skriptu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

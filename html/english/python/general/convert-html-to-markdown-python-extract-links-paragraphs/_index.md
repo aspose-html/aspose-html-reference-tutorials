@@ -4,7 +4,6 @@ category: general
 date: 2026-08-03
 description: Convert HTML to Markdown using Python. Learn how to extract links from
   HTML and extract paragraphs from HTML in a single, efficient conversion.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

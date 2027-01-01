@@ -5,7 +5,6 @@ date: 2026-10-25
 description: Naučte se, jak omezit hloubku zdrojů a použít jejich zpracování při ukládání
   velkých HTML souborů pomocí Pythonu. Postupujte podle tohoto krok‑za‑krokem průvodce
   pro spolehlivé výsledky.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-09-07
 description: GitLab मार्कडाउन फ़्लेवर का उपयोग करके HTML को मार्कडाउन में बदलें। GitLab
   मार्कडाउन सुविधाओं को सक्षम करने और Python में एक HTML फ़ाइल को बदलने के लिए इस
   गाइड का पालन करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-06-03
 description: जावा का उपयोग करके मार्कडाउन को पीडीएफ में बदलें। एक सरल लाइब्रेरी के
   साथ मार्कडाउन से पीडीएफ कैसे बनाएं और कुछ ही मिनटों में मार्कडाउन फ़ाइल से पीडीएफ
   बनाना सीखें।
-draft: false
 keywords:
 - convert markdown to pdf
 - generate pdf from markdown

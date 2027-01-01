@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Create ResourceHandlingOptions instance to control HTML resource loading.
   Learn how to limit resource depth and load an HTMLDocument with custom options.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

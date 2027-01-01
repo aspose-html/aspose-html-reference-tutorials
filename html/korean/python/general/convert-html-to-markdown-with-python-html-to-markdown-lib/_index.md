@@ -4,7 +4,6 @@ category: general
 date: 2026-05-25
 description: 가벼운 HTML‑to‑Markdown 라이브러리를 사용하여 HTML을 Markdown으로 변환합니다. 몇 줄만으로 Markdown
   파일과 HTML 출력을 저장하는 방법을 배워보세요.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

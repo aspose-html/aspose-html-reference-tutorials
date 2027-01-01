@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Converter HTML para PDF com Fixed Thread Pool Java. Aprenda a converter
   arquivos HTML em lote de forma eficiente usando processamento paralelo de arquivos
   em Java e o encerramento adequado do ExecutorService Java.
-draft: false
 keywords:
 - convert html to pdf
 - fixed thread pool java

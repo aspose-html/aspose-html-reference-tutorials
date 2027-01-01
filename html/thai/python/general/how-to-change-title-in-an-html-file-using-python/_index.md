@@ -4,7 +4,6 @@ category: general
 date: 2026-09-19
 description: เรียนรู้วิธีเปลี่ยนชื่อเรื่องในไฟล์ HTML ด้วย Python คู่มือนี้ครอบคลุมการอ่าน
   HTML, การอัปเดตแท็ก title, และการบันทึก HTML ที่แก้ไขแล้ว.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

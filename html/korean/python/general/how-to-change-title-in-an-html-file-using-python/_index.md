@@ -4,7 +4,6 @@ category: general
 date: 2026-09-19
 description: Python을 사용하여 HTML 파일의 제목을 변경하는 방법을 배웁니다. 이 가이드는 HTML을 읽고, title 태그를 업데이트하며,
   수정된 HTML을 저장하는 과정을 다룹니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

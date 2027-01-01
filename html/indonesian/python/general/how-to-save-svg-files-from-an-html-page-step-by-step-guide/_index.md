@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Pelajari cara menyimpan SVG dari HTML, mengonversi HTML ke SVG, dan mengekstrak
   SVG dari halaman web dengan skrip Python yang ringkas.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

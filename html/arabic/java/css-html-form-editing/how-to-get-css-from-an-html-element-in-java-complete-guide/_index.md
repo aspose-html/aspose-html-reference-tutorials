@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: كيفية الحصول على CSS في Java باستخدام مثال صغير. تعلم كيفية تحميل مستند
   HTML، اختيار عنصر بالمعرف (ID)، الحصول على سمة النمط للعنصر، واسترجاع النمط المحسوب.
-draft: false
 keywords:
 - how to get css
 - select element by id

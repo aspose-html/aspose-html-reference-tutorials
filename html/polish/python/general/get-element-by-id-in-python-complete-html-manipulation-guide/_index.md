@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Naucz się, jak pobrać element po identyfikatorze, zmienić kolor tła w
   HTML, odczytać tekst HTML i ustawić atrybut HTML przy użyciu Pythona. Samouczek
   krok po kroku.
-draft: false
 keywords:
 - get element by id
 - change background colour html

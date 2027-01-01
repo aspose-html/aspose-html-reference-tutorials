@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Python में SVG को जल्दी से रिसाइज़ कैसे करें – Python से SVG फ़ाइल लोड
   करें, Python से SVG फ़ाइल संपादित करें, और एक छोटे स्क्रिप्ट से SVG फ़ाइलों को बैच
   में भी रिसाइज़ करें।
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files

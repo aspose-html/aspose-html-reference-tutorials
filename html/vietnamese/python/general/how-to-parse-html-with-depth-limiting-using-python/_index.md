@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Học cách phân tích HTML và tải tài liệu HTML đồng thời giới hạn độ sâu
   để ngăn chặn đệ quy vô hạn trong Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

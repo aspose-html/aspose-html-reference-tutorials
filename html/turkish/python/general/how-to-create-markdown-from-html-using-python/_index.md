@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Python'da HTML'den markdown oluşturmayı basit üç adımlı bir betikle öğrenin.
   Dönüştürme seçenekleri ve dışa aktarma ipuçları içerir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

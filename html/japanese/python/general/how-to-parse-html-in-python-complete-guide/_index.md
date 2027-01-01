@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-05-28
 description: PythonでHTMLを素早く解析する方法—HTMLファイルを読み込み、CSSセレクタを使用し、XPathのcontains例でhref属性を抽出する。
-draft: false
 keywords:
 - how to parse html
 - get href attribute

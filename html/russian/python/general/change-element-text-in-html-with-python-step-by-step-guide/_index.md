@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: Измените текст элемента в HTML‑файле с помощью Python. Узнайте, как загрузить
   HTML‑файл, отредактировать тег <title> и эффективно обновить заголовок HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

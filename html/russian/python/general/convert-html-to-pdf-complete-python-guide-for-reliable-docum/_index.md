@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Быстро преобразуйте HTML в PDF с помощью Python. Узнайте, как конвертировать
   HTML, ограничить глубину вложенности и предотвратить бесконечные циклы в этом пошаговом
   руководстве.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

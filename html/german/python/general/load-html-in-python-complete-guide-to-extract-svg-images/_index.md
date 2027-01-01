@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: Lade HTML in Python, um SVG‑Bilder von deinen Seiten zu extrahieren –
   Schritt‑für‑Schritt‑Code, Tipps und Umgang mit Sonderfällen.
-draft: false
 keywords:
 - load html python
 - extract svg images

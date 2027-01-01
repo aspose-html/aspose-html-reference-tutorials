@@ -4,7 +4,6 @@ category: general
 date: 2026-05-25
 description: 使用轻量级的 HTML 转 Markdown 库将 HTML 转换为 Markdown。了解如何仅用几行代码保存 Markdown 文件的
   HTML 输出。
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

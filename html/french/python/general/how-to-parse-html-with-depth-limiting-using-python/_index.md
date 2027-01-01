@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Apprenez à analyser le HTML et à charger un document HTML tout en limitant
   la profondeur afin d'éviter la récursion infinie en Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

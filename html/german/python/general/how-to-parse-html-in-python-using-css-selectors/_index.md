@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: Lernen Sie, wie man HTML in Python parst, ein HTML‑Dokument lädt, CSS‑Selektoren
   verwendet und schnell Hyperlinks aus HTML extrahiert.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

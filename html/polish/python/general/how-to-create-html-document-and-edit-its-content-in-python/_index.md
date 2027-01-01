@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: Naucz się tworzyć dokument HTML, wybierać elementy CSS, modyfikować tekst
   HTML i zapisywać plik HTML za pomocą prostego skryptu w Pythonie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

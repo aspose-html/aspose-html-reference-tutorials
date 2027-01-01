@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: Узнайте, как растеризовать SVG в Python и преобразовать SVG в PNG с помощью
   простого скрипта, использующего CairoSVG. Сохраните SVG как PNG за секунды.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

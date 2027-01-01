@@ -4,7 +4,6 @@ category: general
 date: 2026-06-04
 description: Nhanh chóng lấy văn bản từ EPUB và học cách đọc tệp EPUB, chuyển EPUB
   sang văn bản, và trích xuất các chương bằng Python.
-draft: false
 keywords:
 - get text from epub
 - convert epub to text

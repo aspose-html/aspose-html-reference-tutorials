@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: how to bind data in a dynamic HTML table – learn how to generate table
   rows and populate first and last name fields efficiently
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

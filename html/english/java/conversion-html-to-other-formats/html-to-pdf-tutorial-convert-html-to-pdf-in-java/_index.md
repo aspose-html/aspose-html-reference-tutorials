@@ -4,7 +4,6 @@ category: general
 date: 2026-06-19
 description: Learn how to generate pdf from html using a simple Java example. This
   html to pdf tutorial shows you how to convert html file pdf with OpenHTMLtoPDF.
-draft: false
 keywords:
 - html to pdf tutorial
 - generate pdf from html

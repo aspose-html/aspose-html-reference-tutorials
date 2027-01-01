@@ -5,7 +5,6 @@ date: 2026-09-16
 description: Konvertálja a HTML-t Markdown formátumba, és mentse a Markdown fájlt
   egy rövid Python szkripttel. Tanulja meg, hogyan exportálhatja a HTML-t Markdownként
   a beépített konverziós lehetőségek segítségével.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

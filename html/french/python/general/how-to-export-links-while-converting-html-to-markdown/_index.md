@@ -5,7 +5,6 @@ date: 2026-08-22
 description: Comment exporter les liens depuis le HTML et les convertir en fichier
   markdown, y compris les paragraphes. Guide étape par étape pour la conversion du
   HTML en markdown.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

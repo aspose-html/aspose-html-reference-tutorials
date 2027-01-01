@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-05-28
 description: 使用 Python 將 SVG 轉換為 PNG，並以簡單程式碼匯出高解析度 PNG。學習逐步光柵化，獲得清晰的結果。
-draft: false
 keywords:
 - convert svg to png
 - export svg as high resolution png

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: 使用最大深度限制在 Python 中加载 HTML 文件，以高效解析大型 HTML 文件。使用 ResourceHandlingOptions
   和流式解析的逐步指南。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: HTML को PDF या Markdown में बदलते समय संसाधनों को सीमित कैसे करें। PDF
   निर्यात करना सीखें, HTML से लिंक निकालें, और संसाधन गहराई को नियंत्रित करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Erfahren Sie, wie Sie eine Tabelle aus Daten generieren und die Tabelle
   mit JSON mithilfe von Handlebars befüllen. Schritt‑für‑Schritt‑Anleitung zum Wiederholen
   von Tabellenzeilen in dynamischen HTML‑Tabellen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

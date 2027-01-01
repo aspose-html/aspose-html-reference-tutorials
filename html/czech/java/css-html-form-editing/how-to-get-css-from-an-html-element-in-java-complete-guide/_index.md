@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Jak získat CSS v Javě pomocí malého příkladu. Naučte se načíst HTML dokument,
   vybrat prvek podle ID, získat atribut style prvku a získat vypočtený styl.
-draft: false
 keywords:
 - how to get css
 - select element by id

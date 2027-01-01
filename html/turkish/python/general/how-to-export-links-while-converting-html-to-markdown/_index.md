@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: HTML'den bağlantıları dışa aktarma ve paragraf dahil markdown dosyasına
   dönüştürme. HTML'den markdown'a dönüşüm için adım adım kılavuz.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

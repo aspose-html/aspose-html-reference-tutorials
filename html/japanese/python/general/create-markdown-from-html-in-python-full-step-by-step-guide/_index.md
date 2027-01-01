@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-07
 description: PythonでHTMLからMarkdownを素早く作成する。HTMLをMarkdownに変換する方法、エッジケースの処理、そしてHTMLからMarkdownへのPythonワークフローを自動化する方法を学びましょう。
-draft: false
 keywords:
 - create markdown from html
 - convert html to markdown

@@ -5,7 +5,6 @@ date: 2026-06-04
 description: Az SVG kinyerése HTML-ből és SVG-fájl exportálása egyedi SVG-mentési
   beállításokkal, miközben a külső CSS érintetlen marad. Kövesse ezt a lépésről‑lépésre
   útmutatót.
-draft: false
 keywords:
 - extract svg from html
 - export svg file

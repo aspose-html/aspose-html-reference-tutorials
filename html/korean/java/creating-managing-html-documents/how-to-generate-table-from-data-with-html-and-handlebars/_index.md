@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: Handlebars를 사용하여 데이터를 기반으로 테이블을 생성하고 JSON으로 테이블을 채우는 방법을 배웁니다. 동적 HTML
   테이블에서 행을 반복하는 단계별 가이드.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

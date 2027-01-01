@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Chargez du HTML depuis un fichier en Python rapidement. Apprenez à lire
   un fichier HTML avec Python, à charger du HTML depuis une URL et à créer un htmldocument
   à partir d’une chaîne dans un seul tutoriel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

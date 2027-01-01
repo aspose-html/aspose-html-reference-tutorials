@@ -4,7 +4,6 @@ category: general
 date: 2026-08-03
 description: Konwertuj HTML na Markdown przy użyciu Pythona. Dowiedz się, jak wyodrębnić
   linki z HTML oraz wyodrębnić akapity z HTML w jednej, efektywnej konwersji.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

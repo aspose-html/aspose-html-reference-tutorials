@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Jednoduše převádějte markdown na PDF pomocí Javy a Aspose.HTML. Naučte
   se, jak uložit markdown jako PDF a také převést HTML na MHTML během několika kroků.
-draft: false
 keywords:
 - convert markdown to pdf
 - save markdown as pdf

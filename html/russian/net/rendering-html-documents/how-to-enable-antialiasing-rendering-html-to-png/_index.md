@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Узнайте, как включить сглаживание при рендеринге HTML в PNG с помощью
   Aspose HTML. В этом руководстве также рассматривается преобразование HTML в изображение
   и сохранение HTML в формате PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

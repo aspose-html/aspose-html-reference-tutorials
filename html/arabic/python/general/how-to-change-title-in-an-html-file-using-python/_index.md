@@ -4,7 +4,6 @@ category: general
 date: 2026-09-19
 description: تعلم كيفية تغيير العنوان في ملف HTML باستخدام بايثون. يغطي هذا الدليل
   قراءة HTML، وتحديث وسم العنوان، وحفظ HTML المعدل.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Load html from file in Python quickly. Learn how to read html file using
   python, load html from url, and create htmldocument from string in a single tutorial.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: วิธีฝังรูปภาพในการแปลง HTML‑เป็น‑Markdown ด้วย Aspose.HTML สำหรับ Python.
   เรียนรู้การแปลงหน้า HTML เป็น Markdown พร้อมทรัพยากรที่ฝังอยู่.
-draft: false
 keywords:
 - how to embed images
 - convert html to markdown

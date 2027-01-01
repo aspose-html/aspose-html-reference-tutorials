@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-21
 description: PythonでSVGファイルを編集する方法。SVGの読み込み、塗りつぶし色の変更を学び、数分でPythonによるSVG操作をマスターしよう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

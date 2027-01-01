@@ -5,7 +5,6 @@ date: 2026-03-26
 description: टॉप-लेवल अवेइट का उदाहरण, जिसमें जावास्क्रिप्ट में await delay, काउंटर
   क्लास को इन्क्रीमेंट करना, और पब्लिक क्लास फ़ील्ड्स जावास्क्रिप्ट को लाइव डेमो में
   दिखाया गया है।
-draft: false
 keywords:
 - top level await example
 - await delay javascript

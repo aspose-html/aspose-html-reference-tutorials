@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-09
 description: 如何在將 HTML 轉換為 PDF 或 Markdown 時限制資源。學習匯出 PDF、從 HTML 抽取連結，以及控制資源深度。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

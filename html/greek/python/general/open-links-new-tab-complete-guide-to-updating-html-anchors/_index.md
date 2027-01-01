@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Άνοιγμα συνδέσμων σε νέα καρτέλα με Python – μάθετε πώς να προσθέσετε
   target="_blank", να αλλάξετε τον προορισμό του συνδέσμου, να χρησιμοποιήσετε επιλογέα
   attribute contains και να αποθηκεύσετε το τροποποιημένο HTML χωρίς κόπο.
-draft: false
 keywords:
 - open links new tab
 - add target blank

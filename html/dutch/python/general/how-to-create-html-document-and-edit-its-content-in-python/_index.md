@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: Leer hoe je een HTML-document maakt, een CSS-element selecteert, HTML-tekst
   wijzigt en een HTML-bestand opslaat met een eenvoudig Python‑script.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

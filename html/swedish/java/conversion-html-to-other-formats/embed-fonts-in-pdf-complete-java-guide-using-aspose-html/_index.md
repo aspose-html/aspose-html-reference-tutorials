@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Bädda in teckensnitt i PDF när du använder Aspose för att konvertera
   HTML till PDF i Java. Lär dig Java HTML‑till‑PDF‑konvertering med PDF/A‑2b‑efterlevnad
   och teckensnittsinfogning.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Parsuj plik HTML w Pythonie, wczytaj dokument HTML z pliku i utwórz dokument
   HTML z ciągu znaków przy użyciu prostego, gotowego do uruchomienia kodu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

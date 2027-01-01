@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: como habilitar streaming para conversão de HTML grande para PDF em Python,
   reduzindo o uso de memória e acelerando a geração da saída
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

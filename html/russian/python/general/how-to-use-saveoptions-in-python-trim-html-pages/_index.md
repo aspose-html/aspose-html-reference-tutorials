@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Узнайте, как использовать SaveOptions для обрезки HTML‑страниц в Python.
   Это пошаговое руководство также объясняет, как загрузить HTML‑документ и эффективно
   удалить вложенные ресурсы.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

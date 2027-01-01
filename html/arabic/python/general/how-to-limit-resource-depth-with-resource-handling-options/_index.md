@@ -4,7 +4,6 @@ category: general
 date: 2026-10-25
 description: تعلم كيفية تحديد عمق الموارد وتطبيق معالجة الموارد عند حفظ ملفات HTML
   الكبيرة باستخدام بايثون. اتبع هذا الدليل خطوة بخطوة للحصول على نتائج موثوقة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

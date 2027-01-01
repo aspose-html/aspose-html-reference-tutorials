@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Python kullanarak simgeleri nasıl indireceğinizi öğrenin. Tek bir öğreticide
   ayrıca favicon nasıl çıkarılır, HTML belgesi Python ile nasıl okunur ve ikili dosya
   Python ile nasıl yazılır konularını da ele alacağız.
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon

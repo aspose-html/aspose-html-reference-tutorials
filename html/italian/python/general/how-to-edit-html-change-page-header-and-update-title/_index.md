@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Come modificare rapidamente l'HTML trovando l'elemento per ID per cambiare
   l'intestazione della pagina, aggiornare il titolo HTML e modificare il testo HTML.
   Segui questa guida passo passo.
-draft: false
 keywords:
 - how to edit html
 - change page header

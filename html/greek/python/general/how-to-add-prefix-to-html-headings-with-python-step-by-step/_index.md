@@ -5,7 +5,6 @@ date: 2026-06-07
 description: Πώς να προσθέσετε πρόθεμα σε επικεφαλίδες HTML χρησιμοποιώντας Python.
   Μάθετε πώς να επιλέγετε πολλαπλές επικεφαλίδες, να αλλάζετε τους τίτλους HTML και
   να αποθηκεύετε το τροποποιημένο HTML αποδοτικά.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

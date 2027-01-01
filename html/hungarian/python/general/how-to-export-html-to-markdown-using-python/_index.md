@@ -5,7 +5,6 @@ date: 2026-10-09
 description: Hogyan exportáljunk HTML-t Markdown-be Python használatával. Tanulja
   meg a HTML Markdown konvertálását, a linkek Markdown-be való beillesztését, és percek
   alatt sajátítsa el a Markdown konverziót Pythonban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

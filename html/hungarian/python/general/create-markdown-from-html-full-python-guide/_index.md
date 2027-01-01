@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: Készíts markdownot HTML‑ből gyorsan. Tanuld meg, hogyan konvertálj HTML‑t
   markdownra Pythonban, exportáld a HTML‑t markdownra, és kezeld a szélsőséges eseteket.
-draft: false
 keywords:
 - create markdown from html
 - convert html to markdown

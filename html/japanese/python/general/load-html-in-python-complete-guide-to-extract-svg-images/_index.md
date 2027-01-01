@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-10
 description: PythonでHTMLを読み込み、ページからSVG画像を抽出する—ステップバイステップのコード、ヒント、エッジケースの対処方法。
-draft: false
 keywords:
 - load html python
 - extract svg images

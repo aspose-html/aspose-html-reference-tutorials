@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: Học cách tạo bảng từ dữ liệu và điền dữ liệu vào bảng từ JSON bằng Handlebars.
   Hướng dẫn từng bước để lặp lại các hàng bảng trong các bảng HTML động.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

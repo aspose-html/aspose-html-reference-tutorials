@@ -4,7 +4,6 @@ category: general
 date: 2026-08-03
 description: Python을 사용해 HTML을 Markdown으로 변환합니다. HTML에서 링크와 단락을 한 번에 효율적으로 추출하는 방법을
   배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

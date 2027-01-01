@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Hogyan lehet CSS-t lekérni Java-ban egy kis példával. Tanulja meg, hogyan
   töltsön be HTML-dokumentumot, válasszon elemet ID alapján, szerezze meg az elem
   stílusattribútumát, és kérje le a számított stílust.
-draft: false
 keywords:
 - how to get css
 - select element by id

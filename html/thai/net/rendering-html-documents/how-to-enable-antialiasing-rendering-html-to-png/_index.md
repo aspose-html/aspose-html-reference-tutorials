@@ -5,7 +5,6 @@ date: 2026-07-08
 description: เรียนรู้วิธีเปิดใช้งานการทำแอนตี้เอียลิซิ่งเมื่อคุณเรนเดอร์ HTML เป็น
   PNG ด้วย Aspose HTML คู่มือนี้ยังครอบคลุมการแปลง HTML เป็นภาพและการบันทึก HTML เป็น
   PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

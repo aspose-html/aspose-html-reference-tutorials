@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: تعلّم كيفية إنشاء ماركداون من HTML في بايثون باستخدام سكريبت بسيط من
   ثلاث خطوات. يتضمن خيارات التحويل ونصائح التصدير.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

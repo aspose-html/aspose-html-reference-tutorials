@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Otwieraj linki w nowej karcie przy użyciu Pythona – dowiedz się, jak
   dodać target='_blank', zmienić docelowy adres linku, używać selektora zawierającego
   atrybut oraz łatwo zapisywać zmodyfikowany HTML.
-draft: false
 keywords:
 - open links new tab
 - add target blank

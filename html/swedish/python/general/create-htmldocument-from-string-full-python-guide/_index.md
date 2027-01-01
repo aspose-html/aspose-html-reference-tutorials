@@ -4,7 +4,6 @@ category: general
 date: 2026-07-18
 description: Skapa HTML-dokument från en sträng i Python snabbt. Lär dig inline‑SVG
   i HTML, spara HTML‑fil i Python‑stil och undvik vanliga fallgropar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

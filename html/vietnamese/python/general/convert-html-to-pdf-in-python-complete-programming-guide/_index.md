@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Chuyển đổi HTML sang PDF trong Python bằng GroupDocs.Viewer. Tìm hiểu
   cách lưu HTML dưới dạng PDF với các tùy chọn chuyển đổi HTML sang PDF linh hoạt
   để kiểm soát chính xác.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

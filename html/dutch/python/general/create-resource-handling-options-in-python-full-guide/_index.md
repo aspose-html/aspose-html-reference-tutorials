@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Maak resource‑verwerkingsopties in Python en leer hoe je de maximale
   verwerkingsdiepte voor HTML‑parsing instelt. Volg deze stapsgewijze tutorial voor
   betrouwbaar resourcebeheer.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Cara mengubah ukuran SVG di Python dengan cepat – memuat file SVG dengan
   Python, mengedit file SVG dengan Python, dan bahkan mengubah ukuran batch file SVG
   dengan skrip kecil.
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files

@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Naučte se, jak stahovat ikony pomocí Pythonu. Také se podíváme na to,
   jak extrahovat favicon, číst HTML dokument v Pythonu a zapisovat binární soubory
   v Pythonu, vše v jednom tutoriálu.
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon

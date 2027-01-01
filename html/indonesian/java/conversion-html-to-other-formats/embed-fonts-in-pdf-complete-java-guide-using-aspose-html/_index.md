@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Sematkan font dalam PDF saat melakukan konversi Aspose HTML ke PDF di
   Java. Pelajari konversi HTML ke PDF dengan Java yang mematuhi PDF/A‑2b dan penyematan
   font.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

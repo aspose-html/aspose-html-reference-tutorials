@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Python ile HTML'yi Markdown'a dönüştürün, HTML'den bağlantıları çıkarın
   ve HTML'yi Markdown olarak kaydedin. HTML'yi adım adım nasıl dönüştüreceğinizi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

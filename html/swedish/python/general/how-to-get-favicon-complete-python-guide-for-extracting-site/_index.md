@@ -4,7 +4,6 @@ category: general
 date: 2026-06-26
 description: Lär dig hur du får favicon genom att ladda HTML från URL och extrahera
   href från länktaggar. Steg‑för‑steg Python‑kod för att snabbt hämta webbplatsikoner.
-draft: false
 keywords:
 - how to get favicon
 - load html from url

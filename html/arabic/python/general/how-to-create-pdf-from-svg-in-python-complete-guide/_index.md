@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: أنشئ ملف PDF من SVG باستخدام بايثون في دقائق. تعلّم تحويل SVG إلى PDF،
   حفظ SVG كملف PDF، واستخدام محول موثوق من SVG إلى PDF.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

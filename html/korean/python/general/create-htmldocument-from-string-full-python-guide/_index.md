@@ -4,7 +4,6 @@ category: general
 date: 2026-07-18
 description: Python에서 문자열로 HTMLDocument를 빠르게 생성하세요. HTML에서 인라인 SVG를 배우고, Python 스타일로
   HTML 파일을 저장하며, 흔히 발생하는 실수를 피하세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

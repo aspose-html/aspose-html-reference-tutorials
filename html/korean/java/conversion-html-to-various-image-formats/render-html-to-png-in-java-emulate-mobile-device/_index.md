@@ -4,7 +4,6 @@ category: general
 date: 2026-04-11
 description: 모바일 기기를 에뮬레이트하여 Java에서 HTML을 빠르게 PNG로 렌더링합니다. 뷰포트 크기 설정, 사용자 에이전트 지정,
   그리고 Aspose.HTML을 사용해 HTML을 이미지로 변환하는 방법을 배워보세요.
-draft: false
 keywords:
 - render html to png
 - convert html to image

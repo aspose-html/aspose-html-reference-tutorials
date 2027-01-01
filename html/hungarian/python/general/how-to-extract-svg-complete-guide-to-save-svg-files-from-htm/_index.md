@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Hogyan lehet SVG-t kinyerni HTML-ből és könnyedén SVG-fájlokat menteni.
   Tanulja meg, hogyan konvertálja a HTML SVG-t, töltsön le beágyazott SVG-t, és automatizálja
   a folyamatot.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

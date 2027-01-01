@@ -5,7 +5,6 @@ date: 2026-09-16
 description: HTML'yi Markdown'a dönüştürün ve kısa bir Python betiğiyle Markdown dosyasını
   kaydedin. Yerleşik dönüşüm seçeneklerini kullanarak HTML'yi Markdown olarak dışa
   aktarmayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

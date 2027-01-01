@@ -4,7 +4,6 @@ category: general
 date: 2026-08-15
 description: Tạo PDF từ HTML trong Python bằng Aspose.HTML. Học cách chuyển đổi HTML
   sang PDF, lưu HTML dưới dạng PDF và xử lý các trường hợp đặc biệt thường gặp.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

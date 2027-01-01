@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: حوّل ملفات ماركداون إلى PDF بسهولة باستخدام Java و Aspose.HTML. تعلّم
   كيفية حفظ ماركداون كملف PDF وأيضًا تحويل HTML إلى MHTML في بضع خطوات.
-draft: false
 keywords:
 - convert markdown to pdf
 - save markdown as pdf

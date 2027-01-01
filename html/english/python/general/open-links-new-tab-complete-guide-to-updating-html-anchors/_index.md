@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Open links new tab using Python – learn how to add target blank, change
   link target, use attribute contains selector, and save modified html effortlessly.
-draft: false
 keywords:
 - open links new tab
 - add target blank

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: Thay đổi nội dung phần tử trong tệp HTML bằng Python. Tìm hiểu cách tải
   tệp HTML, chỉnh sửa thẻ tiêu đề và cập nhật tiêu đề HTML một cách hiệu quả.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-02
 description: PythonでHTMLを読み込み、idで要素を取得し、ファイルからテキストを抽出する方法を学びましょう。この実践的なチュートリアルでは、BeautifulSoupを使ってHTMLファイルを読む手順を示します。
-draft: false
 keywords:
 - how to load html
 - how to get element

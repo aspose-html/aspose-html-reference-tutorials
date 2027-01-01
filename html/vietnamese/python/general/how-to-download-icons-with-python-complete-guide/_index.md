@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Học cách tải xuống biểu tượng bằng Python. Chúng tôi cũng sẽ hướng dẫn
   cách trích xuất favicon, đọc tài liệu HTML bằng Python và ghi tệp nhị phân bằng
   Python trong một bài học duy nhất.
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon

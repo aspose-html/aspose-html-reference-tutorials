@@ -5,7 +5,6 @@ date: 2026-06-07
 description: HTML konvertálása PDF-be a Java ExecutorService használatával. Tanulja
   meg, hogyan lehet kötegelt módon HTML-fájlokat konvertálni, HTML-dokumentumot PDF-be
   menteni, és az ExecutorService-t elegánsan leállítani.
-draft: false
 keywords:
 - convert html to pdf
 - save html document as pdf

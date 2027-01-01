@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Hướng dẫn html sang pdf, chỉ cách lưu html thành pdf, chuyển đổi html
   sang pdf và xuất html ra pdf với các tùy chọn xử lý tài nguyên.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

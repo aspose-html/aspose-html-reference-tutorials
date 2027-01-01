@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-12
 description: 学习如何使用 Handlebars 从数据生成表格并从 JSON 填充表格。一步步指南，教你在动态 HTML 表格中重复表格行。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

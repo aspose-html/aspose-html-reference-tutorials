@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: Learn how to create html document, select element css, modify html text
   and save html file using a simple Python script.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

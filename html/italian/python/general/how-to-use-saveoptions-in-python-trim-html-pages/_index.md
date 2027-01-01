@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Scopri come usare SaveOptions per ridurre le pagine HTML in Python. Questa
   guida passo passo spiega anche come caricare un documento HTML e rimuovere in modo
   efficiente le risorse nidificate.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

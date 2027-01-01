@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Tanulja meg, hogyan lehet elemet lekérni azonosító alapján, megváltoztatni
   a HTML háttérszínét, HTML szöveget olvasni és HTML attribútumot beállítani Python
   használatával. Lépésről‑lépésre útmutató.
-draft: false
 keywords:
 - get element by id
 - change background colour html

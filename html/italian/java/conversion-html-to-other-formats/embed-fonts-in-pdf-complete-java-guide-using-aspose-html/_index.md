@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Incorpora i caratteri nel PDF durante la conversione di Aspose da HTML
   a PDF in Java. Scopri la conversione da HTML a PDF in Java con conformità PDF/A‑2b
   e incorporamento dei caratteri.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

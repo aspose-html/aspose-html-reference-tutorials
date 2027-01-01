@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: แปลง HTML เป็น Markdown ด้วย Python ดึงลิงก์จาก HTML และบันทึก HTML เป็น
   Markdown เรียนรู้วิธีแปลง HTML ทีละขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

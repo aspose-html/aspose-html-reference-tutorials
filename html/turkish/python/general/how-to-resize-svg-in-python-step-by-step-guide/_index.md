@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Python'da SVG'yi hızlıca yeniden boyutlandırma – SVG dosyasını Python
   ile yükleme, SVG dosyasını Python ile düzenleme ve hatta küçük bir script ile SVG
   dosyalarını toplu olarak yeniden boyutlandırma.
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: Python에서 HTML 문서를 빠르게 읽어보세요. Python으로 HTML 파일을 파싱하는 방법, 웹사이트에서 HTML을
   가져오는 방법, 그리고 실행 가능한 예제와 함께 Python에서 HTML을 로드하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-18
 description: Szybko utwórz HTMLDocument z łańcucha znaków w Pythonie. Poznaj wbudowane
   SVG w HTML, zapisz plik HTML w stylu Pythona i unikaj typowych pułapek.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

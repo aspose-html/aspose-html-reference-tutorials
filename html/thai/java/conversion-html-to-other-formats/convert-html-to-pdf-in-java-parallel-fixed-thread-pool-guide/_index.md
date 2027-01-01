@@ -4,7 +4,6 @@ category: general
 date: 2026-10-25
 description: เรียนรู้วิธีแปลง html เป็น pdf java โดยใช้ fixed thread pool คู่มือนี้แสดงโค้ดขั้นตอนต่อขั้นตอนเพื่อสร้าง
   PDF จาก HTML ประมวลผลไฟล์แบบขนาน และเพิ่มประสิทธิภาพด้วย Aspose.HTML.
-draft: false
 keywords:
 - html to pdf java
 - fixed thread pool java

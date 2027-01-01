@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Tạo các tùy chọn xử lý tài nguyên trong Python và học cách đặt độ sâu
   xử lý tối đa cho việc phân tích HTML. Hãy làm theo hướng dẫn từng bước này để quản
   lý tài nguyên một cách đáng tin cậy.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

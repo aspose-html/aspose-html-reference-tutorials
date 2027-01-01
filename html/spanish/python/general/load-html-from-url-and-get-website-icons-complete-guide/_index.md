@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Carga HTML desde una URL para obtener rápidamente los íconos del sitio
   web. Aprende cómo extraer favicons, obtener las URLs de los favicons del sitio y
   manejar casos especiales en Python.
-draft: false
 keywords:
 - load html from url
 - get website icons

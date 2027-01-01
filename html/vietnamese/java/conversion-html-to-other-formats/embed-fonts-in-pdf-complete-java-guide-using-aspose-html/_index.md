@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Nhúng phông chữ vào PDF khi thực hiện chuyển đổi HTML sang PDF bằng Aspose
   trong Java. Tìm hiểu cách chuyển đổi HTML sang PDF bằng Java với tuân thủ PDF/A‑2b
   và nhúng phông chữ.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

@@ -5,7 +5,6 @@ date: 2026-08-09
 description: اقرأ مستند HTML في بايثون بسرعة. تعلم كيفية تحليل ملف HTML باستخدام بايثون،
   وجلب HTML من موقع ويب باستخدام بايثون، وكيفية تحميل HTML في بايثون مع أمثلة جاهزة
   للتنفيذ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

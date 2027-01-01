@@ -4,7 +4,6 @@ category: general
 date: 2026-06-04
 description: Dapatkan teks dari EPUB dengan cepat dan pelajari cara membaca file EPUB,
   mengonversi EPUB ke teks, serta mengekstrak bab menggunakan Python.
-draft: false
 keywords:
 - get text from epub
 - convert epub to text

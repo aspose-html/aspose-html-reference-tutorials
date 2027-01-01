@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-22
 description: シンプルな3ステップのスクリプトで、Pythonを使ってHTMLからMarkdownを作成する方法を学びましょう。変換オプションやエクスポートのコツも含まれています。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

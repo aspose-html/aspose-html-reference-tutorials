@@ -5,7 +5,6 @@ date: 2026-10-12
 description: HTML'yi hızlıca markdown'a dönüştürün ve markdown'da resim eklemeyi öğrenin.
   Bu rehber, tam kodla birlikte Python kullanarak HTML'den markdown'a dönüşümü adım
   adım anlatıyor.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: embed fonts in pdf while performing aspose convert html to pdf in Java.
   Learn java html to pdf conversion with PDF/A‑2b compliance and font embedding.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

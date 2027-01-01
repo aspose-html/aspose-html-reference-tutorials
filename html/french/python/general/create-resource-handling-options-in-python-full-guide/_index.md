@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Créez des options de gestion des ressources en Python et apprenez à définir
   la profondeur maximale de traitement pour l’analyse HTML. Suivez ce tutoriel étape
   par étape pour une gestion fiable des ressources.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

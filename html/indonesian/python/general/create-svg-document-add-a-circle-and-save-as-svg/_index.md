@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: Pelajari cara membuat dokumen SVG, menambahkan lingkaran, dan menyimpan
   file SVG dengan cepat. Ekspor grafik sebagai SVG dengan beberapa baris kode Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

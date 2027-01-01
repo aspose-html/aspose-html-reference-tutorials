@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Μάθετε πώς να κατεβάζετε εικονίδια με την Python. Θα καλύψουμε επίσης
   πώς να εξάγετε το favicon, να διαβάζετε έγγραφο HTML με Python και να γράφετε δυαδικό
   αρχείο με Python σε ένα ενιαίο σεμινάριο.
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon

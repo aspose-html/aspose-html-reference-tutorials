@@ -4,7 +4,6 @@ category: general
 date: 2026-04-01
 description: احفظ HTML إلى ملف ZIP في C# بسرعة – وتعلم أيضًا تحويل HTML إلى صورة على
   لينكس، حفظ HTML كملف ZIP، وحفظ المستند في الذاكرة في دليل واحد.
-draft: false
 keywords:
 - save html to zip
 - render html to image

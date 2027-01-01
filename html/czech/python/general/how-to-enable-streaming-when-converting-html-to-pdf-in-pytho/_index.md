@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: jak povolit streamování pro konverzi velkého HTML do PDF v Pythonu, snížením
   využití paměti a zrychlením generování výstupu
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

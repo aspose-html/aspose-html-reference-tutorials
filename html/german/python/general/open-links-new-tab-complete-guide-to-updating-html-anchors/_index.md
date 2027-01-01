@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Öffne Links in neuem Tab mit Python – lerne, wie man target="_blank"
   hinzufügt, das Linkziel ändert, den Attribut‑Enthält‑Selektor verwendet und das
   modifizierte HTML mühelos speichert.
-draft: false
 keywords:
 - open links new tab
 - add target blank

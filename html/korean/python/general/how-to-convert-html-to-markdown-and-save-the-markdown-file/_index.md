@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: HTML을 Markdown으로 변환하고 짧은 Python 스크립트로 Markdown 파일을 저장합니다. 내장 변환 옵션을 사용하여
   HTML을 Markdown으로 내보내는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

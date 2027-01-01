@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Разберите HTML‑файл в Python, загрузите HTML‑документ из файла и создайте
   HTML‑документ из строки с простым, готовым к запуску кодом.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

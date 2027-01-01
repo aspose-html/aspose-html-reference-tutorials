@@ -4,7 +4,6 @@ category: general
 date: 2026-08-06
 description: تحويل HTML إلى PDF في بايثون مع مثال كامل. تعلم كيفية إنشاء PDF من HTML،
   حفظ HTML كملف PDF، ومعالجة الحالات الخاصة الشائعة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

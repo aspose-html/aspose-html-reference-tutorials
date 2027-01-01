@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: أنشئ مستند SVG بسرعة باستخدام بايثون. تعلّم كيفية حفظ ملف SVG، وإنشاء
   صورة SVG أساسية، وتصدير SVG من الشيفرة في بضع سطور فقط.
-draft: false
 keywords:
 - create svg document
 - save svg file

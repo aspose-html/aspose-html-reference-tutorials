@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Создайте PNG из HTML с помощью Aspose.HTML в .NET. Узнайте, как рендерить
   HTML в PNG, конвертировать HTML в изображение, и освоить рендеринг HTML в PNG с
   полным кодом.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

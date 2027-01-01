@@ -5,7 +5,6 @@ date: 2026-09-26
 description: HTML PDF-re konvertálása C#-ban teljes példával. Tanulja meg, hogyan
   mentse el a HTML-t PDF-ként, hogyan hozzon létre PDF-et HTML-ből C#-ban, és hogyan
   generáljon PDF-et HTML-fájlból.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Carregue um arquivo HTML em Python com um limite máximo de profundidade
   para analisar eficientemente arquivos HTML grandes. Guia passo a passo usando ResourceHandlingOptions
   e análise em streaming.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

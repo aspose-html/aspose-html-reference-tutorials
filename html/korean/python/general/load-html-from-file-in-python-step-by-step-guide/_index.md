@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Python에서 파일로부터 HTML을 빠르게 로드하세요. Python을 사용해 HTML 파일을 읽는 방법, URL에서 HTML을
   로드하는 방법, 문자열에서 htmldocument를 생성하는 방법을 한 번에 배울 수 있는 튜토리얼입니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

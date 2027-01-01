@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Tải tệp HTML bằng Python với giới hạn độ sâu tối đa để phân tích hiệu
   quả tệp HTML lớn. Hướng dẫn từng bước sử dụng ResourceHandlingOptions và phân tích
   luồng.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

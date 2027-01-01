@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: How to add prefix to HTML headings using Python. Learn to select multiple
   headings, change HTML titles, and save modified HTML efficiently.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

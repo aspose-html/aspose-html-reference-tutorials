@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Python ile SVG'yi hızlıca düzenleyin. SVG belgesini Python’da nasıl yükleyeceğinizi,
   SVG dolgusunu programlı olarak nasıl değiştireceğinizi ve sadece birkaç satırda
   SVG dolgu özelliğini nasıl ayarlayacağınızı öğrenin.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically

@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: เรียนรู้วิธีดึงองค์ประกอบด้วย id, เปลี่ยนสีพื้นหลังของ HTML, อ่านข้อความ
   HTML และตั้งค่าแอตทริบิวต์ของ HTML ด้วย Python. คู่มือทีละขั้นตอน.
-draft: false
 keywords:
 - get element by id
 - change background colour html

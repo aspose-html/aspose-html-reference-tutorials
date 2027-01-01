@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Läs in HTML från fil i Python snabbt. Lär dig hur du läser en HTML-fil
   med Python, laddar HTML från en URL och skapar ett HTML-dokument från en sträng
   i en enda handledning.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

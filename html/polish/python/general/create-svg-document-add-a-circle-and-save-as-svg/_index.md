@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: Dowiedz się, jak stworzyć dokument SVG, dodać koło i szybko zapisać plik
   SVG. Eksportuj grafikę jako SVG za pomocą kilku linijek kodu w Pythonie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

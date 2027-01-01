@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-07
 description: Pythonを使ってHTMLの見出しにプレフィックスを追加する方法。複数の見出しを選択し、HTMLタイトルを変更し、変更したHTMLを効率的に保存する方法を学びます。
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

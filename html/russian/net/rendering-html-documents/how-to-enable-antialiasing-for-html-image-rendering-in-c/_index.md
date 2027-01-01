@@ -5,7 +5,6 @@ date: 2026-09-10
 description: Как включить сглаживание при рендеринге HTML‑изображений в C#. Узнайте,
   как добиться высококачественного рендеринга изображений с Aspose.HTML и преобразовать
   HTML в изображение за несколько шагов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Μάθετε πώς να ενεργοποιήσετε το Clear Type στο .NET και τη λειτουργία
   εξομάλυνσης για πιο ευκρινές κείμενο και πιο ομαλή γραφική απεικόνιση. Ακολουθήστε
   αυτόν τον οδηγό βήμα‑βήμα με πλήρη κώδικα.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

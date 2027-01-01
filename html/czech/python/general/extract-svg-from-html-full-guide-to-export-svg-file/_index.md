@@ -5,7 +5,6 @@ date: 2026-06-04
 description: Extrahujte SVG z HTML a exportujte soubor SVG s vlastními možnostmi uložení
   SVG, přičemž zachováte externí CSS beze změny. Postupujte podle tohoto krok‑za‑krokem
   tutoriálu.
-draft: false
 keywords:
 - extract svg from html
 - export svg file

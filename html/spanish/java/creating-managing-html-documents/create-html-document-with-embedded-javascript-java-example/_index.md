@@ -5,7 +5,6 @@ date: 2026-06-03
 description: Crear un documento HTML en Java e incrustar JavaScript para incrementar
   un contador. Aprender un ejemplo de motor de scripts, obtener innerHTML de un elemento
   y más.
-draft: false
 keywords:
 - create html document
 - embed javascript html

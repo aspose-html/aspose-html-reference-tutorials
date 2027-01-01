@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Rychle čtěte HTML dokument v Pythonu. Naučte se, jak parsovat HTML soubor
   v Pythonu, jak stáhnout HTML z webu v Pythonu a jak načíst HTML v Pythonu s připravenými
   spustitelnými příklady.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

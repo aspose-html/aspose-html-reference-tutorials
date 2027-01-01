@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Tanulja meg, hogyan engedélyezheti az antialiasingot, amikor az Aspose
   HTML segítségével HTML-t renderel PNG-be. Ez az útmutató azt is lefedi, hogyan konvertálhatja
   a HTML-t képpé, és hogyan mentheti a HTML-t PNG formátumban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

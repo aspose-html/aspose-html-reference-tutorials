@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: HTML을 빠르게 마크다운으로 변환하고 마크다운에 이미지를 삽입하는 방법을 배워보세요. 이 가이드는 전체 코드를 포함한 파이썬을
   이용한 HTML‑마크다운 변환 과정을 단계별로 안내합니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

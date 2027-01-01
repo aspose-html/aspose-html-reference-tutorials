@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: تعلم كيفية تحويل SVG إلى صورة نقطية في بايثون وتحويل SVG إلى PNG باستخدام
   سكريبت بسيط مع CairoSVG. احفظ SVG كـ PNG في ثوانٍ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

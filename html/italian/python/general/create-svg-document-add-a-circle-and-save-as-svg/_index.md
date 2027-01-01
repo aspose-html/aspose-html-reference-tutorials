@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: Impara a creare un documento SVG, aggiungere un cerchio e salvare rapidamente
   il file SVG. Esporta il grafico come SVG con poche righe di codice Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

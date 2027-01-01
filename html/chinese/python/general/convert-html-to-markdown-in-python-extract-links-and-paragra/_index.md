@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: 使用 Python 将 HTML 转换为 Markdown，提取 HTML 中的链接并将 HTML 保存为 Markdown。学习一步一步的
   HTML 转换方法。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

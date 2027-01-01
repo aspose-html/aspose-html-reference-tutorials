@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Tải HTML từ URL để nhanh chóng lấy biểu tượng trang web. Tìm hiểu cách
   trích xuất favicon, lấy URL favicon của trang web và xử lý các trường hợp đặc biệt
   trong Python.
-draft: false
 keywords:
 - load html from url
 - get website icons

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Learn to convert HTML to markdown quickly, export HTML as markdown and
   keep images intact with a simple Python script.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

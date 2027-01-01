@@ -4,7 +4,6 @@ category: general
 date: 2026-10-09
 description: كيفية تصدير HTML إلى Markdown باستخدام بايثون. تعلم تحويل HTML إلى Markdown،
   تضمين الروابط في Markdown، وإتقان تحويل Markdown باستخدام بايثون في دقائق.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

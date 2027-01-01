@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Μετατρέψτε το HTML σε PDF γρήγορα με την Python. Μάθετε πώς να μετατρέπετε
   το HTML, να περιορίζετε το βάθος εμφώλευσης και να αποτρέπετε άπειρους βρόχους σε
   αυτό το βήμα‑βήμα tutorial.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: Lär dig hur du skapar ett HTML‑dokument, väljer ett CSS‑element, modifierar
   HTML‑text och sparar HTML‑filen med ett enkelt Python‑skript.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

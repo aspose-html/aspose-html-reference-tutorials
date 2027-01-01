@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: แปลง HTML เป็น Markdown และบันทึกไฟล์ Markdown ด้วยสคริปต์ Python สั้น
   ๆ เรียนรู้วิธีส่งออก HTML เป็น Markdown ด้วยตัวเลือกการแปลงในตัว
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

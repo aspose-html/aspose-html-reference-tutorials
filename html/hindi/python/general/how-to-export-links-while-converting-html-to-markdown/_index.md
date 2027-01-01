@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: HTML से लिंक निर्यात करने और उन्हें पैराग्राफ सहित एक मार्कडाउन फ़ाइल
   में बदलने का तरीका। HTML से मार्कडाउन रूपांतरण के लिए चरण‑दर‑चरण मार्गदर्शिका।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: 在 Python 中快速加载 HTML 文件。学习如何使用 Python 读取 HTML 文件、从 URL 加载 HTML，以及在单个教程中从字符串创建
   HTML 文档。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Python’da HTML belgesini hızlıca okuyun. Python ile HTML dosyasını nasıl
   ayrıştıracağınızı, web sitesinden HTML’yi nasıl çekeceğinizi ve çalıştırmaya hazır
   örneklerle Python’da HTML’yi nasıl yükleyeceğinizi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

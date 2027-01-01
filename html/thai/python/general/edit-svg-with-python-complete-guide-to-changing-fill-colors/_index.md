@@ -4,7 +4,6 @@ category: general
 date: 2026-06-26
 description: แก้ไข SVG ด้วย Python อย่างรวดเร็ว เรียนรู้วิธีโหลดเอกสาร SVG ด้วย Python,
   เปลี่ยนสีเติมของ SVG อย่างโปรแกรมเมติก และตั้งค่าแอตทริบิวต์ fill ของ SVG เพียงไม่กี่บรรทัด.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically

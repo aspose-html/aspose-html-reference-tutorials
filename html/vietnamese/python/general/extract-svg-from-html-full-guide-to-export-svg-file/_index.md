@@ -4,7 +4,6 @@ category: general
 date: 2026-06-04
 description: Trích xuất SVG từ HTML và xuất tệp SVG với các tùy chọn lưu SVG tùy chỉnh,
   giữ nguyên CSS bên ngoài. Thực hiện theo hướng dẫn từng bước này.
-draft: false
 keywords:
 - extract svg from html
 - export svg file

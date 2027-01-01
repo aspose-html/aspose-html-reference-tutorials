@@ -4,7 +4,6 @@ category: general
 date: 2026-09-29
 description: Skapa resurshanteringsalternativ för att effektivt ladda stora HTML‑sidfiler
   samtidigt som du kontrollerar djup och minnesanvändning.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Jak upravovat SVG soubory pomocí Pythonu. Naučte se načíst SVG, změnit
   barvu výplně SVG a ovládněte manipulaci s SVG v Pythonu během několika minut.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

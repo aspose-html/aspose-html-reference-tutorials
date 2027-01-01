@@ -5,7 +5,6 @@ date: 2026-07-21
 description: HTML'den SVG'yi nasıl çıkarıp SVG dosyalarını zahmetsizce kaydedebilirsiniz.
   HTML SVG'yi dönüştürmeyi, satır içi SVG'yi indirmeyi ve süreci otomatikleştirmeyi
   öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

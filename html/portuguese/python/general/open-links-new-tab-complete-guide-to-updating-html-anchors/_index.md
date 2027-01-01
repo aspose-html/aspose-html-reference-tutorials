@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Abrir links em nova aba usando Python – aprenda como adicionar target="_blank",
   mudar o alvo do link, usar seletor de atributo contém e salvar o HTML modificado
   sem esforço.
-draft: false
 keywords:
 - open links new tab
 - add target blank

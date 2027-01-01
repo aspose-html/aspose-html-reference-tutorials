@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: Python'da kaynakları sınırlayarak ve büyük HTML sayfalarını verimli bir
   şekilde ayrıştırarak HTML nasıl yüklenir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

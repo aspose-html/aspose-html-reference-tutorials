@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: Jak omezit zdroje při převodu HTML na PDF nebo Markdown. Naučte se exportovat
   PDF, extrahovat odkazy z HTML a řídit hloubku zdrojů.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

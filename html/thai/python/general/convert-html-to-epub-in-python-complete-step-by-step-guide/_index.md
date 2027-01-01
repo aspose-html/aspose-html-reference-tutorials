@@ -4,7 +4,6 @@ category: general
 date: 2026-07-18
 description: แปลง HTML เป็น EPUB ด้วย Python อย่างรวดเร็ว เรียนรู้วิธีโหลดไฟล์ HTML
   ใน Python และแปลง HTML เป็น MHTML ด้วยไลบรารีง่าย ๆ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

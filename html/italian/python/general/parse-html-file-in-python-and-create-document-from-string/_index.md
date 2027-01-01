@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Analizza un file HTML in Python, carica il documento HTML da un file
   e crea un documento HTML da una stringa con codice semplice e pronto all'uso.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

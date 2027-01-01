@@ -5,7 +5,6 @@ date: 2026-10-15
 description: Scopri come creare opzioni di gestione delle risorse e come impostare
   la profondità massima di gestione per il salvataggio di Markdown in Python. Segui
   una guida passo passo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

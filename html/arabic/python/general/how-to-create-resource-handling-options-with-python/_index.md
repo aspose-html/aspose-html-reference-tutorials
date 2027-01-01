@@ -4,7 +4,6 @@ category: general
 date: 2026-10-15
 description: تعلم كيفية إنشاء خيارات معالجة الموارد وكيفية ضبط الحد الأقصى لعمق المعالجة
   لحفظ Markdown في بايثون. اتبع دليلًا خطوة بخطوة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

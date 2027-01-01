@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Naučte se, jak získat prvek podle ID, změnit barvu pozadí v HTML, přečíst
   text v HTML a nastavit atribut HTML pomocí Pythonu. Krok za krokem tutoriál.
-draft: false
 keywords:
 - get element by id
 - change background colour html

@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Hozzon létre erőforrás‑kezelési beállításokat Pythonban, és tanulja meg,
   hogyan állíthatja be a maximális kezelési mélységet a HTML‑elemzéshez. Kövesse ezt
   a lépésről‑lépésre útmutatót a megbízható erőforrás‑kezeléshez.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

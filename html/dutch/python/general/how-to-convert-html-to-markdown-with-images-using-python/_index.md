@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Leer HTML snel naar markdown converteren, exporteer HTML als markdown
   en behoud afbeeldingen ongewijzigd met een eenvoudig Python‑script.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

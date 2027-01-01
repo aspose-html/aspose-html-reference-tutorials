@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: Schriften in PDF einbetten, während Aspose HTML nach PDF in Java konvertiert.
   Lernen Sie die Java‑HTML‑zu‑PDF‑Konvertierung mit PDF/A‑2b‑Konformität und Schrifteinbettung.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Comment limiter les ressources lors de la conversion de HTML en PDF ou
   Markdown. Apprenez à exporter en PDF, extraire les liens du HTML et contrôler la
   profondeur des ressources.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

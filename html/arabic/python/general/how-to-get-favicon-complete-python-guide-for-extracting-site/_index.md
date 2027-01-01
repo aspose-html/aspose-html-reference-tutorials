@@ -4,7 +4,6 @@ category: general
 date: 2026-06-26
 description: تعلم كيفية الحصول على أيقونة الموقع (favicon) بتحميل HTML من عنوان URL
   واستخراج href من وسوم الرابط. كود بايثون خطوة بخطوة للحصول على أيقونات المواقع بسرعة.
-draft: false
 keywords:
 - how to get favicon
 - load html from url

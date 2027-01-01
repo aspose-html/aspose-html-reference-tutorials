@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: HTML से SVG निकालें और आसानी से SVG फ़ाइलें सहेजें। HTML SVG को बदलना,
   इनलाइन SVG डाउनलोड करना और प्रक्रिया को स्वचालित करना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

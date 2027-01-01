@@ -4,7 +4,6 @@ category: general
 date: 2026-09-29
 description: संसाधन प्रबंधन विकल्प बनाएं ताकि बड़े HTML पेज फ़ाइलों को कुशलतापूर्वक
   लोड किया जा सके, साथ ही गहराई और मेमोरी उपयोग को नियंत्रित किया जा सके।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

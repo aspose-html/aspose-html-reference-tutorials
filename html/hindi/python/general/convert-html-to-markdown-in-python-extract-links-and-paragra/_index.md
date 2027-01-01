@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Python के साथ HTML को Markdown में बदलें, HTML से लिंक निकालें और HTML
   को Markdown के रूप में सहेजें। चरण‑दर‑चरण HTML को कैसे बदलें, सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

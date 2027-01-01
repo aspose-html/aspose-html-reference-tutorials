@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: Pelajari cara membuat dokumen HTML, memilih elemen CSS, memodifikasi
   teks HTML, dan menyimpan file HTML menggunakan skrip Python sederhana.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

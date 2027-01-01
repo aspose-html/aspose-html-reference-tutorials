@@ -4,7 +4,6 @@ category: general
 date: 2026-08-06
 description: Convertir HTML a PDF en Python con un ejemplo completo. Aprende a generar
   PDF a partir de HTML, guardar HTML como PDF y manejar casos límite comunes.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

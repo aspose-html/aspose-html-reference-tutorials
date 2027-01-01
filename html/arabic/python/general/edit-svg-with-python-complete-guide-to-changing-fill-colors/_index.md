@@ -4,7 +4,6 @@ category: general
 date: 2026-06-26
 description: تحرير SVG باستخدام بايثون بسرعة. تعلّم كيفية تحميل مستند SVG في بايثون،
   وتغيير تعبئة SVG برمجيًا وتعيين خاصية تعبئة SVG في بضع سطور فقط.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically

@@ -5,7 +5,6 @@ date: 2026-09-07
 description: GitLab markdown lezzetini kullanarak HTML'yi Markdown'a dönüştürün. GitLab
   markdown özelliklerini etkinleştirmek ve bir HTML dosyasını Python'da dönüştürmek
   için bu kılavuzu izleyin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

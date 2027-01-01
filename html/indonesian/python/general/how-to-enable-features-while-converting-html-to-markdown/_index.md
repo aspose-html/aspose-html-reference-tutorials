@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Cara mengaktifkan fitur saat mengonversi HTML ke Markdown menggunakan
   Python. Pelajari cara mengonversi dokumen HTML dan menyimpan HTML sebagai Markdown
   dengan kontrol fitur yang tepat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-06-07
 description: Tạo markdown từ HTML nhanh chóng với Python. Tìm hiểu cách chuyển đổi
   HTML sang markdown, xử lý các trường hợp đặc biệt và tự động hoá quy trình HTML
   sang markdown bằng Python.
-draft: false
 keywords:
 - create markdown from html
 - convert html to markdown

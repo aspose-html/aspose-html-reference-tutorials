@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Simpan HTML ke ZIP menggunakan Aspose.HTML dan handler sumber daya khusus.
   Pelajari cara mengonversi HTML ke ZIP, menyimpan HTML sebagai ZIP, dan membuat ZIP
   dari HTML dalam beberapa langkah.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

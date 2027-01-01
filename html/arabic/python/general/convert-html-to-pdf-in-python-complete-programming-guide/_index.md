@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: تحويل HTML إلى PDF في بايثون باستخدام GroupDocs.Viewer. تعلّم كيفية حفظ
   HTML كملف PDF مع خيارات مرنة من HTML إلى PDF للتحكم الدقيق.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-06-03
 description: Konvertálja a markdownot PDF-re Java-val. Tanulja meg, hogyan generálhat
   PDF-et markdownból egy egyszerű könyvtárral, és percek alatt hozhat létre PDF-et
   markdown fájlból.
-draft: false
 keywords:
 - convert markdown to pdf
 - generate pdf from markdown

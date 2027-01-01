@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Создавайте PDF из HTML в Python, используя потоки в памяти. Овладейте
   конвертацией HTML в PDF на Python, обработкой HTML‑байтов в PDF и быстрой генерацией
   PDF из HTML.
-draft: false
 keywords:
 - create pdf from html
 - html to pdf python

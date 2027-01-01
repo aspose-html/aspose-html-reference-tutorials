@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Πώς να εξάγετε SVG από HTML και να αποθηκεύετε αρχεία SVG χωρίς κόπο.
   Μάθετε πώς να μετατρέπετε HTML SVG, να κατεβάζετε ενσωματωμένο SVG και να αυτοματοποιείτε
   τη διαδικασία.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

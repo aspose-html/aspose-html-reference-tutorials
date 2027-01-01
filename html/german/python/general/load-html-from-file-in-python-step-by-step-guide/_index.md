@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Lade HTML schnell aus einer Datei in Python. Erfahre, wie man eine HTML-Datei
   mit Python liest, HTML von einer URL lädt und ein HTML‑Dokument aus einem String
   erstellt – alles in einem einzigen Tutorial.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

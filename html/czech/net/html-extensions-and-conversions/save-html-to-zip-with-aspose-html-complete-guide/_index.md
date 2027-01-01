@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Uložte HTML do ZIP pomocí Aspose.HTML a vlastního správce zdrojů. Naučte
   se, jak převést HTML do ZIP, uložit HTML jako ZIP a vytvořit ZIP z HTML během několika
   kroků.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

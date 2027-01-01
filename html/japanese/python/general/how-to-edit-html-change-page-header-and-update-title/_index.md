@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-10
 description: 要素を ID で検索してページヘッダーを変更し、HTML のタイトルを更新し、テキストを変更することで、HTML を素早く編集する方法です。ステップバイステップのガイドに従ってください。
-draft: false
 keywords:
 - how to edit html
 - change page header

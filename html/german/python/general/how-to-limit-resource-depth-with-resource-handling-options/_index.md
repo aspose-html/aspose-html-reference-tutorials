@@ -5,7 +5,6 @@ date: 2026-10-25
 description: Erfahren Sie, wie Sie die Ressourcentiefe begrenzen und die Ressourcenverwaltung
   beim Speichern großer HTML‑Dateien mit Python anwenden. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung
   für zuverlässige Ergebnisse.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

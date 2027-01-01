@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Převod HTML na Markdown pomocí Pythonu. Naučte se workflow v příkazovém
   řádku pro převod webové stránky na Markdown a automatizaci dokumentace.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-24
 description: Hozzon létre memóriában tárolt HTML dokumentumot, és konvertálja az HTML-t
   stream-mé Aspose.HTML segítségével C#-ban. Lépésről‑lépésre kód és magyarázat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

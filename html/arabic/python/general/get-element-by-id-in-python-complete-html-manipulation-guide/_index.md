@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: تعلم كيفية الحصول على عنصر بواسطة المعرف، تغيير لون خلفية HTML، قراءة
   نص HTML وتعيين سمة HTML باستخدام بايثون. دليل خطوة بخطوة.
-draft: false
 keywords:
 - get element by id
 - change background colour html

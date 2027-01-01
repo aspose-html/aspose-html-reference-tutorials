@@ -5,7 +5,6 @@ date: 2026-10-15
 description: Apprenez à créer des options de gestion des ressources et à définir la
   profondeur maximale de traitement pour l’enregistrement Markdown en Python. Suivez
   un guide étape par étape.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

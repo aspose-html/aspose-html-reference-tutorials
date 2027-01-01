@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: Узнайте, как парсить HTML в Python, загружать HTML‑документ, использовать
   CSS‑селекторы и быстро извлекать гиперссылки из HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

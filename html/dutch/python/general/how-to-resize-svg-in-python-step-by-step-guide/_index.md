@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Hoe je SVG snel kunt verkleinen in Python – SVG‑bestand laden met Python,
   SVG‑bestand bewerken met Python, en zelfs batch‑gewijs SVG‑bestanden verkleinen
   met een klein script.
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files

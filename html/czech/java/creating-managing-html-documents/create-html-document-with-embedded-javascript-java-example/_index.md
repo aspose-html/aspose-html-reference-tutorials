@@ -4,7 +4,6 @@ category: general
 date: 2026-06-03
 description: Vytvořte HTML dokument v Javě a vložte JavaScript pro inkrementaci čítače.
   Naučte se příklad skriptového enginu, získejte innerHTML elementu a další.
-draft: false
 keywords:
 - create html document
 - embed javascript html

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Μάθημα html σε pdf που δείχνει πώς να αποθηκεύσετε html ως pdf, να μετατρέψετε
   html σε pdf και να εξάγετε html σε pdf με επιλογές διαχείρισης πόρων.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

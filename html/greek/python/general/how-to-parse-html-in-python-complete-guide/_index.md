@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: Πώς να αναλύσετε HTML σε Python γρήγορα—φορτώστε το αρχείο HTML, χρησιμοποιήστε
   CSS selector και εξάγετε τα χαρακτηριστικά href με ένα παράδειγμα XPath contains.
-draft: false
 keywords:
 - how to parse html
 - get href attribute

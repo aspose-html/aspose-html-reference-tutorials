@@ -5,7 +5,6 @@ date: 2026-10-25
 description: Tìm hiểu cách giới hạn độ sâu tài nguyên và áp dụng xử lý tài nguyên
   khi lưu các tệp HTML lớn bằng Python. Hãy làm theo hướng dẫn từng bước này để có
   kết quả đáng tin cậy.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

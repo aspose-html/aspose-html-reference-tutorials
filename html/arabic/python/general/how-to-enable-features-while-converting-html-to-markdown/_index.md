@@ -4,7 +4,6 @@ category: general
 date: 2026-09-19
 description: كيفية تفعيل الميزات أثناء تحويل HTML إلى Markdown باستخدام بايثون. تعلم
   تحويل مستند HTML وحفظه كـ Markdown مع تحكم دقيق في الميزات.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-15
 description: Tìm hiểu cách tạo các tùy chọn xử lý tài nguyên và cách đặt độ sâu xử
   lý tối đa cho việc lưu Markdown trong Python. Thực hiện theo hướng dẫn từng bước.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

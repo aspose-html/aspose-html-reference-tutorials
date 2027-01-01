@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Buat opsi penanganan sumber daya di Python dan pelajari cara mengatur
   kedalaman penanganan maksimum untuk parsing HTML. Ikuti tutorial langkah demi langkah
   ini untuk manajemen sumber daya yang andal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

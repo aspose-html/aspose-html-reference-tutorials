@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: วิธีการแยกวิเคราะห์ HTML ด้วย Python อย่างรวดเร็ว—โหลดไฟล์ HTML, ใช้
   CSS selector, และดึงค่าแอตทริบิวต์ href ด้วยตัวอย่าง XPath ที่ใช้ contains.
-draft: false
 keywords:
 - how to parse html
 - get href attribute

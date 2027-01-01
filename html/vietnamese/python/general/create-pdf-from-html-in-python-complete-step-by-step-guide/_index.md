@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Tạo PDF từ HTML trong Python bằng các luồng bộ nhớ trong. Thành thạo
   chuyển đổi HTML sang PDF trong Python, xử lý byte HTML thành PDF, và tạo PDF từ
   HTML nhanh chóng.
-draft: false
 keywords:
 - create pdf from html
 - html to pdf python

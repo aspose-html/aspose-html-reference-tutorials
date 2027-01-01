@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: บันทึก HTML เป็น ZIP ด้วย Aspose.HTML และตัวจัดการทรัพยากรแบบกำหนดเอง
   เรียนรู้วิธีแปลง HTML เป็น ZIP, บันทึก HTML เป็น ZIP, และสร้าง ZIP จาก HTMLในไม่กี่ขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

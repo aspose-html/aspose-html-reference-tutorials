@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Learn how to create markdown from HTML in Python with a simple three‑step
   script. Includes conversion options and export tips.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

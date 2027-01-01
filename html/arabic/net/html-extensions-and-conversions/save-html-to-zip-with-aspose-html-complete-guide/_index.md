@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: احفظ HTML كملف ZIP باستخدام Aspose.HTML ومعالج موارد مخصص. تعلم كيفية
   تحويل HTML إلى ZIP، حفظ HTML كملف ZIP، وإنشاء ZIP من HTML في بضع خطوات.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

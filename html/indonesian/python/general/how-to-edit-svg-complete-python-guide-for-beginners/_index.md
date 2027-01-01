@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Cara mengedit file SVG menggunakan Python. Pelajari cara memuat SVG,
   mengubah warna isi SVG, dan menguasai manipulasi SVG dengan Python dalam hitungan
   menit.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Tìm hiểu cách bật khử răng cưa khi bạn chuyển đổi HTML sang PNG bằng
   Aspose HTML. Hướng dẫn này cũng bao gồm cách chuyển HTML sang hình ảnh và lưu HTML
   dưới dạng PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

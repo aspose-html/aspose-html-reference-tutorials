@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-05-31
 description: 学习如何使用 Python 通过 ID 获取元素、修改 HTML 背景颜色、读取 HTML 文本以及设置 HTML 属性。一步一步的教程。
-draft: false
 keywords:
 - get element by id
 - change background colour html

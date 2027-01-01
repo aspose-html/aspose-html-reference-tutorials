@@ -4,7 +4,6 @@ category: general
 date: 2026-09-19
 description: Học cách thay đổi tiêu đề trong tệp HTML bằng Python. Hướng dẫn này bao
   gồm việc đọc HTML, cập nhật thẻ tiêu đề và lưu HTML đã chỉnh sửa.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

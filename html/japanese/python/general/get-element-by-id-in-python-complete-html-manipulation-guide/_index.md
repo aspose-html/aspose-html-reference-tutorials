@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-05-31
 description: Python を使って id で要素を取得し、HTML の背景色を変更し、HTML テキストを読み取り、HTML 属性を設定する方法を学びましょう。ステップバイステップのチュートリアルです。
-draft: false
 keywords:
 - get element by id
 - change background colour html

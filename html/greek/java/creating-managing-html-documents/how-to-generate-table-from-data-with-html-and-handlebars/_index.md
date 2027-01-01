@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Μάθετε πώς να δημιουργείτε πίνακα από δεδομένα και να τον γεμίζετε από
   JSON χρησιμοποιώντας Handlebars. Οδηγός βήμα‑βήμα για την επανάληψη γραμμών πίνακα
   σε δυναμικούς HTML πίνακες.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

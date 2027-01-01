@@ -5,7 +5,6 @@ date: 2026-10-05
 description: Converti HTML in Markdown con il flavor Markdown di GitLab usando Python.
   Scopri come salvare HTML come Markdown ed esportare HTML in Markdown in tre passaggi
   chiari.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

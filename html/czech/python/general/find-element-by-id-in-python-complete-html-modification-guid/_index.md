@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: Vyhledejte prvek podle ID v Pythonu, změňte titulek HTML, upravte HTML
   prvek a rychle zapište HTML soubor v Pythonu. Naučte se krok po kroku.
-draft: false
 keywords:
 - find element by id
 - change html title

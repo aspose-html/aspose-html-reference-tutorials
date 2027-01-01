@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Узнайте, как включить Clear Type в .NET и активировать режим сглаживания
   для более чёткого текста и плавной графики. Следуйте этому пошаговому руководству
   с полным кодом.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

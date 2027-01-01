@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-16
 description: 使用 Python 按 ID 查找元素以更改 HTML 标题，修改 HTML 元素，并快速写入 HTML 文件。一步步学习。
-draft: false
 keywords:
 - find element by id
 - change html title

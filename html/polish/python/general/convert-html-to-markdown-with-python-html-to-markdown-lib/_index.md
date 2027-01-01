@@ -4,7 +4,6 @@ category: general
 date: 2026-05-25
 description: Konwertuj HTML na Markdown przy użyciu lekkiej biblioteki HTML‑to‑Markdown.
   Dowiedz się, jak zapisać plik Markdown z wyjściem HTML w zaledwie kilku linijkach.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

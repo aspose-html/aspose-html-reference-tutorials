@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Przykład top‑level await pokazujący await delay w JavaScript, klasę inkrementującą
   licznik oraz publiczne pola klasy w JavaScript w demonstracji na żywo.
-draft: false
 keywords:
 - top level await example
 - await delay javascript

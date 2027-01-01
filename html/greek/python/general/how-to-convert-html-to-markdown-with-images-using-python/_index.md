@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Μάθετε πώς να μετατρέπετε γρήγορα το HTML σε markdown, να εξάγετε το
   HTML ως markdown και να διατηρείτε τις εικόνες ανέπαφες με ένα απλό script Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

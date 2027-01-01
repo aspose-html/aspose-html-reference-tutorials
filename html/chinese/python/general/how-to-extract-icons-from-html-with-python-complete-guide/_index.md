@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: 如何使用 Python 从 HTML 文件中提取图标。学习读取 HTML 文件（Python），解析 HTML 文档，并提取 href 属性以获取
   favicon URL。
-draft: false
 keywords:
 - how to extract icons
 - read html file python

@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: Java'da Aspose ile HTML'yi PDF'ye dönüştürürken PDF'ye fontları gömün.
   PDF/A‑2b uyumluluğu ve font gömme ile Java HTML'den PDF'ye dönüşümünü öğrenin.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

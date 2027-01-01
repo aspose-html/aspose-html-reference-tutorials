@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: تحميل ملف HTML باستخدام بايثون مع حد أقصى للعمق لتفسير ملفات HTML الكبيرة
   بكفاءة. دليل خطوة بخطوة باستخدام ResourceHandlingOptions والتحليل المتدفق.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

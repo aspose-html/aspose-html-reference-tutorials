@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: كيفية ربط البيانات في جدول HTML ديناميكي – تعلم كيفية إنشاء صفوف الجدول
   وتعبئة حقول الاسم الأول والاسم الأخير بكفاءة
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

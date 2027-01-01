@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-23
 description: 使用 Python 更改 HTML 檔案中的元素文字。學習如何載入 HTML 檔案、編輯 title 標籤，並有效地更新 HTML 標題。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

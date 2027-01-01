@@ -4,7 +4,6 @@ category: general
 date: 2026-07-15
 description: إنشاء ملف PDF من HTML باستخدام بايثون. تعلّم كيفية تحويل HTML إلى PDF
   بسرعة باستخدام سكريبت بسيط وخطوات واضحة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

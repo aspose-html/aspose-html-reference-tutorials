@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: Load HTML from URL to get website icons quickly. Learn how to extract
   favicons, fetch website favicon URLs, and handle edge cases in Python.
-draft: false
 keywords:
 - load html from url
 - get website icons

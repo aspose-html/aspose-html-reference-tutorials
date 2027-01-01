@@ -5,7 +5,6 @@ date: 2026-10-25
 description: Aprenda como limitar a profundidade de recursos e aplicar o tratamento
   de recursos ao salvar arquivos HTML grandes usando Python. Siga este guia passo
   a passo para obter resultados confiáveis.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: How to edit SVG files using Python. Learn to load SVG, change SVG fill
   color, and master python SVG manipulation in minutes.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

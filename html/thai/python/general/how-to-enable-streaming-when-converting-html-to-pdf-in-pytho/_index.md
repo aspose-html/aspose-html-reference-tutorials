@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-22
 description: วิธีเปิดใช้งานการสตรีมสำหรับการแปลง HTML เป็น PDF ขนาดใหญ่ใน Python เพื่อลดการใช้หน่วยความจำและเร่งการสร้างผลลัพธ์
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

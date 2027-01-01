@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Aspose.HTML for Python kullanarak HTML'den Markdown'a dönüşümde resimleri
   nasıl gömeceğinizi öğrenin. Gömülü kaynaklarla HTML sayfasını Markdown'a dönüştürmeyi
   keşfedin.
-draft: false
 keywords:
 - how to embed images
 - convert html to markdown

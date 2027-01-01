@@ -4,7 +4,6 @@ category: general
 date: 2026-06-26
 description: जानिए कैसे URL से HTML लोड करके और लिंक टैग्स से href निकालकर फ़ैविकॉन
   प्राप्त करें। तेज़ी से वेबसाइट आइकन पाने के लिए चरण‑दर‑चरण पायथन कोड।
-draft: false
 keywords:
 - how to get favicon
 - load html from url

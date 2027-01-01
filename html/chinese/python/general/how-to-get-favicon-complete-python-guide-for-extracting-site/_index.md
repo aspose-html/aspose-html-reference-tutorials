@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-26
 description: 学习如何通过从 URL 加载 HTML 并从 link 标签中提取 href 来获取 favicon。一步一步的 Python 代码，快速获取网站图标。
-draft: false
 keywords:
 - how to get favicon
 - load html from url

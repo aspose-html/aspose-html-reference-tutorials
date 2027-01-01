@@ -4,7 +4,6 @@ category: general
 date: 2026-05-25
 description: Vytvořte PNG z HTML pomocí Aspose HTML v C#. Naučte se, jak renderovat
   HTML do PNG a efektivně převádět HTML na obrázek.
-draft: false
 keywords:
 - create png from html
 - render html to png

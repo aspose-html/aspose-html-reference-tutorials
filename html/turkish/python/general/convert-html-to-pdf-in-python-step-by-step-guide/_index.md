@@ -4,7 +4,6 @@ category: general
 date: 2026-08-06
 description: Python’da HTML’yi PDF’ye dönüştürün, tam bir örnekle. HTML’den PDF oluşturmayı,
   HTML’yi PDF olarak kaydetmeyi ve yaygın kenar durumlarını ele almayı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

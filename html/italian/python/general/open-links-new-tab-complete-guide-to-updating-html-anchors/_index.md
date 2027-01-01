@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Apri i link in una nuova scheda usando Python – impara come aggiungere
   target blank, modificare il target del link, utilizzare il selettore con attributo
   contains e salvare l'HTML modificato senza sforzo.
-draft: false
 keywords:
 - open links new tab
 - add target blank

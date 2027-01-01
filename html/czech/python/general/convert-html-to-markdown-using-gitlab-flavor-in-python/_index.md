@@ -4,7 +4,6 @@ category: general
 date: 2026-10-05
 description: Převod HTML na Markdown ve stylu GitLab pomocí Pythonu. Naučte se, jak
   uložit HTML jako Markdown a exportovat HTML do Markdownu ve třech jasných krocích.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

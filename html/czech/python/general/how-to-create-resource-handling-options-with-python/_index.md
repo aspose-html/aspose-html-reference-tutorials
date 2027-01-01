@@ -5,7 +5,6 @@ date: 2026-10-15
 description: Naučte se, jak vytvořit možnosti zpracování zdrojů a jak nastavit maximální
   hloubku zpracování při ukládání Markdownu v Pythonu. Postupujte podle krok‑za‑krokem
   průvodce.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

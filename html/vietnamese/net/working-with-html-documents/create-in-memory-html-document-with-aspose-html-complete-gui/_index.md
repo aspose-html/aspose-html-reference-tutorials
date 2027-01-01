@@ -4,7 +4,6 @@ category: general
 date: 2026-07-24
 description: Tạo tài liệu HTML trong bộ nhớ và chuyển đổi HTML thành luồng bằng Aspose.HTML
   trong C#. Mã và giải thích từng bước.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

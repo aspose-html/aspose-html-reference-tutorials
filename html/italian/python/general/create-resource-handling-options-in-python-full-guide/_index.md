@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Crea opzioni di gestione delle risorse in Python e impara come impostare
   la profondità massima di gestione per l'analisi HTML. Segui questo tutorial passo‑passo
   per una gestione affidabile delle risorse.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

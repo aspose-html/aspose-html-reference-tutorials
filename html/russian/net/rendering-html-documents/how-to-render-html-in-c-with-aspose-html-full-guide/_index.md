@@ -5,7 +5,6 @@ date: 2026-09-10
 description: Как рендерить HTML в C# с помощью Aspose.Html. Узнайте, как обрабатывать
   HTML и CSS, сохранять HTML, конвертировать HTML в поток и загружать HTML‑документ
   в .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

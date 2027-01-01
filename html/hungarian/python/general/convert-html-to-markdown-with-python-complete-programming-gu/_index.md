@@ -5,7 +5,6 @@ date: 2026-08-12
 description: HTML-t konvertálj Markdown formátumba Python használatával. Tanulj meg
   egy parancssori munkafolyamatot, amely a weboldalt Markdown-re alakítja és automatizálja
   a dokumentációt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

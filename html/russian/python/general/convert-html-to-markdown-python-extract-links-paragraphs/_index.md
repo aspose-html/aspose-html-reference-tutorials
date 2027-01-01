@@ -4,7 +4,6 @@ category: general
 date: 2026-08-03
 description: Преобразуйте HTML в Markdown с помощью Python. Узнайте, как извлекать
   ссылки из HTML и извлекать абзацы из HTML в рамках единого, эффективного преобразования.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

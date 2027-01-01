@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: डायनेमिक HTML टेबल में डेटा को बाइंड कैसे करें – टेबल की पंक्तियों को
   जेनरेट करना और प्रथम एवं अंतिम नाम फ़ील्ड को कुशलतापूर्वक भरना सीखें.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

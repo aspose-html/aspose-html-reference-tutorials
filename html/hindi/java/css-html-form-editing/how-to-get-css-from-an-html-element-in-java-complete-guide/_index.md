@@ -5,7 +5,6 @@ date: 2026-07-05
 description: जावा में CSS प्राप्त करने का एक छोटा उदाहरण। HTML दस्तावेज़ लोड करना,
   ID द्वारा तत्व चुनना, तत्व के style एट्रिब्यूट को प्राप्त करना, और गणना किया गया
   स्टाइल निकालना सीखें।
-draft: false
 keywords:
 - how to get css
 - select element by id

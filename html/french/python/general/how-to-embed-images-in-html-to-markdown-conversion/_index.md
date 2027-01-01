@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Comment intégrer des images dans la conversion HTML‑vers‑Markdown en
   utilisant Aspose.HTML pour Python. Apprenez à convertir une page HTML en Markdown
   avec des ressources intégrées.
-draft: false
 keywords:
 - how to embed images
 - convert html to markdown

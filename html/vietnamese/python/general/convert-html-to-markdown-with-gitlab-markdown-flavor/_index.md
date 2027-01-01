@@ -5,7 +5,6 @@ date: 2026-09-07
 description: Chuyển đổi HTML sang Markdown sử dụng kiểu markdown của GitLab. Thực
   hiện theo hướng dẫn này để bật các tính năng markdown của GitLab và chuyển đổi tệp
   HTML bằng Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

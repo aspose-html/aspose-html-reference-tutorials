@@ -5,7 +5,6 @@ date: 2026-07-05
 description: HTML konvertálása PDF-be fix szálkészlettel Java-ban. Tanulja meg, hogyan
   konvertáljon HTML-fájlokat kötegelt módon hatékonyan Java párhuzamos fájlfeldolgozással
   és a megfelelő executorservice leállítással.
-draft: false
 keywords:
 - convert html to pdf
 - fixed thread pool java

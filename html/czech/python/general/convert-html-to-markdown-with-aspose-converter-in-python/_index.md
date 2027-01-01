@@ -5,7 +5,6 @@ date: 2026-08-06
 description: Převod HTML na Markdown pomocí Aspose HTML Converter v Pythonu. Naučte
   se, jak exportovat HTML jako Markdown, konfigurovat možnosti a efektivně uložit
   soubor Markdown.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

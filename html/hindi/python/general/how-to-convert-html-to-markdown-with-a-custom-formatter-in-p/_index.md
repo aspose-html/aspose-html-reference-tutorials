@@ -5,7 +5,6 @@ date: 2026-09-23
 description: GitLab‑flavored फ़ॉर्मेटर का उपयोग करके HTML को Markdown में कैसे बदलें
   और HTML को Markdown के रूप में निर्यात करें, सीखें। पूर्ण Python कोड के साथ चरण‑दर‑चरण
   मार्गदर्शिका।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

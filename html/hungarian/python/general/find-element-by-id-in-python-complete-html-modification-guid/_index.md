@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Keress elemet ID alapján Python segítségével, hogy megváltoztasd a HTML
   címet, módosítsd a HTML elemet, és gyorsan írd ki a HTML fájlt Pythonban. Tanulj
   lépésről‑lépésre.
-draft: false
 keywords:
 - find element by id
 - change html title

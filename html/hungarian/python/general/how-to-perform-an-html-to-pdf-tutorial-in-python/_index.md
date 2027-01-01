@@ -5,7 +5,6 @@ date: 2026-09-26
 description: HTML‑PDF oktató, amely bemutatja, hogyan mentheted el a HTML‑t PDF‑ként,
   hogyan konvertálhatod a HTML‑t PDF‑re, és hogyan exportálhatod a HTML‑t PDF‑be erőforrás‑kezelési
   lehetőségekkel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

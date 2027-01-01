@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Impara come ottenere un elemento per ID, cambiare il colore di sfondo
   in HTML, leggere il testo HTML e impostare un attributo HTML usando Python. Tutorial
   passo‑passo.
-draft: false
 keywords:
 - get element by id
 - change background colour html

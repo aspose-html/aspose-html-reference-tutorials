@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Chuyển đổi markdown sang PDF một cách dễ dàng với Java sử dụng Aspose.HTML.
   Tìm hiểu cách lưu markdown dưới dạng PDF và cũng chuyển đổi HTML sang MHTML trong
   vài bước.
-draft: false
 keywords:
 - convert markdown to pdf
 - save markdown as pdf

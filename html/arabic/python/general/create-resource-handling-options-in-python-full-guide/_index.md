@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: إنشاء خيارات معالجة الموارد في بايثون وتعلم كيفية تعيين الحد الأقصى لعمق
   المعالجة لتحليل HTML. اتبع هذا الدليل خطوة بخطوة لإدارة موارد موثوقة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

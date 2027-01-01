@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Python का उपयोग करके HTML को Markdown में परिवर्तित करते समय सुविधाओं
   को कैसे सक्षम करें। सटीक फीचर नियंत्रण के साथ HTML दस्तावेज़ को परिवर्तित करना और
   HTML को Markdown के रूप में सहेजना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

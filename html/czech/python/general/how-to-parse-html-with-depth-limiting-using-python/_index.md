@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Naučte se parsovat HTML a načíst HTML dokument s omezením hloubky, aby
   se zabránilo nekonečné rekurzi v Pythonu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

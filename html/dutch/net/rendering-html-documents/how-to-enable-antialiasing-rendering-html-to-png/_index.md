@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Leer hoe u antialiasing inschakelt bij het renderen van HTML naar PNG
   met Aspose HTML. Deze gids behandelt ook het converteren van HTML naar afbeelding
   en het opslaan van HTML als PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

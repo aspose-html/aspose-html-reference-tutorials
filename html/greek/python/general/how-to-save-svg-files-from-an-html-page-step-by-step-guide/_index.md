@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Μάθετε πώς να αποθηκεύετε SVG από HTML, να μετατρέπετε HTML σε SVG και
   να εξάγετε SVG από μια ιστοσελίδα με ένα συνοπτικό script Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

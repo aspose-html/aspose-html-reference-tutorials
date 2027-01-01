@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: Μάθετε πώς να αναλύετε HTML με Python, να φορτώνετε ένα έγγραφο HTML,
   να χρησιμοποιείτε επιλεκτές CSS και να εξάγετε γρήγορα υπερσυνδέσμους από το HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

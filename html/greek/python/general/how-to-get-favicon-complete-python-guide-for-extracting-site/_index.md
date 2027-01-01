@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Μάθετε πώς να λαμβάνετε το favicon φορτώνοντας HTML από URL και εξάγοντας
   το href από ετικέτες link. Βήμα‑βήμα κώδικας Python για γρήγορη λήψη εικονιδίων
   ιστοσελίδων.
-draft: false
 keywords:
 - how to get favicon
 - load html from url

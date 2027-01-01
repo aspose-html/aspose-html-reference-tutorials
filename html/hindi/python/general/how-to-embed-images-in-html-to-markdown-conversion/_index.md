@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Aspose.HTML for Python का उपयोग करके HTML‑to‑Markdown रूपांतरण में छवियों
   को एम्बेड कैसे करें। एम्बेडेड संसाधनों के साथ HTML पेज को Markdown में बदलना सीखें।
-draft: false
 keywords:
 - how to embed images
 - convert html to markdown

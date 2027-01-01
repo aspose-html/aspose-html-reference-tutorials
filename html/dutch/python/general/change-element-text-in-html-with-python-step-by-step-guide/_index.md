@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: Wijzig elementtekst in een HTML‑bestand met Python. Leer hoe je een HTML‑bestand
   laadt, de title‑tag bewerkt en de HTML‑titel efficiënt bijwerkt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

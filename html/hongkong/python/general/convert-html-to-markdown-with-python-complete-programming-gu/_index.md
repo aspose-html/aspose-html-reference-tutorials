@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-12
 description: 使用 Python 將 HTML 轉換為 Markdown。學習命令列工作流程，將網頁轉換為 Markdown 並自動化文件。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-05
 description: JavaでCSSを取得する方法（小さな例）。HTMLドキュメントを読み込み、IDで要素を選択し、要素のstyle属性を取得し、計算されたスタイルを取得する方法を学びます。
-draft: false
 keywords:
 - how to get css
 - select element by id

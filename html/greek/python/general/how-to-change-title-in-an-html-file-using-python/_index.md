@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Μάθετε πώς να αλλάξετε τον τίτλο σε ένα αρχείο HTML με την Python. Αυτός
   ο οδηγός καλύπτει την ανάγνωση του HTML, την ενημέρωση της ετικέτας τίτλου και την
   αποθήκευση του τροποποιημένου HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

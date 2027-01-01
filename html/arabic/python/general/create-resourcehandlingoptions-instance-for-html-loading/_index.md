@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: إنشاء كائن ResourceHandlingOptions للتحكم في تحميل موارد HTML. تعلّم
   كيفية تحديد عمق الموارد وتحميل HTMLDocument باستخدام خيارات مخصصة.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

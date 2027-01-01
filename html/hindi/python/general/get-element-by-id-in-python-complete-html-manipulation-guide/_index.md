@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Python का उपयोग करके id द्वारा तत्व प्राप्त करना, HTML की पृष्ठभूमि रंग
   बदलना, HTML टेक्स्ट पढ़ना और HTML एट्रिब्यूट सेट करना सीखें। चरण‑दर‑चरण ट्यूटोरियल।
-draft: false
 keywords:
 - get element by id
 - change background colour html

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-16
 description: 在 Python 中解析 HTML 文件，从文件加载 HTML 文档，并使用简洁、可直接运行的代码从字符串创建 HTML 文档。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

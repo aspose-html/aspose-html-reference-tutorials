@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: Найдите элемент по id с помощью Python, чтобы изменить заголовок HTML,
   изменить элемент HTML и быстро записать HTML‑файл. Учитесь шаг за шагом.
-draft: false
 keywords:
 - find element by id
 - change html title

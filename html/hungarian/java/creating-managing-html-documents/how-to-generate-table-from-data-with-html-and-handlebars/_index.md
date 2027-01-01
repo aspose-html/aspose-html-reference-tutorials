@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Tanulja meg, hogyan generáljon táblázatot adatokból, és hogyan töltse
   fel a táblázatot JSON-ból Handlebars segítségével. Lépésről‑lépésre útmutató a táblázatsorok
   ismétléséhez dinamikus HTML‑táblázatokban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

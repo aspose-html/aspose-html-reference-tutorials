@@ -5,7 +5,6 @@ date: 2026-06-03
 description: HTML dokumentum létrehozása Java-ban, és JavaScript beágyazása a számláló
   növeléséhez. Tanulj meg egy script‑engine példát, szerezz elem‑innerHTML-et, és
   még sok mást.
-draft: false
 keywords:
 - create html document
 - embed javascript html

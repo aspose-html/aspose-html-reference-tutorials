@@ -4,7 +4,6 @@ category: general
 date: 2026-10-25
 description: เรียนรู้วิธีจำกัดความลึกของทรัพยากรและใช้การจัดการทรัพยากรเมื่อบันทึกไฟล์
   HTML ขนาดใหญ่ด้วย Python ปฏิบัติตามคู่มือขั้นตอนต่อขั้นตอนนี้เพื่อผลลัพธ์ที่เชื่อถือได้
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

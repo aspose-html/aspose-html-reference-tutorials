@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Vytvořte možnosti správy zdrojů v Pythonu a naučte se, jak nastavit maximální
   hloubku zpracování pro parsování HTML. Postupujte podle tohoto krok‑za‑krokem tutoriálu
   pro spolehlivou správu zdrojů.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

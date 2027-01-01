@@ -5,7 +5,6 @@ date: 2026-06-07
 description: Jak dodać prefiks do nagłówków HTML przy użyciu Pythona. Dowiedz się,
   jak wybrać wiele nagłówków, zmienić tytuły HTML i efektywnie zapisać zmodyfikowany
   kod HTML.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

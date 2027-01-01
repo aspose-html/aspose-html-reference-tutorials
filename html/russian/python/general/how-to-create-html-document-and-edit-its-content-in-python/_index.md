@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: Узнайте, как создать HTML‑документ, выбрать элемент CSS, изменить HTML‑текст
   и сохранить HTML‑файл с помощью простого скрипта на Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

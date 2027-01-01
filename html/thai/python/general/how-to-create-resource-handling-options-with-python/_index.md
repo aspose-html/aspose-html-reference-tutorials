@@ -4,7 +4,6 @@ category: general
 date: 2026-10-15
 description: เรียนรู้วิธีสร้างตัวเลือกการจัดการทรัพยากรและวิธีตั้งค่าความลึกสูงสุดของการจัดการสำหรับการบันทึก
   Markdown ใน Python ตามคู่มือแบบทีละขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Utwórz instancję ResourceHandlingOptions, aby kontrolować ładowanie zasobów
   HTML. Dowiedz się, jak ograniczyć głębokość zasobów i wczytać HTMLDocument z własnymi
   opcjami.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Edita SVG con Python rápidamente. Aprende cómo cargar un documento SVG
   con Python, cambiar el relleno de SVG programáticamente y establecer el atributo
   de relleno de SVG en solo unas pocas líneas.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically

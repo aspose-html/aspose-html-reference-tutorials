@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Μάθετε πώς να δημιουργείτε markdown από HTML σε Python με ένα απλό τρι‑βήμα
   σενάριο. Περιλαμβάνει επιλογές μετατροπής και συμβουλές εξαγωγής.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

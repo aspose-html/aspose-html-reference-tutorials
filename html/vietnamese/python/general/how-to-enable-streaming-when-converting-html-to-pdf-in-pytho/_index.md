@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: cách bật streaming cho việc chuyển đổi HTML sang PDF lớn trong Python,
   giảm việc sử dụng bộ nhớ và tăng tốc quá trình tạo đầu ra.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

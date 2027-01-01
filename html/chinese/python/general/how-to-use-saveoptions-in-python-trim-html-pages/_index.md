@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-05-28
 description: 学习如何在 Python 中使用 SaveOptions 修剪 HTML 页面。本分步指南还解释了如何加载 HTML 文档并高效删除嵌套资源。
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: Create markdown from html quickly with Python. Learn how to convert html
   to markdown, handle edge cases, and automate the html to markdown python workflow.
-draft: false
 keywords:
 - create markdown from html
 - convert html to markdown

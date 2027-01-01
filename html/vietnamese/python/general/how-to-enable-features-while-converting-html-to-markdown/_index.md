@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Cách bật các tính năng khi chuyển đổi HTML sang Markdown bằng Python.
   Tìm hiểu cách chuyển đổi tài liệu HTML và lưu HTML dưới dạng Markdown với kiểm soát
   tính năng chính xác.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

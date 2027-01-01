@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-19
 description: 如何在使用 Python 将 HTML 转换为 Markdown 时启用功能。学习将 HTML 文档转换并将其保存为 Markdown，精确控制功能。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

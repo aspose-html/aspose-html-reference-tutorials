@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: تعلم كيفية تحويل HTML إلى PNG بسرعة. يغطي هذا الدرس أيضًا تصدير صفحة
   الويب إلى PNG وتحويل ملف HTML إلى PNG باستخدام بايثون.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

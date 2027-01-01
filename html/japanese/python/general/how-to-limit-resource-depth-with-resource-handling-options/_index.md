@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-25
 description: Python を使用して大きな HTML ファイルを保存する際に、リソースの深さを制限し、リソース処理を適用する方法を学びましょう。信頼できる結果を得るためのステップバイステップガイドに従ってください。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

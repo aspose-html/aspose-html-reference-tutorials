@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: Rychle vytvořte SVG dokument pomocí Pythonu. Naučte se uložit SVG soubor,
   vygenerovat základní SVG obrázek a exportovat SVG z kódu během několika řádků.
-draft: false
 keywords:
 - create svg document
 - save svg file

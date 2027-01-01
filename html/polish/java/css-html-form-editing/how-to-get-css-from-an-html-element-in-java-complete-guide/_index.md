@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Jak pobrać CSS w Javie przy użyciu małego przykładu. Dowiedz się, jak
   wczytać dokument HTML, wybrać element po ID, uzyskać atrybut stylu elementu i odczytać
   obliczony styl.
-draft: false
 keywords:
 - how to get css
 - select element by id

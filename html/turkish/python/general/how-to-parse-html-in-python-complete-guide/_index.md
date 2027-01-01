@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: Python’da HTML’i hızlıca nasıl ayrıştırılır—HTML dosyasını yükle, CSS
   seçicisini kullan ve bir XPath contains örneğiyle href özniteliklerini çıkar.
-draft: false
 keywords:
 - how to parse html
 - get href attribute

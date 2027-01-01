@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: Hur man snabbt redigerar HTML genom att hitta elementet med id för att
   ändra sidhuvud, uppdatera HTML‑titel och ändra HTML‑text. Följ den här steg‑för‑steg‑guiden.
-draft: false
 keywords:
 - how to edit html
 - change page header

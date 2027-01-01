@@ -5,7 +5,6 @@ date: 2026-08-22
 description: Tanulja meg, hogyan hozhat létre Markdown‑t HTML‑ből Pythonban egy egyszerű
   háromlépéses szkript segítségével. Tartalmaz konverziós lehetőségeket és exportálási
   tippeket.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

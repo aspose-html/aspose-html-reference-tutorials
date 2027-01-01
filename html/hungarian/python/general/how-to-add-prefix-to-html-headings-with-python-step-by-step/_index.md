@@ -5,7 +5,6 @@ date: 2026-06-07
 description: Hogyan adjunk előtagot a HTML címsoroknak Python használatával. Tanulja
   meg, hogyan válasszon ki több címsort, módosítsa a HTML címeket, és hatékonyan mentse
   el a módosított HTML-t.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

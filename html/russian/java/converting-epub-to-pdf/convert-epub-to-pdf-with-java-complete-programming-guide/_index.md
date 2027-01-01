@@ -5,7 +5,6 @@ date: 2026-05-25
 description: Конвертировать EPUB в PDF с помощью Java и Aspose.HTML. Узнайте, как
   генерировать PDF из EPUB, выполнять конвертацию из командной строки и автоматизировать
   рабочие процессы цифровых книг.
-draft: false
 keywords:
 - convert epub to pdf
 - generate pdf from epub

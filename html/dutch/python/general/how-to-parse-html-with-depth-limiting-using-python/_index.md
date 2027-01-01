@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Leer hoe je HTML kunt parseren en een HTML‑document kunt laden, terwijl
   je de diepte beperkt om oneindige recursie in Python te voorkomen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

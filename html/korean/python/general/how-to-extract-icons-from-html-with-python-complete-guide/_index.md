@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: Python을 사용하여 HTML 파일에서 아이콘을 추출하는 방법. Python으로 HTML 파일을 읽고, HTML 문서를 파싱하며,
   href 속성을 추출해 파비콘 URL을 얻는 방법을 배웁니다.
-draft: false
 keywords:
 - how to extract icons
 - read html file python

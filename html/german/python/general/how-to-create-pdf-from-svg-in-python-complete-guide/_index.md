@@ -5,7 +5,6 @@ date: 2026-08-22
 description: Erstelle PDF aus SVG mit Python in wenigen Minuten. Lerne, SVG in PDF
   zu konvertieren, SVG als PDF zu speichern und einen zuverlässigen SVG‑zu‑PDF‑Konverter
   zu verwenden.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

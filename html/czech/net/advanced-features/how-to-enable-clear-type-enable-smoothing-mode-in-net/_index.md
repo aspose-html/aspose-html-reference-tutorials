@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Naučte se, jak v .NET povolit ClearType a zapnout režim vyhlazování pro
   ostřejší text a hladší grafiku. Postupujte podle tohoto krok‑za‑krokem průvodce
   s kompletním kódem.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

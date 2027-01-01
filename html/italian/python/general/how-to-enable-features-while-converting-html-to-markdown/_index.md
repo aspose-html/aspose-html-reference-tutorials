@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Come abilitare le funzionalità durante la conversione da HTML a Markdown
   usando Python. Impara a convertire un documento HTML e a salvare l'HTML come Markdown
   con un controllo preciso delle funzionalità.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

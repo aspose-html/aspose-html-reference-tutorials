@@ -4,7 +4,6 @@ category: general
 date: 2026-10-05
 description: Python を使用して GitLab の Markdown 形式で HTML を Markdown に変換します。HTML を Markdown
   として保存し、HTML を Markdown にエクスポートする方法を、3 つの明確なステップで学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

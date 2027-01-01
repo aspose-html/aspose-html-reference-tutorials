@@ -4,7 +4,6 @@ category: general
 date: 2026-07-18
 description: Python में स्ट्रिंग से जल्दी HTMLDocument बनाएं। HTML में इनलाइन SVG
   सीखें, Python शैली में HTML फ़ाइल सहेजें, और सामान्य गलतियों से बचें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

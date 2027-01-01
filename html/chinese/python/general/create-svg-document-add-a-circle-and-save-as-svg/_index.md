@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-31
 description: 学习如何快速创建 SVG 文档、添加圆形并保存 SVG 文件。只需几行 Python 代码即可将图形导出为 SVG。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Laad HTML snel vanuit een bestand in Python. Leer hoe je een HTML‑bestand
   leest met Python, HTML laadt vanaf een URL, en een HTML‑document maakt vanuit een
   string in één tutorial.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

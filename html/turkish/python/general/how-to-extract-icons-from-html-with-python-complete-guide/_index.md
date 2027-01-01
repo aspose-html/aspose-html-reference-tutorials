@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Python kullanarak bir HTML dosyasından simgeleri nasıl çıkarılır. HTML
   dosyasını Python ile okuma, HTML belgesini ayrıştırma ve favicon URL'lerini elde
   etmek için href özniteliğini çıkarma öğrenin.
-draft: false
 keywords:
 - how to extract icons
 - read html file python

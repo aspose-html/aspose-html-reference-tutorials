@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: Python का उपयोग करके id द्वारा तत्व खोजें, HTML शीर्षक बदलें, HTML तत्व
   संशोधित करें, और जल्दी से HTML फ़ाइल लिखें। चरण‑दर‑चरण सीखें।
-draft: false
 keywords:
 - find element by id
 - change html title

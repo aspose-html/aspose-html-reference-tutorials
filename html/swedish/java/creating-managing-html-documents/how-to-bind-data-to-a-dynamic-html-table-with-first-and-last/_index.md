@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: hur man binder data i en dynamisk HTML‑tabell – lär dig hur du genererar
   tabellrader och fyller i fält för för- och efternamn effektivt
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

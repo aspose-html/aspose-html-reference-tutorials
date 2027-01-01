@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Olvass HTML dokumentumot Pythonban gyorsan. Tanuld meg, hogyan kell HTML
   fájlt feldolgozni Pythonban, HTML-t lekérni egy weboldalról Python segítségével,
   és hogyan tölts be HTML-t Pythonban kész‑példákkal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

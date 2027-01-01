@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: samouczek html do pdf pokazujący, jak zapisać html jako pdf, konwertować
   html na pdf i eksportować html do pdf z opcjami obsługi zasobów.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

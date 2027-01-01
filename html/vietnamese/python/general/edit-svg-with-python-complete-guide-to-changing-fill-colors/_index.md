@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Chỉnh sửa SVG bằng Python nhanh chóng. Tìm hiểu cách tải tài liệu SVG
   bằng Python, thay đổi màu fill của SVG một cách lập trình và đặt thuộc tính fill
   của SVG chỉ trong vài dòng.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically

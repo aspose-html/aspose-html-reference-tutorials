@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Cómo extraer SVG de HTML y guardar archivos SVG sin esfuerzo. Aprende
   a convertir SVG en HTML, descargar SVG incrustado y automatizar el proceso.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

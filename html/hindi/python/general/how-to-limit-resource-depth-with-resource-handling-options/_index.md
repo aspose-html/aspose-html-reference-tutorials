@@ -5,7 +5,6 @@ date: 2026-10-25
 description: Python का उपयोग करके बड़े HTML फ़ाइलों को सहेजते समय संसाधन गहराई को
   सीमित करना और संसाधन हैंडलिंग लागू करना सीखें। विश्वसनीय परिणामों के लिए इस चरण‑दर‑चरण
   गाइड का पालन करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

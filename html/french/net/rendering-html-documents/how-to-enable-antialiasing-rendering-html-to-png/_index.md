@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Apprenez comment activer l'anticrénelage lors du rendu de HTML en PNG
   avec Aspose HTML. Ce guide couvre également la conversion du HTML en image et l’enregistrement
   du HTML au format PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

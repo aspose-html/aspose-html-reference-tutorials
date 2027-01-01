@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Tanulja meg, hogyan engedélyezheti a ClearType-ot a .NET-ben, és hogyan
   állíthatja be a simítási módot az élesebb szöveg és a simább grafika érdekében.
   Kövesse ezt a lépésről‑lépésre útmutatót a teljes kóddal.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

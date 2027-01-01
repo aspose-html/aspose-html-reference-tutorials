@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: Java の ExecutorService を使用して HTML を PDF に変換します。HTML ファイルをバッチ変換する方法、HTML
   ドキュメントを PDF として保存する方法、そして ExecutorService を安全にシャットダウンする方法を学びましょう。
-draft: false
 keywords:
 - convert html to pdf
 - save html document as pdf

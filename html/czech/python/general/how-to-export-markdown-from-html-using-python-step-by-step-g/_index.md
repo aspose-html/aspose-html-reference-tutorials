@@ -5,7 +5,6 @@ date: 2026-09-23
 description: Naučte se, jak exportovat markdown z HTML v Pythonu. Tento tutoriál pokrývá
   převod HTML na markdown, exportování HTML jako markdown a zápis markdown souboru
   s jasnými ukázkami kódu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

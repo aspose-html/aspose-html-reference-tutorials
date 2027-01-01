@@ -4,7 +4,6 @@ category: general
 date: 2026-07-15
 description: Skapa PDF från HTML med Python. Lär dig hur du snabbt konverterar HTML
   till PDF med ett enkelt skript och tydliga steg.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

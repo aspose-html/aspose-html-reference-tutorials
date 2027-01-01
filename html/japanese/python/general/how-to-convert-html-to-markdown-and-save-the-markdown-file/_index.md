@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: HTML を Markdown に変換し、短い Python スクリプトで Markdown ファイルを保存します。組み込みの変換オプションを使用して、HTML
   を Markdown にエクスポートする方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

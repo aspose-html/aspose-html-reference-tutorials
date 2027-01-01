@@ -4,7 +4,6 @@ category: general
 date: 2026-06-29
 description: Save HTML to ZIP using Aspose.HTML in C#. Learn how to extract images
   from HTML and convert HTML to ZIP efficiently.
-draft: false
 keywords:
 - save html to zip
 - extract images from html

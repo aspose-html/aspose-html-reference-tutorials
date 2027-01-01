@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: Tải HTML trong Python để trích xuất hình ảnh SVG từ các trang của bạn
   — mã từng bước, mẹo và xử lý các trường hợp đặc biệt.
-draft: false
 keywords:
 - load html python
 - extract svg images

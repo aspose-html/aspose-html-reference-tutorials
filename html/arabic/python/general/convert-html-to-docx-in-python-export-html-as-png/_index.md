@@ -4,7 +4,6 @@ category: general
 date: 2026-07-08
 description: تحويل HTML إلى DOCX باستخدام Aspose.HTML في بايثون – وتعلم أيضًا كيفية
   تصدير HTML كصورة PNG وحفظ HTML كملف DOCX بسهولة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

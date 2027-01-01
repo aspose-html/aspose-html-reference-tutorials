@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: Hogyan töltsünk be HTML-t Pythonban, miközben korlátozzuk az erőforrások
   használatát, és hatékonyan dolgozzuk fel a nagy HTML oldalakat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

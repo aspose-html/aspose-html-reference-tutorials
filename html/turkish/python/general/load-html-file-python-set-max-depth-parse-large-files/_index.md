@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Python ile HTML dosyasını maksimum derinlik sınırıyla yükleyerek büyük
   HTML dosyasını verimli bir şekilde ayrıştırın. ResourceHandlingOptions ve akış tabanlı
   ayrıştırma kullanarak adım adım kılavuz.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

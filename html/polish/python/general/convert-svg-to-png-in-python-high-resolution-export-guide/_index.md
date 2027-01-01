@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Konwertuj SVG na PNG przy użyciu Pythona i eksportuj SVG jako wysokiej
   rozdzielczości PNG za pomocą prostego kodu. Naucz się krok po kroku rasteryzacji,
   aby uzyskać wyraźne wyniki.
-draft: false
 keywords:
 - convert svg to png
 - export svg as high resolution png

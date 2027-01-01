@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-05-31
 description: 學習如何使用 Python 下載圖示。我們還會在同一個教學中說明如何擷取 favicon、使用 Python 讀取 HTML 文件，以及寫入二進位檔案。
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon

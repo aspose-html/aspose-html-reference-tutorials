@@ -4,7 +4,6 @@ category: general
 date: 2026-08-03
 description: تحويل HTML إلى Markdown باستخدام بايثون. تعلّم كيفية استخراج الروابط
   من HTML واستخراج الفقرات من HTML في عملية تحويل واحدة وفعّالة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

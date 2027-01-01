@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: html-naar-pdf tutorial die laat zien hoe je html als pdf opslaat, html
   naar pdf converteert en html naar pdf exporteert met resource handling‑opties.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-29
 description: إنشاء خيارات معالجة الموارد لتحميل ملفات صفحات HTML الكبيرة بكفاءة مع
   التحكم في العمق واستخدام الذاكرة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-03
 description: Buat dokumen HTML dalam Java dan sematkan JavaScript untuk meningkatkan
   penghitung. Pelajari contoh mesin skrip, dapatkan innerHTML elemen, dan lainnya.
-draft: false
 keywords:
 - create html document
 - embed javascript html

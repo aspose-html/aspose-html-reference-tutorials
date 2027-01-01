@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Converteer HTML naar Markdown met Python, haal links uit HTML en sla
   HTML op als Markdown. Leer hoe je HTML stap‑voor‑stap converteert.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

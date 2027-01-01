@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Python を使って HTML ファイルから Markdown を作成する方法を学びましょう。このステップバイステップガイドでは、信頼できるライブラリを使って
   HTML を Markdown に変換する方法を示します。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

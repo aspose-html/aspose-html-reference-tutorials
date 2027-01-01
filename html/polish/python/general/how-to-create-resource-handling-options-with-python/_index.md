@@ -5,7 +5,6 @@ date: 2026-10-15
 description: Dowiedz się, jak tworzyć opcje obsługi zasobów i jak ustawić maksymalną
   głębokość obsługi przy zapisywaniu Markdown w Pythonie. Postępuj zgodnie z przewodnikiem
   krok po kroku.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

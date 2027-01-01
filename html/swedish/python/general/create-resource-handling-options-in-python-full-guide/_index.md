@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Skapa alternativ för resurshantering i Python och lär dig hur du ställer
   in maximalt hanteringsdjup för HTML‑parsing. Följ denna steg‑för‑steg‑handledning
   för pålitlig resurshantering.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

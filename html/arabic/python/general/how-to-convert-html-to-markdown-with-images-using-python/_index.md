@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: تعلم تحويل HTML إلى markdown بسرعة، وتصدير HTML كـ markdown مع الحفاظ
   على الصور كما هي باستخدام سكريبت بايثون بسيط.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

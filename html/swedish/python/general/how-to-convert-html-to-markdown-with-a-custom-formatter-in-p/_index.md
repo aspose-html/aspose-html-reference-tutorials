@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: Lär dig hur du konverterar HTML till Markdown och exporterar HTML som
   Markdown med GitLab‑anpassad formatterare. Steg‑för‑steg‑guide med fullständig Python‑kod.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

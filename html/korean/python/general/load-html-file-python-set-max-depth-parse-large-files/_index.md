@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: 파이썬으로 HTML 파일을 로드하고 최대 깊이 제한을 두어 대용량 HTML 파일을 효율적으로 파싱합니다. ResourceHandlingOptions와
   스트리밍 파싱을 사용한 단계별 가이드.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

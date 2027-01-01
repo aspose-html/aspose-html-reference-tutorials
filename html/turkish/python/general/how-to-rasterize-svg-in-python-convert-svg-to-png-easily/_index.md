@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: Python'da SVG'yi rasterleştirmeyi ve CairoSVG kullanarak basit bir betikle
   SVG'yi PNG'ye dönüştürmeyi öğrenin. SVG'yi saniyeler içinde PNG olarak kaydedin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

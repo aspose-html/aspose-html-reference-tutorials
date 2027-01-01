@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Převod HTML na PDF pomocí pevného thread poolu v Javě. Naučte se efektivně
   dávkově převádět HTML soubory pomocí paralelního zpracování souborů v Javě a správného
   ukončení ExecutorService.
-draft: false
 keywords:
 - convert html to pdf
 - fixed thread pool java

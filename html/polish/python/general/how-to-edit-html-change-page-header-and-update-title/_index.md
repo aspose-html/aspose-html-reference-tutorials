@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Jak szybko edytować HTML, znajdując element po id, aby zmienić nagłówek
   strony, zaktualizować tytuł HTML i zmienić tekst HTML. Postępuj zgodnie z tym przewodnikiem
   krok po kroku.
-draft: false
 keywords:
 - how to edit html
 - change page header

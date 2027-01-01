@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: Como adicionar prefixo aos títulos HTML usando Python. Aprenda a selecionar
   múltiplos títulos, alterar os títulos HTML e salvar o HTML modificado de forma eficiente.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

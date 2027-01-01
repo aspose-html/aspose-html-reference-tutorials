@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: Aspose.HTML와 사용자 정의 리소스 핸들러를 사용하여 HTML을 ZIP으로 저장합니다. HTML을 ZIP으로 변환하고,
   HTML을 ZIP으로 저장하며, HTML에서 ZIP을 만드는 방법을 몇 단계만에 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

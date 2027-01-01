@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Skapa ett ResourceHandlingOptions‑objekt för att kontrollera laddning
   av HTML‑resurser. Lär dig hur du begränsar resursdjupet och laddar ett HTMLDocument
   med anpassade alternativ.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

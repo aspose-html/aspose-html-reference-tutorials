@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: Загружайте HTML в Python, чтобы извлекать SVG‑изображения со своих страниц
   — пошаговый код, советы и обработка крайних случаев.
-draft: false
 keywords:
 - load html python
 - extract svg images

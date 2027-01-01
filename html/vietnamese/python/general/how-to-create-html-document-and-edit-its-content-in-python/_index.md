@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: Học cách tạo tài liệu HTML, chọn phần tử CSS, chỉnh sửa văn bản HTML
   và lưu tệp HTML bằng một script Python đơn giản.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

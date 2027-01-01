@@ -5,7 +5,6 @@ date: 2026-05-31
 description: تعلم كيفية تنزيل الأيقونات باستخدام بايثون. سنغطي أيضًا كيفية استخراج
   الفافيكون، قراءة مستند HTML باستخدام بايثون، وكتابة ملف ثنائي باستخدام بايثون في
   دليل واحد.
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon

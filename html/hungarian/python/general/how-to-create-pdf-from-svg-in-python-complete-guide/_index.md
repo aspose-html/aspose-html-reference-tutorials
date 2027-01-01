@@ -5,7 +5,6 @@ date: 2026-08-22
 description: Készíts PDF-et SVG-ből Python segítségével percek alatt. Tanuld meg,
   hogyan konvertálj SVG-t PDF-re, mentsd el az SVG-t PDF-ként, és használj megbízható
   SVG‑PDF konvertert.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

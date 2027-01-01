@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: كيفية تعديل ملفات SVG باستخدام بايثون. تعلم كيفية تحميل SVG، تغيير لون
   تعبئة SVG، وإتقان معالجة SVG باستخدام بايثون في دقائق.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

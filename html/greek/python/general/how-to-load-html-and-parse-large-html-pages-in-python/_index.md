@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: Πώς να φορτώσετε HTML στην Python ενώ περιορίζετε τους πόρους και να
   αναλύετε μεγάλες σελίδες HTML αποδοτικά.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

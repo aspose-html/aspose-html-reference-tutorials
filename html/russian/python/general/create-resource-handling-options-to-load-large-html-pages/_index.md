@@ -4,7 +4,6 @@ category: general
 date: 2026-09-29
 description: Создайте варианты обработки ресурсов для эффективной загрузки больших
   файлов HTML‑страниц с контролем глубины и использования памяти.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

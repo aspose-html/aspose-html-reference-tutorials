@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Lär dig hur du använder SaveOptions för att trimma HTML‑sidor i Python.
   Denna steg‑för‑steg‑guide förklarar också hur du laddar ett HTML‑dokument och effektivt
   tar bort inbäddade resurser.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

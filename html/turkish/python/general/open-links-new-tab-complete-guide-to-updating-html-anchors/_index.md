@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Python kullanarak bağlantıları yeni sekmede aç – target blank eklemeyi,
   link hedefini değiştirmeyi, attribute contains seçicisini kullanmayı ve değiştirilmiş
   HTML'yi zahmetsizce kaydetmeyi öğrenin.
-draft: false
 keywords:
 - open links new tab
 - add target blank

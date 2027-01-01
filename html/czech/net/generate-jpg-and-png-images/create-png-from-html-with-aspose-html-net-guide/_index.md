@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Vytvořte PNG z HTML pomocí Aspose.HTML v .NET. Naučte se, jak renderovat
   HTML do PNG, převést HTML na obrázek, a ovládněte, jak renderovat HTML jako PNG
   s kompletním kódem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Python का उपयोग करके SVG फ़ाइलें कैसे संपादित करें। SVG लोड करना सीखें,
   SVG भरने का रंग बदलें, और मिनटों में Python SVG हेरफेर में माहिर बनें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

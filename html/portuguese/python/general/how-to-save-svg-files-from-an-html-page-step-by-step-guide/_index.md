@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Aprenda a salvar SVG a partir de HTML, converter HTML em SVG e extrair
   SVG de uma página da web com um script Python conciso.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

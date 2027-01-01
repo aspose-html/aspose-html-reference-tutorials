@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Tutorial de HTML para PDF mostrando como salvar HTML como PDF, converter
   HTML para PDF e exportar HTML para PDF com opções de manipulação de recursos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

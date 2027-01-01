@@ -5,7 +5,6 @@ date: 2026-07-08
 description: HTML-t gyorsan PDF-re konvertálni Python segítségével. Tanulja meg, hogyan
   konvertáljon HTML-t, korlátozza a beágyazási mélységet, és akadályozza meg a végtelen
   ciklusokat ebben a lépésről‑lépésre útmutatóban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

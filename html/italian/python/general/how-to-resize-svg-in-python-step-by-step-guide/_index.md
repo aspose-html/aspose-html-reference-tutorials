@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Come ridimensionare rapidamente SVG in Python – carica file SVG con Python,
   modifica file SVG con Python e persino ridimensiona in batch file SVG con un piccolo
   script.
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files

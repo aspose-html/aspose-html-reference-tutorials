@@ -5,7 +5,6 @@ date: 2026-09-16
 description: Konversi HTML ke Markdown dan simpan file Markdown dengan skrip Python
   singkat. Pelajari cara mengekspor HTML sebagai Markdown menggunakan opsi konversi
   bawaan.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

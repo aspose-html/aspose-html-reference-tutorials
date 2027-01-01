@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Szybko konwertuj HTML na markdown i dowiedz się, jak osadzać obrazy w
   markdown. Ten przewodnik przeprowadza konwersję HTML na markdown w Pythonie z pełnym
   kodem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

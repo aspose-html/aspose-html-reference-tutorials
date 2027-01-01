@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: html till pdf‑handledning som visar hur man sparar html som pdf, konverterar
   html till pdf och exporterar html till pdf med alternativ för resurs‑hantering.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

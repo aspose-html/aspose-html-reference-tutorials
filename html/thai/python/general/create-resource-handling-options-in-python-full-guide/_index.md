@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: สร้างตัวเลือกการจัดการทรัพยากรใน Python และเรียนรู้วิธีตั้งค่าความลึกสูงสุดของการจัดการสำหรับการแยกวิเคราะห์
   HTML ทำตามบทแนะนำขั้นตอนต่อขั้นตอนนี้เพื่อการจัดการทรัพยากรที่เชื่อถือได้
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

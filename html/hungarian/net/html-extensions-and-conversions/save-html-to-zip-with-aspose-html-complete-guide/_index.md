@@ -5,7 +5,6 @@ date: 2026-08-09
 description: HTML mentése ZIP-be az Aspose.HTML és egy egyéni erőforráskezelő használatával.
   Ismerje meg, hogyan konvertálhatja az HTML-t ZIP-be, mentheti az HTML-t ZIP-ként,
   és hozhat létre ZIP-et HTML-ből néhány lépésben.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

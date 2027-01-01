@@ -4,7 +4,6 @@ category: general
 date: 2026-07-08
 description: حمّل ملف SVG في بايثون بسرعة وتعلم كيفية تصدير SVG من HTML، وتضمين SVG
   في HTML، وتحويل HTML إلى SVG، وتحويل SVG إلى PNG باستخدام Aspose في بايثون.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

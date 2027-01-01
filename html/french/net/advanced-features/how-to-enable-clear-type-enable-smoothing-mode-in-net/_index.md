@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Apprenez comment activer ClearType dans .NET et activer le mode d'anticrénelage
   pour un texte plus net et des graphiques plus fluides. Suivez ce guide pas à pas
   avec le code complet.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

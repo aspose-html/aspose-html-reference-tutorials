@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-26
 description: HTML 轉 PDF 教學，示範如何將 HTML 儲存為 PDF、將 HTML 轉換為 PDF，並以資源處理選項匯出 HTML 為 PDF。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

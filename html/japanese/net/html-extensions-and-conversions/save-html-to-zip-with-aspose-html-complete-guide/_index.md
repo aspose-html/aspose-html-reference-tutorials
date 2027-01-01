@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: Aspose.HTML とカスタムリソースハンドラを使用して HTML を ZIP に保存します。HTML を ZIP に変換する方法、HTML
   を ZIP として保存する方法、HTML から ZIP を作成する方法を数ステップで学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

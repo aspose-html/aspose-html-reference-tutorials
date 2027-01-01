@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: How to load HTML in Python while limiting resources and parsing large
   HTML pages efficiently.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

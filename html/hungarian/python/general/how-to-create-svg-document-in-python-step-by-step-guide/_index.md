@@ -5,7 +5,6 @@ date: 2026-09-13
 description: Gyorsan hozz létre SVG dokumentumot Pythonban. Tanuld meg, hogyan kell
   SVG-t készíteni, SVG képet exportálni és SVG fájlt menteni egy világos, futtatható
   példával.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

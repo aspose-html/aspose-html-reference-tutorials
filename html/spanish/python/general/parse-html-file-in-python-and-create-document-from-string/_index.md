@@ -5,7 +5,6 @@ date: 2026-09-16
 description: Analizar un archivo HTML en Python, cargar el documento HTML desde un
   archivo y crear un documento HTML a partir de una cadena con código simple y listo
   para ejecutar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

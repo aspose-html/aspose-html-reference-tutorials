@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: 学习如何使用 GitLab 风格的格式化器将 HTML 转换为 Markdown 并导出为 Markdown。一步一步的指南，附完整的 Python
   代码。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

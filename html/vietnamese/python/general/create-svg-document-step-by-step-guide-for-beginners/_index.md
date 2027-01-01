@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: Tạo tài liệu SVG nhanh chóng bằng Python. Học cách lưu tệp SVG, tạo một
   hình ảnh SVG cơ bản và xuất SVG từ mã chỉ trong vài dòng.
-draft: false
 keywords:
 - create svg document
 - save svg file

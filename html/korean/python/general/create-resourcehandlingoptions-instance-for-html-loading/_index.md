@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: HTML 리소스 로드를 제어하기 위해 ResourceHandlingOptions 인스턴스를 생성합니다. 리소스 깊이를 제한하고
   사용자 지정 옵션으로 HTMLDocument를 로드하는 방법을 알아보세요.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

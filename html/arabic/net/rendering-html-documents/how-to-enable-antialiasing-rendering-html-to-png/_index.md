@@ -4,7 +4,6 @@ category: general
 date: 2026-07-08
 description: تعلم كيفية تمكين تقنية التنعيم (antialiasing) عند تحويل HTML إلى PNG
   باستخدام Aspose HTML. يغطي هذا الدليل أيضًا تحويل HTML إلى صورة وحفظ HTML كملف PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

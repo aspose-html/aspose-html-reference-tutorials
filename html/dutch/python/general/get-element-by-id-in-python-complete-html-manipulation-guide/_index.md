@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Leer hoe je een element op id kunt ophalen, de achtergrondkleur in HTML
   kunt wijzigen, HTML‑tekst kunt lezen en een HTML‑attribuut kunt instellen met Python.
   Stapsgewijze tutorial.
-draft: false
 keywords:
 - get element by id
 - change background colour html

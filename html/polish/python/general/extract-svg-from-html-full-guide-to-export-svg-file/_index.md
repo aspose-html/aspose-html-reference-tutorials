@@ -5,7 +5,6 @@ date: 2026-06-04
 description: Wyodrębnij SVG z HTML i wyeksportuj plik SVG z niestandardowymi opcjami
   zapisu, zachowując niezmieniony zewnętrzny CSS. Postępuj zgodnie z tym samouczkiem
   krok po kroku.
-draft: false
 keywords:
 - extract svg from html
 - export svg file

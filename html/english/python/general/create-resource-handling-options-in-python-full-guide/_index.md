@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Create resource handling options in Python and learn how to set max handling
   depth for HTML parsing. Follow this step‑by‑step tutorial for reliable resource
   management.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

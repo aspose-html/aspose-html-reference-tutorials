@@ -5,7 +5,6 @@ date: 2026-09-16
 description: Convierte HTML a Markdown y guarda el archivo Markdown con un breve script
   de Python. Aprende a exportar HTML como Markdown usando las opciones de conversión
   integradas.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

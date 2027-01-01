@@ -5,7 +5,6 @@ date: 2026-08-12
 description: HTML betöltése fájlból Pythonban gyorsan. Tanulja meg, hogyan olvasson
   HTML fájlt Python segítségével, hogyan töltsön be HTML-t URL-ről, és hogyan hozzon
   létre htmldocument-et karakterláncból egyetlen útmutatóban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

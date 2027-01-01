@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Leer hoe je Clear Type in .NET inschakelt en de anti‑aliasingmodus activeert
   voor scherpere tekst en vloeiendere graphics. Volg deze stapsgewijze handleiding
   met volledige code.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

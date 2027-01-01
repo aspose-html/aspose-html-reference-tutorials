@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: GitLab‑flavored 포맷터를 사용하여 HTML을 Markdown으로 변환하고 HTML을 Markdown으로 내보내는
   방법을 배웁니다. 전체 Python 코드가 포함된 단계별 가이드.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

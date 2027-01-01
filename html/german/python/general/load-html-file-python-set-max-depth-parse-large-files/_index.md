@@ -5,7 +5,6 @@ date: 2026-07-21
 description: HTML-Datei in Python mit einer maximalen Tiefe laden, um große HTML-Dateien
   effizient zu parsen. Schritt‑für‑Schritt‑Anleitung unter Verwendung von ResourceHandlingOptions
   und Streaming‑Parsing.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

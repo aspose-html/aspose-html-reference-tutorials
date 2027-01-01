@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: Aprende a crear un documento SVG, añadir un círculo y guardar el archivo
   SVG rápidamente. Exporta el gráfico como SVG con unas pocas líneas de código Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

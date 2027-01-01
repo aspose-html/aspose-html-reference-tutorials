@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Πώς να ενεργοποιήσετε λειτουργίες κατά τη μετατροπή HTML σε Markdown
   χρησιμοποιώντας Python. Μάθετε πώς να μετατρέψετε ένα έγγραφο HTML και να αποθηκεύσετε
   το HTML ως Markdown με ακριβή έλεγχο των λειτουργιών.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

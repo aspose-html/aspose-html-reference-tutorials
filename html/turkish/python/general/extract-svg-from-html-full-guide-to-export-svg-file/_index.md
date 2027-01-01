@@ -4,7 +4,6 @@ category: general
 date: 2026-06-04
 description: HTML'den SVG çıkarın ve dış CSS'i bozulmadan tutarak özel SVG kaydetme
   seçenekleriyle SVG dosyasını dışa aktarın. Bu adım adım öğreticiyi izleyin.
-draft: false
 keywords:
 - extract svg from html
 - export svg file

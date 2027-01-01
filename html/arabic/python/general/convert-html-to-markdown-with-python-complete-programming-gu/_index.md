@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: تحويل HTML إلى Markdown باستخدام بايثون. تعلم سير عمل سطر الأوامر لتحويل
   صفحة الويب إلى Markdown وأتمتة التوثيق.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-03
 description: إنشاء مستند HTML في جافا وتضمين جافا سكريبت لزيادة عدّاد. تعلّم مثال
   محرك السكريبت، الحصول على innerHTML للعنصر، وأكثر.
-draft: false
 keywords:
 - create html document
 - embed javascript html

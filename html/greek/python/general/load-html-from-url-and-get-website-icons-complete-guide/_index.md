@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Φορτώστε HTML από URL για να λάβετε γρήγορα τα εικονίδια ιστοτόπων. Μάθετε
   πώς να εξάγετε favicons, να ανακτήσετε τις διευθύνσεις URL των favicons των ιστοτόπων
   και να διαχειριστείτε περιπτώσεις άκρων σε Python.
-draft: false
 keywords:
 - load html from url
 - get website icons

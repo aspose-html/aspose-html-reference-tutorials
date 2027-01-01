@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Узнайте, как генерировать таблицу из данных и заполнять её из JSON с
   помощью Handlebars. Пошаговое руководство по повторяющимся строкам таблицы в динамических
   HTML‑таблицах.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

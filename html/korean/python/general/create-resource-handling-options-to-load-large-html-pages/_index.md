@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-29
 description: 깊이와 메모리 사용량을 제어하면서 대형 HTML 페이지 파일을 효율적으로 로드하기 위한 리소스 처리 옵션을 생성합니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

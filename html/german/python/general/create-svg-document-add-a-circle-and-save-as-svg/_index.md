@@ -5,7 +5,6 @@ date: 2026-07-31
 description: Lernen Sie, wie man ein SVG‑Dokument erstellt, einen Kreis hinzufügt
   und die SVG‑Datei schnell speichert. Exportieren Sie die Grafik als SVG mit wenigen
   Zeilen Python‑Code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

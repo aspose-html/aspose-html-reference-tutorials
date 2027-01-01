@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Aprende a usar SaveOptions para recortar páginas HTML en Python. Esta
   guía paso a paso también explica cómo cargar un documento HTML y eliminar eficientemente
   recursos anidados.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

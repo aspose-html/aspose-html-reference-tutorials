@@ -4,7 +4,6 @@ category: general
 date: 2026-06-26
 description: Learn how to get favicon by loading HTML from URL and extracting href
   from link tags. Step‑by‑step Python code to get website icons fast.
-draft: false
 keywords:
 - how to get favicon
 - load html from url

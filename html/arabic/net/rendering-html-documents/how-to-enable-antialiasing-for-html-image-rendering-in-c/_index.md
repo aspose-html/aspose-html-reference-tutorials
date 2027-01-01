@@ -4,7 +4,6 @@ category: general
 date: 2026-09-10
 description: كيفية تمكين تقنية التنعيم (antialiasing) لتصوير صور HTML في C#. تعلّم
   كيفية عرض الصور بجودة عالية باستخدام Aspose.HTML وتحويل HTML إلى صورة في بضع خطوات.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-03
 description: Chuyển đổi HTML sang Markdown bằng Python. Tìm hiểu cách trích xuất liên
   kết và các đoạn văn từ HTML trong một quá trình chuyển đổi duy nhất, hiệu quả.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: Ändere den Elementtext in einer HTML-Datei mit Python. Erfahre, wie du
   eine HTML-Datei lädst, das Title-Tag bearbeitest und den HTML‑Titel effizient aktualisierst.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

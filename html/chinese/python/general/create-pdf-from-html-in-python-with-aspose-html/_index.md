@@ -4,7 +4,6 @@ category: general
 date: 2026-08-15
 description: 使用 Aspose.HTML 在 Python 中将 HTML 生成 PDF。学习 HTML 转 PDF 的转换方法，保存 HTML 为
   PDF，并处理常见的边缘情况。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

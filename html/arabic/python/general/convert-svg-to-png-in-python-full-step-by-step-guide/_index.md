@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: تحويل SVG إلى PNG في بايثون بسرعة. تعلم كيفية تحميل ملف SVG، واستخدام
   محول SVG في بايثون، وحفظ SVG كـ PNG باستخدام كود موثوق.
-draft: false
 keywords:
 - convert svg to png
 - save svg as png

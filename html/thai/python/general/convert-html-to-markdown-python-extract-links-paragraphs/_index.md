@@ -4,7 +4,6 @@ category: general
 date: 2026-08-03
 description: แปลง HTML เป็น Markdown ด้วย Python เรียนรู้วิธีดึงลิงก์จาก HTML และดึงย่อหน้าจาก
   HTML ในการแปลงเดียวที่มีประสิทธิภาพ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Học cách sử dụng SaveOptions để cắt giảm các trang HTML trong Python.
   Hướng dẫn từng bước này cũng giải thích cách tải tài liệu HTML và loại bỏ hiệu quả
   các tài nguyên lồng nhau.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

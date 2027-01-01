@@ -4,7 +4,6 @@ category: general
 date: 2026-06-04
 description: Hämta text från EPUB snabbt och lär dig hur du läser EPUB‑filer, konverterar
   EPUB till text och extraherar kapitel med Python.
-draft: false
 keywords:
 - get text from epub
 - convert epub to text

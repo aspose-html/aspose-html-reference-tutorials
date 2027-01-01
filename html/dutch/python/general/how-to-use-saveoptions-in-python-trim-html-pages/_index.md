@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Leer hoe je SaveOptions kunt gebruiken om HTML‑pagina’s bij te snijden
   in Python. Deze stapsgewijze gids legt ook uit hoe je een HTML‑document laadt en
   efficiënt geneste bronnen verwijdert.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

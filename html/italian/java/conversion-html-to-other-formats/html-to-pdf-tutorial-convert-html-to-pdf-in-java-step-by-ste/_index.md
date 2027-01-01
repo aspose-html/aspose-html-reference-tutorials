@@ -4,7 +4,6 @@ category: general
 date: 2026-06-03
 description: Tutorial HTML a PDF che mostra come convertire HTML, generare PDF da
   HTML e creare PDF programmaticamente usando Aspose.HTML per Java.
-draft: false
 keywords:
 - html to pdf tutorial
 - how to convert html

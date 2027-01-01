@@ -4,7 +4,6 @@ category: general
 date: 2026-08-23
 description: Html to markdown c# conversion guide shows how to load an HTML document,
   add frontmatter, and save clean markdown using Aspose.HTML in .NET.
-draft: false
 images:
 - /java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/og-image.png
 keywords:

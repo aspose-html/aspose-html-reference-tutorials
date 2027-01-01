@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: Wie man Daten in einer dynamischen HTML‑Tabelle bindet – lerne, wie man
   Tabellenzeilen generiert und die Felder für Vor‑ und Nachname effizient füllt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

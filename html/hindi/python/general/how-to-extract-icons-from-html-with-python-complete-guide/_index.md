@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Python का उपयोग करके HTML फ़ाइल से आइकॉन निकालने का तरीका। Python में
   HTML फ़ाइल पढ़ना सीखें, HTML दस्तावेज़ को पार्स करें, और href एट्रिब्यूट निकालकर
   फ़ैविकॉन URLs प्राप्त करें।
-draft: false
 keywords:
 - how to extract icons
 - read html file python

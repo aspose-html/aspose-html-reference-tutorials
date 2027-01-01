@@ -4,7 +4,6 @@ category: general
 date: 2026-06-03
 description: Java'da HTML belgesi oluşturun ve bir sayacı artırmak için JavaScript
   gömün. Bir script motoru örneğini öğrenin, öğenin innerHTML'ini alın ve daha fazlası.
-draft: false
 keywords:
 - create html document
 - embed javascript html

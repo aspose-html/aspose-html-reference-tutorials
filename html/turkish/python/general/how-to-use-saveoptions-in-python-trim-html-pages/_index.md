@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Python'da SaveOptions kullanarak HTML sayfalarını nasıl kırpacağınızı
   öğrenin. Bu adım adım rehber, bir HTML belgesini nasıl yükleyeceğinizi ve iç içe
   kaynakları verimli bir şekilde nasıl kaldıracağınızı da açıklar.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

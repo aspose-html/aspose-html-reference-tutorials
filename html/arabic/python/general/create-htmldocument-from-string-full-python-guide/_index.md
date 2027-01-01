@@ -4,7 +4,6 @@ category: general
 date: 2026-07-18
 description: إنشاء مستند HTML من سلسلة في بايثون بسرعة. تعلم SVG المضمن في HTML، احفظ
   ملف HTML بأسلوب بايثون، وتجنب الأخطاء الشائعة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

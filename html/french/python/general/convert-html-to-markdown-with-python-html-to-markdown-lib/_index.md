@@ -5,7 +5,6 @@ date: 2026-05-25
 description: Convertir le HTML en Markdown à l'aide d'une bibliothèque légère de conversion
   HTML vers Markdown. Apprenez à enregistrer le fichier Markdown à partir de la sortie
   HTML en quelques lignes seulement.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

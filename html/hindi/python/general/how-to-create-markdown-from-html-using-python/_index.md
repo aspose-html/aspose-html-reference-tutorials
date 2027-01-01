@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Python में एक सरल तीन‑स्टेप स्क्रिप्ट के साथ HTML से मार्कडाउन बनाना
   सीखें। इसमें रूपांतरण विकल्प और निर्यात सुझाव शामिल हैं।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

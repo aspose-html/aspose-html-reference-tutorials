@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Jak wyeksportować linki z HTML i przekonwertować je na plik markdown,
   włączając akapity. Przewodnik krok po kroku konwersji HTML do markdown.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

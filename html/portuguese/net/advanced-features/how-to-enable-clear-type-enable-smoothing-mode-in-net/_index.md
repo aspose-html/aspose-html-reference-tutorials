@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Aprenda como habilitar o Clear Type no .NET e ativar o modo de suavização
   para texto mais nítido e gráficos mais suaves. Siga este guia passo a passo com
   código completo.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

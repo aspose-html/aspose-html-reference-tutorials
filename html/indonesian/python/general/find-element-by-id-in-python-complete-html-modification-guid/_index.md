@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Temukan elemen berdasarkan ID menggunakan Python untuk mengubah judul
   HTML, memodifikasi elemen HTML, dan menulis file HTML dengan Python secara cepat.
   Pelajari langkah demi langkah.
-draft: false
 keywords:
 - find element by id
 - change html title

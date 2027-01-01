@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Hozzon létre egy ResourceHandlingOptions példányt az HTML‑erőforrások
   betöltésének szabályozásához. Ismerje meg, hogyan korlátozhatja az erőforrás mélységét,
   és hogyan tölthet be egy HTMLDocument‑et egyedi beállításokkal.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

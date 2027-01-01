@@ -5,7 +5,6 @@ date: 2026-09-16
 description: Convertissez le HTML en Markdown et enregistrez le fichier Markdown avec
   un court script Python. Apprenez à exporter le HTML en Markdown en utilisant les
   options de conversion intégrées.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

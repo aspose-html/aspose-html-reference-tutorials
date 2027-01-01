@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: Změňte text elementu v HTML souboru pomocí Pythonu. Naučte se, jak načíst
   HTML soubor, upravit tag title a efektivně aktualizovat HTML titulek.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

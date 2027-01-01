@@ -5,7 +5,6 @@ date: 2026-04-01
 description: HTML mentése zip-be C#-ban gyorsan – tanulja meg, hogyan rendereljen
   HTML-t képpé Linuxon, hogyan mentse a HTML-t zip-be, és hogyan mentse a dokumentumot
   memóriába egyetlen oktatóanyagban.
-draft: false
 keywords:
 - save html to zip
 - render html to image

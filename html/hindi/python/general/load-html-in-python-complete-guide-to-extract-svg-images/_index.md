@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: Python में HTML लोड करके अपने पेजों से SVG इमेजेस निकालें—स्टेप‑बाय‑स्टेप
   कोड, टिप्स, और एज‑केस हैंडलिंग।
-draft: false
 keywords:
 - load html python
 - extract svg images

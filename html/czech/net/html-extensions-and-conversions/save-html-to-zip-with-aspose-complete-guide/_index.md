@@ -4,7 +4,6 @@ category: general
 date: 2026-06-29
 description: Uložte HTML do ZIP pomocí Aspose.HTML v C#. Naučte se, jak extrahovat
   obrázky z HTML a efektivně převést HTML do ZIP.
-draft: false
 keywords:
 - save html to zip
 - extract images from html

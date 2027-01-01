@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Läs in HTML från URL för att snabbt hämta webbplatsikoner. Lär dig hur
   du extraherar favicons, hämtar webbplatsens favicon‑URL:er och hanterar kantfall
   i Python.
-draft: false
 keywords:
 - load html from url
 - get website icons

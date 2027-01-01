@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Baca dokumen HTML di Python dengan cepat. Pelajari cara mengurai file
   HTML dengan Python, mengambil HTML dari situs web menggunakan Python, dan cara memuat
   HTML di Python dengan contoh siap dijalankan.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

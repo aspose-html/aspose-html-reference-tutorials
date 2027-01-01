@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: как включить потоковую обработку при конвертации большого HTML в PDF
   на Python, уменьшая использование памяти и ускоряя генерацию вывода
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-09-23
 description: GitLab‑tarzı biçimlendiriciyi kullanarak HTML'yi Markdown'a dönüştürmeyi
   ve HTML'yi Markdown olarak dışa aktarmayı öğrenin. Tam Python kodu içeren adım adım
   rehber.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

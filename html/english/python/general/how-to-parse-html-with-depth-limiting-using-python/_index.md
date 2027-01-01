@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Learn how to parse HTML and load HTML document while limiting depth to
   prevent infinite recursion in Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

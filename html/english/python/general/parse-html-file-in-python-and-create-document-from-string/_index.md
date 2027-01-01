@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Parse HTML file in Python, load HTML document from file, and create HTML
   document from string with simple, ready‑to‑run code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

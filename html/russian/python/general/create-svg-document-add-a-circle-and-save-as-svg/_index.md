@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: Узнайте, как быстро создать SVG‑документ, добавить круг и сохранить файл
   SVG. Экспортируйте графику в SVG с помощью нескольких строк кода на Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

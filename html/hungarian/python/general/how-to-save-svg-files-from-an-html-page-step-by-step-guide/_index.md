@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Tanulja meg, hogyan menthet SVG-t HTML‑ből, konvertálhat HTML‑t SVG‑re,
   és hogyan nyerhet ki SVG‑t egy weboldalról egy tömör Python szkript segítségével.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

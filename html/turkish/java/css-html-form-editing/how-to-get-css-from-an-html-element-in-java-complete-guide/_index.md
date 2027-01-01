@@ -5,7 +5,6 @@ date: 2026-07-05
 description: 'Java’da CSS elde etme: küçük bir örnekle nasıl yapılır. HTML belgesini
   yüklemeyi, ID ile öğe seçmeyi, öğenin stil özniteliğini almayı ve hesaplanmış stili
   elde etmeyi öğrenin.'
-draft: false
 keywords:
 - how to get css
 - select element by id

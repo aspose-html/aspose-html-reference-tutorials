@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: Naučte se načíst HTML v Pythonu, získat prvek podle id a extrahovat text
   ze souboru. Tento praktický tutoriál ukazuje, jak číst HTML soubory pomocí BeautifulSoup.
-draft: false
 keywords:
 - how to load html
 - how to get element

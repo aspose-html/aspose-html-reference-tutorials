@@ -5,7 +5,6 @@ date: 2026-07-02
 description: जानिए कैसे Python में HTML लोड करें, id द्वारा तत्व प्राप्त करें, और
   फ़ाइल से टेक्स्ट निकालें। यह व्यावहारिक ट्यूटोरियल BeautifulSoup के साथ HTML फ़ाइलें
   पढ़ने को दर्शाता है।
-draft: false
 keywords:
 - how to load html
 - how to get element

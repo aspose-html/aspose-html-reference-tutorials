@@ -5,7 +5,6 @@ date: 2026-07-27
 description: Převádějte HTML na Markdown pomocí Aspose.HTML v Pythonu. Naučte se,
   jak povolit GitLab‑stylovaný Markdown, uložit HTML jako Markdown a snadno generovat
   Markdown z HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

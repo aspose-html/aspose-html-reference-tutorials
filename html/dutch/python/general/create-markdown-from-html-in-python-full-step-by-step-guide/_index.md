@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: Maak snel markdown van HTML met Python. Leer hoe je HTML naar markdown
   converteert, randgevallen afhandelt en de HTML-naar-markdown Python-werkstroom automatiseert.
-draft: false
 keywords:
 - create markdown from html
 - convert html to markdown

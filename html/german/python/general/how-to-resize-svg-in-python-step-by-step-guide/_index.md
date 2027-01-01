@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Wie man SVG in Python schnell skaliert – SVG-Datei in Python laden, SVG-Datei
   in Python bearbeiten und sogar SVG-Dateien stapelweise mit einem kleinen Skript
   skalieren.
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files

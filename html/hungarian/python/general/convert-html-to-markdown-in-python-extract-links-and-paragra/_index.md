@@ -5,7 +5,6 @@ date: 2026-09-26
 description: HTML átalakítása Markdown-re Python használatával, a linkek kinyerése
   az HTML-ből és az HTML mentése Markdownként. Tanulja meg, hogyan konvertálja az
   HTML-t lépésről lépésre.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

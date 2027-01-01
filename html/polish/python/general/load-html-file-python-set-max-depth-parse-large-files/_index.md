@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Wczytaj plik HTML w Pythonie z maksymalnym limitem głębokości, aby efektywnie
   parsować duży plik HTML. Przewodnik krok po kroku z użyciem ResourceHandlingOptions
   i parsowania strumieniowego.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

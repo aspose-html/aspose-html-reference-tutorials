@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Carica un file HTML in Python con un limite di profondità massimo per
   analizzare efficientemente file HTML di grandi dimensioni. Guida passo‑passo usando
   ResourceHandlingOptions e parsing in streaming.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-08-09
 description: HTML'yi PDF veya Markdown'a dönüştürürken kaynakları nasıl sınırlarsınız.
   PDF dışa aktarmayı, HTML'den bağlantı çıkarmayı ve kaynak derinliğini kontrol etmeyi
   öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

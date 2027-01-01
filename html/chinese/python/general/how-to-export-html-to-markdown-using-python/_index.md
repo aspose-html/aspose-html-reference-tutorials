@@ -4,7 +4,6 @@ category: general
 date: 2026-10-09
 description: 如何使用 Python 将 HTML 导出为 Markdown。学习将 HTML 转换为 Markdown，包含链接的 Markdown，并在几分钟内掌握
   Python 的 Markdown 转换。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

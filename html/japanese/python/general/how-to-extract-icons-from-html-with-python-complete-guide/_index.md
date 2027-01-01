@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: Python を使用して HTML ファイルからアイコンを抽出する方法。Python で HTML ファイルを読み込み、HTML ドキュメントを解析し、href
   属性を抽出して favicon の URL を取得する方法を学びます。
-draft: false
 keywords:
 - how to extract icons
 - read html file python

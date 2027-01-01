@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Konwertuj HTML na Markdown przy użyciu Pythona. Poznaj workflow w wierszu
   poleceń, aby konwertować stronę internetową na Markdown i automatyzować dokumentację.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

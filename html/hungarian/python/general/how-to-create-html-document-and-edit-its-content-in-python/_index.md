@@ -5,7 +5,6 @@ date: 2026-08-25
 description: Tanulja meg, hogyan hozzon létre HTML dokumentumot, válasszon ki elemeket
   CSS-ben, módosítsa a HTML szöveget, és mentse el a HTML fájlt egy egyszerű Python
   szkript segítségével.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

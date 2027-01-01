@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: โหลดไฟล์ HTML ด้วย Python พร้อมจำกัดความลึกสูงสุดเพื่อประมวลผลไฟล์ HTML
   ขนาดใหญ่อย่างมีประสิทธิภาพ คู่มือขั้นตอนโดยใช้ ResourceHandlingOptions และการแยกวิเคราะห์แบบสตรีมมิ่ง
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Python으로 HTML을 Markdown으로 변환하고, HTML에서 링크를 추출하며 HTML을 Markdown으로 저장합니다.
   HTML 변환 방법을 단계별로 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

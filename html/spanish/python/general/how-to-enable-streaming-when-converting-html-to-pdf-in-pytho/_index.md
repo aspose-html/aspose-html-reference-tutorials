@@ -5,7 +5,6 @@ date: 2026-08-22
 description: cómo habilitar la transmisión para la conversión de HTML a PDF de gran
   tamaño en Python, reduciendo el uso de memoria y acelerando la generación de la
   salida.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

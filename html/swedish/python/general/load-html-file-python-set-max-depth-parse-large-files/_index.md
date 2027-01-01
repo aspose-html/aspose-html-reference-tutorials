@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Läs in HTML‑fil i Python med en maxdjupgräns för att effektivt parsra
   stora HTML‑filer. Steg‑för‑steg‑guide som använder ResourceHandlingOptions och strömmande
   parsning.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

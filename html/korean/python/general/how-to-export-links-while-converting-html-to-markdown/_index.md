@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-22
 description: HTML에서 링크를 추출하고 단락을 포함하여 마크다운 파일로 변환하는 방법. HTML을 마크다운으로 변환하는 단계별 가이드.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

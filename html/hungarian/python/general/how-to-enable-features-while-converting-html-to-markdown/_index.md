@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Hogyan engedélyezzünk funkciókat HTML‑ról Markdown‑re konvertáláskor
   Python használatával. Tanulja meg, hogyan konvertáljon HTML‑dokumentumot, és mentse
   el azt Markdown formátumban pontos funkcióvezérléssel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

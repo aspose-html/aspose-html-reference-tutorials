@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-25
 description: 学习如何在使用 Python 保存大型 HTML 文件时限制资源深度并进行资源处理。请遵循本分步指南，以获得可靠的结果。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

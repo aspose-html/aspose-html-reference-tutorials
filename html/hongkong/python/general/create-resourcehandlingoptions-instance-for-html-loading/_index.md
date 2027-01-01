@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-05-31
 description: 建立 ResourceHandlingOptions 實例以控制 HTML 資源載入。了解如何限制資源深度，並使用自訂選項載入 HTMLDocument。
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

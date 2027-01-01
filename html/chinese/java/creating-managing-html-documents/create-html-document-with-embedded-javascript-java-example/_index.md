@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-03
 description: 在 Java 中创建 HTML 文档并嵌入 JavaScript 以递增计数器。学习脚本引擎示例，获取元素 innerHTML 等。
-draft: false
 keywords:
 - create html document
 - embed javascript html

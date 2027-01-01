@@ -4,7 +4,6 @@ category: general
 date: 2026-10-02
 description: Python에서 SVG 문서를 만드는 방법, SVG를 파일에 저장하는 방법, 그리고 짧고 완전한 스크립트로 SVG 이미지를
   내보내는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

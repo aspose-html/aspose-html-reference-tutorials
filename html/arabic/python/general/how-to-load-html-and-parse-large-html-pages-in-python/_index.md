@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: كيفية تحميل HTML في بايثون مع تحديد الموارد وتحليل صفحات HTML الكبيرة
   بكفاءة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

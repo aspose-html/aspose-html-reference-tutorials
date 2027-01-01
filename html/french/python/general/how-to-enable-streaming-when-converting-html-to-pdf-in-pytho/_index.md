@@ -5,7 +5,6 @@ date: 2026-08-22
 description: Comment activer le streaming pour la conversion d'HTML volumineux en
   PDF avec Python, afin de réduire l'utilisation de la mémoire et d'accélérer la génération
   du résultat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

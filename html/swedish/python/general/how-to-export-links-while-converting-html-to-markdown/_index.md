@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Hur man exporterar länkar från HTML och konverterar dem till en markdown‑fil,
   inklusive stycken. Steg‑för‑steg‑guide för HTML‑till‑markdown‑konvertering.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

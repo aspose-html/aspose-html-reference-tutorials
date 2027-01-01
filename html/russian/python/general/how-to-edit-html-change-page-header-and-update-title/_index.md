@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: Как быстро редактировать HTML, находя элемент по id, чтобы изменить заголовок
   страницы, обновить HTML‑title и изменить текст HTML. Следуйте этому пошаговому руководству.
-draft: false
 keywords:
 - how to edit html
 - change page header

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: تعلم كيفية إنشاء ماركداون من ملف HTML باستخدام بايثون. يوضح هذا الدليل
   خطوة بخطوة كيفية تحويل HTML إلى ماركداون باستخدام مكتبة موثوقة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

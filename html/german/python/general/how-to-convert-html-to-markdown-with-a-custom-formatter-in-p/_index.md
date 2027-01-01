@@ -5,7 +5,6 @@ date: 2026-09-23
 description: Erfahren Sie, wie Sie HTML in Markdown konvertieren und HTML als Markdown
   mit dem GitLab‑flavoured‑Formatter exportieren. Schritt‑für‑Schritt‑Anleitung mit
   vollständigem Python‑Code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

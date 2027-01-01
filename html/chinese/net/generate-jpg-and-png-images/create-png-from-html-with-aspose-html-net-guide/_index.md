@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: 使用 Aspose.HTML 在 .NET 中将 HTML 创建为 PNG。学习如何将 HTML 渲染为 PNG，将 HTML 转换为图像，并掌握使用完整代码将
   HTML 渲染为 PNG 的方法。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

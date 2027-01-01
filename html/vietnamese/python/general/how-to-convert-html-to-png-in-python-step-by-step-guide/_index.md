@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: Học cách chuyển đổi HTML sang PNG nhanh chóng. Hướng dẫn này cũng bao
   gồm xuất trang web sang PNG và chuyển đổi tệp HTML sang PNG bằng Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

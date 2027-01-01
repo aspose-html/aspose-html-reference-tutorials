@@ -4,7 +4,6 @@ category: general
 date: 2026-06-04
 description: EPUB에서 텍스트를 빠르게 추출하고, EPUB 파일을 읽는 방법, EPUB을 텍스트로 변환하는 방법, 그리고 Python을
   사용해 챕터를 추출하는 방법을 배워보세요.
-draft: false
 keywords:
 - get text from epub
 - convert epub to text

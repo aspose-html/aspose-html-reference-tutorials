@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Clear Type'ı .NET'te nasıl etkinleştireceğinizi ve daha net metin ve
   daha yumuşak grafikler için yumuşatma modunu nasıl açacağınızı öğrenin. Tam kodla
   adım adım bu rehberi izleyin.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

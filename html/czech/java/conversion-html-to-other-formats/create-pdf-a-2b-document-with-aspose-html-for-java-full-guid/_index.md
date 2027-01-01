@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Vytvořte dokument PDF/A‑2b pomocí Aspose HTML pro Javu. Naučte se krok
   za krokem převod z HTML na kompatibilní PDF/A‑2b během několika minut.
-draft: false
 keywords:
 - create pdf/a-2b document
 - aspose html for java

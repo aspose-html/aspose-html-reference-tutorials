@@ -5,7 +5,6 @@ date: 2026-06-03
 description: Converteer markdown naar PDF met Java. Leer hoe je PDF kunt genereren
   vanuit markdown met een eenvoudige bibliotheek en maak binnen enkele minuten een
   PDF van een markdown‑bestand.
-draft: false
 keywords:
 - convert markdown to pdf
 - generate pdf from markdown

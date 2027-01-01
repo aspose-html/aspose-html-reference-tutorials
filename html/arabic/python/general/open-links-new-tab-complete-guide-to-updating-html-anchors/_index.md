@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: فتح الروابط في تبويب جديد باستخدام بايثون – تعلم كيفية إضافة target="_blank"،
   تغيير هدف الرابط، استخدام محدد يحتوي على السمة، وحفظ الـ HTML المعدل بسهولة.
-draft: false
 keywords:
 - open links new tab
 - add target blank

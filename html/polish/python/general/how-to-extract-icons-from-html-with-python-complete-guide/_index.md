@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Jak wyodrębnić ikony z pliku HTML przy użyciu Pythona. Dowiedz się, jak
   odczytać plik HTML w Pythonie, parsować dokument HTML i wyodrębnić atrybut href,
   aby uzyskać adresy URL faviconów.
-draft: false
 keywords:
 - how to extract icons
 - read html file python

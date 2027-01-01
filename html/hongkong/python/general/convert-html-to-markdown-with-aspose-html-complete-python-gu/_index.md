@@ -4,7 +4,6 @@ category: general
 date: 2026-07-27
 description: 使用 Aspose.HTML 在 Python 中將 HTML 轉換為 Markdown。了解如何啟用 GitLab 風格的 Markdown、將
   HTML 儲存為 Markdown，並輕鬆從 HTML 產生 Markdown。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

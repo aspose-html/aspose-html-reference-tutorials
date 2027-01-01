@@ -5,7 +5,6 @@ date: 2026-09-29
 description: Créer des options de gestion des ressources pour charger efficacement
   de gros fichiers de pages HTML tout en contrôlant la profondeur et l’utilisation
   de la mémoire.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

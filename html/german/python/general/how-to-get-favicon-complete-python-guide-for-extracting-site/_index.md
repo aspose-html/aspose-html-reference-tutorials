@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Lernen Sie, wie Sie das Favicon erhalten, indem Sie HTML von einer URL
   laden und das href aus Link‑Tags extrahieren. Schritt‑für‑Schritt‑Python‑Code, um
   Website‑Icons schnell zu erhalten.
-draft: false
 keywords:
 - how to get favicon
 - load html from url

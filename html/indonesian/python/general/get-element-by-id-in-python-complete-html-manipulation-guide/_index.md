@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Pelajari cara mendapatkan elemen berdasarkan ID, mengubah warna latar
   belakang HTML, membaca teks HTML, dan mengatur atribut HTML menggunakan Python.
   Tutorial langkah demi langkah.
-draft: false
 keywords:
 - get element by id
 - change background colour html

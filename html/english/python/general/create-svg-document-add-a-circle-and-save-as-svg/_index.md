@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: Learn how to create SVG document, add a circle, and save SVG file quickly.
   Export graphic as SVG with a few lines of Python code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

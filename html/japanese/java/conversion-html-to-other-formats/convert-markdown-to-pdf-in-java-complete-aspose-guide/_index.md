@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Aspose.HTML を使って Java でマークダウンを簡単に PDF に変換できます。数ステップでマークダウンを PDF として保存する方法や、HTML
   を MHTML に変換する方法を学びましょう。
-draft: false
 keywords:
 - convert markdown to pdf
 - save markdown as pdf

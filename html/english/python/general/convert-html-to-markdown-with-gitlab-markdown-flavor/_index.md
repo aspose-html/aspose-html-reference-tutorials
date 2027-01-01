@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: Convert HTML to Markdown using GitLab markdown flavor. Follow this guide
   to enable GitLab markdown features and convert an HTML file in Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

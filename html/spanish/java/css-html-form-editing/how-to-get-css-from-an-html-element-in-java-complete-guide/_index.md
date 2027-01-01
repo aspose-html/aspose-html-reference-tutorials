@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Cómo obtener CSS en Java usando un pequeño ejemplo. Aprende a cargar
   un documento HTML, seleccionar un elemento por ID, obtener el atributo de estilo
   del elemento y recuperar el estilo computado.
-draft: false
 keywords:
 - how to get css
 - select element by id

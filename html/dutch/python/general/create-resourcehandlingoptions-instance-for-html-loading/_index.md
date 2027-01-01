@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Maak een ResourceHandlingOptions‑instantie aan om het laden van HTML‑resources
   te beheren. Leer hoe u de resource‑diepte kunt beperken en een HTMLDocument kunt
   laden met aangepaste opties.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

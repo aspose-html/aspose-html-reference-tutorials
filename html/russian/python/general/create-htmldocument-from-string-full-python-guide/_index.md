@@ -4,7 +4,6 @@ category: general
 date: 2026-07-18
 description: Быстро создайте HTMLDocument из строки в Python. Изучите встроенный SVG
   в HTML, сохраняйте HTML‑файл в стиле Python и избегайте распространённых ошибок.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

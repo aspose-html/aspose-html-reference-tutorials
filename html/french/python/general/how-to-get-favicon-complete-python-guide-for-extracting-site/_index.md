@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Apprenez à récupérer le favicon en chargeant le HTML depuis une URL et
   en extrayant le href des balises <link>. Code Python étape par étape pour obtenir
   rapidement les icônes de sites web.
-draft: false
 keywords:
 - how to get favicon
 - load html from url

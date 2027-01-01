@@ -4,7 +4,6 @@ category: general
 date: 2026-07-18
 description: Python’da dizeden hızlıca HTMLDocument oluştur. HTML’de satır içi SVG
   öğren, Python tarzında HTML dosyası kaydet ve yaygın hatalardan kaçın.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

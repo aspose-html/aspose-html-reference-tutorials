@@ -5,7 +5,6 @@ date: 2026-06-07
 description: Wie man HTML‑Überschriften mit Python ein Präfix hinzufügt. Lernen Sie,
   mehrere Überschriften auszuwählen, HTML‑Titel zu ändern und das modifizierte HTML
   effizient zu speichern.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

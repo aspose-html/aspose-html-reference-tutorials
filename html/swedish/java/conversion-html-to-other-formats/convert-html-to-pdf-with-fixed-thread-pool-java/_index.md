@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Konvertera HTML till PDF med fast trådpool i Java. Lär dig batchkonvertera
   HTML-filer effektivt med Java parallell filbehandling och korrekt nedstängning av
   ExecutorService i Java.
-draft: false
 keywords:
 - convert html to pdf
 - fixed thread pool java

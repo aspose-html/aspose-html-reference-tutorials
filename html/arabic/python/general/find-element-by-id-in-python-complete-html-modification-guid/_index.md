@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: ابحث عن العنصر بالمعرف باستخدام بايثون لتغيير عنوان HTML، تعديل عنصر
   HTML، وكتابة ملف HTML بسرعة باستخدام بايثون. تعلم خطوة بخطوة.
-draft: false
 keywords:
 - find element by id
 - change html title

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-26
 description: เรียนรู้วิธีดึง favicon ด้วยการโหลด HTML จาก URL และดึงค่า href จากแท็ก link
   โค้ด Python ทีละขั้นตอนเพื่อดึงไอคอนเว็บไซต์อย่างรวดเร็ว
-draft: false
 keywords:
 - how to get favicon
 - load html from url

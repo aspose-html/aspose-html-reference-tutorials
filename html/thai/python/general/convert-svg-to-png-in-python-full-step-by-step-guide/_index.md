@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: แปลง SVG เป็น PNG ใน Python อย่างรวดเร็ว เรียนรู้วิธีโหลดไฟล์ SVG ใช้ตัวแปลง
   SVG ด้วย Python และบันทึก SVG เป็น PNG ด้วยโค้ดที่เชื่อถือได้
-draft: false
 keywords:
 - convert svg to png
 - save svg as png

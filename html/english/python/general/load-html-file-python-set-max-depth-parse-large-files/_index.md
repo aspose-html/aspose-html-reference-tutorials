@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Load HTML file python with a max depth limit to efficiently parse large
   HTML file. Step‑by‑step guide using ResourceHandlingOptions and streaming parsing.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

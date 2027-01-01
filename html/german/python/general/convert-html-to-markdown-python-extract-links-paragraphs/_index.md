@@ -4,7 +4,6 @@ category: general
 date: 2026-08-03
 description: HTML mit Python in Markdown umwandeln. Erfahre, wie du Links aus HTML
   extrahierst und Absätze aus HTML in einer einzigen, effizienten Umwandlung extrahierst.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

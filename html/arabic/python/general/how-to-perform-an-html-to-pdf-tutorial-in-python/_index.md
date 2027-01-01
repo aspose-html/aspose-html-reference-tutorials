@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: دليل تحويل HTML إلى PDF يوضح كيفية حفظ HTML كملف PDF، وتحويل HTML إلى
   PDF، وتصدير HTML إلى PDF مع خيارات معالجة الموارد.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-09-10
 description: Comment activer l'anticrénelage pour le rendu d'images HTML en C#. Apprenez
   le rendu d'images de haute qualité avec Aspose.HTML et convertissez du HTML en image
   en quelques étapes.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

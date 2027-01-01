@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Naučte se, jak v Pythonu vytvořit markdown z HTML pomocí jednoduchého
   tříkrokového skriptu. Obsahuje možnosti konverze a tipy na export.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

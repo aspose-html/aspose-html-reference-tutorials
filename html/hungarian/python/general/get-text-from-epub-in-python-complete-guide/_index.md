@@ -5,7 +5,6 @@ date: 2026-06-04
 description: Szerezzen gyorsan szöveget EPUB‑ből, és tanulja meg, hogyan olvassa az
   EPUB fájlokat, konvertálja őket szöveggé, valamint hogyan vonja ki a fejezeteket
   Python használatával.
-draft: false
 keywords:
 - get text from epub
 - convert epub to text

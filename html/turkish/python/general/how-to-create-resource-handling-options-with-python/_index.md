@@ -5,7 +5,6 @@ date: 2026-10-15
 description: Python'da Markdown kaydetme için kaynak işleme seçeneklerini nasıl oluşturacağınızı
   ve maksimum işleme derinliğini nasıl ayarlayacağınızı öğrenin. Adım adım bir kılavuzu
   izleyin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

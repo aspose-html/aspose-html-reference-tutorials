@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Erfahren Sie, wie Sie SaveOptions verwenden, um HTML‑Seiten in Python
   zu kürzen. Diese Schritt‑für‑Schritt‑Anleitung erklärt außerdem, wie man ein HTML‑Dokument
   lädt und verschachtelte Ressourcen effizient entfernt.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

@@ -5,7 +5,6 @@ date: 2026-06-10
 description: HTML'yi URL'den yükleyerek web sitesi simgelerini hızlıca alın. Favikonları
   nasıl çıkaracağınızı, web sitesi favikon URL'lerini nasıl alacağınızı ve Python'da
   uç durumları nasıl yöneteceğinizi öğrenin.
-draft: false
 keywords:
 - load html from url
 - get website icons

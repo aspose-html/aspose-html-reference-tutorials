@@ -4,7 +4,6 @@ category: general
 date: 2026-10-09
 description: Python を使って HTML を Markdown にエクスポートする方法。HTML から Markdown への変換を学び、リンクを含む
   Markdown を作成し、数分で Markdown 変換をマスターしましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

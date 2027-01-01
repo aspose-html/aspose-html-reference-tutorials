@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Vytvořte PDF ze SVG pomocí Pythonu během několika minut. Naučte se převádět
   SVG na PDF, uložit SVG jako PDF a používat spolehlivý převodník SVG na PDF.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

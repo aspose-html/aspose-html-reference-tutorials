@@ -4,7 +4,6 @@ category: general
 date: 2026-07-08
 description: 快速在 Python 中載入 SVG 檔案，並學習如何從 HTML 匯出 SVG、在 HTML 中嵌入 SVG、將 HTML 轉換為 SVG，以及使用
   Aspose 在 Python 中將 SVG 轉換為 PNG。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

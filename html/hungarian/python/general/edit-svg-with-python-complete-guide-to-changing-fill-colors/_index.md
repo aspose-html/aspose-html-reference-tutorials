@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Szerkessz SVG-t Python-nal gyorsan. Tanuld meg, hogyan tölts be SVG-dokumentumot
   Pythonban, hogyan változtasd meg programozottan az SVG kitöltését, és hogyan állítsd
   be az SVG fill attribútumot néhány sorban.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically

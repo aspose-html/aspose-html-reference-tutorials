@@ -5,7 +5,6 @@ date: 2026-10-21
 description: Dowiedz się, jak szybko konwertować HTML na PNG. Ten samouczek obejmuje
   także eksportowanie strony internetowej do PNG oraz konwersję pliku HTML na PNG
   przy użyciu Pythona.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

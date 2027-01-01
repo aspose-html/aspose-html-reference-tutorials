@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: 快速在 Python 中读取 HTML 文档。学习如何使用 Python 解析 HTML 文件、从网站获取 HTML，以及如何在 Python
   中加载 HTML，并提供可直接运行的示例。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

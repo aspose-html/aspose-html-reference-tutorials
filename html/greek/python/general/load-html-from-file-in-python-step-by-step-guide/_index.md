@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Φορτώστε HTML από αρχείο στην Python γρήγορα. Μάθετε πώς να διαβάζετε
   αρχείο HTML χρησιμοποιώντας Python, να φορτώνετε HTML από URL και να δημιουργείτε
   htmldocument από συμβολοσειρά σε ένα ενιαίο σεμινάριο.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

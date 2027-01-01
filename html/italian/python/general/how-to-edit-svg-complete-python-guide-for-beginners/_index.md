@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Come modificare i file SVG usando Python. Impara a caricare SVG, cambiare
   il colore di riempimento SVG e padroneggiare la manipolazione SVG in Python in pochi
   minuti.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

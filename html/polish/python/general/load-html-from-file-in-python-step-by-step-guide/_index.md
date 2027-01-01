@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Szybko wczytaj HTML z pliku w Pythonie. Dowiedz się, jak odczytać plik
   HTML przy użyciu Pythona, wczytać HTML z URL oraz utworzyć dokument HTML z łańcucha
   znaków w jednym samouczku.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

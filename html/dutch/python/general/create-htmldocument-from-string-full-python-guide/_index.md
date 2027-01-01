@@ -5,7 +5,6 @@ date: 2026-07-18
 description: Maak snel een HTMLDocument aan vanuit een string in Python. Leer inline
   SVG in HTML, sla een HTML‑bestand op in Python‑stijl, en vermijd veelvoorkomende
   valkuilen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

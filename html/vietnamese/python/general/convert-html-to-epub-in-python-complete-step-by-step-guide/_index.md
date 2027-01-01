@@ -5,7 +5,6 @@ date: 2026-07-18
 description: Chuyển đổi HTML sang EPUB trong Python một cách nhanh chóng. Tìm hiểu
   cách tải tệp HTML trong Python và cũng chuyển đổi HTML sang MHTML bằng các thư viện
   đơn giản.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

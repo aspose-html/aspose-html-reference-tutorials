@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Convertir du HTML en PDF rapidement avec Python. Apprenez à convertir
   du HTML, à limiter la profondeur d’imbrication et à éviter les boucles infinies
   dans ce tutoriel étape par étape.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

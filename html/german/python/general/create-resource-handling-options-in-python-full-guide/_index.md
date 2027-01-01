@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Erstellen Sie Optionen zur Ressourcenverwaltung in Python und lernen
   Sie, wie Sie die maximale Verarbeitungstiefe für HTML‑Parsing festlegen. Folgen
   Sie diesem Schritt‑für‑Schritt‑Tutorial für eine zuverlässige Ressourcenverwaltung.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

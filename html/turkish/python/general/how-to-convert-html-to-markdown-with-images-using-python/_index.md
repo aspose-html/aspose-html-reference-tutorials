@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: HTML'yi hızlı bir şekilde markdown'a dönüştürmeyi öğrenin, HTML'yi markdown
   olarak dışa aktarın ve basit bir Python betiğiyle görüntüleri bozulmadan koruyun.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

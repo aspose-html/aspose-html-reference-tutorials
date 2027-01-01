@@ -5,7 +5,6 @@ date: 2026-10-25
 description: Apprenez comment limiter la profondeur des ressources et appliquer la
   gestion des ressources lors de l’enregistrement de gros fichiers HTML avec Python.
   Suivez ce guide étape par étape pour des résultats fiables.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

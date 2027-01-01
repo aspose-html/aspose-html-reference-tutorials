@@ -5,7 +5,6 @@ date: 2026-06-07
 description: Преобразуйте HTML в PDF с помощью ExecutorService в Java. Узнайте, как
   пакетно конвертировать HTML‑файлы, сохранять HTML‑документ в PDF и корректно завершать
   работу ExecutorService.
-draft: false
 keywords:
 - convert html to pdf
 - save html document as pdf

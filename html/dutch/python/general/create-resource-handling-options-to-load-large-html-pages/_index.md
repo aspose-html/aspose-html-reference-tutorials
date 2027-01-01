@@ -4,7 +4,6 @@ category: general
 date: 2026-09-29
 description: Maak opties voor resourcebeheer om grote HTML‑paginabestanden efficiënt
   te laden, terwijl je de diepte en het geheugenverbruik beheerst.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

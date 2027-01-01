@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: Cách thêm tiền tố vào các tiêu đề HTML bằng Python. Học cách chọn nhiều
   tiêu đề, thay đổi tiêu đề HTML và lưu HTML đã chỉnh sửa một cách hiệu quả.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

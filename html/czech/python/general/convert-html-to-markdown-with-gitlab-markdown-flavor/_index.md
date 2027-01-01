@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: Převést HTML na Markdown pomocí GitLab markdown. Postupujte podle tohoto
   návodu, abyste povolili funkce GitLab markdown a převáděli HTML soubor v Pythonu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

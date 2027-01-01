@@ -4,7 +4,6 @@ category: general
 date: 2026-06-26
 description: Naučte se, jak získat favicon načtením HTML z URL a extrahováním href
   z tagů <link>. Krok za krokem Python kód pro rychlé získání ikon webových stránek.
-draft: false
 keywords:
 - how to get favicon
 - load html from url

@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Lernen Sie, wie Sie ein Element per ID abrufen, die Hintergrundfarbe
   in HTML ändern, HTML‑Text auslesen und HTML‑Attribute mit Python setzen. Schritt‑für‑Schritt‑Tutorial.
-draft: false
 keywords:
 - get element by id
 - change background colour html

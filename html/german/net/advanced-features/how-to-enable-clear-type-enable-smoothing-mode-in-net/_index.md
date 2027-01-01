@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Erfahren Sie, wie Sie ClearType in .NET aktivieren und den Glättungsmodus
   für schärferen Text und glattere Grafiken einschalten. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung
   mit vollständigem Code.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

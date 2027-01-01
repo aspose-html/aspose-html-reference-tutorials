@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Jak extrahovat SVG z HTML a snadno uložit SVG soubory. Naučte se převádět
   HTML SVG, stáhnout vložené SVG a automatizovat proces.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

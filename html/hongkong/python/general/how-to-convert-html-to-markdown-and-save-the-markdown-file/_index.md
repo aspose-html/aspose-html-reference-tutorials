@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: 使用簡短的 Python 程式將 HTML 轉換為 Markdown 並儲存 Markdown 檔案。學習使用內建的轉換選項將 HTML
   匯出為 Markdown。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

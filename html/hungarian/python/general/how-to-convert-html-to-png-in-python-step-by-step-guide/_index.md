@@ -5,7 +5,6 @@ date: 2026-10-21
 description: Tanulja meg, hogyan konvertálhatja gyorsan a HTML-t PNG-re. Ez az útmutató
   a weboldal PNG-be exportálását és a HTML-fájl PNG-re konvertálását Python segítségével
   is bemutatja.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

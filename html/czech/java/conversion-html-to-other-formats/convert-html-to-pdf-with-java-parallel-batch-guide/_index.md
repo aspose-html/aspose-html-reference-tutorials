@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: Převod HTML na PDF pomocí ExecutorService v Javě. Naučte se, jak dávkově
   převádět HTML soubory, uložit HTML dokument jako PDF a elegantně ukončit ExecutorService.
-draft: false
 keywords:
 - convert html to pdf
 - save html document as pdf

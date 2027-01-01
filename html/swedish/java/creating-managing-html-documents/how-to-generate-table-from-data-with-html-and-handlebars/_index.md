@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Lär dig hur du genererar en tabell från data och fyller i tabellen från
   JSON med Handlebars. Steg‑för‑steg‑guide för att upprepa tabellrader i dynamiska
   HTML‑tabeller.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

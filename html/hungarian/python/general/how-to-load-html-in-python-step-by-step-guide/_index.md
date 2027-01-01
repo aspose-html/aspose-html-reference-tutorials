@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Tudja meg, hogyan töltsön be HTML-t Pythonban, hogyan szerezze meg az
   elemet azonosító (id) alapján, és hogyan nyerjen ki szöveget egy fájlból. Ez a gyakorlati
   útmutató bemutatja a HTML-fájlok olvasását a BeautifulSoup segítségével.
-draft: false
 keywords:
 - how to load html
 - how to get element

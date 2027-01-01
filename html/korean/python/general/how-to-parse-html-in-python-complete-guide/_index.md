@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: Python에서 HTML을 빠르게 파싱하는 방법—HTML 파일을 로드하고, CSS 선택자를 사용하며, XPath contains
   예제로 href 속성을 추출하기.
-draft: false
 keywords:
 - how to parse html
 - get href attribute

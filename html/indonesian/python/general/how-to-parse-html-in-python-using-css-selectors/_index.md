@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: Pelajari cara mem-parsing HTML dengan Python, memuat dokumen HTML, menggunakan
   selector CSS, dan mengekstrak tautan dari HTML dengan cepat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

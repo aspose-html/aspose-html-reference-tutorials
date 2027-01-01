@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Hur man redigerar SVG-filer med Python. Lär dig att ladda SVG, ändra
   SVG-fyllningsfärg och bemästra Python SVG-manipulation på några minuter.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

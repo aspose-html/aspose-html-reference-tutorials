@@ -4,7 +4,6 @@ category: general
 date: 2026-07-18
 description: Rychle vytvořte HTMLDocument ze řetězce v Pythonu. Naučte se inline SVG
   v HTML, uložte HTML soubor v Python stylu a vyhněte se běžným úskalím.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

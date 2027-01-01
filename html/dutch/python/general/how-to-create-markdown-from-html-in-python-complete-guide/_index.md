@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Leer hoe je markdown maakt van een HTML‑bestand met Python. Deze stapsgewijze
   gids laat zien hoe je HTML naar markdown converteert met een betrouwbare bibliotheek.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

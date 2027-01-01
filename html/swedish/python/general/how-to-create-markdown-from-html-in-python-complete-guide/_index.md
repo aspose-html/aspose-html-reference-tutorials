@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Lär dig hur du skapar markdown från en HTML‑fil med Python. Denna steg‑för‑steg‑guide
   visar hur du konverterar HTML till markdown med ett pålitligt bibliotek.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-06
 description: Chuyển đổi HTML sang PDF trong Python với một ví dụ đầy đủ. Học cách
   tạo PDF từ HTML, lưu HTML dưới dạng PDF và xử lý các trường hợp đặc biệt phổ biến.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Python を使って HTML を Markdown に変換します。コマンドラインのワークフローを学び、ウェブページを Markdown
   に変換してドキュメント作成を自動化しましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: HTML fájl feldolgozása Pythonban, HTML dokumentum betöltése fájlból,
   és HTML dokumentum létrehozása karakterláncból egyszerű, azonnal futtatható kóddal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

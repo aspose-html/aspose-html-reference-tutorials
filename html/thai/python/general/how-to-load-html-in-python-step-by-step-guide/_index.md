@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: เรียนรู้วิธีโหลด HTML ใน Python, ดึงองค์ประกอบตาม id, และสกัดข้อความจากไฟล์
   บทเรียนปฏิบัตินี้แสดงการอ่านไฟล์ HTML ด้วย BeautifulSoup.
-draft: false
 keywords:
 - how to load html
 - how to get element

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-29
 description: Buat opsi penanganan sumber daya untuk memuat file halaman HTML besar
   secara efisien sambil mengontrol kedalaman dan penggunaan memori.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

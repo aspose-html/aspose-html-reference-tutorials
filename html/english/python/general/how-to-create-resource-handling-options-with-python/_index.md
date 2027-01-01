@@ -4,7 +4,6 @@ category: general
 date: 2026-10-15
 description: Learn how to create resource handling options and how to set max handling
   depth for Markdown saving in Python. Follow a step‑by‑step guide.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

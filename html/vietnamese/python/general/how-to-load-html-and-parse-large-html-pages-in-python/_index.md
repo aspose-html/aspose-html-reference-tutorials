@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: Cách tải HTML trong Python trong khi giới hạn tài nguyên và phân tích
   các trang HTML lớn một cách hiệu quả.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

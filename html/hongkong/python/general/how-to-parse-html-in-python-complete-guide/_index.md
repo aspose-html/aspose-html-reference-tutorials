@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: 如何在 Python 中快速解析 HTML——載入 HTML 檔案、使用 CSS 選擇器，並以 XPath contains 範例提取 href
   屬性。
-draft: false
 keywords:
 - how to parse html
 - get href attribute

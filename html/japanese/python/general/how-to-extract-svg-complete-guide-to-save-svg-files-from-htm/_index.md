@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-21
 description: HTMLからSVGを抽出し、手軽にSVGファイルとして保存する方法。HTMLのSVGを変換し、インラインSVGをダウンロードし、プロセスを自動化する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

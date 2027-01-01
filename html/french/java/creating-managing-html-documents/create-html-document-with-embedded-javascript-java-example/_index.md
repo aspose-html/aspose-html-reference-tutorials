@@ -5,7 +5,6 @@ date: 2026-06-03
 description: Créer un document HTML en Java et intégrer du JavaScript pour incrémenter
   un compteur. Apprenez un exemple de moteur de script, récupérez le innerHTML d’un
   élément, et plus encore.
-draft: false
 keywords:
 - create html document
 - embed javascript html

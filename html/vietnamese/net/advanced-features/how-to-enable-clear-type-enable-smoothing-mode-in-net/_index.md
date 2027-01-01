@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Tìm hiểu cách bật Clear Type trong .NET và kích hoạt chế độ làm mịn để
   có văn bản sắc nét hơn và đồ họa mượt mà hơn. Hãy làm theo hướng dẫn từng bước này
   kèm mã đầy đủ.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

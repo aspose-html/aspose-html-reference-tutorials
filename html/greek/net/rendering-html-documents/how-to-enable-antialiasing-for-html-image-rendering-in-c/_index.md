@@ -5,7 +5,6 @@ date: 2026-09-10
 description: Πώς να ενεργοποιήσετε την εξομάλυνση (antialiasing) για την απόδοση εικόνας
   HTML σε C#. Μάθετε πώς να αποδίδετε εικόνες υψηλής ποιότητας με το Aspose.HTML και
   να μετατρέπετε HTML σε εικόνα σε λίγα βήματα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

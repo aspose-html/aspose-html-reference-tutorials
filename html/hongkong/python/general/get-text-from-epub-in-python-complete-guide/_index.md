@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-04
 description: 快速從 EPUB 取得文字，學習如何閱讀 EPUB 檔案、將 EPUB 轉換為文字，並使用 Python 抽取章節。
-draft: false
 keywords:
 - get text from epub
 - convert epub to text

@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Open links in een nieuw tabblad met Python – leer hoe je target='_blank'
   toevoegt, de linkdoel verandert, een attribuut‑bevat selector gebruikt, en gemodificeerde
   HTML moeiteloos opslaat.
-draft: false
 keywords:
 - open links new tab
 - add target blank

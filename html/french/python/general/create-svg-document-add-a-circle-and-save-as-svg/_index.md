@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: Apprenez à créer un document SVG, ajouter un cercle et enregistrer rapidement
   le fichier SVG. Exportez le graphique au format SVG en quelques lignes de code Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: แปลง HTML เป็น markdown อย่างรวดเร็วและเรียนรู้วิธีฝังรูปภาพใน markdown
   คู่มือนี้จะพาคุณผ่านการแปลง HTML เป็น markdown ด้วย Python พร้อมโค้ดเต็ม
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: كيفية تصدير الروابط من HTML وتحويلها إلى ملف markdown، بما في ذلك الفقرات.
   دليل خطوة بخطوة لتحويل HTML إلى markdown.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Python에서 SVG 문서를 빠르게 만들기. SVG를 생성하고, SVG 이미지를 내보내며, 명확하고 실행 가능한 예제로 SVG
   파일을 저장하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

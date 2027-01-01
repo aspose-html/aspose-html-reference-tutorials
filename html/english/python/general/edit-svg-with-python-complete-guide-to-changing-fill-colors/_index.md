@@ -4,7 +4,6 @@ category: general
 date: 2026-06-26
 description: Edit SVG with Python quickly. Learn how to load SVG document python,
   change SVG fill programmatically and set SVG fill attribute in just a few lines.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically

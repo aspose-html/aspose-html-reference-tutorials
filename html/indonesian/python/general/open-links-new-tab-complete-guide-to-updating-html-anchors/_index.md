@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Buka tautan di tab baru menggunakan Python – pelajari cara menambahkan
   target blank, mengubah target tautan, menggunakan selector yang mengandung atribut,
   dan menyimpan HTML yang dimodifikasi dengan mudah.
-draft: false
 keywords:
 - open links new tab
 - add target blank

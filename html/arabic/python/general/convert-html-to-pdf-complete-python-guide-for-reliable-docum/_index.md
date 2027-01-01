@@ -4,7 +4,6 @@ category: general
 date: 2026-07-08
 description: حوّل HTML إلى PDF بسرعة باستخدام بايثون. تعلّم كيفية تحويل HTML، وتحديد
   عمق التعشيق، ومنع الحلقات اللانهائية في هذا الدرس خطوة بخطوة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

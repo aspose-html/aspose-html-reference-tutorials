@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-04
 description: EPUBからテキストをすばやく取得し、EPUBファイルの読み取り方法、EPUBをテキストに変換する方法、そしてPythonを使って章を抽出する方法を学びましょう。
-draft: false
 keywords:
 - get text from epub
 - convert epub to text

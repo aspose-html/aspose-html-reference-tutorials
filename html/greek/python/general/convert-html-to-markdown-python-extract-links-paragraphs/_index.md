@@ -5,7 +5,6 @@ date: 2026-08-03
 description: Μετατρέψτε HTML σε Markdown χρησιμοποιώντας Python. Μάθετε πώς να εξάγετε
   συνδέσμους από HTML και να εξάγετε παραγράφους από HTML σε μια ενιαία, αποδοτική
   μετατροπή.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

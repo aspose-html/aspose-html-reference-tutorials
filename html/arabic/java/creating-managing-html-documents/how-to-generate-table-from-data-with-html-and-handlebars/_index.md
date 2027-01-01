@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: تعلم كيفية إنشاء جدول من البيانات وتعبئته من JSON باستخدام Handlebars.
   دليل خطوة بخطوة لتكرار صفوف الجدول في جداول HTML الديناميكية.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

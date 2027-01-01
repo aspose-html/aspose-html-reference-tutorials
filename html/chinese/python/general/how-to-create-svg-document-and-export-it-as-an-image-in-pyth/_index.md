@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-02
 description: 学习如何在 Python 中创建 SVG 文档，将 SVG 保存到文件，并使用简短完整的脚本导出 SVG 图像。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

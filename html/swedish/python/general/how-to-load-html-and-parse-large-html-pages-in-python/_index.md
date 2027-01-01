@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: Hur man laddar HTML i Python samtidigt som man begränsar resurser och
   parsar stora HTML‑sidor effektivt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-26
 description: Узнайте, как получить favicon, загрузив HTML по URL и извлекая href из
   тегов <link>. Пошаговый код на Python для быстрого получения иконок сайта.
-draft: false
 keywords:
 - how to get favicon
 - load html from url

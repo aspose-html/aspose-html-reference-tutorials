@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Как редактировать SVG‑файлы с помощью Python. Научитесь загружать SVG,
   менять цвет заливки и освоить работу с SVG в Python за несколько минут.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

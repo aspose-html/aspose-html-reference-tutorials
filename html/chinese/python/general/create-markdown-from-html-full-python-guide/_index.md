@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: 快速将 HTML 生成 Markdown。学习如何在 Python 中将 HTML 转换为 Markdown，导出 HTML 为 Markdown
   并处理边缘情况。
-draft: false
 keywords:
 - create markdown from html
 - convert html to markdown

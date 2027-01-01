@@ -4,7 +4,6 @@ category: general
 date: 2026-10-25
 description: Learn how to limit resource depth and apply resource handling when saving
   large HTML files using Python. Follow this step‑by‑step guide for reliable results.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

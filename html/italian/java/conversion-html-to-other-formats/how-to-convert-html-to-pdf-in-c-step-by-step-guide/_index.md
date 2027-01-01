@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Converti HTML in PDF in C# con un esempio completo. Impara a salvare
   HTML come PDF, creare PDF da HTML in C# e generare PDF da un file HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

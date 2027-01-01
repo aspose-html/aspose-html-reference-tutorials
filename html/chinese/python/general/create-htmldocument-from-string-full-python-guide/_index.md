@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-18
 description: 在 Python 中快速从字符串创建 HTMLDocument。学习 HTML 中的内联 SVG，以 Python 方式保存 HTML 文件，并避免常见陷阱。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

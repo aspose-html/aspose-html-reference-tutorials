@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: 使用 GitLab Markdown 風格將 HTML 轉換為 Markdown。請遵循本指南以啟用 GitLab Markdown 功能，並在
   Python 中將 HTML 檔案轉換為 Markdown。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

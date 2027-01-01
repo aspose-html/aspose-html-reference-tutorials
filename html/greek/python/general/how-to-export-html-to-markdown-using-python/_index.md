@@ -5,7 +5,6 @@ date: 2026-10-09
 description: Πώς να εξάγετε HTML σε Markdown χρησιμοποιώντας Python. Μάθετε να μετατρέπετε
   HTML σε markdown, να ενσωματώνετε συνδέσμους markdown και να κυριαρχήσετε στη μετατροπή
   markdown με Python σε λίγα λεπτά.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

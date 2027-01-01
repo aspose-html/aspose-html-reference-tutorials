@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Konvertálja a HTML-t gyorsan markdownra, és tanulja meg, hogyan ágyazhat
   be képeket a markdownba. Ez az útmutató lépésről lépésre bemutatja a HTML‑ről markdownra
   történő konvertálást Pythonban, teljes kóddal.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

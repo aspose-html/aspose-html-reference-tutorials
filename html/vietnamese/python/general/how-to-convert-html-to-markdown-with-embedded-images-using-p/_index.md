@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Chuyển đổi HTML sang markdown nhanh chóng và học cách nhúng hình ảnh
   trong markdown. Hướng dẫn này sẽ đi qua quá trình chuyển đổi HTML sang markdown
   bằng Python với mã đầy đủ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

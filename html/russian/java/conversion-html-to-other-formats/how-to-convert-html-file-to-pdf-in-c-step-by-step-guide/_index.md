@@ -5,7 +5,6 @@ date: 2026-07-18
 description: Как конвертировать HTML‑файл в PDF на C# с использованием Aspose.PDF.
   Узнайте о пакетном преобразовании, параметрах PDF и создании PDF из HTML‑документа
   с понятными примерами кода.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

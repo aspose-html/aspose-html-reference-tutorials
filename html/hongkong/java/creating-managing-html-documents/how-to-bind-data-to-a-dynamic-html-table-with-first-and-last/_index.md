@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-07
 description: 如何在動態 HTML 表格中綁定資料——學習如何有效產生表格列並填寫名與姓欄位
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

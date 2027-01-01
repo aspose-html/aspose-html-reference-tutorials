@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: Znajdź element po id używając Pythona, aby zmienić tytuł HTML, zmodyfikować
   element HTML i szybko zapisać plik HTML w Pythonie. Ucz się krok po kroku.
-draft: false
 keywords:
 - find element by id
 - change html title

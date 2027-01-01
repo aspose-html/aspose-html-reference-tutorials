@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: تعلم كيفية تحليل HTML في بايثون، تحميل مستند HTML، استخدام محددات CSS،
   واستخراج الروابط التشعبية من HTML بسرعة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

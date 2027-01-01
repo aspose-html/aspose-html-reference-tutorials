@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Как экспортировать ссылки из HTML и преобразовать их в файл markdown,
   включая абзацы. Пошаговое руководство по конвертации HTML в markdown.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

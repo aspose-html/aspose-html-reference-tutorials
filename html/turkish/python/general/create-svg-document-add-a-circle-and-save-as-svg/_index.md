@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: SVG belgesi oluşturmayı, bir daire eklemeyi ve SVG dosyasını hızlıca
   kaydetmeyi öğrenin. Grafiği birkaç satır Python kodu ile SVG olarak dışa aktarın.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

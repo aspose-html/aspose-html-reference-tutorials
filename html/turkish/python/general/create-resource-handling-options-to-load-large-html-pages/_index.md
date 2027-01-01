@@ -4,7 +4,6 @@ category: general
 date: 2026-09-29
 description: Derinlik ve bellek kullanımını kontrol ederken büyük HTML sayfa dosyalarını
   verimli bir şekilde yüklemek için kaynak işleme seçenekleri oluşturun.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

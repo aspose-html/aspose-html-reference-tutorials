@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Lär dig hur du laddar HTML i Python, hämtar element efter id och extraherar
   text från en fil. Denna praktiska handledning visar hur man läser HTML‑filer med
   BeautifulSoup.
-draft: false
 keywords:
 - how to load html
 - how to get element

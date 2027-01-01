@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Hoe links uit HTML te exporteren en deze om te zetten naar een markdown‑bestand,
   inclusief alinea’s. Stapsgewijze handleiding voor HTML‑naar‑markdown conversie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

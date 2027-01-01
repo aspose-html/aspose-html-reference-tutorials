@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Lär dig hur du hämtar element efter id, ändrar bakgrundsfärg i HTML,
   läser HTML‑text och sätter HTML‑attribut med Python. Steg‑för‑steg‑handledning.
-draft: false
 keywords:
 - get element by id
 - change background colour html

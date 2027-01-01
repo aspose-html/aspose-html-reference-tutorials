@@ -4,7 +4,6 @@ category: general
 date: 2026-06-26
 description: URL에서 HTML을 로드하고 link 태그의 href를 추출하여 파비콘을 가져오는 방법을 배웁니다. 웹사이트 아이콘을 빠르게
   얻기 위한 단계별 Python 코드.
-draft: false
 keywords:
 - how to get favicon
 - load html from url

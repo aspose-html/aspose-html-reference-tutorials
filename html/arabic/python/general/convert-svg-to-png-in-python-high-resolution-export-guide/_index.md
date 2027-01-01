@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: حوّل SVG إلى PNG باستخدام بايثون وصدر SVG كصورة PNG عالية الدقة باستخدام
   كود بسيط. تعلّم عملية التحويل النقطية خطوة بخطوة للحصول على نتائج واضحة.
-draft: false
 keywords:
 - convert svg to png
 - export svg as high resolution png

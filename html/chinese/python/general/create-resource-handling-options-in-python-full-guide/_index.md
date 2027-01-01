@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-21
 description: 在 Python 中创建资源处理选项，并学习如何设置 HTML 解析的最大处理深度。按照本分步教程实现可靠的资源管理。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

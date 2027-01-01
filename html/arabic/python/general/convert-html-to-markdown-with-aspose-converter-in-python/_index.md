@@ -4,7 +4,6 @@ category: general
 date: 2026-08-06
 description: تحويل HTML إلى Markdown باستخدام Aspose HTML Converter في بايثون. تعلّم
   كيفية تصدير HTML كـ Markdown، وتكوين الخيارات، وحفظ ملف الـ Markdown بكفاءة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

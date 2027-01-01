@@ -5,7 +5,6 @@ date: 2026-06-03
 description: Δημιουργήστε έγγραφο HTML σε Java και ενσωματώστε JavaScript για να αυξήσετε
   έναν μετρητή. Μάθετε ένα παράδειγμα μηχανής σεναρίου, αποκτήστε το innerHTML του
   στοιχείου και άλλα.
-draft: false
 keywords:
 - create html document
 - embed javascript html

@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Python ile bir HTML dosyasındaki başlığı nasıl değiştireceğinizi öğrenin.
   Bu rehber, HTML okuma, title etiketini güncelleme ve değiştirilmiş HTML'yi kaydetme
   konularını kapsar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

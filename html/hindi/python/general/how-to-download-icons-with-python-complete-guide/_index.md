@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Python का उपयोग करके आइकॉन डाउनलोड करना सीखें। हम यह भी कवर करेंगे कि
   कैसे फ़ैविकॉन निकालें, Python में HTML दस्तावेज़ पढ़ें, और एक ही ट्यूटोरियल में
   Python में बाइनरी फ़ाइल लिखें।
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon

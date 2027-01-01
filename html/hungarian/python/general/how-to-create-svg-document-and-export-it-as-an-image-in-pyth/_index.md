@@ -4,7 +4,6 @@ category: general
 date: 2026-10-02
 description: Tanulja meg, hogyan hozhat létre SVG-dokumentumot Pythonban, hogyan mentheti
   el az SVG-t fájlba, és hogyan exportálhat SVG-képet egy rövid, teljes szkripttel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-10
 description: How to enable antialiasing for HTML image rendering in C#. Learn high
   quality image rendering with Aspose.HTML and render HTML to image in a few steps.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

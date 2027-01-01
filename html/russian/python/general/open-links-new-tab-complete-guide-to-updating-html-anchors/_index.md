@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Открывайте ссылки в новой вкладке с помощью Python — узнайте, как добавить
   target="_blank", изменить цель ссылки, использовать селектор с атрибутом contains
   и легко сохранять изменённый HTML.
-draft: false
 keywords:
 - open links new tab
 - add target blank

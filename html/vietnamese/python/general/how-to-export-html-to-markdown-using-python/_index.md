@@ -5,7 +5,6 @@ date: 2026-10-09
 description: Cách xuất HTML sang Markdown bằng Python. Học cách chuyển đổi HTML sang
   markdown, bao gồm liên kết markdown, và thành thạo chuyển đổi markdown bằng Python
   trong vài phút.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

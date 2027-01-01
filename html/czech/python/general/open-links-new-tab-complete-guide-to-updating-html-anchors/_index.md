@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Otevřete odkazy v novém panelu pomocí Pythonu – naučte se přidat target='_blank',
   změnit cíl odkazu, použít selektor obsahující atribut a snadno uložit upravený HTML.
-draft: false
 keywords:
 - open links new tab
 - add target blank

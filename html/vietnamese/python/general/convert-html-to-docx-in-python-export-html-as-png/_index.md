@@ -4,7 +4,6 @@ category: general
 date: 2026-07-08
 description: Chuyển đổi HTML sang DOCX bằng Aspose.HTML trong Python – cũng học cách
   xuất HTML thành PNG và lưu HTML dưới dạng DOCX một cách dễ dàng.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

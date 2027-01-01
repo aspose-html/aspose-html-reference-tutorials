@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Dowiedz się, jak włączyć Clear Type w .NET i włączyć tryb wygładzania,
   aby uzyskać ostrzejszy tekst i płynniejsze grafiki. Postępuj zgodnie z tym przewodnikiem
   krok po kroku z pełnym kodem.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

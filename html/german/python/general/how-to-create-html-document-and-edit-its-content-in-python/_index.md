@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: Lernen Sie, wie man ein HTML‑Dokument erstellt, ein CSS‑Element auswählt,
   HTML‑Text ändert und eine HTML‑Datei mit einem einfachen Python‑Skript speichert.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

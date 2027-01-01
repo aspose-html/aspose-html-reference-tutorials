@@ -5,7 +5,6 @@ date: 2026-06-03
 description: Erstelle ein HTML-Dokument in Java und bette JavaScript ein, um einen
   Zähler zu erhöhen. Lerne ein Beispiel für eine Skript‑Engine, hole das innerHTML
   eines Elements und mehr.
-draft: false
 keywords:
 - create html document
 - embed javascript html

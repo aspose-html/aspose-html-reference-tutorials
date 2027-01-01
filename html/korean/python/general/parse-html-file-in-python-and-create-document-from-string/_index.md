@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Python에서 HTML 파일을 파싱하고, 파일에서 HTML 문서를 로드하며, 문자열로부터 HTML 문서를 생성하는 간단하고
   바로 실행할 수 있는 코드.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

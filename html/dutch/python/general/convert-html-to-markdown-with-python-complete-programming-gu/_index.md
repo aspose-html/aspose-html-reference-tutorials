@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Converteer HTML naar Markdown met Python. Leer een commandoregel‑workflow
   om een webpagina naar Markdown te converteren en documentatie te automatiseren.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-06-19
 description: Μάθετε πώς να δημιουργείτε PDF από HTML χρησιμοποιώντας ένα απλό παράδειγμα
   Java. Αυτό το σεμινάριο HTML σε PDF σας δείχνει πώς να μετατρέψετε ένα αρχείο HTML
   σε PDF με το OpenHTMLtoPDF.
-draft: false
 keywords:
 - html to pdf tutorial
 - generate pdf from html

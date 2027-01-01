@@ -5,7 +5,6 @@ date: 2026-07-21
 description: HTML-bestand laden in Python met een maximale dieptebeperking om efficiënt
   grote HTML-bestanden te parseren. Stapsgewijze handleiding met ResourceHandlingOptions
   en streaming parsing.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

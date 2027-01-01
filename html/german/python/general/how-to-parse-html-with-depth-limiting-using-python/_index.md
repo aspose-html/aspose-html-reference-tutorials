@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Lernen Sie, wie Sie HTML parsen und ein HTML-Dokument laden, während
   Sie die Tiefe begrenzen, um unendliche Rekursion in Python zu verhindern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

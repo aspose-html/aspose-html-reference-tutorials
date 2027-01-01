@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: 使用 Python 快速将 HTML 转换为 Markdown。学习如何将 HTML 转换为 Markdown，处理边缘情况，并自动化 HTML
   到 Markdown 的 Python 工作流。
-draft: false
 keywords:
 - create markdown from html
 - convert html to markdown

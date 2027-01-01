@@ -5,7 +5,6 @@ date: 2026-10-25
 description: Leer hoe je de resource‑diepte kunt beperken en resourcebeheer kunt toepassen
   bij het opslaan van grote HTML‑bestanden met Python. Volg deze stapsgewijze gids
   voor betrouwbare resultaten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Tutoriel html vers pdf montrant comment enregistrer le html en pdf, convertir
   le html en pdf et exporter le html en pdf avec des options de gestion des ressources.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

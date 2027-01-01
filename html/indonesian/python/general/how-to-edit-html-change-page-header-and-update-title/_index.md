@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Cara mengedit HTML dengan cepat dengan menemukan elemen berdasarkan id
   untuk mengubah header halaman, memperbarui judul HTML, dan mengubah teks HTML. Ikuti
   panduan langkah demi langkah ini.
-draft: false
 keywords:
 - how to edit html
 - change page header

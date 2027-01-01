@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Converti HTML in Markdown in Python usando Aspose.HTML con markdown in
   stile GitLab. Scopri come salvare HTML come markdown ed esportare HTML come markdown
   senza sforzo.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

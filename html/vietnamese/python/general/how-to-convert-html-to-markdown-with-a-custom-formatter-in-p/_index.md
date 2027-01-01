@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: Học cách chuyển đổi HTML sang Markdown và xuất HTML dưới dạng Markdown
   bằng bộ định dạng có hương vị GitLab. Hướng dẫn từng bước kèm mã Python đầy đủ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

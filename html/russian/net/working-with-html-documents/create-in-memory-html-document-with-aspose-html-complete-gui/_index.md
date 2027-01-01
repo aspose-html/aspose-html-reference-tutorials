@@ -4,7 +4,6 @@ category: general
 date: 2026-07-24
 description: Создайте HTML‑документ в памяти и преобразуйте HTML в поток с помощью
   Aspose.HTML на C#. Пошаговый код и объяснение.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

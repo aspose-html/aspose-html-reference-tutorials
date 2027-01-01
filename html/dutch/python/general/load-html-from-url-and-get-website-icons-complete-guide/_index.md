@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Laad HTML van een URL om snel website‑iconen te krijgen. Leer hoe je
   favicons kunt extraheren, website‑favicon‑URL’s kunt ophalen en randgevallen in
   Python kunt afhandelen.
-draft: false
 keywords:
 - load html from url
 - get website icons

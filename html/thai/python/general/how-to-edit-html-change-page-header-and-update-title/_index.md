@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: วิธีแก้ไข HTML อย่างรวดเร็วโดยค้นหาองค์ประกอบด้วย id เพื่อเปลี่ยนส่วนหัวของหน้า
   ปรับปรุงชื่อเรื่อง HTML และเปลี่ยนข้อความ HTML ทำตามคู่มือขั้นตอนต่อขั้นตอนนี้.
-draft: false
 keywords:
 - how to edit html
 - change page header

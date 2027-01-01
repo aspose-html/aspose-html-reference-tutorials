@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Leer hoe je SVG uit HTML kunt opslaan, HTML naar SVG kunt converteren
   en SVG uit een webpagina kunt extraheren met een beknopt Python‑script.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

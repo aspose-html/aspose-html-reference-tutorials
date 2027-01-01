@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Pelajari cara membuat markdown dari HTML di Python dengan skrip tiga
   langkah sederhana. Termasuk opsi konversi dan tips ekspor.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

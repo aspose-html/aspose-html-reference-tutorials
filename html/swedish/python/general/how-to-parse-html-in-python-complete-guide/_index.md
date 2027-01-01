@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: Hur man snabbt parsar HTML i Python — ladda HTML-filen, använd en CSS‑väljare
   och extrahera href‑attribut med ett XPath contains‑exempel.
-draft: false
 keywords:
 - how to parse html
 - get href attribute

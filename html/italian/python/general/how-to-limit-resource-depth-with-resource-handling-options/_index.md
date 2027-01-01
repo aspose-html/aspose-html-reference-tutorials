@@ -5,7 +5,6 @@ date: 2026-10-25
 description: Scopri come limitare la profondità delle risorse e gestire le risorse
   durante il salvataggio di file HTML di grandi dimensioni usando Python. Segui questa
   guida passo passo per ottenere risultati affidabili.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-08
 description: convert html to pdf quickly with Python. Learn how to convert html, limit
   nesting depth, and prevent infinite loops in this step‑by‑step tutorial.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

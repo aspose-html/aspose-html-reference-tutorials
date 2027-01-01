@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: อ่านเอกสาร HTML ด้วย Python อย่างรวดเร็ว เรียนรู้วิธีแยกวิเคราะห์ไฟล์
   HTML ด้วย Python ดึง HTML จากเว็บไซต์ด้วย Python และวิธีโหลด HTML ใน Python พร้อมตัวอย่างที่พร้อมใช้งาน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: เรียนรู้วิธีแปลง HTML เป็น Markdown และส่งออก HTML เป็น Markdown ด้วยฟอร์แมตเตอร์สไตล์
   GitLab คู่มือทีละขั้นตอนพร้อมโค้ด Python เต็มรูปแบบ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

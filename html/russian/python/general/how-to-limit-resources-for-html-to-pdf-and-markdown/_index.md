@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: Как ограничить ресурсы при конвертации HTML в PDF или Markdown. Узнайте,
   как экспортировать PDF, извлекать ссылки из HTML и управлять глубиной ресурсов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

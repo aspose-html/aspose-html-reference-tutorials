@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: SVG दस्तावेज़ बनाना, उसमें एक वृत्त जोड़ना और शीघ्रता से SVG फ़ाइल सहेजना
   सीखें। कुछ ही पायथन कोड लाइनों से ग्राफ़िक को SVG के रूप में निर्यात करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

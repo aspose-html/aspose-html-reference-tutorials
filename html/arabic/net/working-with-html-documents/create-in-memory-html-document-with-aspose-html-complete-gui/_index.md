@@ -4,7 +4,6 @@ category: general
 date: 2026-07-24
 description: إنشاء مستند HTML في الذاكرة وتحويل HTML إلى تدفق باستخدام Aspose.HTML
   في C#. كود خطوة بخطوة وتفسير.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

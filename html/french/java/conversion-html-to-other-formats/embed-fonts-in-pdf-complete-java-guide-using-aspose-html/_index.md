@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Intégrez les polices dans le PDF lors de la conversion Aspose de HTML
   en PDF en Java. Apprenez la conversion de HTML en PDF en Java avec conformité PDF/A‑2b
   et intégration des polices.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

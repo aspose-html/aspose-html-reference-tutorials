@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: 快速在 Python 中載入 HTML 檔案。學習如何使用 Python 讀取 HTML 檔案、從 URL 載入 HTML，以及在單一教學中從字串建立
   HTMLDocument。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

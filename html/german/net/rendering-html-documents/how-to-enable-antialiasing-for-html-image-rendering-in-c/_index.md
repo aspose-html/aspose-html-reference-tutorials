@@ -5,7 +5,6 @@ date: 2026-09-10
 description: Wie man Antialiasing für die HTML‑Bilddarstellung in C# aktiviert. Erfahren
   Sie, wie Sie hochwertige Bilddarstellung mit Aspose.HTML erreichen und HTML in wenigen
   Schritten in ein Bild rendern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

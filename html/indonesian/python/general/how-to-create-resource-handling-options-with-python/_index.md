@@ -5,7 +5,6 @@ date: 2026-10-15
 description: Pelajari cara membuat opsi penanganan sumber daya dan cara mengatur kedalaman
   penanganan maksimum untuk penyimpanan Markdown di Python. Ikuti panduan langkah
   demi langkah.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

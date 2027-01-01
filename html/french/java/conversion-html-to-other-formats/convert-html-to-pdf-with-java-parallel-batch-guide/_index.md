@@ -5,7 +5,6 @@ date: 2026-06-07
 description: Convertir du HTML en PDF avec l'ExecutorService de Java. Apprenez à convertir
   en lot des fichiers HTML, à enregistrer un document HTML au format PDF et à fermer
   l'ExecutorService correctement.
-draft: false
 keywords:
 - convert html to pdf
 - save html document as pdf

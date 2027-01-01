@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Δημιουργήστε έγγραφο PDF/A‑2b χρησιμοποιώντας το Aspose HTML for Java.
   Μάθετε βήμα‑βήμα τη μετατροπή από HTML σε συμβατό PDF/A‑2b σε λίγα λεπτά.
-draft: false
 keywords:
 - create pdf/a-2b document
 - aspose html for java

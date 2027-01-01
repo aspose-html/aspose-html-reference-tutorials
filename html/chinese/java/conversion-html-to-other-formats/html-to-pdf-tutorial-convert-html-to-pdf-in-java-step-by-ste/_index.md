@@ -4,7 +4,6 @@ category: general
 date: 2026-06-03
 description: HTML 转 PDF 教程，展示如何转换 HTML、从 HTML 生成 PDF，以及使用 Aspose.HTML for Java 编程创建
   PDF。
-draft: false
 keywords:
 - html to pdf tutorial
 - how to convert html

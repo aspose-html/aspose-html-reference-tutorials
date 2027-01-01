@@ -5,7 +5,6 @@ date: 2026-06-07
 description: Konversi HTML ke PDF menggunakan ExecutorService Java. Pelajari cara
   mengonversi file HTML secara batch, menyimpan dokumen HTML sebagai PDF, dan menghentikan
   ExecutorService dengan elegan.
-draft: false
 keywords:
 - convert html to pdf
 - save html document as pdf

@@ -5,7 +5,6 @@ date: 2026-09-23
 description: Lernen Sie, wie Sie Markdown aus HTML in Python exportieren. Dieses Tutorial
   behandelt die Konvertierung von HTML zu Markdown, das Exportieren von HTML als Markdown
   und das Schreiben der Markdown‑Datei mit klaren Codebeispielen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

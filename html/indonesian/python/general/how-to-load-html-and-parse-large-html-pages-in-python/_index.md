@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: Cara memuat HTML di Python sambil membatasi sumber daya dan memparsing
   halaman HTML besar secara efisien.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

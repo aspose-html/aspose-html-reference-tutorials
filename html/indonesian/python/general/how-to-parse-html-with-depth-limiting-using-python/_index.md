@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Pelajari cara mengurai HTML dan memuat dokumen HTML sambil membatasi
   kedalaman untuk mencegah rekursi tak terbatas di Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

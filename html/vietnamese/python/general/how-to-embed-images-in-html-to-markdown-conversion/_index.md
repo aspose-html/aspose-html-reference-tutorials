@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Cách nhúng hình ảnh trong quá trình chuyển đổi HTML sang Markdown bằng
   Aspose.HTML cho Python. Tìm hiểu cách chuyển đổi trang HTML sang Markdown với các
   tài nguyên được nhúng.
-draft: false
 keywords:
 - how to embed images
 - convert html to markdown

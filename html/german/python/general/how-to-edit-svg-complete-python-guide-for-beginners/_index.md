@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Wie man SVG-Dateien mit Python bearbeitet. Lernen Sie, SVG zu laden,
   die Füllfarbe zu ändern und die SVG-Manipulation mit Python in wenigen Minuten zu
   meistern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

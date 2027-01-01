@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: كيفية استخراج SVG من HTML وحفظ ملفات SVG بسهولة. تعلم تحويل SVG في HTML،
   تنزيل SVG المضمن، وأتمتة العملية.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

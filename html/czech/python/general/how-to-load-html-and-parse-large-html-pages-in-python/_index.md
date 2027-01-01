@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: Jak načíst HTML v Pythonu při omezení zdrojů a efektivně parsovat velké
   HTML stránky.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

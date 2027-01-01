@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Leggi rapidamente un documento HTML in Python. Scopri come analizzare
   un file HTML con Python, recuperare HTML da un sito web con Python e come caricare
   HTML in Python con esempi pronti all'uso.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

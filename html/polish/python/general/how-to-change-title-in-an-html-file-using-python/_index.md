@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Dowiedz się, jak zmienić tytuł w pliku HTML za pomocą Pythona. Ten przewodnik
   obejmuje odczytywanie HTML, aktualizację tagu title oraz zapisywanie zmodyfikowanego
   HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

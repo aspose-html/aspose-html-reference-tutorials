@@ -4,7 +4,6 @@ category: general
 date: 2026-08-03
 description: Python का उपयोग करके HTML को Markdown में परिवर्तित करें। एक ही, प्रभावी
   रूपांतरण में HTML से लिंक और पैराग्राफ निकालना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

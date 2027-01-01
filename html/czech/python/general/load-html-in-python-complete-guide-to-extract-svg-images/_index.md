@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: Načtěte HTML v Pythonu a extrahujte SVG obrázky ze svých stránek – krok
   za krokem kód, tipy a řešení okrajových případů.
-draft: false
 keywords:
 - load html python
 - extract svg images

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Come esportare i collegamenti da HTML e convertirli in un file markdown,
   includendo i paragrafi. Guida passo‑passo per la conversione da HTML a markdown.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

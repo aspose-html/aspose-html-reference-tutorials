@@ -5,7 +5,6 @@ date: 2026-09-16
 description: Tanulja meg gyorsan átalakítani a HTML-t markdown formátumba, exportálja
   a HTML-t markdownként, és tartsa meg a képeket érintetlenül egy egyszerű Python
   szkripttel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: HTML을 PDF로 변환하는 튜토리얼로, HTML을 PDF로 저장하는 방법, HTML을 PDF로 변환하는 방법, 그리고 리소스
   처리 옵션을 사용한 HTML을 PDF로 내보내는 방법을 보여줍니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

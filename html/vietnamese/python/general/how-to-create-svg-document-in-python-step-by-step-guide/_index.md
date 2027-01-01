@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Tạo tài liệu SVG trong Python nhanh chóng. Học cách tạo SVG, xuất hình
   ảnh SVG và lưu tệp SVG với một ví dụ rõ ràng, có thể chạy được.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

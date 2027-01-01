@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Python में HTML दस्तावेज़ को जल्दी पढ़ें। जानें कि Python में HTML फ़ाइल
   को कैसे पार्स करें, वेबसाइट से HTML कैसे प्राप्त करें, और तैयार‑से‑चलाने वाले उदाहरणों
   के साथ Python में HTML कैसे लोड करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

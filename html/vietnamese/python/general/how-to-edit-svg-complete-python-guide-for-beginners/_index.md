@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Cách chỉnh sửa tệp SVG bằng Python. Học cách tải SVG, thay đổi màu tô
   của SVG và làm chủ việc thao tác SVG bằng Python trong vài phút.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

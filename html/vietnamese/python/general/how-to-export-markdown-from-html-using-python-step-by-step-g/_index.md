@@ -5,7 +5,6 @@ date: 2026-09-23
 description: Học cách xuất markdown từ HTML trong Python. Hướng dẫn này bao gồm chuyển
   đổi HTML sang markdown, xuất HTML dưới dạng markdown và ghi file markdown với các
   ví dụ mã rõ ràng.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

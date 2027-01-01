@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: cách ràng buộc dữ liệu trong bảng HTML động – học cách tạo các dòng bảng
   và điền các trường họ và tên một cách hiệu quả
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

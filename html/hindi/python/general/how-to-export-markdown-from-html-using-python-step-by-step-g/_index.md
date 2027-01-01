@@ -5,7 +5,6 @@ date: 2026-09-23
 description: Python में HTML से मार्कडाउन निर्यात करना सीखें। यह ट्यूटोरियल HTML को
   मार्कडाउन में बदलने, HTML को मार्कडाउन के रूप में निर्यात करने, और स्पष्ट कोड उदाहरणों
   के साथ मार्कडाउन फ़ाइल लिखने को कवर करता है।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

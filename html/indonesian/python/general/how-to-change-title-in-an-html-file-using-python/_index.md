@@ -4,7 +4,6 @@ category: general
 date: 2026-09-19
 description: Pelajari cara mengubah judul dalam file HTML dengan Python. Panduan ini
   mencakup membaca HTML, memperbarui tag judul, dan menyimpan HTML yang telah dimodifikasi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

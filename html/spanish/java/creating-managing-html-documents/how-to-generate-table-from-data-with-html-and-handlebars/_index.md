@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: Aprende a generar una tabla a partir de datos y a rellenarla con JSON
   usando Handlebars. Guía paso a paso para repetir filas de tabla en tablas HTML dinámicas.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

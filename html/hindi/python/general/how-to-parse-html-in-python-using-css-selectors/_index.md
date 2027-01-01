@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: Python में HTML को पार्स करना सीखें, HTML दस्तावेज़ लोड करें, CSS सेलेक्टर्स
   का उपयोग करें, और HTML से तेज़ी से हाइपरलिंक निकालें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

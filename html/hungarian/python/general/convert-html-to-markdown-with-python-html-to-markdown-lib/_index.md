@@ -5,7 +5,6 @@ date: 2026-05-25
 description: Alakítsd át a HTML-t Markdownra egy könnyű HTML‑ról Markdownra konvertáló
   könyvtár segítségével. Tanuld meg, hogyan mentheted el a Markdown fájl HTML‑kimenetét
   néhány sorral.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

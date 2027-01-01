@@ -5,7 +5,6 @@ date: 2026-08-22
 description: Πώς να εξάγετε συνδέσμους από HTML και να τους μετατρέψετε σε αρχείο
   markdown, συμπεριλαμβανομένων παραγράφων. Οδηγός βήμα‑προς‑βήμα για τη μετατροπή
   HTML σε markdown.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

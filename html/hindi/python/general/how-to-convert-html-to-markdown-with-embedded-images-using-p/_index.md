@@ -5,7 +5,6 @@ date: 2026-10-12
 description: HTML को जल्दी से मार्कडाउन में बदलें और मार्कडाउन में छवियों को एम्बेड
   करना सीखें। यह गाइड पायथन के साथ HTML से मार्कडाउन रूपांतरण को पूर्ण कोड के साथ
   समझाता है।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

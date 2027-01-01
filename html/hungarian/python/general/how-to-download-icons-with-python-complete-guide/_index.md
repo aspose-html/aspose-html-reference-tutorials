@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Tanulja meg, hogyan tölthet le ikonokat Python segítségével. A tutorialban
   bemutatjuk, hogyan lehet kinyerni a favicon-t, HTML-dokumentumot olvasni Pythonban,
   és bináris fájlt írni Pythonban.
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon

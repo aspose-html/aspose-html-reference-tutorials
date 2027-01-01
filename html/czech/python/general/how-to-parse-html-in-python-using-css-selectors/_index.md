@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: Naučte se, jak v Pythonu parsovat HTML, načíst HTML dokument, používat
   CSS selektory a rychle extrahovat hypertextové odkazy z HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

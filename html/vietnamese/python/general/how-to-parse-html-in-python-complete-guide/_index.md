@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: Cách phân tích HTML trong Python nhanh chóng—tải tệp HTML, sử dụng bộ
   chọn CSS và trích xuất các thuộc tính href bằng ví dụ XPath chứa.
-draft: false
 keywords:
 - how to parse html
 - get href attribute

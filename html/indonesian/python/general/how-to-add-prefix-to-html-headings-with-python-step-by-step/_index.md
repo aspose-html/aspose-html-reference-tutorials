@@ -5,7 +5,6 @@ date: 2026-06-07
 description: Cara menambahkan awalan pada heading HTML menggunakan Python. Pelajari
   cara memilih beberapa heading, mengubah judul HTML, dan menyimpan HTML yang telah
   dimodifikasi secara efisien.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

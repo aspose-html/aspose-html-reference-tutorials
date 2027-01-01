@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Jak exportovat odkazy z HTML a převést je do souboru markdown, včetně
   odstavců. Krok za krokem průvodce konverzí HTML na markdown.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-04
 description: HTMLからSVGを抽出し、カスタムSVG保存オプションでSVGファイルをエクスポートします。外部CSSはそのまま保持します。ステップバイステップのチュートリアルに従ってください。
-draft: false
 keywords:
 - extract svg from html
 - export svg file

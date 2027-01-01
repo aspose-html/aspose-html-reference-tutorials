@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Jak vložit obrázky při konverzi HTML‑na‑Markdown pomocí Aspose.HTML pro
   Python. Naučte se převést HTML stránku na Markdown s vloženými zdroji.
-draft: false
 keywords:
 - how to embed images
 - convert html to markdown

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Cómo editar archivos SVG usando Python. Aprende a cargar SVG, cambiar
   el color de relleno del SVG y dominar la manipulación de SVG con Python en minutos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

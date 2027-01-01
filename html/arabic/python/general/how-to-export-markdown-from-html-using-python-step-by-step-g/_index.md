@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: تعلم كيفية تصدير markdown من HTML في بايثون. يغطي هذا الدرس تحويل HTML
   إلى markdown، وتصدير HTML كـ markdown، وكتابة ملف markdown مع أمثلة شفرة واضحة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

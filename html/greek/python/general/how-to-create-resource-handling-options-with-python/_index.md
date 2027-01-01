@@ -5,7 +5,6 @@ date: 2026-10-15
 description: Μάθετε πώς να δημιουργείτε επιλογές διαχείρισης πόρων και πώς να ορίζετε
   το μέγιστο βάθος διαχείρισης για την αποθήκευση Markdown σε Python. Ακολουθήστε
   έναν οδηγό βήμα‑βήμα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

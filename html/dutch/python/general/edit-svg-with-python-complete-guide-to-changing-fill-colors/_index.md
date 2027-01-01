@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Bewerk SVG snel met Python. Leer hoe je een SVG-document laadt met Python,
   de SVG‑vulling via code wijzigt en het SVG‑vullingsattribuut instelt in slechts
   een paar regels.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically

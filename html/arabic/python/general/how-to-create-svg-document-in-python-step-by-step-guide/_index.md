@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: إنشاء مستند SVG في بايثون بسرعة. تعلّم كيفية إنشاء SVG، وتصدير صورة SVG،
   وحفظ ملف SVG مع مثال واضح وقابل للتنفيذ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: تعلم كيفية إنشاء مستند SVG، إضافة دائرة، وحفظ ملف SVG بسرعة. صدّر الرسمة
   كـ SVG ببضع أسطر من كود بايثون.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

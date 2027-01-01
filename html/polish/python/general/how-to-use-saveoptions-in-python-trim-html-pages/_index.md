@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Dowiedz się, jak używać SaveOptions do przycinania stron HTML w Pythonie.
   Ten przewodnik krok po kroku wyjaśnia również, jak wczytać dokument HTML i skutecznie
   usunąć zagnieżdżone zasoby.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

@@ -5,7 +5,6 @@ date: 2026-09-23
 description: Μάθετε πώς να μετατρέπετε HTML σε Markdown και να εξάγετε HTML ως Markdown
   χρησιμοποιώντας τον μορφοποιητή με γεύση GitLab. Οδηγός βήμα‑βήμα με πλήρη κώδικα
   Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

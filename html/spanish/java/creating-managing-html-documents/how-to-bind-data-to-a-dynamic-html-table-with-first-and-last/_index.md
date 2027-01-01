@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: cómo enlazar datos en una tabla HTML dinámica – aprende a generar filas
   de tabla y a rellenar los campos de nombre y apellido de manera eficiente
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

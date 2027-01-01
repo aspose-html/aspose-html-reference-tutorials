@@ -4,7 +4,6 @@ category: general
 date: 2026-06-04
 description: استخراج SVG من HTML وتصدير ملف SVG مع خيارات حفظ مخصصة للـ SVG، مع الحفاظ
   على CSS الخارجي دون تعديل. اتبع هذا الدليل خطوة بخطوة.
-draft: false
 keywords:
 - extract svg from html
 - export svg file

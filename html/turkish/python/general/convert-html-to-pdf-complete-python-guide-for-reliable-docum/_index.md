@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Python ile HTML'yi hızlıca PDF'ye dönüştürün. Bu adım adım öğreticide
   HTML'yi nasıl dönüştüreceğinizi, iç içe derinliği nasıl sınırlayacağınızı ve sonsuz
   döngüleri nasıl önleyeceğinizi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

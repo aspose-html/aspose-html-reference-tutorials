@@ -5,7 +5,6 @@ date: 2026-06-03
 description: Crea un documento HTML in Java e incorpora JavaScript per incrementare
   un contatore. Impara un esempio di motore di script, ottieni l'innerHTML dell'elemento
   e altro.
-draft: false
 keywords:
 - create html document
 - embed javascript html

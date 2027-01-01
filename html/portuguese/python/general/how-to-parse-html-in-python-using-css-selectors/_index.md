@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: Aprenda a analisar HTML em Python, carregar um documento HTML, usar seletores
   CSS e extrair hyperlinks de HTML rapidamente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

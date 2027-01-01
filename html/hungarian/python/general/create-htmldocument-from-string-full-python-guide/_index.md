@@ -4,7 +4,6 @@ category: general
 date: 2026-07-18
 description: Készíts HTMLDocument-et stringből Pythonban gyorsan. Tanulj meg inline
   SVG-t HTML-ben, ments HTML-fájlt Python stílusban, és kerüld el a gyakori hibákat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

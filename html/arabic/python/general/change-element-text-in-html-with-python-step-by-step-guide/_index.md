@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: تغيير نص العنصر في ملف HTML باستخدام بايثون. تعلم كيفية تحميل ملف HTML،
   تعديل وسم العنوان، وتحديث عنوان HTML بكفاءة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

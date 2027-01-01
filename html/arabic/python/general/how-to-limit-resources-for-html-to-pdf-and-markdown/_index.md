@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: كيفية تحديد الموارد أثناء تحويل HTML إلى PDF أو Markdown. تعلم تصدير
   PDF، استخراج الروابط من HTML، والتحكم في عمق الموارد.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

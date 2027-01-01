@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Hogyan szerkessz SVG fájlokat Python segítségével. Tanuld meg betölteni
   az SVG-t, megváltoztatni az SVG kitöltőszínét, és percek alatt elsajátítani a Python
   SVG manipulációt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

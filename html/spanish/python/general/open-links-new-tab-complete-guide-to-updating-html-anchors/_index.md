@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Abrir enlaces en una nueva pestaña usando Python – aprende cómo agregar
   target="_blank", cambiar el objetivo del enlace, usar el selector de atributo contiene
   y guardar el HTML modificado sin esfuerzo.
-draft: false
 keywords:
 - open links new tab
 - add target blank

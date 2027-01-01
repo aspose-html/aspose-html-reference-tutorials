@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-29
 description: สร้างตัวเลือกการจัดการทรัพยากรเพื่อโหลดไฟล์หน้า HTML ขนาดใหญ่อย่างมีประสิทธิภาพพร้อมควบคุมความลึกและการใช้หน่วยความจำ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

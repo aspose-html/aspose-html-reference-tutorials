@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-19
 description: PythonでHTMLファイルのタイトルを変更する方法を学びましょう。このガイドでは、HTMLの読み込み、titleタグの更新、そして変更後のHTMLの保存について解説します。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: Naučte se rasterizovat SVG v Pythonu a převést SVG na PNG pomocí jednoduchého
   skriptu s využitím CairoSVG. Uložte SVG jako PNG během několika sekund.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

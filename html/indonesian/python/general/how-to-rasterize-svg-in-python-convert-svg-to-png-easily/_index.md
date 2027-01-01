@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: Pelajari cara merasterkan SVG di Python dan mengonversi SVG ke PNG dengan
   skrip sederhana menggunakan CairoSVG. Simpan SVG sebagai PNG dalam hitungan detik.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

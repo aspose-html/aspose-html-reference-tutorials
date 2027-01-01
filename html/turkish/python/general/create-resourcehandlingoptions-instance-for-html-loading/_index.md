@@ -5,7 +5,6 @@ date: 2026-05-31
 description: HTML kaynak yüklemesini kontrol etmek için ResourceHandlingOptions örneği
   oluşturun. Kaynak derinliğini nasıl sınırlayacağınızı ve özel seçeneklerle bir HTMLDocument'i
   nasıl yükleyeceğinizi öğrenin.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

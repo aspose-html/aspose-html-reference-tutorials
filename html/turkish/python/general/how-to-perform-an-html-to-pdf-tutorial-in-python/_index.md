@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: HTML'den PDF'ye öğretici, HTML'yi PDF olarak kaydetme, HTML'yi PDF'ye
   dönüştürme ve kaynak yönetimi seçenekleriyle HTML'yi PDF'ye dışa aktarmayı gösterir.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

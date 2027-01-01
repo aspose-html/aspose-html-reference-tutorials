@@ -4,7 +4,6 @@ category: general
 date: 2026-10-15
 description: Leer hoe je resource‑verwerkingsopties maakt en hoe je de maximale verwerkingsdiepte
   instelt voor het opslaan van Markdown in Python. Volg een stapsgewijze handleiding.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

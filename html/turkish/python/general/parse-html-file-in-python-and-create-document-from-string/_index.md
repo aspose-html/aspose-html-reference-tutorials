@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Python'da HTML dosyasını ayrıştırın, HTML belgesini dosyadan yükleyin
   ve basit, doğrudan çalıştırılabilir kodla bir dizeden HTML belgesi oluşturun.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Dowiedz się, jak zapisać SVG z HTML, konwertować HTML na SVG i wyodrębnić
   SVG ze strony internetowej przy użyciu zwięzłego skryptu w Pythonie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

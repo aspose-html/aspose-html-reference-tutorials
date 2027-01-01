@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: 在 C# 中將 HTML 轉換為 PDF（完整範例）。學習如何將 HTML 儲存為 PDF、使用 C# 從 HTML 建立 PDF，以及從
   HTML 檔案產生 PDF。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

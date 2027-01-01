@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: Impara a analizzare l'HTML in Python, caricare un documento HTML, utilizzare
   i selettori CSS ed estrarre rapidamente i collegamenti ipertestuali dall'HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

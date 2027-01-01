@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: เรียนรู้วิธีบันทึก SVG จาก HTML, แปลง HTML เป็น SVG และดึง SVG จากหน้าเว็บด้วยสคริปต์
   Python ที่กระชับ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

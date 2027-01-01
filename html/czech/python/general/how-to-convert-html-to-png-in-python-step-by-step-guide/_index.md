@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: Naučte se rychle převádět HTML na PNG. Tento tutoriál také pokrývá export
   webové stránky do PNG a převod HTML souboru na PNG pomocí Pythonu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

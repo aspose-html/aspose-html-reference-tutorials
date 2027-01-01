@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Pelajari cara memuat HTML di Python, mendapatkan elemen berdasarkan ID,
   dan mengekstrak teks dari sebuah file. Tutorial praktis ini menunjukkan cara membaca
   file HTML dengan BeautifulSoup.
-draft: false
 keywords:
 - how to load html
 - how to get element

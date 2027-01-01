@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: Python에서 HTML을 로드하고, id로 요소를 가져오며, 파일에서 텍스트를 추출하는 방법을 배워보세요. 이 실용적인 튜토리얼은
   BeautifulSoup을 사용한 HTML 파일 읽기를 보여줍니다.
-draft: false
 keywords:
 - how to load html
 - how to get element

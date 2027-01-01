@@ -5,7 +5,6 @@ date: 2026-07-18
 description: Konvertálja a HTML-t EPUB formátumba Pythonban gyorsan. Tanulja meg,
   hogyan töltsön be HTML-fájlt Pythonban, és hogyan konvertálja a HTML-t MHTML-re
   egyszerű könyvtárak segítségével.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

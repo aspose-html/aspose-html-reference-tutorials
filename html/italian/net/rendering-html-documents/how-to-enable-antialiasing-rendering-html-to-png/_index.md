@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Scopri come abilitare l'antialiasing quando rendi HTML in PNG usando
   Aspose HTML. Questa guida copre anche la conversione di HTML in immagine e il salvataggio
   di HTML come PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

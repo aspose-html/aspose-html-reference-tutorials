@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Python을 사용해 링크를 새 탭에서 열기 – target="_blank" 추가 방법, 링크 타깃 변경, 속성 포함 선택자
   사용, 그리고 수정된 HTML을 손쉽게 저장하는 방법을 배워보세요.
-draft: false
 keywords:
 - open links new tab
 - add target blank

@@ -5,7 +5,6 @@ date: 2026-06-03
 description: Μάθημα html σε pdf που δείχνει πώς να μετατρέψετε html, να δημιουργήσετε
   pdf από html και να δημιουργήσετε προγραμματιστικά pdf χρησιμοποιώντας το Aspose.HTML
   για Java.
-draft: false
 keywords:
 - html to pdf tutorial
 - how to convert html

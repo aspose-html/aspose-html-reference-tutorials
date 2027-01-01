@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Mở liên kết trong tab mới bằng Python – học cách thêm `target="_blank"`,
   thay đổi mục tiêu liên kết, sử dụng bộ chọn chứa thuộc tính, và lưu HTML đã chỉnh
   sửa một cách dễ dàng.
-draft: false
 keywords:
 - open links new tab
 - add target blank

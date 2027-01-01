@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Créer un PDF à partir de HTML en Python en utilisant des flux en mémoire.
   Maîtrisez la conversion HTML → PDF en Python, la gestion des octets HTML vers PDF,
   et générez rapidement un PDF à partir de HTML.
-draft: false
 keywords:
 - create pdf from html
 - html to pdf python

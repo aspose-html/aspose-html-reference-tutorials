@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: 간단한 파이썬 스크립트를 사용하여 HTML 문서를 만들고, 요소의 CSS를 선택하고, HTML 텍스트를 수정하며, HTML
   파일을 저장하는 방법을 배우세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

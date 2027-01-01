@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Cómo extraer íconos de un archivo HTML usando Python. Aprende a leer
   archivos HTML con Python, analizar el documento HTML y extraer el atributo href
   para obtener las URLs de los favicons.
-draft: false
 keywords:
 - how to extract icons
 - read html file python

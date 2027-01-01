@@ -5,7 +5,6 @@ date: 2026-07-18
 description: Μετατρέψτε το HTML σε EPUB με την Python γρήγορα. Μάθετε πώς να φορτώνετε
   αρχείο HTML στην Python και επίσης να μετατρέπετε το HTML σε MHTML χρησιμοποιώντας
   απλές βιβλιοθήκες.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-10-25
 description: Pelajari cara membatasi kedalaman sumber daya dan menerapkan penanganan
   sumber daya saat menyimpan file HTML besar menggunakan Python. Ikuti panduan langkah
   demi langkah ini untuk hasil yang dapat diandalkan.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

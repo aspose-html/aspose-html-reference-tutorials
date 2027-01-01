@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: Cara mem-parsing HTML di Python dengan cepat—memuat file HTML, menggunakan
   selector CSS, dan mengekstrak atribut href dengan contoh XPath contains.
-draft: false
 keywords:
 - how to parse html
 - get href attribute

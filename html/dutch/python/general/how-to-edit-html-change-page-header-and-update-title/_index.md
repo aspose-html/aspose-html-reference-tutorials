@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Hoe HTML snel te bewerken door een element op id te vinden om de paginakop
   te wijzigen, de HTML‑titel bij te werken en de HTML‑tekst te veranderen. Volg deze
   stapsgewijze handleiding.
-draft: false
 keywords:
 - how to edit html
 - change page header

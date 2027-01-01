@@ -5,7 +5,6 @@ date: 2026-07-18
 description: Python’da HTML’yi hızlıca EPUB’a dönüştürün. Python’da HTML dosyasını
   nasıl yükleyeceğinizi ve basit kütüphanelerle HTML’yi MHTML’ye nasıl dönüştüreceğinizi
   öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: Jak přidat předponu k HTML nadpisům pomocí Pythonu. Naučte se vybrat
   více nadpisů, změnit HTML titulky a efektivně uložit upravený HTML.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

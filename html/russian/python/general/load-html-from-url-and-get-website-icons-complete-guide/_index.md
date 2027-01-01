@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Загружайте HTML по URL, чтобы быстро получать иконки сайта. Узнайте,
   как извлекать фавиконы, получать URL фавиконов сайта и обрабатывать особые случаи
   в Python.
-draft: false
 keywords:
 - load html from url
 - get website icons

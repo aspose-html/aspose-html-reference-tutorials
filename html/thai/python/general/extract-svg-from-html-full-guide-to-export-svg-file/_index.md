@@ -4,7 +4,6 @@ category: general
 date: 2026-06-04
 description: ดึง SVG จาก HTML และส่งออกไฟล์ SVG ด้วยตัวเลือกการบันทึก SVG ที่กำหนดเอง
   โดยคง CSS ภายนอกไว้ไม่เปลี่ยนแปลง ทำตามบทแนะนำขั้นตอนต่อไปนี้.
-draft: false
 keywords:
 - extract svg from html
 - export svg file

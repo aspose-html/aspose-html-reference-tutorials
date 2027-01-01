@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Создайте экземпляр ResourceHandlingOptions для управления загрузкой ресурсов
   HTML. Узнайте, как ограничить глубину ресурсов и загрузить HTMLDocument с пользовательскими
   параметрами.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

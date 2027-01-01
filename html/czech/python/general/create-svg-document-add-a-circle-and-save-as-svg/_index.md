@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: Naučte se, jak vytvořit SVG dokument, přidat kruh a rychle uložit SVG
   soubor. Exportujte grafiku jako SVG pomocí několika řádků kódu v Pythonu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

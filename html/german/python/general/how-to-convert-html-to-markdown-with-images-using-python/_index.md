@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Lerne, HTML schnell in Markdown zu konvertieren, HTML als Markdown zu
   exportieren und Bilder unverändert zu behalten, mit einem einfachen Python‑Skript.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

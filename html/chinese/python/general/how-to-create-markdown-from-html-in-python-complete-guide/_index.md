@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-22
 description: 学习如何使用 Python 从 HTML 文件生成 Markdown。本分步指南展示了如何使用可靠的库将 HTML 转换为 Markdown。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-06-03
 description: जावा में HTML दस्तावेज़ बनाएं और काउंटर को बढ़ाने के लिए जावास्क्रिप्ट
   एम्बेड करें। स्क्रिप्ट इंजन का उदाहरण सीखें, तत्व की innerHTML प्राप्त करें, और
   अधिक।
-draft: false
 keywords:
 - create html document
 - embed javascript html

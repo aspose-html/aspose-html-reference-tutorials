@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Python을 사용해 아이콘을 다운로드하는 방법을 배웁니다. 또한 하나의 튜토리얼에서 파비콘 추출, HTML 문서 읽기(Python),
   바이너리 파일 쓰기(Python) 방법도 다룹니다.
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: บทเรียนการแปลง HTML เป็น PDF แสดงวิธีบันทึก HTML เป็น PDF, แปลง HTML
   เป็น PDF, และส่งออก HTML เป็น PDF พร้อมตัวเลือกการจัดการทรัพยากร
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

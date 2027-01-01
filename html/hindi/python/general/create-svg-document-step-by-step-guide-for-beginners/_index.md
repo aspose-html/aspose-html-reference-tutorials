@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: Python के साथ जल्दी SVG दस्तावेज़ बनाएं। SVG फ़ाइल को सहेजना सीखें, एक
   बुनियादी SVG छवि उत्पन्न करें, और केवल कुछ लाइनों में कोड से SVG निर्यात करें।
-draft: false
 keywords:
 - create svg document
 - save svg file

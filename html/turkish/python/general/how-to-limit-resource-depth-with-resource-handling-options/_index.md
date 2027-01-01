@@ -5,7 +5,6 @@ date: 2026-10-25
 description: Python kullanarak büyük HTML dosyalarını kaydederken kaynak derinliğini
   sınırlamayı ve kaynak yönetimini uygulamayı öğrenin. Güvenilir sonuçlar için bu
   adım adım rehberi izleyin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

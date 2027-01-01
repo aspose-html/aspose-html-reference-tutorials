@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Đọc tài liệu HTML trong Python nhanh chóng. Tìm hiểu cách phân tích tệp
   HTML bằng Python, lấy HTML từ website bằng Python, và cách tải HTML trong Python
   với các ví dụ sẵn sàng chạy.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: Dowiedz się, jak parsować HTML w Pythonie, wczytywać dokument HTML, używać
   selektorów CSS i szybko wyodrębniać hiperłącza z HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

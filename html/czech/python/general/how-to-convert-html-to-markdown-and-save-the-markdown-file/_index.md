@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Převést HTML na Markdown a uložit soubor Markdown pomocí krátkého Python
   skriptu. Naučte se exportovat HTML jako Markdown pomocí vestavěných možností převodu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

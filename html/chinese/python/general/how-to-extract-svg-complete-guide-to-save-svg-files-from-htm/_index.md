@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-21
 description: 如何从HTML中提取SVG并轻松保存SVG文件。学习转换HTML SVG、下载内联SVG，并实现自动化处理。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

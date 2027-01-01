@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Быстро редактируйте SVG с помощью Python. Узнайте, как загрузить SVG‑документ
   в Python, программно изменить заливку SVG и установить атрибут fill всего в несколько
   строк.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically

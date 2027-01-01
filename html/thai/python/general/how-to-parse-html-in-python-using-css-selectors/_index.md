@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: เรียนรู้วิธีการแยกวิเคราะห์ HTML ด้วย Python, โหลดเอกสาร HTML, ใช้ตัวเลือก
   CSS และดึงลิงก์จาก HTML อย่างรวดเร็ว.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

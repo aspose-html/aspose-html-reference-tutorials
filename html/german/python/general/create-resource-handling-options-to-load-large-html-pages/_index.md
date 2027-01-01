@@ -4,7 +4,6 @@ category: general
 date: 2026-09-29
 description: Erstellen Sie Optionen zur Ressourcenverwaltung, um große HTML‑Seiten‑Dateien
   effizient zu laden und dabei Tiefe sowie Speicherverbrauch zu steuern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Μάθετε πώς να φορτώνετε HTML στην Python, να παίρνετε στοιχείο με id
   και να εξάγετε κείμενο από ένα αρχείο. Αυτό το πρακτικό μάθημα δείχνει πώς να διαβάζετε
   αρχεία HTML με το BeautifulSoup.
-draft: false
 keywords:
 - how to load html
 - how to get element

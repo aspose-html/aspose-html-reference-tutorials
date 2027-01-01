@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: Como limitar recursos ao converter HTML para PDF ou Markdown. Aprenda
   a exportar PDF, extrair links do HTML e controlar a profundidade dos recursos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

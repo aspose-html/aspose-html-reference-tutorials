@@ -5,7 +5,6 @@ date: 2026-09-10
 description: Jak povolit antialiasing při vykreslování HTML obrázků v C#. Naučte se
   vysokou kvalitu vykreslování obrázků pomocí Aspose.HTML a v několika krocích převést
   HTML na obrázek.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

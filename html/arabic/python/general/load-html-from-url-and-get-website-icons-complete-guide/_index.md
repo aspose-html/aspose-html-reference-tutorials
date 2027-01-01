@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: حمّل HTML من عنوان URL للحصول على أيقونات المواقع بسرعة. تعلّم كيفية
   استخراج الفافيكون، وجلب عناوين URL لأيقونات المواقع، ومعالجة الحالات الخاصة في بايثون.
-draft: false
 keywords:
 - load html from url
 - get website icons

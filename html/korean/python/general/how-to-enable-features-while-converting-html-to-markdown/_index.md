@@ -4,7 +4,6 @@ category: general
 date: 2026-09-19
 description: Python을 사용해 HTML을 Markdown으로 변환할 때 기능을 활성화하는 방법. HTML 문서를 변환하고 기능을 정밀하게
   제어하여 HTML을 Markdown으로 저장하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

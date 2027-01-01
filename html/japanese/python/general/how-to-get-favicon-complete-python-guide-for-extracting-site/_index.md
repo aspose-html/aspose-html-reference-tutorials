@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-26
 description: URLからHTMLを読み込み、linkタグのhrefを抽出してfaviconを取得する方法を学びましょう。ウェブサイトのアイコンを素早く取得するためのステップバイステップのPythonコード。
-draft: false
 keywords:
 - how to get favicon
 - load html from url

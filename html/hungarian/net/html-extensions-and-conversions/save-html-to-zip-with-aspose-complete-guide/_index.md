@@ -4,7 +4,6 @@ category: general
 date: 2026-06-29
 description: HTML mentése ZIP-be az Aspose.HTML használatával C#-ban. Tanulja meg,
   hogyan lehet képeket kinyerni a HTML-ből, és hatékonyan konvertálni a HTML-t ZIP-be.
-draft: false
 keywords:
 - save html to zip
 - extract images from html

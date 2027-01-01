@@ -5,7 +5,6 @@ date: 2026-10-28
 description: Tanulja meg, hogyan rasterizálhatja az SVG-t Pythonban, és konvertálhatja
   SVG‑t PNG‑re egy egyszerű CairoSVG‑es szkript segítségével. Mentse el az SVG‑t PNG‑ként
   néhány másodperc alatt.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

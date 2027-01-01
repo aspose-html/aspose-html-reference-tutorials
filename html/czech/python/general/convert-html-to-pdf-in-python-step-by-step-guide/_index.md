@@ -4,7 +4,6 @@ category: general
 date: 2026-08-06
 description: Převod HTML do PDF v Pythonu s kompletním příkladem. Naučte se generovat
   PDF z HTML, uložit HTML jako PDF a řešit běžné okrajové případy.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

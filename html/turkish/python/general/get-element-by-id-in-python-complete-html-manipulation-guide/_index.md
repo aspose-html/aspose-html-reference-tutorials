@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Python kullanarak id ile öğeyi nasıl alacağınızı, HTML arka plan rengini
   nasıl değiştireceğinizi, HTML metnini nasıl okuyacağınızı ve HTML özniteliğini nasıl
   ayarlayacağınızı öğrenin. Adım adım öğretici.
-draft: false
 keywords:
 - get element by id
 - change background colour html

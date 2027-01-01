@@ -5,7 +5,6 @@ date: 2026-08-12
 description: HTML konvertálása PDF-re Pythonban a GroupDocs.Viewer segítségével. Tanulja
   meg, hogyan menthet HTML-t PDF-ként rugalmas HTML‑PDF opciókkal a pontos vezérlés
   érdekében.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

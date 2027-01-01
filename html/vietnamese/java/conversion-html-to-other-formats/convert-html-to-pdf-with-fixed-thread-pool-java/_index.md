@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Chuyển đổi HTML sang PDF với Fixed Thread Pool trong Java. Tìm hiểu cách
   chuyển đổi hàng loạt các tệp HTML một cách hiệu quả bằng xử lý tệp song song trong
   Java và tắt đúng cách ExecutorService.
-draft: false
 keywords:
 - convert html to pdf
 - fixed thread pool java

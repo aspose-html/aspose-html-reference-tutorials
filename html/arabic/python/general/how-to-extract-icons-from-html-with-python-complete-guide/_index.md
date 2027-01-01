@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: كيفية استخراج الأيقونات من ملف HTML باستخدام بايثون. تعلم قراءة ملف HTML
   بايثون، وتحليل مستند HTML، واستخراج سمة href للحصول على عناوين URL لأيقونات الفافيكون.
-draft: false
 keywords:
 - how to extract icons
 - read html file python

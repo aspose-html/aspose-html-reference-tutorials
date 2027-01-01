@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Python'da sonsuz özyinelemeyi önlemek için derinliği sınırlayarak HTML'yi
   nasıl ayrıştıracağınızı ve HTML belgesini nasıl yükleyeceğinizi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

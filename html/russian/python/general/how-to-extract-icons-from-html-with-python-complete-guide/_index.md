@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Как извлечь иконки из HTML‑файла с помощью Python. Научитесь читать HTML‑файл
   в Python, разбирать HTML‑документ и извлекать атрибут href, чтобы получить URL‑адреса
   фавиконов.
-draft: false
 keywords:
 - how to extract icons
 - read html file python

@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Java Sabit İş Parçacığı Havuzu ile HTML'yi PDF'ye dönüştürün. Java paralel
   dosya işleme ve uygun executorservice kapatması kullanarak HTML dosyalarını toplu
   ve verimli bir şekilde dönüştürmeyi öğrenin.
-draft: false
 keywords:
 - convert html to pdf
 - fixed thread pool java

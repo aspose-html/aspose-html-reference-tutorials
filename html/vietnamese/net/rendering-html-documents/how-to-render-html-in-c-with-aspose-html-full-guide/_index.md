@@ -4,7 +4,6 @@ category: general
 date: 2026-09-10
 description: Cách hiển thị HTML trong C# bằng Aspose.Html. Tìm hiểu cách xử lý HTML
   CSS, lưu HTML, chuyển đổi HTML sang stream và tải tài liệu HTML trong .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

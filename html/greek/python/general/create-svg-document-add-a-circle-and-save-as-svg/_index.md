@@ -5,7 +5,6 @@ date: 2026-07-31
 description: Μάθετε πώς να δημιουργήσετε ένα έγγραφο SVG, να προσθέσετε έναν κύκλο
   και να αποθηκεύσετε γρήγορα το αρχείο SVG. Εξάγετε το γραφικό ως SVG με λίγες γραμμές
   κώδικα Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

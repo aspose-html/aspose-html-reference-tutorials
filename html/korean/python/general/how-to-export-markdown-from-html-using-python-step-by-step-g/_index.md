@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: Python에서 HTML을 마크다운으로 내보내는 방법을 배워보세요. 이 튜토리얼에서는 HTML을 마크다운으로 변환하고, HTML을
   마크다운으로 내보내며, 명확한 코드 예시와 함께 마크다운 파일을 작성하는 방법을 다룹니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

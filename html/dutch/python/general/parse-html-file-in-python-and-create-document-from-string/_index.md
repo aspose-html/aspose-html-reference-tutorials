@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Parse HTML‑bestand in Python, laad een HTML‑document vanuit een bestand
   en maak een HTML‑document vanuit een string met eenvoudige, kant‑en‑klare code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

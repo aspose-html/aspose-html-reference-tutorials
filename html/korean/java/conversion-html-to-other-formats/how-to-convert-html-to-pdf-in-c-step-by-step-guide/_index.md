@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: C#에서 HTML을 PDF로 변환하기 - 완전한 예제와 함께. HTML을 PDF로 저장하는 방법, C#으로 HTML에서 PDF
   만들기, 그리고 HTML 파일에서 PDF 생성하기를 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

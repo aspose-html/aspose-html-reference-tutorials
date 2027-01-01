@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Převod HTML na Markdown pomocí Pythonu, extrakce odkazů z HTML a uložení
   HTML jako Markdown. Naučte se, jak převádět HTML krok za krokem.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

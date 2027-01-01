@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Πώς να περιορίσετε τους πόρους κατά τη μετατροπή HTML σε PDF ή Markdown.
   Μάθετε να εξάγετε PDF, να εξάγετε συνδέσμους από HTML και να ελέγχετε το βάθος των
   πόρων.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

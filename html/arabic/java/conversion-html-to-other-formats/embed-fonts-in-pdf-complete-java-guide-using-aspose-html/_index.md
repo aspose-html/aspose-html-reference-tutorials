@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: تضمين الخطوط في ملف PDF أثناء تنفيذ تحويل Aspose من HTML إلى PDF في جافا.
   تعلم تحويل HTML إلى PDF باستخدام جافا مع الامتثال لمعيار PDF/A‑2b وتضمين الخطوط.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

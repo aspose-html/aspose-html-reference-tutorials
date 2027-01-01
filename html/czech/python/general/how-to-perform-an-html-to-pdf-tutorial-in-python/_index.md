@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Návod na převod HTML do PDF ukazující, jak uložit HTML jako PDF, převést
   HTML do PDF a exportovat HTML do PDF s možnostmi správy zdrojů.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

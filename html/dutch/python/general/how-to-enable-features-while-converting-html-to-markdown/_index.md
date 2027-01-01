@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Hoe functies in te schakelen tijdens het converteren van HTML naar Markdown
   met Python. Leer een HTML‑document te converteren en HTML op te slaan als Markdown
   met precieze controle over de functies.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

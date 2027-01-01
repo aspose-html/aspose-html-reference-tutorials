@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Öppna länkar i ny flik med Python – lär dig hur du lägger till target
   blank, ändrar länkmålet, använder en attribut‑innehåller‑väljare och sparar modifierad
   HTML utan ansträngning.
-draft: false
 keywords:
 - open links new tab
 - add target blank

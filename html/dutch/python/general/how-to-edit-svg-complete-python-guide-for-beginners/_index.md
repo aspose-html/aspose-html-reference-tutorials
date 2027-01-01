@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Hoe SVG-bestanden te bewerken met Python. Leer SVG te laden, de vulkleur
   van SVG te wijzigen en beheer Python SVG-manipulatie in enkele minuten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: แยกวิเคราะห์ไฟล์ HTML ด้วย Python, โหลดเอกสาร HTML จากไฟล์, และสร้างเอกสาร
   HTML จากสตริงด้วยโค้ดที่เรียบง่ายและพร้อมใช้งาน
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

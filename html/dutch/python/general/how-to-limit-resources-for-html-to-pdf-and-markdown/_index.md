@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Hoe bronnen te beperken tijdens het converteren van HTML naar PDF of
   Markdown. Leer PDF te exporteren, links uit HTML te extraheren en de diepte van
   bronnen te beheren.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

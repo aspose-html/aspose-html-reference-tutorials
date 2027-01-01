@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: Impara a creare un documento HTML, selezionare gli elementi CSS, modificare
   il testo HTML e salvare il file HTML usando un semplice script Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

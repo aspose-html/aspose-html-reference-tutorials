@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: Lär dig hur du skapar ett SVG-dokument, lägger till en cirkel och sparar
   SVG-filen snabbt. Exportera grafik som SVG med några få rader Python‑kod.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

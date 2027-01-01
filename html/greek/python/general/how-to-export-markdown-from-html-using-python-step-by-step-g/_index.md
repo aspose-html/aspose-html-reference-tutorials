@@ -5,7 +5,6 @@ date: 2026-09-23
 description: Μάθετε πώς να εξάγετε markdown από HTML σε Python. Αυτό το σεμινάριο
   καλύπτει τη μετατροπή HTML σε markdown, την εξαγωγή HTML ως markdown και τη δημιουργία
   του αρχείου markdown με σαφή παραδείγματα κώδικα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

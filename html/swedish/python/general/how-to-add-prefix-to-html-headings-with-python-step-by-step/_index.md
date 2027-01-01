@@ -5,7 +5,6 @@ date: 2026-06-07
 description: Hur man lägger till ett prefix till HTML‑rubriker med Python. Lär dig
   att välja flera rubriker, ändra HTML‑titlar och spara den modifierade HTML‑koden
   effektivt.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

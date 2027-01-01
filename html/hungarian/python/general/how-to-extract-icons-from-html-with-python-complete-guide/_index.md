@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Hogyan lehet ikonokat kinyerni egy HTML-fájlból Python segítségével.
   Tanulja meg, hogyan olvasson be HTML-fájlt Pythonban, hogyan elemezze a HTML-dokumentumot,
   és hogyan nyerje ki a href attribútumot a favicon URL-ek megszerzéséhez.
-draft: false
 keywords:
 - how to extract icons
 - read html file python

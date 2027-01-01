@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Dowiedz się, jak wczytać HTML w Pythonie, pobrać element po id i wyodrębnić
   tekst z pliku. Ten praktyczny tutorial pokazuje, jak czytać pliki HTML przy użyciu
   BeautifulSoup.
-draft: false
 keywords:
 - how to load html
 - how to get element

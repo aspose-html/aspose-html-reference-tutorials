@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Jak ograniczyć zasoby podczas konwertowania HTML na PDF lub Markdown.
   Dowiedz się, jak eksportować PDF, wyodrębniać linki z HTML i kontrolować głębokość
   zasobów.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

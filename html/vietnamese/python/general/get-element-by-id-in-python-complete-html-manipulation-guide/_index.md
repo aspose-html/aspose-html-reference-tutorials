@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Học cách lấy phần tử theo id, thay đổi màu nền HTML, đọc văn bản HTML
   và đặt thuộc tính HTML bằng Python. Hướng dẫn từng bước.
-draft: false
 keywords:
 - get element by id
 - change background colour html

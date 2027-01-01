@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Dowiedz się, jak generować tabelę z danych i wypełniać ją z JSON przy
   użyciu Handlebars. Przewodnik krok po kroku, jak powielać wiersze tabeli w dynamicznych
   tabelach HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

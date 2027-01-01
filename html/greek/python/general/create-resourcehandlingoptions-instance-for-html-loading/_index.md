@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Δημιουργήστε ένα αντικείμενο ResourceHandlingOptions για να ελέγχετε
   τη φόρτωση πόρων HTML. Μάθετε πώς να περιορίζετε το βάθος των πόρων και να φορτώνετε
   ένα HTMLDocument με προσαρμοσμένες επιλογές.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

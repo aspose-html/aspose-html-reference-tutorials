@@ -5,7 +5,6 @@ date: 2026-10-21
 description: HTML'yi hızlı bir şekilde PNG'ye dönüştürmeyi öğrenin. Bu öğreticide
   ayrıca web sayfasını PNG olarak dışa aktarma ve HTML dosyasını Python ile PNG'ye
   dönüştürme konuları da ele alınmaktadır.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

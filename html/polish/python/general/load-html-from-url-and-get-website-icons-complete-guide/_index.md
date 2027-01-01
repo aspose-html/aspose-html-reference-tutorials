@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Wczytaj HTML z adresu URL, aby szybko uzyskać ikony witryny. Dowiedz
   się, jak wyodrębniać favikony, pobierać adresy URL favikonów witryny i obsługiwać
   przypadki brzegowe w Pythonie.
-draft: false
 keywords:
 - load html from url
 - get website icons

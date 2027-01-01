@@ -4,7 +4,6 @@ category: general
 date: 2026-09-19
 description: Python के साथ HTML फ़ाइल में शीर्षक कैसे बदलें, सीखें। यह गाइड HTML पढ़ने,
   शीर्षक टैग को अपडेट करने और संशोधित HTML को सहेजने को कवर करता है।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

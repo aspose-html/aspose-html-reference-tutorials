@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: Learn how to generate table from data and populate table from JSON using
   Handlebars. Step‑by‑step guide for repeat table rows in dynamic HTML tables.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

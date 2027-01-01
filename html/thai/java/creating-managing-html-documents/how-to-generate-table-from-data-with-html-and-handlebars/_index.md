@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: เรียนรู้วิธีสร้างตารางจากข้อมูลและเติมข้อมูลตารางจาก JSON ด้วย Handlebars
   คู่มือแบบทีละขั้นตอนสำหรับการทำซ้ำแถวตารางในตาราง HTML แบบไดนามิก
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

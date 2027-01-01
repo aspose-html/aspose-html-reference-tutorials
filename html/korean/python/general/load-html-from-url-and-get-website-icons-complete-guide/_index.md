@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: URL에서 HTML을 로드하여 웹사이트 아이콘을 빠르게 가져옵니다. 파이썬으로 파비콘을 추출하고, 웹사이트 파비콘 URL을
   가져오며, 엣지 케이스를 처리하는 방법을 배워보세요.
-draft: false
 keywords:
 - load html from url
 - get website icons

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: como vincular dados em uma tabela HTML dinâmica – aprenda a gerar linhas
   de tabela e preencher os campos de nome e sobrenome de forma eficiente
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

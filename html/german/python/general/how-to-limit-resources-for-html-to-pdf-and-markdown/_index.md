@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Wie man Ressourcen beim Konvertieren von HTML zu PDF oder Markdown begrenzt.
   Erfahren Sie, wie Sie PDFs exportieren, Links aus HTML extrahieren und die Ressourcentiefe
   steuern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

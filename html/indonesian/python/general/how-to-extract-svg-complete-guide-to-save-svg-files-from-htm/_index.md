@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Cara mengekstrak SVG dari HTML dan menyimpan file SVG dengan mudah. Pelajari
   cara mengonversi SVG HTML, mengunduh SVG inline, dan mengotomatiskan prosesnya.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-09-26
 description: HTML को PDF ट्यूटोरियल जिसमें दिखाया गया है कि HTML को PDF के रूप में
   कैसे सहेजें, HTML को PDF में कैसे बदलें, और संसाधन हैंडलिंग विकल्पों के साथ HTML
   को PDF में निर्यात करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

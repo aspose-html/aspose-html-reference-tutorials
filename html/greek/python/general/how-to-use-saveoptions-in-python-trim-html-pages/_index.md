@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Μάθετε πώς να χρησιμοποιείτε το SaveOptions για να περικόψετε σελίδες
   HTML στην Python. Αυτός ο οδηγός βήμα‑βήμα εξηγεί επίσης πώς να φορτώσετε ένα έγγραφο
   HTML και να αφαιρέσετε αποδοτικά ενσωματωμένους πόρους.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

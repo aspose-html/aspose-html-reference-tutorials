@@ -5,7 +5,6 @@ date: 2026-05-31
 description: HTML संसाधन लोडिंग को नियंत्रित करने के लिए ResourceHandlingOptions का
   इंस्टेंस बनाएं। सीखें कि संसाधन गहराई को कैसे सीमित करें और कस्टम विकल्पों के साथ
   HTMLDocument लोड करें।
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Python'da kaynak işleme seçenekleri oluşturun ve HTML ayrıştırması için
   maksimum işleme derinliğini nasıl ayarlayacağınızı öğrenin. Güvenilir kaynak yönetimi
   için bu adım adım öğreticiyi izleyin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

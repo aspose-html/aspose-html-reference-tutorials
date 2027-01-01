@@ -4,7 +4,6 @@ category: general
 date: 2026-08-06
 description: แปลง HTML เป็น PDF ด้วย Python พร้อมตัวอย่างครบถ้วน เรียนรู้การสร้าง
   PDF จาก HTML, บันทึก HTML เป็น PDF, และจัดการกรณีขอบทั่วไป.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

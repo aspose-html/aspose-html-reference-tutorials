@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: Basit bir Python betiği kullanarak HTML belgesi oluşturmayı, element
   CSS seçmeyi, HTML metnini düzenlemeyi ve HTML dosyasını kaydetmeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

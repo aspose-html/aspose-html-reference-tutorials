@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: HTML-Datei in Python parsen, HTML-Dokument aus einer Datei laden und
   HTML-Dokument aus einem String erstellen – mit einfachem, sofort ausführbarem Code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

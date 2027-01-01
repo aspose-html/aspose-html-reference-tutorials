@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Cómo habilitar funciones al convertir HTML a Markdown usando Python.
   Aprende a convertir documentos HTML y guardar HTML como Markdown con control preciso
   de funciones.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-06-07
 description: Python के साथ HTML से जल्दी मार्कडाउन बनाएं। जानें कि HTML को मार्कडाउन
   में कैसे बदलें, किनारे के मामलों को कैसे संभालें, और HTML‑से‑मार्कडाउन Python वर्कफ़्लो
   को कैसे स्वचालित करें।
-draft: false
 keywords:
 - create markdown from html
 - convert html to markdown

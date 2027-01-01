@@ -5,7 +5,6 @@ date: 2026-06-26
 description: URL'den HTML'yi yükleyip link etiketlerinden href'yi çıkararak favicon
   nasıl alınır öğrenin. Web sitesi ikonlarını hızlıca elde etmek için adım adım Python
   kodu.
-draft: false
 keywords:
 - how to get favicon
 - load html from url

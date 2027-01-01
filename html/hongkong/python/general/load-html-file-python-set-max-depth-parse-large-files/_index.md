@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: 使用 Python 載入 HTML 檔案，設定最大深度限制，以高效解析大型 HTML 檔案。逐步指南，使用 ResourceHandlingOptions
   與串流解析。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-09
 description: Cách giới hạn tài nguyên khi chuyển đổi HTML sang PDF hoặc Markdown.
   Tìm hiểu cách xuất PDF, trích xuất liên kết từ HTML và kiểm soát độ sâu tài nguyên.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

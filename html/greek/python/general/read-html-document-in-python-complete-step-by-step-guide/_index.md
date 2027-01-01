@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Διαβάστε γρήγορα ένα έγγραφο HTML με την Python. Μάθετε πώς να αναλύετε
   αρχείο HTML στην Python, να λαμβάνετε HTML από ιστοσελίδα με την Python και πώς
   να φορτώνετε HTML στην Python με παραδείγματα έτοιμα για εκτέλεση.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

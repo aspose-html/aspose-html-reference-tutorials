@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: 學習如何在 Python 中載入 HTML、透過 ID 取得元素，並從檔案中擷取文字。本實用教學示範如何使用 BeautifulSoup
   讀取 HTML 檔案。
-draft: false
 keywords:
 - how to load html
 - how to get element

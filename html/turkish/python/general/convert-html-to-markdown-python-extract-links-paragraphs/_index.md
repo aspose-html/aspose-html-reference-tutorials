@@ -4,7 +4,6 @@ category: general
 date: 2026-08-03
 description: Python kullanarak HTML'yi Markdown'a dönüştürün. HTML'den bağlantıları
   ve paragrafları tek bir, verimli dönüşümde nasıl çıkaracağınızı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

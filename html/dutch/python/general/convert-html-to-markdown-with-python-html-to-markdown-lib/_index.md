@@ -4,7 +4,6 @@ category: general
 date: 2026-05-25
 description: Converteer HTML naar Markdown met een lichtgewicht HTML‑naar‑Markdown‑bibliotheek.
   Leer hoe je de Markdown‑bestand‑HTML‑output in slechts een paar regels kunt opslaan.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

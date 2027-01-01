@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Chuyển đổi HTML sang PDF nhanh chóng với Python. Tìm hiểu cách chuyển
   đổi HTML, giới hạn độ sâu lồng nhau và ngăn chặn vòng lặp vô hạn trong hướng dẫn
   từng bước này.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

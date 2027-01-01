@@ -4,7 +4,6 @@ category: general
 date: 2026-06-04
 description: EPUB'tan hızlıca metin alın ve EPUB dosyalarını nasıl okuyacağınızı,
   EPUB'u metne dönüştürmeyi ve Python kullanarak bölümleri çıkarmayı öğrenin.
-draft: false
 keywords:
 - get text from epub
 - convert epub to text

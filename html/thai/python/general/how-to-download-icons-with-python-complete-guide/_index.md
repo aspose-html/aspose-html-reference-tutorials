@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: เรียนรู้วิธีดาวน์โหลดไอคอนด้วย Python เราจะครอบคลุมวิธีดึง favicon, อ่านเอกสาร
   HTML ด้วย Python, และเขียนไฟล์ไบนารีด้วย Python ในบทเรียนเดียวกัน
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: URL से HTML लोड करके वेबसाइट आइकॉन जल्दी प्राप्त करें। जानें कैसे फ़ैविकॉन
   निकालें, वेबसाइट फ़ैविकॉन URL प्राप्त करें, और Python में किनारे के मामलों को संभालें।
-draft: false
 keywords:
 - load html from url
 - get website icons

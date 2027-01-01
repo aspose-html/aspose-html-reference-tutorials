@@ -4,7 +4,6 @@ category: general
 date: 2026-06-29
 description: C#에서 Aspose.HTML을 사용하여 HTML을 ZIP으로 저장합니다. HTML에서 이미지를 추출하고 HTML을 ZIP으로
   효율적으로 변환하는 방법을 배워보세요.
-draft: false
 keywords:
 - save html to zip
 - extract images from html

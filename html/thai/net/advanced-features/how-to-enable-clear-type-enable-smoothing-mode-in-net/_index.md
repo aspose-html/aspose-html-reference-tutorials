@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: เรียนรู้วิธีเปิดใช้งาน Clear Type ใน .NET และเปิดโหมดการทำให้เรียบเพื่อให้ข้อความคมชัดยิ่งขึ้นและกราฟิกลื่นไหล
   ตามคู่มือขั้นตอนโดยละเอียดพร้อมโค้ดเต็ม.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

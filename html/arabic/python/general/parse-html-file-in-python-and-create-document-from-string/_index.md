@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: تحليل ملف HTML في بايثون، تحميل مستند HTML من ملف، وإنشاء مستند HTML
   من سلسلة باستخدام كود بسيط وجاهز للتنفيذ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

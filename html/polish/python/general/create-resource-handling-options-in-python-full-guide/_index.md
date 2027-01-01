@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Utwórz opcje obsługi zasobów w Pythonie i dowiedz się, jak ustawić maksymalną
   głębokość obsługi przy parsowaniu HTML. Skorzystaj z tego samouczka krok po kroku,
   aby zapewnić niezawodne zarządzanie zasobami.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

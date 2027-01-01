@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Python’da HTML nasıl yüklenir, id ile öğe nasıl alınır ve bir dosyadan
   metin nasıl çıkarılır öğrenin. Bu pratik öğretici, BeautifulSoup ile HTML dosyalarını
   okuma yöntemini gösterir.
-draft: false
 keywords:
 - how to load html
 - how to get element

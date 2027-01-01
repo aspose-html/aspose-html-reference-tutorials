@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: كيفية تغيير حجم SVG في بايثون بسرعة – تحميل ملف SVG بايثون، تعديل ملف
   SVG بايثون، وحتى تغيير حجم ملفات SVG دفعةً واحدةً باستخدام سكريبت صغير.
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files

@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Python kullanarak SVG dosyalarını nasıl düzenleyeceğinizi öğrenin. SVG'yi
   yüklemeyi, SVG dolgu rengini değiştirmeyi ve dakikalar içinde Python SVG manipülasyonunda
   uzmanlaşmayı keşfedin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

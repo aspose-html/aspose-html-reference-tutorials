@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Phân tích tệp HTML trong Python, tải tài liệu HTML từ tệp và tạo tài
   liệu HTML từ chuỗi với mã đơn giản, sẵn sàng chạy.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

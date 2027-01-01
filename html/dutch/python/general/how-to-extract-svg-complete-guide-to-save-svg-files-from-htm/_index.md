@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Hoe je SVG uit HTML haalt en SVG‑bestanden moeiteloos opslaat. Leer HTML‑SVG
   te converteren, inline‑SVG te downloaden en het proces te automatiseren.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

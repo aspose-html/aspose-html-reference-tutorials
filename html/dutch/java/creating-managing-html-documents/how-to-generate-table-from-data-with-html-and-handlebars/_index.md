@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Leer hoe je een tabel genereert uit gegevens en een tabel vult vanuit
   JSON met Handlebars. Stapsgewijze handleiding voor het herhalen van tabelrijen in
   dynamische HTML‑tabellen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

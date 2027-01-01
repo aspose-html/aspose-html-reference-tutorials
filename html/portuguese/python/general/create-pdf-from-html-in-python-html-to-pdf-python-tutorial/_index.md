@@ -4,7 +4,6 @@ category: general
 date: 2026-07-15
 description: Crie PDF a partir de HTML usando Python. Aprenda como converter HTML
   em PDF rapidamente com um script simples e etapas claras.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

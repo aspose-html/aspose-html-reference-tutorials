@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: Python’da HTML yükleyerek sayfalarınızdan SVG görselleri çıkarın—adım
   adım kod, ipuçları ve uç durum yönetimi.
-draft: false
 keywords:
 - load html python
 - extract svg images

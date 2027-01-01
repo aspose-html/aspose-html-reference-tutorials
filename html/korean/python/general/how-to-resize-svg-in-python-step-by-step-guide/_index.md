@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: Python에서 SVG를 빠르게 크기 조정하는 방법 – Python으로 SVG 파일을 로드하고, 편집하며, 작은 스크립트만으로
   SVG 파일을 일괄 크기 조정까지.
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files

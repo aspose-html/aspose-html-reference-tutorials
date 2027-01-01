@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: HTML mit Python in Markdown konvertieren. Lernen Sie einen Befehlszeilen‑Workflow,
   um Webseiten in Markdown zu konvertieren und die Dokumentation zu automatisieren.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

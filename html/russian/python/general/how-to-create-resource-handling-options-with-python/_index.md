@@ -5,7 +5,6 @@ date: 2026-10-15
 description: Узнайте, как создавать параметры обработки ресурсов и как установить
   максимальную глубину обработки при сохранении Markdown в Python. Следуйте пошаговому
   руководству.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

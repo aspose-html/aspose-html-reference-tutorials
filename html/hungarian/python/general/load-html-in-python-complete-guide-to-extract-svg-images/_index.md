@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: HTML betöltése Pythonban SVG képek kinyeréséhez az oldaladról – lépésről
   lépésre kód, tippek és szélsőséges esetek kezelése.
-draft: false
 keywords:
 - load html python
 - extract svg images

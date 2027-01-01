@@ -5,7 +5,6 @@ date: 2026-06-07
 description: أنشئ ماركداون من HTML بسرعة باستخدام بايثون. تعلم كيفية تحويل HTML إلى
   ماركداون، وتعامل مع الحالات الخاصة، وأتمتة سير عمل تحويل HTML إلى ماركداون باستخدام
   بايثون.
-draft: false
 keywords:
 - create markdown from html
 - convert html to markdown

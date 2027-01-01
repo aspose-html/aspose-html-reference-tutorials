@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: contoh top‑level await yang menunjukkan await delay JavaScript, kelas
   increment counter, dan public class fields JavaScript dalam demo langsung.
-draft: false
 keywords:
 - top level await example
 - await delay javascript

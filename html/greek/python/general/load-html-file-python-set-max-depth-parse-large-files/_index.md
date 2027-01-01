@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Φόρτωση αρχείου HTML με Python με όριο μέγιστου βάθους για αποδοτική
   ανάλυση μεγάλου αρχείου HTML. Οδηγός βήμα‑βήμα χρησιμοποιώντας ResourceHandlingOptions
   και αποσπασματική ανάλυση.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-02
 description: Python में SVG दस्तावेज़ बनाना, SVG को फ़ाइल में सहेजना, और एक छोटा,
   पूर्ण स्क्रिप्ट के साथ SVG छवि निर्यात करना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

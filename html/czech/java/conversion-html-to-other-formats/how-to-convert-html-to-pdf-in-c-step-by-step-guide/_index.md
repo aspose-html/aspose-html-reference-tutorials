@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Převod HTML na PDF v C# s kompletním příkladem. Naučte se uložit HTML
   jako PDF, vytvořit PDF z HTML v C# a generovat PDF z HTML souboru.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-03
 description: HTML konvertálása Markdown-re Python segítségével. Tanulja meg, hogyan
   lehet linkeket és bekezdéseket kinyerni HTML-ből egyetlen, hatékony átalakítás során.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

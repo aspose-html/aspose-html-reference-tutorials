@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: How to edit HTML quickly by finding element by id to change page header,
   update HTML title, and change HTML text. Follow this step‑by‑step guide.
-draft: false
 keywords:
 - how to edit html
 - change page header

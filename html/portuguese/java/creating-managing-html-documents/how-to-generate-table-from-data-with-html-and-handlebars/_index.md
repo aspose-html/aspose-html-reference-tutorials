@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Aprenda a gerar tabelas a partir de dados e a preencher tabelas a partir
   de JSON usando Handlebars. Guia passo a passo para repetir linhas de tabela em tabelas
   HTML dinâmicas.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

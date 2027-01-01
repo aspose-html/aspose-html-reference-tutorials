@@ -4,7 +4,6 @@ category: general
 date: 2026-06-03
 description: Převést markdown na PDF pomocí Javy. Naučte se, jak generovat PDF z markdownu
   pomocí jednoduché knihovny a vytvořit PDF ze souboru markdown během několika minut.
-draft: false
 keywords:
 - convert markdown to pdf
 - generate pdf from markdown

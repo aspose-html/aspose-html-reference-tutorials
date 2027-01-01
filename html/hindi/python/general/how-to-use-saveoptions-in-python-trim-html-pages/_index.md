@@ -5,7 +5,6 @@ date: 2026-05-28
 description: जानिए कैसे SaveOptions का उपयोग करके Python में HTML पेजों को ट्रिम किया
   जाता है। यह चरण‑दर‑चरण गाइड यह भी समझाता है कि HTML दस्तावेज़ को कैसे लोड करें और
   नेस्टेड संसाधनों को प्रभावी ढंग से कैसे हटाएँ।
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

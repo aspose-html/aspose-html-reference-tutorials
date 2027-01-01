@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: สร้างเอกสาร SVG ด้วย Python อย่างรวดเร็ว เรียนรู้วิธีสร้าง SVG, ส่งออกภาพ
   SVG, และบันทึกไฟล์ SVG ด้วยตัวอย่างที่ชัดเจนและสามารถรันได้
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

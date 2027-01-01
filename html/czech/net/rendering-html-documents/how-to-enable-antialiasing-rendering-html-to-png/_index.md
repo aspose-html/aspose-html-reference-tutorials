@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Naučte se, jak povolit antialiasing při renderování HTML do PNG pomocí
   Aspose HTML. Tento průvodce také pokrývá převod HTML na obrázek a uložení HTML jako
   PNG.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

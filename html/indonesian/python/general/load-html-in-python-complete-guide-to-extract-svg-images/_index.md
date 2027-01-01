@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: Muat HTML di Python untuk mengekstrak gambar SVG dari halaman Anda—kode
   langkah demi langkah, tips, dan penanganan kasus tepi.
-draft: false
 keywords:
 - load html python
 - extract svg images

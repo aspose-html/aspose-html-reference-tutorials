@@ -4,7 +4,6 @@ category: general
 date: 2026-09-19
 description: วิธีเปิดใช้งานฟีเจอร์ขณะแปลง HTML เป็น Markdown ด้วย Python. เรียนรู้การแปลงเอกสาร
   HTML และบันทึก HTML เป็น Markdown ด้วยการควบคุมฟีเจอร์อย่างแม่นยำ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

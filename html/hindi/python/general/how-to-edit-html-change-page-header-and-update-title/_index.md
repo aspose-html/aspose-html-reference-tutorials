@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: HTML को जल्दी से संपादित करने के लिए id द्वारा तत्व खोजकर पेज हेडर बदलें,
   HTML शीर्षक अपडेट करें, और HTML टेक्स्ट बदलें। इस चरण‑दर‑चरण गाइड का पालन करें।
-draft: false
 keywords:
 - how to edit html
 - change page header

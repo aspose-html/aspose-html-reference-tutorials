@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: เรียนรู้วิธีสร้างเอกสาร HTML, เลือกองค์ประกอบ CSS, แก้ไขข้อความ HTML
   และบันทึกไฟล์ HTML ด้วยสคริปต์ Python ง่าย ๆ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

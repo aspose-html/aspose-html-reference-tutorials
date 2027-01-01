@@ -5,7 +5,6 @@ date: 2026-10-25
 description: Dowiedz się, jak ograniczyć głębokość zasobów i zastosować obsługę zasobów
   przy zapisywaniu dużych plików HTML przy użyciu Pythona. Postępuj zgodnie z tym
   przewodnikiem krok po kroku, aby uzyskać niezawodne wyniki.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-18
 description: Tạo HTMLDocument từ chuỗi trong Python nhanh chóng. Học cách sử dụng
   SVG nội tuyến trong HTML, lưu tệp HTML theo phong cách Python và tránh các lỗi thường
   gặp.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

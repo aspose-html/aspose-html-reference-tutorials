@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Impara come analizzare l'HTML e caricare il documento HTML limitando
   la profondità per evitare ricorsioni infinite in Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

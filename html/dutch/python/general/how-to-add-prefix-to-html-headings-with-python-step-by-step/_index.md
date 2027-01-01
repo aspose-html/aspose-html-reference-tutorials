@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: Hoe je een voorvoegsel toevoegt aan HTML‑koppen met Python. Leer meerdere
   koppen selecteren, HTML‑titels aanpassen en de gewijzigde HTML efficiënt opslaan.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Tạo PNG từ HTML bằng Aspose.HTML trong .NET. Tìm hiểu cách chuyển đổi
   HTML sang PNG, chuyển HTML thành hình ảnh và nắm vững cách render HTML thành PNG
   với mã đầy đủ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

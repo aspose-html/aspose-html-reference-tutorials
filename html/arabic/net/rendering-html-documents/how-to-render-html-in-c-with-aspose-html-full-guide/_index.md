@@ -4,7 +4,6 @@ category: general
 date: 2026-09-10
 description: كيفية عرض HTML في C# باستخدام Aspose.Html. تعلّم معالجة HTML وCSS، حفظ
   HTML، تحويل HTML إلى تدفق، وتحميل مستند HTML في .NET.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

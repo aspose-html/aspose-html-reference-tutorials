@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Chuyển đổi HTML sang Markdown bằng Python. Tìm hiểu quy trình làm việc
   trên dòng lệnh để chuyển đổi trang web sang Markdown và tự động hoá tài liệu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-29
 description: Crie opções de manipulação de recursos para carregar eficientemente arquivos
   de páginas HTML grandes, controlando a profundidade e o uso de memória.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

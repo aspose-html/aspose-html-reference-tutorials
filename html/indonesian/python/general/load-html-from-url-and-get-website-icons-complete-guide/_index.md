@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Muat HTML dari URL untuk mendapatkan ikon situs web dengan cepat. Pelajari
   cara mengekstrak favicon, mengambil URL favicon situs web, dan menangani kasus khusus
   dalam Python.
-draft: false
 keywords:
 - load html from url
 - get website icons

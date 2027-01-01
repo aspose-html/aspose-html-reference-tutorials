@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Apprenez à générer un tableau à partir de données et à le remplir à partir
   de JSON en utilisant Handlebars. Guide étape par étape pour répéter les lignes de
   tableau dans des tableaux HTML dynamiques.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

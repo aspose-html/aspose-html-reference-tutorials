@@ -5,7 +5,6 @@ date: 2026-08-25
 description: Μάθετε πώς να δημιουργήσετε έγγραφο HTML, να επιλέξετε στοιχείο CSS,
   να τροποποιήσετε το κείμενο HTML και να αποθηκεύσετε το αρχείο HTML χρησιμοποιώντας
   ένα απλό script Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

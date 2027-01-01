@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Rychle upravujte SVG pomocí Pythonu. Naučte se, jak načíst SVG dokument
   v Pythonu, programově změnit výplň SVG a nastavit atribut výplně SVG během několika
   řádků.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically

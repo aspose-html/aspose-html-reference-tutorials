@@ -4,7 +4,6 @@ category: general
 date: 2026-09-19
 description: Naučte se, jak změnit titulek v HTML souboru pomocí Pythonu. Tento průvodce
   zahrnuje čtení HTML, aktualizaci tagu <title> a uložení upraveného HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

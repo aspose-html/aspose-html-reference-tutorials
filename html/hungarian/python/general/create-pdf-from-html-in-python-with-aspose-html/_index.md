@@ -4,7 +4,6 @@ category: general
 date: 2026-08-15
 description: PDF létrehozása HTML-ből Pythonban az Aspose.HTML használatával. Ismerje
   meg a HTML‑PDF átalakítást, mentse a HTML-t PDF‑ként, és kezelje a gyakori szélhelyzeteket.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

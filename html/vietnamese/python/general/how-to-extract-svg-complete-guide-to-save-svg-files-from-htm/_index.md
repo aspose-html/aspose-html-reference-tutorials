@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: Cách trích xuất SVG từ HTML và lưu các tệp SVG một cách dễ dàng. Học
   cách chuyển đổi HTML SVG, tải xuống SVG nội tuyến và tự động hoá quá trình.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

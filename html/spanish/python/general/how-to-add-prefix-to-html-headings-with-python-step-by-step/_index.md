@@ -5,7 +5,6 @@ date: 2026-06-07
 description: Cómo agregar un prefijo a los encabezados HTML usando Python. Aprende
   a seleccionar varios encabezados, cambiar los títulos HTML y guardar el HTML modificado
   de manera eficiente.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

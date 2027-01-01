@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Python का उपयोग करके HTML फ़ाइल से मार्कडाउन बनाना सीखें। यह चरण‑दर‑चरण
   गाइड दिखाता है कि विश्वसनीय लाइब्रेरी के साथ HTML को मार्कडाउन में कैसे बदलें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

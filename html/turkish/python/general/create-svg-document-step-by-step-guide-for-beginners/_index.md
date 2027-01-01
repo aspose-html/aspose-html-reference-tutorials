@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Python ile SVG belgesini hızlıca oluşturun. SVG dosyasını kaydetmeyi,
   temel bir SVG görüntüsü üretmeyi ve koddan sadece birkaç satırla SVG dışa aktarmayı
   öğrenin.
-draft: false
 keywords:
 - create svg document
 - save svg file

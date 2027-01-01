@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Crea una instancia de ResourceHandlingOptions para controlar la carga
   de recursos HTML. Aprende cómo limitar la profundidad de los recursos y cargar un HTMLDocument
   con opciones personalizadas.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

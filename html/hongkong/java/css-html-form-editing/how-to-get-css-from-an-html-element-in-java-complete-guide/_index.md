@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-05
 description: 如何在 Java 中使用小範例取得 CSS。學習載入 HTML 文件、依 ID 選取元素、取得元素的 style 屬性，並取得計算後的樣式。
-draft: false
 keywords:
 - how to get css
 - select element by id

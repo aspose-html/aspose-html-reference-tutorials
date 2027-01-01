@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Python’da HTML dosyasını hızlıca yükleyin. Python kullanarak HTML dosyasını
   nasıl okuyacağınızı, URL’den HTML nasıl yükleneceğini ve tek bir öğreticide dizeden
   HTMLDocument nasıl oluşturulacağını öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

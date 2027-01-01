@@ -4,7 +4,6 @@ category: general
 date: 2026-09-29
 description: Utwórz opcje obsługi zasobów, aby efektywnie ładować duże pliki stron
   HTML, kontrolując przy tym głębokość i zużycie pamięci.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

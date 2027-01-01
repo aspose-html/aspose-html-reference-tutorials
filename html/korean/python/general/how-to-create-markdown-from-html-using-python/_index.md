@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Python에서 HTML을 마크다운으로 변환하는 간단한 3단계 스크립트 만드는 방법을 배워보세요. 변환 옵션과 내보내기 팁이
   포함되어 있습니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-06-16
 description: Hogyan méretezzünk SVG-t Pythonban gyorsan – SVG-fájl betöltése Pythonban,
   SVG-fájl szerkesztése Pythonban, és még SVG-fájlok tömeges átméretezése egy apró
   szkripttel.
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files

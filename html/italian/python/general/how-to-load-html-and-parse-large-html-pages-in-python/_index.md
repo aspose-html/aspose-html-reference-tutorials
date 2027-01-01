@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: Come caricare HTML in Python limitando le risorse e analizzando in modo
   efficiente pagine HTML di grandi dimensioni.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

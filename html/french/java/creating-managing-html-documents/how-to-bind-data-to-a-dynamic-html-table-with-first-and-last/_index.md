@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: Comment lier des données dans un tableau HTML dynamique – apprenez à
   générer des lignes de tableau et à remplir efficacement les champs prénom et nom.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

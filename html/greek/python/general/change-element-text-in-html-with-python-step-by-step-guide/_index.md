@@ -5,7 +5,6 @@ date: 2026-09-23
 description: Αλλάξτε το κείμενο ενός στοιχείου σε αρχείο HTML χρησιμοποιώντας Python.
   Μάθετε πώς να φορτώνετε αρχείο HTML, να επεξεργάζεστε την ετικέτα <title> και να
   ενημερώνετε τον τίτλο του HTML αποδοτικά.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

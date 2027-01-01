@@ -5,7 +5,6 @@ date: 2026-06-03
 description: Maak een HTML-document in Java en embed JavaScript om een teller te verhogen.
   Leer een voorbeeld van een scriptengine, haal de innerHTML van een element op, en
   meer.
-draft: false
 keywords:
 - create html document
 - embed javascript html

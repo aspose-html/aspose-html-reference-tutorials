@@ -5,7 +5,6 @@ date: 2026-04-01
 description: HTML'yi C#'ta hızlıca zip'e kaydet – ayrıca Linux'ta HTML'yi görüntüye
   renderlemeyi, HTML'yi zip olarak kaydetmeyi ve belgeyi belleğe kaydetmeyi tek bir
   öğreticide öğrenin.
-draft: false
 keywords:
 - save html to zip
 - render html to image

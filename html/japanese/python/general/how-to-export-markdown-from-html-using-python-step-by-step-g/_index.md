@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-23
 description: PythonでHTMLからMarkdownをエクスポートする方法を学びましょう。このチュートリアルでは、HTMLをMarkdownに変換する手順、HTMLをMarkdownとしてエクスポートする方法、そして明確なコード例を用いたMarkdownファイルの書き出しについて解説します。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: تعلم كيفية تمكين Clear Type في .NET وتفعيل وضع التنعيم للحصول على نص
   أكثر وضوحًا ورسومات أكثر سلاسة. اتبع هذا الدليل خطوة بخطوة مع الشيفرة الكاملة.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

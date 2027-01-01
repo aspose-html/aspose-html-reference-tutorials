@@ -5,7 +5,6 @@ date: 2026-10-25
 description: Lär dig hur du begränsar resursdjupet och tillämpar resurshantering när
   du sparar stora HTML‑filer med Python. Följ den här steg‑för‑steg‑guiden för pålitliga
   resultat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

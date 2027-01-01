@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Skapa SVG-dokument i Python snabbt. Lär dig hur du skapar SVG, exporterar
   SVG-bild och sparar SVG-fil med ett tydligt, körbart exempel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

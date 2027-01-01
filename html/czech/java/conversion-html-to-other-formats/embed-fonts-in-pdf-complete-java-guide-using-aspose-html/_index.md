@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Vkládejte písma do PDF při provádění konverze HTML na PDF pomocí Aspose
   v Javě. Naučte se konverzi HTML na PDF v Javě s dodržením standardu PDF/A‑2b a vkládáním
   písem.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

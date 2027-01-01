@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-07
 description: วิธีผูกข้อมูลในตาราง HTML แบบไดนามิก – เรียนรู้วิธีสร้างแถวตารางและเติมข้อมูลชื่อและนามสกุลอย่างมีประสิทธิภาพ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

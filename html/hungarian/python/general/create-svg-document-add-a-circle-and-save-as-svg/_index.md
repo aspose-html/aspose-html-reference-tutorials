@@ -5,7 +5,6 @@ date: 2026-07-31
 description: Tanulja meg, hogyan hozhat létre SVG-dokumentumot, adjon hozzá egy kört,
   és gyorsan mentse el az SVG-fájlt. Exportálja a grafikát SVG formátumba néhány Python
   kódsorral.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-05
 description: تحويل HTML إلى PDF باستخدام مجموعة خيوط ثابتة في Java. تعلّم كيفية تحويل
   ملفات HTML دفعيًا بكفاءة باستخدام معالجة الملفات المتوازية في Java وإغلاق ExecutorService
   بشكل صحيح.
-draft: false
 keywords:
 - convert html to pdf
 - fixed thread pool java

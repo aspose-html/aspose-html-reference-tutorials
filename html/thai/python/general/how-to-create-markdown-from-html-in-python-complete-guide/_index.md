@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: เรียนรู้วิธีสร้าง markdown จากไฟล์ HTML ด้วย Python คู่มือขั้นตอนนี้จะแสดงวิธีแปลง
   HTML เป็น markdown ด้วยไลบรารีที่เชื่อถือได้
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

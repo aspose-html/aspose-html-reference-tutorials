@@ -4,7 +4,6 @@ category: general
 date: 2026-06-03
 description: สร้างเอกสาร HTML ใน Java และฝัง JavaScript เพื่อเพิ่มตัวนับ เรียนรู้ตัวอย่างเครื่องมือสคริปต์
   ดึงค่า innerHTML ขององค์ประกอบ และอื่น ๆ อีกมาก.
-draft: false
 keywords:
 - create html document
 - embed javascript html

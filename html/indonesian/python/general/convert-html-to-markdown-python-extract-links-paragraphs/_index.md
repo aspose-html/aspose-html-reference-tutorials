@@ -4,7 +4,6 @@ category: general
 date: 2026-08-03
 description: Konversi HTML ke Markdown menggunakan Python. Pelajari cara mengekstrak
   tautan dari HTML dan mengekstrak paragraf dari HTML dalam satu konversi yang efisien.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Apprenez à enregistrer le SVG depuis le HTML, à convertir le HTML en
   SVG et à extraire le SVG d’une page Web à l’aide d’un script Python concis.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

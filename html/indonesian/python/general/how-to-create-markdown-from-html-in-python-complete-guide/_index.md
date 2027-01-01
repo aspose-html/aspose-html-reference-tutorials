@@ -5,7 +5,6 @@ date: 2026-08-22
 description: Pelajari cara membuat markdown dari file HTML menggunakan Python. Panduan
   langkah demi langkah ini menunjukkan cara mengonversi HTML ke markdown dengan pustaka
   yang dapat diandalkan.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

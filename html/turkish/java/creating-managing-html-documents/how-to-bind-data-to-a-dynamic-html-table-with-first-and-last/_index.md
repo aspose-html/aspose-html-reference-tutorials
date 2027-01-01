@@ -5,7 +5,6 @@ date: 2026-09-07
 description: dinamik bir HTML tablosunda verileri bağlama – tablo satırlarını nasıl
   oluşturacağınızı ve ad ile soyad alanlarını verimli bir şekilde nasıl dolduracağınızı
   öğrenin
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

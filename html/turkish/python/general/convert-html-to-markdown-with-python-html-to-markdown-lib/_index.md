@@ -5,7 +5,6 @@ date: 2026-05-25
 description: Hafif bir HTML'den Markdown'a dönüştürme kütüphanesi kullanarak HTML'yi
   Markdown'a dönüştürün. Sadece birkaç satırda Markdown dosyasını HTML çıktısı olarak
   kaydetmeyi öğrenin.
-draft: false
 keywords:
 - convert html to markdown
 - html to markdown library

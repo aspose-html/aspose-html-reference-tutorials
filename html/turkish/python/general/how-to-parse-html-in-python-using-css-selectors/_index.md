@@ -5,7 +5,6 @@ date: 2026-10-21
 description: Python’da HTML’i nasıl ayrıştıracağınızı, bir HTML belgesini nasıl yükleyeceğinizi,
   CSS seçicilerini nasıl kullanacağınızı ve HTML’den hızlı bir şekilde bağlantıları
   nasıl çıkaracağınızı öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

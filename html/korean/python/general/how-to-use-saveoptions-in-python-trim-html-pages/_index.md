@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: Python에서 SaveOptions를 사용해 HTML 페이지를 다듬는 방법을 배워보세요. 이 단계별 가이드는 HTML 문서를
   로드하고 중첩된 리소스를 효율적으로 제거하는 방법도 설명합니다.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

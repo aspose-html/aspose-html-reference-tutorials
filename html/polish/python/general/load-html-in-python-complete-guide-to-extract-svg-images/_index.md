@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: Wczytaj HTML w Pythonie, aby wyodrębnić obrazy SVG ze swoich stron —
   kod krok po kroku, wskazówki i obsługa przypadków brzegowych.
-draft: false
 keywords:
 - load html python
 - extract svg images

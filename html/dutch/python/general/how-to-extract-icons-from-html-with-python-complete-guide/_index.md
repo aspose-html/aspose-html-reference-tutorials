@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Hoe iconen uit een HTML‑bestand te extraheren met Python. Leer een HTML‑bestand
   te lezen met Python, een HTML‑document te parseren en het href‑attribuut te extraheren
   om favicon‑URL’s te verkrijgen.
-draft: false
 keywords:
 - how to extract icons
 - read html file python

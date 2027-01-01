@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: วิธีเพิ่มคำนำหน้าให้กับหัวข้อ HTML ด้วย Python เรียนรู้การเลือกหลายหัวข้อ,
   เปลี่ยนชื่อหัวข้อ HTML, และบันทึก HTML ที่แก้ไขแล้วอย่างมีประสิทธิภาพ.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

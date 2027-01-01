@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Cara menyematkan gambar dalam konversi HTML‑ke‑Markdown menggunakan Aspose.HTML
   untuk Python. Pelajari cara mengonversi halaman HTML ke Markdown dengan sumber daya
   yang disematkan.
-draft: false
 keywords:
 - how to embed images
 - convert html to markdown

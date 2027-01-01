@@ -4,7 +4,6 @@ category: general
 date: 2026-07-08
 description: โหลดไฟล์ SVG ด้วย Python อย่างรวดเร็วและเรียนรู้วิธีส่งออก SVG จาก HTML,
   ฝัง SVG ใน HTML, แปลง HTML เป็น SVG, และแปลง SVG เป็น PNG ด้วย Aspose ใน Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

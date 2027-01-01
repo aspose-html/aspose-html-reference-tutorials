@@ -4,7 +4,6 @@ category: general
 date: 2026-06-04
 description: Obtenha texto de EPUB rapidamente e aprenda como ler arquivos EPUB, converter
   EPUB para texto e extrair capítulos usando Python.
-draft: false
 keywords:
 - get text from epub
 - convert epub to text

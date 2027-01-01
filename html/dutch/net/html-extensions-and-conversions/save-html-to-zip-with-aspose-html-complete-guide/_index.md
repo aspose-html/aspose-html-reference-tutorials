@@ -5,7 +5,6 @@ date: 2026-08-09
 description: HTML opslaan in ZIP met Aspose.HTML en een aangepaste resourcehandler.
   Leer hoe je HTML naar ZIP converteert, HTML als ZIP opslaat en een ZIP maakt van
   HTML in een paar stappen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-05
 description: फ़िक्स्ड थ्रेड पूल जावा के साथ HTML को PDF में बदलें। जावा के समानांतर
   फ़ाइल प्रोसेसिंग और उचित शटडाउन एक्सीक्यूटरसर्विस का उपयोग करके HTML फ़ाइलों को
   बैच में कुशलता से बदलना सीखें।
-draft: false
 keywords:
 - convert html to pdf
 - fixed thread pool java

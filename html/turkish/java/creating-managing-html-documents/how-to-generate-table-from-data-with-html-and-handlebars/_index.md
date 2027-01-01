@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: Handelbars kullanarak veriden tablo oluşturmayı ve JSON ile tabloyu doldurmayı
   öğrenin. Dinamik HTML tablolarında satırları tekrarlamak için adım adım rehber.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

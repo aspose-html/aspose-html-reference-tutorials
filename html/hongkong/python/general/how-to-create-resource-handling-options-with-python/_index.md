@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-15
 description: 學習如何建立資源處理選項以及如何在 Python 中設定 Markdown 儲存的最大處理深度，請跟隨一步一步的教學。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: 學習如何在 Python 中將 HTML 匯出為 Markdown。本教學涵蓋將 HTML 轉換為 Markdown、將 HTML 匯出為
   Markdown，以及使用清晰的程式碼範例寫入 Markdown 檔案。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

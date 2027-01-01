@@ -4,7 +4,6 @@ category: general
 date: 2026-06-16
 description: find element by id using Python to change html title, modify html element,
   and write html file python quickly. Learn step‑by‑step.
-draft: false
 keywords:
 - find element by id
 - change html title

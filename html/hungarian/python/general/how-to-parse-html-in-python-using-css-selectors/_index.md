@@ -5,7 +5,6 @@ date: 2026-10-21
 description: Tanulja meg, hogyan kell HTML-t feldolgozni Pythonban, betölteni egy
   HTML-dokumentumot, CSS-szelektorokat használni, és gyorsan kinyerni a hiperhivatkozásokat
   a HTML-ből.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

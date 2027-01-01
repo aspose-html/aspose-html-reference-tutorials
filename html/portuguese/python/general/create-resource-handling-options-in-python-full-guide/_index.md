@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Crie opções de manipulação de recursos em Python e aprenda como definir
   a profundidade máxima de manipulação para a análise de HTML. Siga este tutorial
   passo a passo para um gerenciamento de recursos confiável.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

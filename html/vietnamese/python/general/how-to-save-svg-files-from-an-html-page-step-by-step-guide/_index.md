@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Tìm hiểu cách lưu SVG từ HTML, chuyển đổi HTML sang SVG và trích xuất
   SVG từ một trang web bằng một đoạn script Python ngắn gọn.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

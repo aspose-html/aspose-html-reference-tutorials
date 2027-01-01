@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Leer hoe je een favicon kunt ophalen door HTML van een URL te laden en
   de href uit link‑tags te extraheren. Stapsgewijze Python‑code om snel website‑iconen
   te krijgen.
-draft: false
 keywords:
 - how to get favicon
 - load html from url

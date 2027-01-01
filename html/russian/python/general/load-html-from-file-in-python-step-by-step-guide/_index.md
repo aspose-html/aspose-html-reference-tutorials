@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Быстро загружайте HTML из файла в Python. Узнайте, как читать HTML‑файл
   с помощью Python, загружать HTML по URL и создавать htmldocument из строки в одном
   руководстве.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

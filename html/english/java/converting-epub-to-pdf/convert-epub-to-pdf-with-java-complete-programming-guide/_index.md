@@ -4,7 +4,6 @@ category: general
 date: 2026-05-25
 description: Convert EPUB to PDF using Java and Aspose.HTML. Learn how to generate
   PDF from EPUB, handle command‑line conversion and automate digital book workflows.
-draft: false
 keywords:
 - convert epub to pdf
 - generate pdf from epub

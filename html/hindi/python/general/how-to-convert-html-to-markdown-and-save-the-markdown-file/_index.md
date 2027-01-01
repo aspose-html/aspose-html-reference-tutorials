@@ -5,7 +5,6 @@ date: 2026-09-16
 description: HTML को Markdown में बदलें और एक छोटा Python स्क्रिप्ट के साथ Markdown
   फ़ाइल को सहेजें। निर्मित रूपांतरण विकल्पों का उपयोग करके HTML को Markdown के रूप
   में निर्यात करना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

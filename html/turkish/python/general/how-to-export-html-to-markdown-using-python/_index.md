@@ -5,7 +5,6 @@ date: 2026-10-09
 description: Python kullanarak HTML'yi Markdown'a nasıl dışa aktarılır. HTML'yi Markdown'a
   dönüştürmeyi öğrenin, bağlantıları Markdown'a ekleyin ve dakikalar içinde Python
   ile Markdown dönüşümünde uzmanlaşın.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

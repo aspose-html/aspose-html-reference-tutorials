@@ -5,7 +5,6 @@ date: 2026-09-23
 description: Pelajari cara mengekspor markdown dari HTML di Python. Tutorial ini mencakup
   mengonversi HTML ke markdown, mengekspor HTML sebagai markdown, dan menulis file
   markdown dengan contoh kode yang jelas.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

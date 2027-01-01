@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Tải HTML từ tệp trong Python nhanh chóng. Tìm hiểu cách đọc tệp HTML
   bằng Python, tải HTML từ URL và tạo htmldocument từ chuỗi trong một hướng dẫn duy
   nhất.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

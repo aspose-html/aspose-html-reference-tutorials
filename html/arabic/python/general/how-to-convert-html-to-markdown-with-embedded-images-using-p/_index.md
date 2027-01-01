@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: حوّل HTML إلى markdown بسرعة وتعلم كيفية تضمين الصور في markdown. يشرح
   هذا الدليل عملية تحويل HTML إلى markdown باستخدام بايثون مع الشيفرة الكاملة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

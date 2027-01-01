@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: สร้างอินสแตนซ์ ResourceHandlingOptions เพื่อควบคุมการโหลดทรัพยากร HTML
   เรียนรู้วิธีจำกัดความลึกของทรัพยากรและโหลด HTMLDocument ด้วยตัวเลือกที่กำหนดเอง
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

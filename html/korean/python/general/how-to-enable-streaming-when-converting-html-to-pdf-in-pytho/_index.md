@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Python에서 대용량 HTML을 PDF로 변환할 때 스트리밍을 활성화하여 메모리 사용량을 줄이고 출력 생성 속도를 높이는
   방법.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

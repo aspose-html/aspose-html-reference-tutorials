@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Python을 사용해 HTML을 Markdown으로 변환합니다. 웹 페이지를 Markdown으로 변환하고 문서화를 자동화하는
   명령줄 워크플로우를 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

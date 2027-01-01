@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-12
 description: 快速将HTML转换为Markdown，并学习如何在Markdown中嵌入图片。本指南详细演示使用Python进行HTML到Markdown的转换，并提供完整代码。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

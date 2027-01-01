@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: 快速將 HTML 轉換為 Markdown，並學習如何在 Markdown 中嵌入圖片。本指南逐步說明使用 Python 進行 HTML
   轉 Markdown 的完整程式碼。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

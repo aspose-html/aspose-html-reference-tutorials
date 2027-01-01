@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Μετατρέψτε HTML σε Markdown χρησιμοποιώντας Python. Μάθετε μια ροή εργασίας
   στη γραμμή εντολών για να μετατρέψετε μια ιστοσελίδα σε Markdown και να αυτοματοποιήσετε
   την τεκμηρίωση.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

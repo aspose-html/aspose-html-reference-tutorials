@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-07
 description: 如何使用 Python 为 HTML 标题添加前缀。学习选择多个标题、更改 HTML 标题，并高效保存修改后的 HTML。
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

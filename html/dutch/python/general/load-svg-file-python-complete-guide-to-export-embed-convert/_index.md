@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Laad snel een SVG‑bestand in Python en leer hoe je SVG vanuit HTML exporteert,
   SVG in HTML inbedt, HTML naar SVG converteert en SVG naar PNG converteert met Aspose
   in Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-06-04
 description: Αποκτήστε κείμενο από EPUB γρήγορα και μάθετε πώς να διαβάζετε αρχεία
   EPUB, να μετατρέπετε το EPUB σε κείμενο και να εξάγετε κεφάλαια χρησιμοποιώντας
   Python.
-draft: false
 keywords:
 - get text from epub
 - convert epub to text

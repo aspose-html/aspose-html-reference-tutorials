@@ -4,7 +4,6 @@ category: general
 date: 2026-06-10
 description: URLからHTMLを読み込み、ウェブサイトのアイコンを素早く取得します。favicon の抽出方法、ウェブサイトの favicon URL
   の取得方法、そして Python でのエッジケースの処理方法を学びましょう。
-draft: false
 keywords:
 - load html from url
 - get website icons

@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Python kullanarak HTML'yi Markdown'a dönüştürürken özellikleri nasıl
   etkinleştireceğinizi öğrenin. HTML belgesini dönüştürmeyi ve HTML'yi kesin özellik
   kontrolüyle Markdown olarak kaydetmeyi keşfedin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

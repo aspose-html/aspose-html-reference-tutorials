@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: Naučte se, jak vytvořit tabulku z dat a naplnit ji z JSON pomocí Handlebars.
   Krok za krokem průvodce opakováním řádků tabulky v dynamických HTML tabulkách.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

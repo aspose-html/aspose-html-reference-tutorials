@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Επεξεργαστείτε SVG με Python γρήγορα. Μάθετε πώς να φορτώνετε ένα έγγραφο
   SVG με Python, να αλλάζετε το γέμισμα του SVG προγραμματιστικά και να ορίζετε το
   χαρακτηριστικό γέμισμα του SVG με λίγες μόνο γραμμές.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically

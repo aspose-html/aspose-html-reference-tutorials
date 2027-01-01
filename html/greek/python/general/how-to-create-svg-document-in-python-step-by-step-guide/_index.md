@@ -5,7 +5,6 @@ date: 2026-09-13
 description: Δημιουργήστε γρήγορα ένα έγγραφο SVG στην Python. Μάθετε πώς να δημιουργήσετε
   SVG, να εξάγετε εικόνα SVG και να αποθηκεύσετε αρχείο SVG με ένα σαφές, εκτελέσιμο
   παράδειγμα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

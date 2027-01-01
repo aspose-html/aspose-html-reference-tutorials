@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Hogyan korlátozhatja az erőforrásokat HTML PDF-re vagy Markdownra konvertálás
   közben. Tanulja meg a PDF exportálását, a linkek kinyerését HTML‑ből, és az erőforrás
   mélységének szabályozását.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

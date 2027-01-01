@@ -5,7 +5,6 @@ date: 2026-07-05
 description: Преобразуйте HTML в PDF с помощью фиксированного пула потоков в Java.
   Узнайте, как эффективно выполнять пакетное преобразование HTML‑файлов, используя
   параллельную обработку файлов в Java и правильное завершение ExecutorService.
-draft: false
 keywords:
 - convert html to pdf
 - fixed thread pool java

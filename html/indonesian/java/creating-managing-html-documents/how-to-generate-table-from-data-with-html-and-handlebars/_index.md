@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Pelajari cara membuat tabel dari data dan mengisi tabel dari JSON menggunakan
   Handlebars. Panduan langkah demi langkah untuk mengulang baris tabel dalam tabel
   HTML dinamis.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: Jak osadzać obrazy w konwersji HTML‑na‑Markdown przy użyciu Aspose.HTML
   dla Pythona. Dowiedz się, jak konwertować stronę HTML na Markdown z osadzonymi zasobami.
-draft: false
 keywords:
 - how to embed images
 - convert html to markdown

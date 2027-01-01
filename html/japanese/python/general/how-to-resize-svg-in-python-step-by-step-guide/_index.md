@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-16
 description: PythonでSVGを素早くリサイズする方法 – SVGファイルをPythonで読み込み、編集し、さらに小さなスクリプトでSVGファイルを一括リサイズ。
-draft: false
 keywords:
 - how to resize svg
 - batch resize svg files

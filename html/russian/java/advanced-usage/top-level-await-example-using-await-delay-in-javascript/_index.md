@@ -4,7 +4,6 @@ category: general
 date: 2026-03-26
 description: Пример top‑level await, показывающий await delay в JavaScript, класс‑счётчик
   с инкрементом и публичные поля класса в JavaScript в живой демонстрации.
-draft: false
 keywords:
 - top level await example
 - await delay javascript

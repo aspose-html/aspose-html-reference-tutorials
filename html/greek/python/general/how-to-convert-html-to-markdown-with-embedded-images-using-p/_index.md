@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Μετατρέψτε το HTML σε markdown γρήγορα και μάθετε πώς να ενσωματώνετε
   εικόνες στο markdown. Αυτός ο οδηγός εξηγεί τη μετατροπή HTML σε markdown με Python,
   παρέχοντας πλήρες κώδικα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

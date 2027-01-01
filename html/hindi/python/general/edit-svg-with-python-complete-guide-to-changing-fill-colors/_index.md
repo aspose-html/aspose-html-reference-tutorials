@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Python के साथ जल्दी SVG संपादित करें। जानें कि कैसे SVG दस्तावेज़ को
   Python में लोड करें, प्रोग्रामेटिकली SVG फ़िल बदलें और कुछ ही लाइनों में SVG फ़िल
   एट्रिब्यूट सेट करें।
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically

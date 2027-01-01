@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: SVG 문서를 만드는 방법, 원을 추가하는 방법, 그리고 SVG 파일을 빠르게 저장하는 방법을 배워보세요. 몇 줄의 파이썬
   코드로 그래픽을 SVG로 내보낼 수 있습니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

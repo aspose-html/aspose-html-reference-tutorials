@@ -5,7 +5,6 @@ date: 2026-09-10
 description: Hoe antialiasing in te schakelen voor HTML‑afbeeldingsrendering in C#.
   Leer hoogwaardige afbeeldingsrendering met Aspose.HTML en render HTML naar afbeelding
   in enkele stappen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

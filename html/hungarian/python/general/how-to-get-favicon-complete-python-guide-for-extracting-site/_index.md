@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Tanulja meg, hogyan szerezze meg a favicon-t úgy, hogy betölti a HTML-t
   egy URL-ről, és kinyeri a href attribútumot a link címkékből. Lépésről‑lépésre Python
   kód a weboldal ikonok gyors lekéréséhez.
-draft: false
 keywords:
 - how to get favicon
 - load html from url

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: как привязывать данные в динамической HTML‑таблице — узнайте, как эффективно
   генерировать строки таблицы и заполнять поля имени и фамилии
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-09-16
 description: 学习快速将 HTML 转换为 Markdown，使用简易的 Python 脚本导出 HTML 为 Markdown 并保持图片完整。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

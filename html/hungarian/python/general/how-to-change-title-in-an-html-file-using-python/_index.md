@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Tanulja meg, hogyan változtassa meg a címet egy HTML-fájlban Python segítségével.
   Ez az útmutató a HTML beolvasását, a title címke frissítését és a módosított HTML
   mentését tárgyalja.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

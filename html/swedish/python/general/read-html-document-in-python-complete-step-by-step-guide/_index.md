@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Läs HTML‑dokument i Python snabbt. Lär dig hur du parserar HTML‑fil i
   Python, hämtar HTML från en webbplats i Python och hur du laddar HTML i Python med
   färdiga körbara exempel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

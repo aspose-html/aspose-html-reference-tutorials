@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: كيفية إضافة بادئة إلى عناوين HTML باستخدام بايثون. تعلم اختيار عناوين
   متعددة، وتغيير عناوين HTML، وحفظ HTML المعدل بكفاءة.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Leer hoe je de titel in een HTML‑bestand wijzigt met Python. Deze gids
   behandelt het lezen van HTML, het bijwerken van de title‑tag en het opslaan van
   de aangepaste HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

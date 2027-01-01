@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: Konversi HTML ke Markdown menggunakan Python. Pelajari alur kerja baris
   perintah untuk mengonversi halaman web ke Markdown dan mengotomatiskan dokumentasi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

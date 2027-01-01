@@ -4,7 +4,6 @@ category: general
 date: 2026-06-26
 description: Học cách lấy favicon bằng cách tải HTML từ URL và trích xuất href từ
   các thẻ link. Mã Python từng bước để nhanh chóng lấy biểu tượng trang web.
-draft: false
 keywords:
 - how to get favicon
 - load html from url

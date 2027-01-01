@@ -5,7 +5,6 @@ date: 2026-06-07
 description: Python kullanarak HTML başlıklarına ön ek ekleme. Birden fazla başlığı
   seçmeyi, HTML başlıklarını değiştirmeyi ve değiştirilen HTML'yi verimli bir şekilde
   kaydetmeyi öğrenin.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

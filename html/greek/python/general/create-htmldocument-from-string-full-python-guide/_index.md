@@ -5,7 +5,6 @@ date: 2026-07-18
 description: Δημιουργήστε HTMLDocument από συμβολοσειρά σε Python γρήγορα. Μάθετε
   ενσωματωμένο SVG στο HTML, αποθηκεύστε αρχείο HTML σε στυλ Python και αποφύγετε
   κοινά λάθη.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

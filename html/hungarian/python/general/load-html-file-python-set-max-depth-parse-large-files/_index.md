@@ -5,7 +5,6 @@ date: 2026-07-21
 description: HTML fájl betöltése Pythonban maximális mélységkorláttal a nagy HTML
   fájlok hatékony feldolgozásához. Lépésről‑lépésre útmutató a ResourceHandlingOptions
   és a streaming parsing használatával.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

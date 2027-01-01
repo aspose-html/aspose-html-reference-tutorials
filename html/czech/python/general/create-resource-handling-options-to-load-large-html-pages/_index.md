@@ -4,7 +4,6 @@ category: general
 date: 2026-09-29
 description: Vytvořte možnosti správy zdrojů pro efektivní načítání velkých souborů
   HTML stránek při řízení hloubky a využití paměti.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

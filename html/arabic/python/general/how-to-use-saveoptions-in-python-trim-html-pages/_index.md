@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: تعلم كيفية استخدام SaveOptions لتقليص صفحات HTML في بايثون. يشرح هذا
   الدليل خطوة بخطوة أيضًا كيفية تحميل مستند HTML وإزالة الموارد المتداخلة بكفاءة.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

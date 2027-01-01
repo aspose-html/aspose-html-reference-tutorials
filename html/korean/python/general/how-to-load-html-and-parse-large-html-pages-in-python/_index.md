@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-28
 description: 리소스를 제한하면서 파이썬에서 HTML을 로드하고 대용량 HTML 페이지를 효율적으로 파싱하는 방법.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

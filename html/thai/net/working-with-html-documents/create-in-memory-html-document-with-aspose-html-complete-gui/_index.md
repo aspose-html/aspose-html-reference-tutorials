@@ -4,7 +4,6 @@ category: general
 date: 2026-07-24
 description: สร้างเอกสาร HTML ในหน่วยความจำและแปลง HTML เป็นสตรีมโดยใช้ Aspose.HTML
   ใน C# โค้ดและคำอธิบายแบบขั้นตอนต่อขั้นตอน
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

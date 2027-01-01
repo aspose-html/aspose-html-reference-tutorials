@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: Learn how to enable Clear Type in .NET and enable smoothing mode for
   sharper text and smoother graphics. Follow this step‑by‑step guide with full code.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

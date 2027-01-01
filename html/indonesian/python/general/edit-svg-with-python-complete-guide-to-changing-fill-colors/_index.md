@@ -5,7 +5,6 @@ date: 2026-06-26
 description: Edit SVG dengan Python secara cepat. Pelajari cara memuat dokumen SVG
   di Python, mengubah isian SVG secara programatik, dan mengatur atribut isian SVG
   hanya dalam beberapa baris.
-draft: false
 keywords:
 - edit svg with python
 - change svg fill programmatically

@@ -4,7 +4,6 @@ category: general
 date: 2026-05-31
 description: Vytvořte instanci ResourceHandlingOptions pro řízení načítání HTML zdrojů.
   Naučte se, jak omezit hloubku zdrojů a načíst HTMLDocument s vlastními možnostmi.
-draft: false
 keywords:
 - create resourcehandlingoptions instance
 - limit resource depth

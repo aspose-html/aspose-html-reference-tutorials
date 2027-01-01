@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: Как загрузить HTML в Python, ограничивая ресурсы и эффективно парсить
   большие HTML‑страницы.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

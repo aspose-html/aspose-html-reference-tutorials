@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: เรียนรู้วิธีแปลง SVG เป็นภาพราสเตอร์ใน Python และแปลง SVG เป็น PNG ด้วยสคริปต์ง่าย
   ๆ โดยใช้ CairoSVG บันทึก SVG เป็น PNG เพียงไม่กี่วินาที.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

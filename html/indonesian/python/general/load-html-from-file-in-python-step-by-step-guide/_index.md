@@ -5,7 +5,6 @@ date: 2026-08-12
 description: Muat HTML dari file di Python dengan cepat. Pelajari cara membaca file
   HTML menggunakan Python, memuat HTML dari URL, dan membuat htmldocument dari string
   dalam satu tutorial.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

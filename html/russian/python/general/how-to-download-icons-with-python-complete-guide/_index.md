@@ -5,7 +5,6 @@ date: 2026-05-31
 description: Узнайте, как загружать иконки с помощью Python. Мы также расскажем, как
   извлекать favicon, читать HTML‑документы в Python и записывать бинарные файлы в
   Python в одном учебнике.
-draft: false
 keywords:
 - how to download icons
 - how to extract favicon

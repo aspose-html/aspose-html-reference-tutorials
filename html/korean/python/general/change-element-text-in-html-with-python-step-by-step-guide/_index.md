@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: Python을 사용하여 HTML 파일의 요소 텍스트를 변경합니다. HTML 파일을 로드하고, title 태그를 편집하며, HTML
   제목을 효율적으로 업데이트하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

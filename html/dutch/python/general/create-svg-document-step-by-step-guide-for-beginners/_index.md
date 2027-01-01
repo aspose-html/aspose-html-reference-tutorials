@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Maak snel een SVG‑document met Python. Leer hoe je een SVG‑bestand opslaat,
   een basis‑SVG‑afbeelding genereert en SVG vanuit code exporteert in slechts een
   paar regels.
-draft: false
 keywords:
 - create svg document
 - save svg file

@@ -4,7 +4,6 @@ category: general
 date: 2026-06-07
 description: Python으로 HTML을 빠르게 마크다운으로 변환하세요. HTML을 마크다운으로 변환하는 방법, 엣지 케이스 처리, 그리고
   HTML을 마크다운으로 변환하는 파이썬 워크플로우 자동화에 대해 배워보세요.
-draft: false
 keywords:
 - create markdown from html
 - convert html to markdown

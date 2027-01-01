@@ -4,7 +4,6 @@ category: general
 date: 2026-08-15
 description: إنشاء PDF من HTML في بايثون باستخدام Aspose.HTML. تعلم تحويل HTML إلى
   PDF، حفظ HTML كملف PDF، وتعامل مع الحالات الطرفية الشائعة.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

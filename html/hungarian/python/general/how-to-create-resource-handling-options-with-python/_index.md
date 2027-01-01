@@ -5,7 +5,6 @@ date: 2026-10-15
 description: Tanulja meg, hogyan hozhat létre erőforrás‑kezelési beállításokat, és
   hogyan állíthatja be a maximális kezelési mélységet a Markdown mentéséhez Pythonban.
   Kövesse a lépésről‑lépésre útmutatót.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

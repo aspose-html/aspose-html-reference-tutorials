@@ -4,7 +4,6 @@ category: general
 date: 2026-06-03
 description: Создайте HTML‑документ в Java и внедрите JavaScript для увеличения счётчика.
   Изучите пример скриптового движка, получите innerHTML элемента и многое другое.
-draft: false
 keywords:
 - create html document
 - embed javascript html

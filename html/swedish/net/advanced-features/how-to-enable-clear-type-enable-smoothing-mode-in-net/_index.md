@@ -5,7 +5,6 @@ date: 2026-06-25
 description: Lär dig hur du aktiverar Clear Type i .NET och sätter på jämningsläget
   för skarpare text och mjukare grafik. Följ den här steg‑för‑steg‑guiden med fullständig
   kod.
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

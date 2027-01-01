@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: सीखें कि कैसे HTML दस्तावेज़ बनाएं, तत्व CSS चुनें, HTML टेक्स्ट संशोधित
   करें और एक सरल Python स्क्रिप्ट का उपयोग करके HTML फ़ाइल सहेजें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

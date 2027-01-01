@@ -4,7 +4,6 @@ category: general
 date: 2026-07-18
 description: Konversi HTML ke EPUB dengan Python secara cepat. Pelajari cara memuat
   file HTML di Python dan juga mengonversi HTML ke MHTML menggunakan pustaka sederhana.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

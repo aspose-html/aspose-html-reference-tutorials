@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Naučte se, jak pomocí SaveOptions oříznout HTML stránky v Pythonu. Tento
   krok‑za‑krokem průvodce také vysvětluje, jak načíst HTML dokument a efektivně odstranit
   vnořené zdroje.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

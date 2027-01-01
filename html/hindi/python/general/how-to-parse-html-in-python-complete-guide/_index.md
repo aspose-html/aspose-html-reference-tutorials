@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: Python में HTML को जल्दी से पार्स कैसे करें—HTML फ़ाइल लोड करें, CSS
   सेलेक्टर का उपयोग करें, और XPath contains उदाहरण के साथ href एट्रिब्यूट निकालें।
-draft: false
 keywords:
 - how to parse html
 - get href attribute

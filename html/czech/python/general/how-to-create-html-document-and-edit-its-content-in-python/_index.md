@@ -4,7 +4,6 @@ category: general
 date: 2026-08-25
 description: Naučte se, jak vytvořit HTML dokument, vybrat CSS element, upravit HTML
   text a uložit HTML soubor pomocí jednoduchého Python skriptu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

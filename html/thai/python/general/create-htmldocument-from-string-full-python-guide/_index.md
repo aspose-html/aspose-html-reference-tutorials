@@ -4,7 +4,6 @@ category: general
 date: 2026-07-18
 description: สร้าง HTMLDocument จากสตริงใน Python อย่างรวดเร็ว เรียนรู้การใช้ SVG
   แบบอินไลน์ใน HTML บันทึกไฟล์ HTML แบบสไตล์ Python และหลีกเลี่ยงข้อผิดพลาดทั่วไป
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

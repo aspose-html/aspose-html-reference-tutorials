@@ -4,7 +4,6 @@ category: general
 date: 2026-09-23
 description: Zmieniaj tekst elementu w pliku HTML przy użyciu Pythona. Dowiedz się,
   jak wczytać plik HTML, edytować tag title i efektywnie zaktualizować tytuł HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

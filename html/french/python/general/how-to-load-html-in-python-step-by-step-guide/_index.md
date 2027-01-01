@@ -5,7 +5,6 @@ date: 2026-07-02
 description: Apprenez à charger du HTML en Python, à obtenir un élément par son id
   et à extraire le texte d’un fichier. Ce tutoriel pratique montre comment lire des
   fichiers HTML avec BeautifulSoup.
-draft: false
 keywords:
 - how to load html
 - how to get element

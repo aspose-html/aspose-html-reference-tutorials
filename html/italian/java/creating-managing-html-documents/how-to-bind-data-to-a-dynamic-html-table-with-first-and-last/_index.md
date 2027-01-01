@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: come collegare i dati in una tabella HTML dinamica – impara a generare
   le righe della tabella e a popolare i campi nome e cognome in modo efficiente
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

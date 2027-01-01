@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-06
 description: 使用 Python 將 HTML 轉換為 PDF 的完整範例。學習如何從 HTML 產生 PDF、將 HTML 儲存為 PDF，並處理常見的邊緣案例。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

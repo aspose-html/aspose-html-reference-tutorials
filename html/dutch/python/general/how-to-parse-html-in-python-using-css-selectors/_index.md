@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: Leer hoe je HTML in Python kunt parseren, een HTML‑document kunt laden,
   CSS‑selectoren kunt gebruiken en snel hyperlinks uit HTML kunt extraheren.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

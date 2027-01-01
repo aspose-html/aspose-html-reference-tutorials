@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: 如何在使用 Aspose.HTML for Python 進行 HTML 轉 Markdown 時嵌入圖片。了解如何將 HTML 頁面轉換為帶有嵌入資源的
   Markdown。
-draft: false
 keywords:
 - how to embed images
 - convert html to markdown

@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Lettertypen insluiten in PDF tijdens het uitvoeren van Aspose HTML‑naar‑PDF
   conversie in Java. Leer Java HTML‑naar‑PDF conversie met PDF/A‑2b‑compliance en
   het insluiten van lettertypen.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

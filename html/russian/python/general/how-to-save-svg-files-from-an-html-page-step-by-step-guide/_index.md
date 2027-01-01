@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Узнайте, как сохранять SVG из HTML, конвертировать HTML в SVG и извлекать
   SVG с веб‑страницы с помощью лаконичного скрипта на Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-10-12
 description: Converteer HTML snel naar markdown en leer hoe je afbeeldingen in markdown
   kunt insluiten. Deze gids loopt de HTML‑naar‑markdown conversie in Python stap voor
   stap door met volledige code.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

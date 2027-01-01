@@ -5,7 +5,6 @@ date: 2026-06-25
 description: .NET में Clear Type को सक्षम करने और तेज़ टेक्स्ट व स्मूद ग्राफिक्स के
   लिए स्मूदिंग मोड को सक्रिय करने का तरीका जानें। पूर्ण कोड के साथ इस चरण‑दर‑चरण गाइड
   का पालन करें।
-draft: false
 keywords:
 - how to enable clear type
 - enable smoothing mode

@@ -5,7 +5,6 @@ date: 2026-08-09
 description: Read HTML document in Python quickly. Learn how to parse html file python,
   fetch html from website python, and how to load html in python with ready‑to‑run
   examples.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

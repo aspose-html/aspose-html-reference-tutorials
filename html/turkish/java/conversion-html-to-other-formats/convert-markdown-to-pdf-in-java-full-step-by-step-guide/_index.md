@@ -5,7 +5,6 @@ date: 2026-06-03
 description: Java kullanarak markdown'ı PDF'ye dönüştürün. Basit bir kütüphane ile
   markdown'dan PDF oluşturmayı öğrenin ve dakikalar içinde markdown dosyasından PDF
   oluşturun.
-draft: false
 keywords:
 - convert markdown to pdf
 - generate pdf from markdown

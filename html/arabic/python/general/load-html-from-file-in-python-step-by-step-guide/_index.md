@@ -4,7 +4,6 @@ category: general
 date: 2026-08-12
 description: تحميل HTML من ملف في بايثون بسرعة. تعلم كيفية قراءة ملف HTML باستخدام
   بايثون، وتحميل HTML من عنوان URL، وإنشاء مستند HTML من سلسلة في درس واحد.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

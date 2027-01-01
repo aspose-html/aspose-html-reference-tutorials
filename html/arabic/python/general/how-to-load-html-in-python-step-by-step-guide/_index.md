@@ -4,7 +4,6 @@ category: general
 date: 2026-07-02
 description: تعلم كيفية تحميل HTML في بايثون، والحصول على عنصر بالمعرف، واستخراج النص
   من ملف. يوضح هذا الدرس العملي قراءة ملفات HTML باستخدام BeautifulSoup.
-draft: false
 keywords:
 - how to load html
 - how to get element

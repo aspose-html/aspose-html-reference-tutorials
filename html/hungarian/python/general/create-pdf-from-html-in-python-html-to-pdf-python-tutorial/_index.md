@@ -4,7 +4,6 @@ category: general
 date: 2026-07-15
 description: PDF készítése HTML‑ből Python segítségével. Tanulja meg, hogyan konvertálhatja
   gyorsan a HTML‑t PDF‑re egy egyszerű szkript és világos lépések segítségével.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

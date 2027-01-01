@@ -5,7 +5,6 @@ date: 2026-06-07
 description: जावा के ExecutorService का उपयोग करके HTML को PDF में बदलें। जानें कि
   कैसे HTML फ़ाइलों को बैच में बदलें, HTML दस्तावेज़ को PDF के रूप में सहेजें, और
   ExecutorService को सुगमता से बंद करें।
-draft: false
 keywords:
 - convert html to pdf
 - save html document as pdf

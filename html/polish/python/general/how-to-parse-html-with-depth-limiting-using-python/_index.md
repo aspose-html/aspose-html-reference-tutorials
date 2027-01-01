@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Naucz się parsować HTML i ładować dokument HTML, jednocześnie ograniczając
   głębokość, aby zapobiec nieskończonej rekurencji w Pythonie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

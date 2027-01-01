@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Crea opciones de manejo de recursos en Python y aprende cómo establecer
   la profundidad máxima de manejo para el análisis de HTML. Sigue este tutorial paso
   a paso para una gestión de recursos confiable.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

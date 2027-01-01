@@ -4,7 +4,6 @@ category: general
 date: 2026-07-21
 description: วิธีดึง SVG จาก HTML และบันทึกไฟล์ SVG อย่างง่ายดาย เรียนรู้การแปลง HTML
   SVG ดาวน์โหลด SVG แบบอินไลน์ และทำกระบวนการให้อัตโนมัติ
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

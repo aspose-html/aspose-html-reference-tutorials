@@ -5,7 +5,6 @@ date: 2026-10-25
 description: Tanulja meg, hogyan korlátozhatja az erőforrás mélységét, és hogyan alkalmazhat
   erőforrás‑kezelést nagy HTML‑fájlok Python‑alapú mentésekor. Kövesse ezt a lépésről‑lépésre
   útmutatót a megbízható eredményekért.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

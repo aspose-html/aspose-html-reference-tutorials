@@ -4,7 +4,6 @@ category: general
 date: 2026-06-25
 description: إنشاء مستند PDF/A-2b باستخدام Aspose HTML للـ Java. تعلّم تحويل خطوة
   بخطوة من HTML إلى PDF/A-2b المتوافق في دقائق.
-draft: false
 keywords:
 - create pdf/a-2b document
 - aspose html for java

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: hogyan lehet engedélyezni a streaminget nagy HTML‑PDF konverzióhoz Pythonban,
   csökkentve a memóriahasználatot és felgyorsítva a kimenet előállítását.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

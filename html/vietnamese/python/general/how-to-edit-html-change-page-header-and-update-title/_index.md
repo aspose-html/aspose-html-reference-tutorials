@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Cách chỉnh sửa HTML nhanh chóng bằng cách tìm phần tử theo id để thay
   đổi tiêu đề trang, cập nhật tiêu đề HTML và thay đổi nội dung văn bản HTML. Hãy
   làm theo hướng dẫn từng bước này.
-draft: false
 keywords:
 - how to edit html
 - change page header

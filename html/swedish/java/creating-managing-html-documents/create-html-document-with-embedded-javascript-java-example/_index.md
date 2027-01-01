@@ -4,7 +4,6 @@ category: general
 date: 2026-06-03
 description: Skapa ett HTML‑dokument i Java och bädda in JavaScript för att öka en
   räknare. Lär dig ett exempel på skriptmotor, hämta elementets innerHTML och mer.
-draft: false
 keywords:
 - create html document
 - embed javascript html

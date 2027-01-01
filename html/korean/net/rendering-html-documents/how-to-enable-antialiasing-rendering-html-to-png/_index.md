@@ -4,7 +4,6 @@ category: general
 date: 2026-07-08
 description: Aspose HTML을 사용하여 HTML을 PNG로 렌더링할 때 안티앨리어싱을 활성화하는 방법을 배웁니다. 이 가이드는 HTML을
   이미지로 변환하고 HTML을 PNG로 저장하는 방법도 다룹니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

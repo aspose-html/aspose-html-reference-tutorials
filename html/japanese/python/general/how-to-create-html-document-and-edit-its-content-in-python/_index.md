@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-08-25
 description: シンプルなPythonスクリプトを使って、HTMLドキュメントの作成、要素のCSS選択、HTMLテキストの編集、HTMLファイルの保存方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

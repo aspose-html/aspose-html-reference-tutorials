@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: hoe data te binden in een dynamische HTML‑tabel – leer hoe je tabelrijen
   genereert en de velden voor voor‑ en achternaam efficiënt vult
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

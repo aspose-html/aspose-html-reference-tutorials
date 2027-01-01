@@ -4,7 +4,6 @@ category: general
 date: 2026-10-21
 description: Μάθετε πώς να μετατρέπετε HTML σε PNG γρήγορα. Αυτό το σεμινάριο καλύπτει
   επίσης την εξαγωγή ιστοσελίδας σε PNG και τη μετατροπή αρχείου HTML σε PNG με Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

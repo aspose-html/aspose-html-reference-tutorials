@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Leer hoe je markdown maakt van HTML in Python met een eenvoudig drieweg‑script.
   Inclusief conversie‑opties en exporttips.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

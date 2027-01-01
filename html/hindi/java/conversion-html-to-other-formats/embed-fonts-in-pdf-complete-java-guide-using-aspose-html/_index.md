@@ -5,7 +5,6 @@ date: 2026-05-28
 description: जावा में Aspose का उपयोग करके HTML को PDF में बदलते समय PDF में फ़ॉन्ट
   एम्बेड करें। PDF/A‑2b अनुपालन और फ़ॉन्ट एम्बेडिंग के साथ जावा HTML‑से‑PDF रूपांतरण
   सीखें।
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-19
 description: Jak povolit funkce při převodu HTML na Markdown pomocí Pythonu. Naučte
   se převést HTML dokument a uložit HTML jako Markdown s přesnou kontrolou funkcí.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

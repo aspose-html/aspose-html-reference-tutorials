@@ -4,7 +4,6 @@ category: general
 date: 2026-10-12
 description: डेटा से टेबल बनाना और Handlebars का उपयोग करके JSON से टेबल को भरना सीखें।
   डायनेमिक HTML टेबल में पंक्तियों को दोहराने के लिए चरण‑दर‑चरण गाइड।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

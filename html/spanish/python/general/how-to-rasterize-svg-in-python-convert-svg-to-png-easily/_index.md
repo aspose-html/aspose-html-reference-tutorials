@@ -4,7 +4,6 @@ category: general
 date: 2026-10-28
 description: Aprende a rasterizar SVG en Python y a convertir SVG a PNG con un script
   sencillo usando CairoSVG. Guarda SVG como PNG en segundos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

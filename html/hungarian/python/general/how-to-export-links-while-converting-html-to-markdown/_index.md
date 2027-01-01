@@ -4,7 +4,6 @@ category: general
 date: 2026-08-22
 description: Hogyan exportáljunk linkeket HTML‑ből, és konvertáljuk őket markdown
   fájlba, bekezdésekkel együtt. Lépésről lépésre útmutató a HTML markdown konvertálásához.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

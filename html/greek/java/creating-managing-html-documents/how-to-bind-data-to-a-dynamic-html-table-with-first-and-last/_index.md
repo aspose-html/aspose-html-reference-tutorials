@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: πώς να δεσμεύσετε δεδομένα σε έναν δυναμικό πίνακα HTML – μάθετε πώς
   να δημιουργείτε σειρές πίνακα και να γεμίζετε τα πεδία όνομα και επώνυμο αποδοτικά
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

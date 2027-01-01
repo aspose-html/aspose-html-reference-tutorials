@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: 使用 Python 在新标签页打开链接——学习如何添加 target="_blank"，更改链接目标，使用属性包含选择器，并轻松保存修改后的
   HTML。
-draft: false
 keywords:
 - open links new tab
 - add target blank

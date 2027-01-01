@@ -4,7 +4,6 @@ category: general
 date: 2026-09-07
 description: cara mengikat data dalam tabel HTML dinamis – pelajari cara menghasilkan
   baris tabel dan mengisi bidang nama depan serta nama belakang secara efisien
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

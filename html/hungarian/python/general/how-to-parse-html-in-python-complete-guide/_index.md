@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Hogyan parse-oljuk gyorsan a HTML-t Pythonban – töltsük be a HTML-fájlt,
   használjunk CSS-szelektort, és nyerjük ki a href attribútumokat egy XPath‑contains
   példával.
-draft: false
 keywords:
 - how to parse html
 - get href attribute

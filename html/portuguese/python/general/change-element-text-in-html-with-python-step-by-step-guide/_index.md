@@ -5,7 +5,6 @@ date: 2026-09-23
 description: Altere o texto de um elemento em um arquivo HTML usando Python. Aprenda
   como carregar o arquivo HTML, editar a tag <title> e atualizar o título do HTML
   de forma eficiente.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

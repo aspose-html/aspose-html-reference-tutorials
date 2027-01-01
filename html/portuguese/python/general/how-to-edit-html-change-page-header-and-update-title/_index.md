@@ -5,7 +5,6 @@ date: 2026-06-10
 description: Como editar HTML rapidamente encontrando o elemento por ID para mudar
   o cabeçalho da página, atualizar o título do HTML e alterar o texto do HTML. Siga
   este guia passo a passo.
-draft: false
 keywords:
 - how to edit html
 - change page header

@@ -4,7 +4,6 @@ category: general
 date: 2026-07-05
 description: كيفية تضمين الصور في تحويل HTML إلى Markdown باستخدام Aspose.HTML للبايثون.
   تعلّم تحويل صفحة HTML إلى Markdown مع الموارد المضمنة.
-draft: false
 keywords:
 - how to embed images
 - convert html to markdown

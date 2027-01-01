@@ -5,7 +5,6 @@ date: 2026-07-21
 description: Načtěte HTML soubor v Pythonu s omezením maximální hloubky pro efektivní
   parsování velkého HTML souboru. Krok za krokem průvodce s použitím ResourceHandlingOptions
   a streamovacího parsování.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-05-28
 description: ฝังฟอนต์ใน PDF ระหว่างการแปลง HTML เป็น PDF ด้วย Aspose ใน Java. เรียนรู้การแปลง
   HTML เป็น PDF ด้วย Java พร้อมการปฏิบัติตามมาตรฐาน PDF/A‑2b และการฝังฟอนต์.
-draft: false
 keywords:
 - embed fonts in pdf
 - aspose convert html to pdf

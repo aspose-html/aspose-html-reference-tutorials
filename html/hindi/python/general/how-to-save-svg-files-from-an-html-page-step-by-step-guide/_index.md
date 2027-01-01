@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: एक संक्षिप्त पायथन स्क्रिप्ट के साथ HTML से SVG को सहेजना, HTML को SVG
   में बदलना और वेबपेज से SVG निकालना सीखें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

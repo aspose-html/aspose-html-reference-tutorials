@@ -4,7 +4,6 @@ category: general
 date: 2026-09-16
 description: Konvertera HTML till Markdown och spara Markdown‑filen med ett kort Python‑skript.
   Lär dig att exportera HTML som Markdown med inbyggda konverteringsalternativ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

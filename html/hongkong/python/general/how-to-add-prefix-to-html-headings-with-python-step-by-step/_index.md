@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-06-07
 description: 使用 Python 為 HTML 標題添加前綴。學習如何選取多個標題、修改 HTML 標題文字，並高效儲存已修改的 HTML。
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

@@ -5,7 +5,6 @@ date: 2026-09-13
 description: Python'da hızlıca SVG belgesi oluşturun. SVG nasıl oluşturulur, SVG görüntüsü
   nasıl dışa aktarılır ve net, çalıştırılabilir bir örnekle SVG dosyası nasıl kaydedilir
   öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

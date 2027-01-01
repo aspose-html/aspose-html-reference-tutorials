@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: Naučte se, jak uložit SVG z HTML, převést HTML na SVG a extrahovat SVG
   z webové stránky pomocí stručného Python skriptu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

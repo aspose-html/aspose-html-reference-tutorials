@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: html to pdf tutorial showing how to save html as pdf, convert html to
   pdf, and export html to pdf with resource handling options.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-07-08
 description: Tölts be SVG fájlt Pythonban gyorsan, és tanuld meg, hogyan exportálj
   SVG-t HTML-ből, ágyazz be SVG-t HTML-be, konvertálj HTML-t SVG-re, valamint konvertálj
   SVG-t PNG-re az Aspose segítségével Pythonban.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

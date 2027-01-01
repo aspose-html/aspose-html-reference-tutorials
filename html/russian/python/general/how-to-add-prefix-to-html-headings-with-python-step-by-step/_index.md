@@ -5,7 +5,6 @@ date: 2026-06-07
 description: Как добавить префикс к заголовкам HTML с помощью Python. Узнайте, как
   выбрать несколько заголовков, изменить названия HTML и эффективно сохранить изменённый
   HTML.
-draft: false
 keywords:
 - how to add prefix
 - select multiple headings

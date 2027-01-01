@@ -5,7 +5,6 @@ date: 2026-05-28
 description: Tanulja meg, hogyan használja a SaveOptions-t a HTML oldalak Pythonban
   történő vágásához. Ez a lépésről‑lépésre útmutató azt is elmagyarázza, hogyan töltsön
   be egy HTML dokumentumot, és hatékonyan távolítsa el a beágyazott erőforrásokat.
-draft: false
 keywords:
 - how to use saveoptions
 - how to load html document

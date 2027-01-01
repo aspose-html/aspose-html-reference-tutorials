@@ -5,7 +5,6 @@ date: 2026-06-03
 description: HTML‑PDF oktatóanyag, amely bemutatja, hogyan konvertálhatunk HTML‑t,
   hogyan generálhatunk PDF‑et HTML‑ből, és hogyan hozhatunk létre programozottan PDF‑et
   az Aspose.HTML for Java segítségével.
-draft: false
 keywords:
 - html to pdf tutorial
 - how to convert html

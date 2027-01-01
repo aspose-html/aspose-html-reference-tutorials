@@ -4,7 +4,6 @@ category: general
 date: 2026-09-26
 description: แปลง HTML เป็น PDF ใน C# พร้อมตัวอย่างครบถ้วน เรียนรู้การบันทึก HTML
   เป็น PDF, สร้าง PDF จาก HTML ด้วย C#, และสร้าง PDF จากไฟล์ HTML.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

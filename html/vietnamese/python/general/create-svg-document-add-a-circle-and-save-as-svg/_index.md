@@ -4,7 +4,6 @@ category: general
 date: 2026-07-31
 description: Học cách tạo tài liệu SVG, thêm một vòng tròn và lưu tệp SVG nhanh chóng.
   Xuất đồ họa dưới dạng SVG chỉ với vài dòng mã Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

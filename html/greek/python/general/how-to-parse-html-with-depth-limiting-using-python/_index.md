@@ -4,7 +4,6 @@ category: general
 date: 2026-09-13
 description: Μάθετε πώς να αναλύετε HTML και να φορτώνετε έγγραφο HTML περιορίζοντας
   το βάθος για να αποτρέψετε την άπειρη αναδρομή στην Python.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

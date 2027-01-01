@@ -5,7 +5,6 @@ date: 2026-09-19
 description: Como habilitar recursos ao converter HTML para Markdown usando Python.
   Aprenda a converter documentos HTML e salvar HTML como Markdown com controle preciso
   de recursos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-07-02
 description: PythonでSVGドキュメントを素早く作成しましょう。SVGファイルの保存方法、基本的なSVG画像の生成、コードからのSVGエクスポートを数行で学びます。
-draft: false
 keywords:
 - create svg document
 - save svg file
