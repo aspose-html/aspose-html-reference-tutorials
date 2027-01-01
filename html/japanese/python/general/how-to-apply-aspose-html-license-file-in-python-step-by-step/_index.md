@@ -222,5 +222,5 @@ def apply_license_from_bytes(lic_bytes: bytes) -> None:
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックをカバーしています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
 - [Aspose.HTML を使用した .NET でのメータードライセンスの適用](/html/ja/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML を使用して .NET でメータードライセンスを適用する](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [.NET で Aspose.HTML を使用したメータードライセンスの適用](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML を使用して .NET でメータードライセンスを適用する](/html/ja/net/licensing-and-initialization/apply-metered-license/)
+- [.NET で Aspose.HTML を使用したメータードライセンスの適用](/html/ja/net/licensing-and-initialization/apply-metered-license/)

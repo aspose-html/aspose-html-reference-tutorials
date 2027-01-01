@@ -243,5 +243,5 @@ A: 将许可证文件包含在部署包中，并使用从函数临时目录（La
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在项目中进一步扩展技巧。每个资源都提供了完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索替代实现方案。
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/zh/net/licensing-and-initialization/apply-metered-license/)
-- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
-- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/italian/net/)
+- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/zh/net/)
+- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/zh/net/)

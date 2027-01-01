@@ -242,5 +242,5 @@ A: Включите файл лицензии в пакет развертыва
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/ru/net/licensing-and-initialization/apply-metered-license/)
-- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
-- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/italian/net/)
+- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/ru/net/)
+- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/ru/net/)

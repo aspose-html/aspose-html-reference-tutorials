@@ -243,5 +243,5 @@ Następnie, zapoznaj się z powiązanymi tematami, takimi jak **zapis SVG jako P
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [svg to png java – Konwertuj SVG na obraz przy użyciu Aspose.HTML dla Java](/html/pl/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Prezentowanie dokumentu SVG jako PNG w .NET przy użyciu Aspose.HTML](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Prezentowanie dokumentu SVG jako PNG w .NET przy użyciu Aspose.HTML](/html/pl/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Jak ustawić DPI przy konwertowaniu SVG do PNG w Java](/html/pl/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)

@@ -261,4 +261,4 @@ Elk van deze onderwerpen raakt aan onze secundaire zoekwoorden—**read HTML doc
 
 - [SVG-document opslaan in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/save-svg-document/)
 - [Hoe SVG naar XPS converteren met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
+- [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/nl/net/rendering-html-documents/render-svg-doc-as-png/)

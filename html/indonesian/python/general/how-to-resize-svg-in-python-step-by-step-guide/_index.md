@@ -237,6 +237,6 @@ Ada pertanyaan tentang penanganan gradien, font tersemat, atau mengintegrasikan 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Aspose.HTML के साथ .NET में SVG को इमेज में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Aspose.HTML के साथ .NET में SVG को इमेज में बदलें](/html/id/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/id/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/id/net/rendering-html-documents/render-svg-doc-as-png/)

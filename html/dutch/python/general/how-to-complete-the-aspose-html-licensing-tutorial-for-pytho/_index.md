@@ -220,5 +220,5 @@ Lees vervolgens tutorials over **Aspose.HTML Python PDF conversion**, **image re
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om u te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in uw eigen projecten te verkennen.
 
 - [Metered‑licentie toepassen in .NET met Aspose.HTML](/html/nl/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/nl/net/licensing-and-initialization/apply-metered-license/)
+- [Använd Metered License i .NET med Aspose.HTML](/html/nl/net/licensing-and-initialization/apply-metered-license/)

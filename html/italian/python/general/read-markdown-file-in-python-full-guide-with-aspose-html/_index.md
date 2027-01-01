@@ -262,5 +262,5 @@ Questa è la risposta completa a “**how to get h1** e **print heading text** d
 ## Tutorial correlati
 
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/it/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [使用 Aspose.HTML for Java 将 HTML 转换为 Markdown](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
-- [Convertir HTML a Markdown en Aspose.HTML para Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
+- [使用 Aspose.HTML for Java 将 HTML 转换为 Markdown](/html/it/java/saving-html-documents/convert-html-to-markdown/)
+- [Convertir HTML a Markdown en Aspose.HTML para Java](/html/it/java/saving-html-documents/convert-html-to-markdown/)

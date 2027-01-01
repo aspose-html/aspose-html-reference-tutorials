@@ -237,6 +237,6 @@ Haben Sie Fragen zu Verläufen, eingebetteten Schriften oder der Integration in 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [SVG mit Aspose.HTML in .NET in ein Bild umwandeln](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [SVG mit Aspose.HTML in .NET in ein PDF umwandeln](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [SVG‑Dokument mit Aspose.HTML in .NET als PNG rendern](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [SVG mit Aspose.HTML in .NET in ein Bild umwandeln](/html/de/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [SVG mit Aspose.HTML in .NET in ein PDF umwandeln](/html/de/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [SVG‑Dokument mit Aspose.HTML in .NET als PNG rendern](/html/de/net/rendering-html-documents/render-svg-doc-as-png/)

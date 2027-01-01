@@ -230,5 +230,5 @@ Denemeler yapmaktan, bulgularınızı paylaşmaktan ya da yorumlarda soru sormak
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsayan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/tr/java/saving-html-documents/save-svg-document/)
-- [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
-- [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/tr/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-image/)

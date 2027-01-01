@@ -259,4 +259,4 @@ A: `.lic` ファイルを差し替えて `set_license` を再実行するだけ�
 
 - [Aspose.HTMLで.NETのメーターライセンスを適用する](/html/ja/net/licensing-and-initialization/apply-metered-license/)
 - [Asposeを使用してHTMLをPNGにレンダリングする方法 – ステップバイステップガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose.HTML for .NET の完全チュートリアルとサンプル](/html/indonesian/net/)
+- [Aspose.HTML for .NET の完全チュートリアルとサンプル](/html/ja/net/)

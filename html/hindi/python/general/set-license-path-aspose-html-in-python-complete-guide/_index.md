@@ -185,5 +185,5 @@ License applied successfully – Aspose.HTML is fully functional.
 निम्नलिखित ट्यूटोरियल्स निकटतम संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
 - [Aspose.HTML के साथ .NET में मीटरड लाइसेंस लागू करें](/html/hi/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML를 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [.NET में Aspose.HTML के साथ मीटरड लाइसेंस उपयोग करें](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML를 사용하여 .NET에서 Metered License 적용](/html/hi/net/licensing-and-initialization/apply-metered-license/)
+- [.NET में Aspose.HTML के साथ मीटरड लाइसेंस उपयोग करें](/html/hi/net/licensing-and-initialization/apply-metered-license/)

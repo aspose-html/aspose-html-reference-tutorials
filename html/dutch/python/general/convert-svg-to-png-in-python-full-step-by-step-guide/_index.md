@@ -251,4 +251,4 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [svg naar png java – Convert SVG to Image with Aspose.HTML for Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/nl/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Gebruik Aspose.HTML om een SVG‑document in .NET als PNG te renderen](/html/chinese/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Gebruik Aspose.HTML om een SVG‑document in .NET als PNG te renderen](/html/nl/net/rendering-html-documents/render-svg-doc-as-png/)

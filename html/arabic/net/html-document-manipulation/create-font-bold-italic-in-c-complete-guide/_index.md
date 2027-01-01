@@ -173,6 +173,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية دمج الخطوط برمجيًا في C# – دليل خطوة بخطوة](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [كيفية دمج الخطوط برمجيًا في C# – دليل خطوة بخطوة](/html/ar/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [إنشاء PDF من HTML – تعيين ورقة الأنماط للمستخدم في Aspose.HTML للـ Java](/html/ar/java/configuring-environment/set-user-style-sheet/)
-- [كيفية تضمين الخط عند تحويل EPUB إلى PDF في Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [كيفية تضمين الخط عند تحويل EPUB إلى PDF في Java](/html/ar/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

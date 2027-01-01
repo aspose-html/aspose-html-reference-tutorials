@@ -241,5 +241,5 @@ Keyifli rasterleştirmeler, ve herhangi bir sorunla karşılaşırsanız yorum b
 ## İlgili Öğreticiler
 
 - [Aspose.HTML ile .NET'te SVG Belgesini PNG Olarak Renderleme](/html/tr/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Aspose.HTML ile .NET'te SVG Belgelerini PNG Olarak Renderleyin](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Aspose.HTML ile .NET'te SVG Belgesini PNG Formatına Dönüştür](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Aspose.HTML ile .NET'te SVG Belgelerini PNG Olarak Renderleyin](/html/tr/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Aspose.HTML ile .NET'te SVG Belgesini PNG Formatına Dönüştür](/html/tr/net/rendering-html-documents/render-svg-doc-as-png/)

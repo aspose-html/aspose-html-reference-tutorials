@@ -226,5 +226,5 @@ for svg_file in svg_folder.glob("*.svg"):
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
 - [Save SVG Document in Aspose.HTML for Java](/html/zh/java/saving-html-documents/save-svg-document/)
-- [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
-- [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/zh/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/zh/java/conversion-html-to-other-formats/convert-svg-to-image/)

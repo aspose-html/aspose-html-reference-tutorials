@@ -203,4 +203,4 @@ tags:
 
 - [Markdown в HTML на Java — Конвертация с Aspose.HTML](/html/ru/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Конвертация HTML в Markdown в Aspose.HTML для Java](/html/ru/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown в HTML Java — Convertir con Aspose.HTML](/html/spanish/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Markdown в HTML Java — Convertir con Aspose.HTML](/html/ru/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -172,4 +172,4 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 - [Spara SVG-dokument i Aspose.HTML för Java](/html/sv/java/saving-html-documents/save-svg-document/)
 - [Hur man konverterar SVG till XPS med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Skapa PDF från SVG med Aspose.HTML för Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [Skapa PDF från SVG med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

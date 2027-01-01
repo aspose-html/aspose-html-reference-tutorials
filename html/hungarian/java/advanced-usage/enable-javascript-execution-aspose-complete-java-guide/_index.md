@@ -220,4 +220,4 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tov
 
 - [PDF létrehozása HTML‑ből az Aspose.HTML for Java – Sandbox](/html/hu/java/configuring-environment/implement-sandboxing/)
 - [HTML konvertálása PDF‑be – Webkérés végrehajtása az Aspose.HTML for Java‑ban](/html/hu/java/message-handling-networking/web-request-execution/)
-- [HTML5 és Canvas renderelés Aspose.HTML for Java‑val](/html/swedish/java/html5-canvas-rendering/)
+- [HTML5 és Canvas renderelés Aspose.HTML for Java‑val](/html/hu/java/html5-canvas-rendering/)

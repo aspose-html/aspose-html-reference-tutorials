@@ -204,4 +204,4 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/id/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Konversi HTML ke Markdown di Aspose.HTML untuk Java](/html/id/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/spanish/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/id/java/conversion-html-to-other-formats/convert-markdown-to-html/)

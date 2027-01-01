@@ -263,4 +263,4 @@ A: 使用 `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`。Aspose 开箱即支�
 
 - [Markdown 转 HTML（Java） - 使用 Aspose.HTML](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [.NET 中将 HTML 转换为 Markdown - 使用 Aspose.HTML](/html/zh/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown（西班牙语）](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
+- [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown（西班牙语）](/html/zh/java/saving-html-documents/convert-html-to-markdown/)

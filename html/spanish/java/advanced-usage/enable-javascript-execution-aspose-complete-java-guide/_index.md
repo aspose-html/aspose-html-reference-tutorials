@@ -217,4 +217,4 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Crear PDF desde HTML usando Aspose.HTML for Java – Sandbox](/html/es/java/configuring-environment/implement-sandboxing/)
 - [Convertir HTML a PDF – Ejecución de solicitudes web en Aspose.HTML for Java](/html/es/java/message-handling-networking/web-request-execution/)
-- [HTML5 y renderizado de Canvas con Aspose.HTML para Java](/html/swedish/java/html5-canvas-rendering/)
+- [HTML5 y renderizado de Canvas con Aspose.HTML para Java](/html/es/java/html5-canvas-rendering/)

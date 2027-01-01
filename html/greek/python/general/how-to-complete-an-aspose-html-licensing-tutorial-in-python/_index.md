@@ -220,5 +220,5 @@ Aspose HTML licensing tutorial completed successfully.
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
 - [Εφαρμογή Metered License σε .NET με Aspose.HTML](/html/el/net/licensing-and-initialization/apply-metered-license/)
-- [Εφαρμογή Metered License σε .NET χρησιμοποιώντας Aspose.HTML](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [Χρήση Metered License σε .NET με Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Εφαρμογή Metered License σε .NET χρησιμοποιώντας Aspose.HTML](/html/el/net/licensing-and-initialization/apply-metered-license/)
+- [Χρήση Metered License σε .NET με Aspose.HTML](/html/el/net/licensing-and-initialization/apply-metered-license/)

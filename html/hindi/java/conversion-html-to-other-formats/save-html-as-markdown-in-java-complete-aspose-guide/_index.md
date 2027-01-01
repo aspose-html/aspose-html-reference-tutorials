@@ -265,4 +265,4 @@ A: `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);` उपयोग करें�
 
 - [Markdown को HTML में जावा - Aspose.HTML के साथ रूपांतरण](/html/hi/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [.NET में Aspose.HTML के साथ HTML को Markdown में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/hi/java/saving-html-documents/convert-html-to-markdown/)

@@ -175,6 +175,6 @@ N’hésitez pas à ajuster l’exemple, l’intégrer dans un pipeline de gén�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment combiner les polices de manière programmatique en C# – Guide étape par étape](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [Comment combiner les polices de manière programmatique en C# – Guide étape par étape](/html/fr/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/fr/java/configuring-environment/set-user-style-sheet/)
-- [Comment incorporer une police lors de la conversion d’EPUB en PDF en Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Comment incorporer une police lors de la conversion d’EPUB en PDF en Java](/html/fr/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

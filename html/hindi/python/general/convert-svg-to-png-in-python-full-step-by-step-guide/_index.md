@@ -264,4 +264,4 @@ def batch_convert(source_dir: pathlib.Path, dest_dir: pathlib.Path, dpi: int = 9
 
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/hi/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/hi/net/rendering-html-documents/render-svg-doc-as-png/)
-- [使用 Aspose.HTML 在 .NET 中将 SVG 文档渲染为 PNG](/html/chinese/net/rendering-html-documents/render-svg-doc-as-png/)
+- [使用 Aspose.HTML 在 .NET 中将 SVG 文档渲染为 PNG](/html/hi/net/rendering-html-documents/render-svg-doc-as-png/)

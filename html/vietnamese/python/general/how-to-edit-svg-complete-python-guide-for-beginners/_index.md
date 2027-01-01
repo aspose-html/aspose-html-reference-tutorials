@@ -273,5 +273,5 @@ Chúng ta đã bao quát **cách chỉnh sửa SVG** bằng Python từ những 
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Chuyển Đổi SVG sang XPS với Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/vi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/vi/net/rendering-html-documents/render-svg-doc-as-png/)

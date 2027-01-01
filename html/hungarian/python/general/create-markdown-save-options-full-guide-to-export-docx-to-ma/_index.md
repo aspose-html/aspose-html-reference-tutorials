@@ -225,5 +225,5 @@ Van még kérdésed, vagy egy makacs DOCX‑ed, amit nem tudsz konvertálni? Hag
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
 - [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/hu/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
-- [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)

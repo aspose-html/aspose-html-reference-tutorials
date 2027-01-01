@@ -175,6 +175,6 @@ Hãy tự do chỉnh sửa ví dụ, tích hợp vào pipeline tạo web lớn h
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Kết Hợp Font Theo Chương Trình trong C# – Hướng Dẫn Từng Bước](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [Cách Kết Hợp Font Theo Chương Trình trong C# – Hướng Dẫn Từng Bước](/html/vi/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/vi/java/configuring-environment/set-user-style-sheet/)
-- [Cách Nhúng Font Khi Chuyển Đổi EPUB sang PDF trong Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Cách Nhúng Font Khi Chuyển Đổi EPUB sang PDF trong Java](/html/vi/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

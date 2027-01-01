@@ -218,4 +218,4 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/pl/java/configuring-environment/implement-sandboxing/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/pl/java/message-handling-networking/web-request-execution/)
-- [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/swedish/java/html5-canvas-rendering/)
+- [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/pl/java/html5-canvas-rendering/)

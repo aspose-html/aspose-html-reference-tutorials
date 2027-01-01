@@ -240,5 +240,5 @@ Lycka till med rasteriseringen, och tveka inte att l√§mna en kommentar om du st√
 ## Relaterade tutorials
 
 - [Rendera SVG-dokument som PNG i .NET med Aspose.HTML](/html/sv/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Rendera SVG-dokument som PNG i .NET med Aspose.HTML](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Konvertera ett SVG-dokument till PNG-format i .NET med Aspose.HTML](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Rendera SVG-dokument som PNG i .NET med Aspose.HTML](/html/sv/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Konvertera ett SVG-dokument till PNG-format i .NET med Aspose.HTML](/html/sv/net/rendering-html-documents/render-svg-doc-as-png/)

@@ -243,5 +243,5 @@ PNG size: (1024, 768), mode: RGBA
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [svg إلى png java – تحويل SVG إلى صورة باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [عرض مستند SVG كـ PNG في .NET باستخدام Aspose.HTML](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [عرض مستند SVG كـ PNG في .NET باستخدام Aspose.HTML](/html/ar/net/rendering-html-documents/render-svg-doc-as-png/)
 - [كيفية ضبط DPI عند تحويل SVG إلى PNG باستخدام Java](/html/ar/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)

@@ -228,5 +228,5 @@ Feel free to experiment, share your findings, or ask questions in the comments. 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방법을 탐구할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/ko/java/saving-html-documents/save-svg-document/)
-- [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
-- [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/ko/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/ko/java/conversion-html-to-other-formats/convert-svg-to-image/)

@@ -261,4 +261,4 @@ A: बस `.lic` फ़ाइल को बदलें और `set_license` क
 
 - [Aspose.HTML के साथ .NET में मीटर लाइसेंस लागू करें](/html/hi/net/licensing-and-initialization/apply-metered-license/)
 - [HTML को PNG में रेंडर करने के लिए Aspose का उपयोग कैसे करें – चरण‑दर‑चरण गाइड](/html/hi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose.HTML के लिए .NET में पूर्ण ट्यूटोरियल और उदाहरण](/html/indonesian/net/)
+- [Aspose.HTML के लिए .NET में पूर्ण ट्यूटोरियल और उदाहरण](/html/hi/net/)

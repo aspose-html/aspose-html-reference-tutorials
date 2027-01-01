@@ -246,6 +246,6 @@ Następnie możesz zgłębić:
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak łączyć czcionki programowo w C# – przewodnik krok po kroku](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [Jak łączyć czcionki programowo w C# – przewodnik krok po kroku](/html/pl/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Tworzenie dokumentu HTML ze stylowanym tekstem i eksport do PDF – pełny przewodnik](/html/pl/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [konwertowanie docx na png – tworzenie archiwum zip – samouczek C#](/html/pl/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

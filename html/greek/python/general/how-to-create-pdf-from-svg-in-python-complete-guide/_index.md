@@ -269,4 +269,4 @@ if __name__ == "__main__":
 
 - [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML](/html/el/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [svg to pdf java – Δημιουργία PDF από SVG με Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-- [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML (Ισπανικά)](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML (Ισπανικά)](/html/el/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

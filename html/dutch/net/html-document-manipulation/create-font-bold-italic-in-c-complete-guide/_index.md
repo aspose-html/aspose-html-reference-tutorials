@@ -175,6 +175,6 @@ Voel je vrij om het voorbeeld aan te passen, het in een grotere web‑generatie�
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe combineer je lettertypen programmatisch in C# – Stapsgewijze handleiding](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [Hoe combineer je lettertypen programmatisch in C# – Stapsgewijze handleiding](/html/nl/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [PDF maken vanuit HTML – Stel gebruikers‑style‑sheet in Aspose.HTML voor Java](/html/nl/java/configuring-environment/set-user-style-sheet/)
-- [Hoe lettertype insluiten bij het converteren van EPUB naar PDF in Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Hoe lettertype insluiten bij het converteren van EPUB naar PDF in Java](/html/nl/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

@@ -229,5 +229,5 @@ Co dalej? Spróbuj rozszerzyć funkcję o modyfikację kolorów obrysu, dodawani
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/pl/java/saving-html-documents/save-svg-document/)
-- [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
-- [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/pl/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/pl/java/conversion-html-to-other-formats/convert-svg-to-image/)

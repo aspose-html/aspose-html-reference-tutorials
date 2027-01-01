@@ -204,4 +204,4 @@ tags:
 
 - [Markdown to HTML Java - แปลงด้วย Aspose.HTML](/html/th/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [แปลง HTML เป็น Markdown ใน Aspose.HTML สำหรับ Java](/html/th/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown a HTML Java - แปลงด้วย Aspose.HTML](/html/spanish/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Markdown a HTML Java - แปลงด้วย Aspose.HTML](/html/th/java/conversion-html-to-other-formats/convert-markdown-to-html/)

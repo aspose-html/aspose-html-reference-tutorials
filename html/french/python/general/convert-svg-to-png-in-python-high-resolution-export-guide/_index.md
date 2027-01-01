@@ -241,5 +241,5 @@ Bonne rasterisation, et n’hésitez pas à laisser un commentaire si vous renco
 ## Tutoriels associés
 
 - [Rendre un document SVG en PNG avec .NET et Aspose.HTML](/html/fr/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Rendre des documents SVG en PNG avec .NET et Aspose.HTML](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Convertir un document SVG au format PNG avec .NET et Aspose.HTML](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Rendre des documents SVG en PNG avec .NET et Aspose.HTML](/html/fr/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Convertir un document SVG au format PNG avec .NET et Aspose.HTML](/html/fr/net/rendering-html-documents/render-svg-doc-as-png/)

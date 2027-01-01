@@ -237,6 +237,6 @@ Pruébalo: intenta diferentes anchos, experimenta con redimensionado solo de alt
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir SVG a imagen con Aspose.HTML en .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Convertir SVG a PDF con Aspose.HTML en .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Renderizar documento SVG como PNG con Aspose.HTML en .NET](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Convertir SVG a imagen con Aspose.HTML en .NET](/html/es/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Convertir SVG a PDF con Aspose.HTML en .NET](/html/es/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Renderizar documento SVG como PNG con Aspose.HTML en .NET](/html/es/net/rendering-html-documents/render-svg-doc-as-png/)

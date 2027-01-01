@@ -264,4 +264,4 @@ def batch_convert(source_dir: pathlib.Path, dest_dir: pathlib.Path, dpi: int = 9
 
 - [svg σε png java – Μετατροπή SVG σε Εικόνα με Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Απόδοση Εγγράφου SVG ως PNG σε .NET με Aspose.HTML](/html/el/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Χρήση Aspose.HTML σε .NET για απόδοση εγγράφου SVG ως PNG](/html/chinese/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Χρήση Aspose.HTML σε .NET για απόδοση εγγράφου SVG ως PNG](/html/el/net/rendering-html-documents/render-svg-doc-as-png/)

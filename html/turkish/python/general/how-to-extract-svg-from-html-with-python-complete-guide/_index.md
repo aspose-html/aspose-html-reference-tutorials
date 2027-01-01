@@ -261,4 +261,4 @@ Bu konuların her biri ikincil anahtar kelimelerimize değinir—**read HTML doc
 
 - [Java için Aspose.HTML'de SVG Belgesi Kaydet](/html/tr/java/saving-html-documents/save-svg-document/)
 - [Java için Aspose.HTML ile SVG'yi XPS'ye Dönüştür](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Aspose.HTML ile .NET'te SVG Belgesini PNG Formatına Render Et](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Aspose.HTML ile .NET'te SVG Belgesini PNG Formatına Render Et](/html/tr/net/rendering-html-documents/render-svg-doc-as-png/)

@@ -252,4 +252,4 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [svg to png java – SVG kép konvertálása Aspose.HTML for Java‑val](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [SVG dokumentum renderelése PNG‑ként .NET‑ben Aspose.HTML‑vel](/html/hu/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Aspose.HTML használata .NET‑ben SVG dokumentum PNG‑ként való rendereléséhez](/html/chinese/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Aspose.HTML használata .NET‑ben SVG dokumentum PNG‑ként való rendereléséhez](/html/hu/net/rendering-html-documents/render-svg-doc-as-png/)

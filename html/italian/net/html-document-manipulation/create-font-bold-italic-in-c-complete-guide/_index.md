@@ -175,6 +175,6 @@ Sentiti libero di modificare l'esempio, inserirlo in una pipeline di generazione
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come combinare i font programmaticamente in C# – Guida passo passo](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [Come combinare i font programmaticamente in C# – Guida passo passo](/html/it/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Crea PDF da HTML – Imposta foglio di stile utente in Aspose.HTML per Java](/html/it/java/configuring-environment/set-user-style-sheet/)
-- [Come incorporare i font durante la conversione di EPUB in PDF in Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Come incorporare i font durante la conversione di EPUB in PDF in Java](/html/it/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

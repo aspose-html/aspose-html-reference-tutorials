@@ -262,5 +262,5 @@ Essa é a resposta completa para “**como obter h1** e **imprimir texto do cabe
 ## Tutoriais Relacionados
 
 - [Markdown para HTML Java - Converter com Aspose.HTML](/html/pt/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Usar Aspose.HTML for Java para converter HTML em Markdown](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
-- [Converter HTML para Markdown no Aspose.HTML para Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
+- [Usar Aspose.HTML for Java para converter HTML em Markdown](/html/pt/java/saving-html-documents/convert-html-to-markdown/)
+- [Converter HTML para Markdown no Aspose.HTML para Java](/html/pt/java/saving-html-documents/convert-html-to-markdown/)

@@ -234,6 +234,6 @@ batch_resize("assets/icons", "assets/icons_resized", 64)
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方案。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [使用 Aspose.HTML 将 SVG 转换为图像（.NET）](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [使用 Aspose.HTML 将 SVG 转换为 PDF（.NET）](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [使用 Aspose.HTML 将 SVG 文档呈现为 PNG（.NET）](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [使用 Aspose.HTML 将 SVG 转换为图像（.NET）](/html/zh/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [使用 Aspose.HTML 将 SVG 转换为 PDF（.NET）](/html/zh/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [使用 Aspose.HTML 将 SVG 文档呈现为 PNG（.NET）](/html/zh/net/rendering-html-documents/render-svg-doc-as-png/)

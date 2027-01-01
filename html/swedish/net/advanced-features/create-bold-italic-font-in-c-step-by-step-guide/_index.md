@@ -244,6 +244,6 @@ Du är välkommen att experimentera med olika familjer, storlekar och stilkombin
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man kombinerar fonter programatiskt i C# – steg‑för‑steg‑guide](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [Hur man kombinerar fonter programatiskt i C# – steg‑för‑steg‑guide](/html/sv/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Skapa HTML‑dokument med formaterad text och exportera till PDF – fullständig guide](/html/sv/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [konvertera docx till png – skapa zip‑arkiv c#‑handledning](/html/sv/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

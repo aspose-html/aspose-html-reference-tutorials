@@ -245,6 +245,6 @@ Hãy thoải mái thử nghiệm với các họ, kích thước và kết hợp
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách kết hợp phông chữ một cách lập trình trong C# – Hướng dẫn từng bước](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [Cách kết hợp phông chữ một cách lập trình trong C# – Hướng dẫn từng bước](/html/vi/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Tạo tài liệu HTML với văn bản có kiểu và xuất ra PDF – Hướng dẫn đầy đủ](/html/vi/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [chuyển đổi docx sang png – tạo tệp zip c# hướng dẫn](/html/vi/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

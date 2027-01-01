@@ -175,6 +175,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να συνδυάσετε γραμματοσειρές προγραμματιστικά σε C# – Οδηγός βήμα‑βήμα](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [Πώς να συνδυάσετε γραμματοσειρές προγραμματιστικά σε C# – Οδηγός βήμα‑βήμα](/html/el/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Δημιουργία PDF από HTML – Ορισμός User Style Sheet στο Aspose.HTML για Java](/html/el/java/configuring-environment/set-user-style-sheet/)
-- [Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή EPUB σε PDF σε Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή EPUB σε PDF σε Java](/html/el/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

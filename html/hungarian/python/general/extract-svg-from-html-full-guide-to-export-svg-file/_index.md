@@ -160,4 +160,4 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [SVG dokumentum mentése Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/save-svg-document/)
 - [Hogyan konvertáljunk SVG-t XPS-re az Aspose.HTML for Java segítségével](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [SVG PDF-re konvertálása Aspose.HTML for Java segítségével](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [SVG PDF-re konvertálása Aspose.HTML for Java segítségével](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

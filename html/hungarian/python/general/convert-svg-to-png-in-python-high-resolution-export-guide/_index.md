@@ -241,5 +241,5 @@ Boldog raszterizálást, és nyugodtan hagyj megjegyzést, ha elakadsz! 🚀
 ## Kapcsolódó útmutatók
 
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/hu/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Rendern Sie SVG-Dokumente als PNG in .NET mit Aspose.HTML](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Convertir un documento SVG en formato PNG en .NET con Aspose.HTML](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Rendern Sie SVG-Dokumente als PNG in .NET mit Aspose.HTML](/html/hu/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Convertir un documento SVG en formato PNG en .NET con Aspose.HTML](/html/hu/net/rendering-html-documents/render-svg-doc-as-png/)

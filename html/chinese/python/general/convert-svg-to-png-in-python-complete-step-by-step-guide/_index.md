@@ -300,4 +300,4 @@ def convert_svg_to_png_bytes(svg_path: str, dpi: int = 96) -> BytesIO:
 
 - [svg to png java – 使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/zh/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [在 .NET 中使用 Aspose.HTML 将 SVG 文档渲染为 PNG](/html/zh/net/rendering-html-documents/render-svg-doc-as-png/)
-- [svg a png java – 使用 Aspose.HTML for Java 将 SVG 转换为图像（西班牙语）](/html/spanish/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [svg a png java – 使用 Aspose.HTML for Java 将 SVG 转换为图像（西班牙语）](/html/zh/java/conversion-html-to-other-formats/convert-svg-to-image/)

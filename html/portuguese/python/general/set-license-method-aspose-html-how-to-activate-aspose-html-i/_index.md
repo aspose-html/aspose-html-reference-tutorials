@@ -246,5 +246,5 @@ Experimente diferentes entradas HTML, incorpore CSS ou integre a conversão em u
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/pt/net/licensing-and-initialization/apply-metered-license/)
-- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
-- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/italian/net/)
+- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/pt/net/)
+- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/pt/net/)

@@ -265,4 +265,4 @@ if __name__ == "__main__":
 
 - [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/th/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [svg to pdf java – สร้าง PDF จาก SVG ด้วย Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-- [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/th/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

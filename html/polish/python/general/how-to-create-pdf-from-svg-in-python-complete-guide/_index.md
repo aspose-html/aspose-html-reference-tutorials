@@ -264,4 +264,4 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Konwertuj SVG do PDF w .NET z Aspose.HTML](/html/pl/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [svg to pdf java – Generuj PDF z SVG przy użyciu Aspose.HTML dla Java](/html/pl/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-- [Konwertuj SVG do PDF w .NET z Aspose.HTML](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Konwertuj SVG do PDF w .NET z Aspose.HTML](/html/pl/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

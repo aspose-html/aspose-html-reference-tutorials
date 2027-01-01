@@ -202,4 +202,4 @@ tags:
 
 - [Markdown を HTML に変換 Java - Aspose.HTML で変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Aspose.HTML for Java で HTML を Markdown に変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown と HTML Java - Aspose.HTML で変換](/html/spanish/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Markdown と HTML Java - Aspose.HTML で変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)

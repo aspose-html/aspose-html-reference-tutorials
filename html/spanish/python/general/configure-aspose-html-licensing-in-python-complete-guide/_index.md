@@ -260,4 +260,4 @@ A continuación, considera explorar otras funciones de Aspose.HTML —como rende
 
 - [Aplicar licencia medida en .NET con Aspose.HTML](/html/es/net/licensing-and-initialization/apply-metered-license/)
 - [Cómo usar Aspose para renderizar HTML a PNG – Guía paso a paso](/html/es/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Tutorial y ejemplo completo de Aspose.HTML para .NET](/html/indonesian/net/)
+- [Tutorial y ejemplo completo de Aspose.HTML para .NET](/html/es/net/)

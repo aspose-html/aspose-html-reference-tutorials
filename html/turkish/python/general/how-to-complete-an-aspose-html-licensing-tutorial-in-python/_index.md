@@ -222,5 +222,5 @@ Bu uzantılar, lisanslı kullanım sınırlarınız içinde kalırken tam özell
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Aspose.HTML ile .NET'te Ölçümlü Lisans Uygulama](/html/tr/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML kullanarak .NET'te Ölçümlü Lisans Uygulama](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose.HTML ile .NET'te Ölçümlü Lisans Kullanma](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML kullanarak .NET'te Ölçümlü Lisans Uygulama](/html/tr/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose.HTML ile .NET'te Ölçümlü Lisans Kullanma](/html/tr/net/licensing-and-initialization/apply-metered-license/)

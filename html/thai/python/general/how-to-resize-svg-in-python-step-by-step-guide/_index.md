@@ -235,6 +235,6 @@ batch_resize("assets/icons", "assets/icons_resized", 64)
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจคของคุณ
 
-- [แปลง SVG เป็นรูปภาพใน .NET ด้วย Aspose.HTML](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [แสดงเอกสาร SVG เป็น PNG ใน .NET ด้วย Aspose.HTML](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [แปลง SVG เป็นรูปภาพใน .NET ด้วย Aspose.HTML](/html/th/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/th/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [แสดงเอกสาร SVG เป็น PNG ใน .NET ด้วย Aspose.HTML](/html/th/net/rendering-html-documents/render-svg-doc-as-png/)

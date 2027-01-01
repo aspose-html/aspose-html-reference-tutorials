@@ -158,4 +158,4 @@ for (var i = 0; i < svgElements.length; i++) {
 
 - [Aspose.HTML for Java में SVG दस्तावेज़ सहेजें](/html/hi/java/saving-html-documents/save-svg-document/)
 - [Aspose.HTML for Java के साथ SVG को XPS में कैसे बदलें](/html/hi/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Aspose.HTML for Java के साथ SVG से PDF बनाएं](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [Aspose.HTML for Java के साथ SVG से PDF बनाएं](/html/hi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

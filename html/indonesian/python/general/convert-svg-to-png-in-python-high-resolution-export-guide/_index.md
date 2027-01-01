@@ -241,5 +241,5 @@ Selamat meraster, dan jangan ragu meninggalkan komentar jika menemukan kendala! 
 ## Tutorial Terkait
 
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/id/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Rendern Sie SVG-Dokumente als PNG in .NET mit Aspose.HTML](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Convertir un documento SVG en formato PNG en .NET con Aspose.HTML](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Rendern Sie SVG-Dokumente als PNG in .NET mit Aspose.HTML](/html/id/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Convertir un documento SVG en formato PNG en .NET con Aspose.HTML](/html/id/net/rendering-html-documents/render-svg-doc-as-png/)

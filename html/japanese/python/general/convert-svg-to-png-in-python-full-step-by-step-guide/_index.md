@@ -248,4 +248,4 @@ Pythonで **SVGをPNGに変換** するために必要なすべてを網羅し�
 
 - [svg to png java – Aspose.HTML for JavaでSVGを画像に変換](/html/ja/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/ja/net/rendering-html-documents/render-svg-doc-as-png/)
-- [使用 Aspose.HTML 在 .NET 中将 SVG 文档渲染为 PNG](/html/chinese/net/rendering-html-documents/render-svg-doc-as-png/)
+- [使用 Aspose.HTML 在 .NET 中将 SVG 文档渲染为 PNG](/html/ja/net/rendering-html-documents/render-svg-doc-as-png/)

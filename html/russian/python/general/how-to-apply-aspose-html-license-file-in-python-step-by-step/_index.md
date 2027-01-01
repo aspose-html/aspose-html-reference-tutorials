@@ -221,5 +221,5 @@ def apply_license_from_bytes(lic_bytes: bytes) -> None:
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Применить измеряемую лицензию в .NET с Aspose.HTML](/html/ru/net/licensing-and-initialization/apply-metered-license/)
-- [Применить измеряемую лицензию в .NET с помощью Aspose.HTML](/html/korean/net/licensing-and-initialization/apply-metered-license/)
-- [Применить измеряемую лицензию в .NET с Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
+- [Применить измеряемую лицензию в .NET с помощью Aspose.HTML](/html/ru/net/licensing-and-initialization/apply-metered-license/)
+- [Применить измеряемую лицензию в .NET с Aspose.HTML](/html/ru/net/licensing-and-initialization/apply-metered-license/)

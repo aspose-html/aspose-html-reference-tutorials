@@ -233,6 +233,6 @@ batch_resize("assets/icons", "assets/icons_resized", 64)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.HTML を使用して .NET で SVG を画像に変換する](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Aspose.HTML を使用して .NET で SVG を PDF に変換する](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Aspose.HTML を使用して .NET で SVG ドキュメントを PNG としてレンダリングする](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Aspose.HTML を使用して .NET で SVG を画像に変換する](/html/ja/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Aspose.HTML を使用して .NET で SVG を PDF に変換する](/html/ja/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML を使用して .NET で SVG ドキュメントを PNG としてレンダリングする](/html/ja/net/rendering-html-documents/render-svg-doc-as-png/)

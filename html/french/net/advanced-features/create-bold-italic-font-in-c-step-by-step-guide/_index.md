@@ -246,6 +246,6 @@ N’hésitez pas à expérimenter avec différentes familles, tailles et combina
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment combiner des polices de manière programmatique en C# – Guide étape par étape](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
+- [Comment combiner des polices de manière programmatique en C# – Guide étape par étape](/html/fr/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Créer un document HTML avec texte stylisé et l’exporter en PDF – Guide complet](/html/fr/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [convertir docx en png – créer une archive zip tutoriel C#](/html/fr/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

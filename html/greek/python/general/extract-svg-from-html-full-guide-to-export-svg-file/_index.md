@@ -162,4 +162,4 @@ for (var i = 0; i < svgElements.length; i++) {
 
 - [Αποθήκευση Εγγράφου SVG στο Aspose.HTML για Java](/html/el/java/saving-html-documents/save-svg-document/)
 - [Πώς να Μετατρέψετε SVG σε XPS με το Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Δημιουργία PDF από SVG με Aspose.HTML για Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [Δημιουργία PDF από SVG με Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

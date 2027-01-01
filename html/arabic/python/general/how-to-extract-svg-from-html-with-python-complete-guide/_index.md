@@ -261,4 +261,4 @@ print("\n✅ Extraction complete. Check the", OUTPUT_DIR, "folder for your SVGs.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/ar/java/saving-html-documents/save-svg-document/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Rendre un document SVG au format PNG dans .NET avec Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Rendre un document SVG au format PNG dans .NET avec Aspose.HTML](/html/ar/net/rendering-html-documents/render-svg-doc-as-png/)

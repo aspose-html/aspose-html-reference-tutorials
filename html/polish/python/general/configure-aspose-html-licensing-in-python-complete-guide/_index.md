@@ -259,4 +259,4 @@ Masz więcej pytań dotyczących **licencjonowania Aspose.HTML** lub potrzebujes
 
 - [Zastosuj licencję metrowaną w .NET z Aspose.HTML](/html/pl/net/licensing-and-initialization/apply-metered-license/)
 - [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/pl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Tutorial i pełny przykład Aspose.HTML dla .NET](/html/indonesian/net/)
+- [Tutorial i pełny przykład Aspose.HTML dla .NET](/html/pl/net/)

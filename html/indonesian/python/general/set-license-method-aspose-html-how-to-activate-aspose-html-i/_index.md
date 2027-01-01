@@ -242,5 +242,5 @@ Bereksperimenlah dengan berbagai input HTML, sematkan CSS, atau integrasikan kon
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/id/net/licensing-and-initialization/apply-metered-license/)
-- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
-- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/italian/net/)
+- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/id/net/)
+- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/id/net/)

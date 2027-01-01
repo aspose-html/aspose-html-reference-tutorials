@@ -245,5 +245,5 @@ Experimentera med olika HTML‑inmatningar, bädda in CSS eller integrera konver
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/sv/net/licensing-and-initialization/apply-metered-license/)
-- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
-- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/italian/net/)
+- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/sv/net/)
+- [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/sv/net/)

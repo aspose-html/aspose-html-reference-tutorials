@@ -260,4 +260,4 @@ if __name__ == "__main__":
 
 - [Εφαρμογή Μετρημένης Άδειας σε .NET με Aspose.HTML](/html/el/net/licensing-and-initialization/apply-metered-license/)
 - [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑Βήμα](/html/el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
+- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/el/net/)

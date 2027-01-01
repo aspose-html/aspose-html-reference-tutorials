@@ -162,4 +162,4 @@ for (var i = 0; i < svgElements.length; i++) {
 
 - [Aspose.HTML for Java で SVG ドキュメントを保存](/html/ja/java/saving-html-documents/save-svg-document/)
 - [Aspose.HTML for Java で SVG を XPS に変換する方法](/html/ja/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Aspose.HTML for Java で SVG から PDF を作成](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [Aspose.HTML for Java で SVG から PDF を作成](/html/ja/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

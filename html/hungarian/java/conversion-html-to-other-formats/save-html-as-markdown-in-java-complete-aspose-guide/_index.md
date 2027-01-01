@@ -265,4 +265,4 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [Markdown to HTML Java – Konvertálás Aspose.HTML‑vel](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML konvertálása Markdown‑ra .NET‑ben az Aspose.HTML‑vel](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [HTML konvertálása Markdown‑ra Aspose.HTML for Java‑ban](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML konvertálása Markdown‑ra Aspose.HTML for Java‑ban](/html/hu/java/saving-html-documents/convert-html-to-markdown/)

@@ -259,5 +259,5 @@ First heading: My Awesome Project
 ## 関連チュートリアル
 
 - [Markdown を HTML に変換する Java - Aspose.HTML で変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Aspose.HTML for Java を使用して HTML を Markdown に変換](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML for Java で HTML を Markdown に変換](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML for Java を使用して HTML を Markdown に変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML for Java で HTML を Markdown に変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)

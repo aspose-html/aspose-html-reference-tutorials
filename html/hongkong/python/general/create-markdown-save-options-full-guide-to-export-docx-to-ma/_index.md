@@ -222,5 +222,5 @@ A: 會以內嵌引用 (`[^1]`) 形式呈現，並在檔案末端加入腳註區�
 以下教學與本指南緊密相關，能進一步擴展你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
 - [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/zh-hant/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
-- [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-markdown/)

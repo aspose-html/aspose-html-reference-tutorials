@@ -202,4 +202,4 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Save SVG Document in Aspose.HTML for Java](/html/java/saving-html-documents/save-svg-document/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Aspose.HTML for Java के साथ SVG से PDF बनाएं](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [Aspose.HTML for Java के साथ SVG से PDF बनाएं](/html/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

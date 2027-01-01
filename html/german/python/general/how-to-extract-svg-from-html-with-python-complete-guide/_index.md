@@ -260,4 +260,4 @@ Jedes dieser Themen berührt unsere sekundären Schlüsselwörter – **read HTM
 
 - [SVG‑Dokument in Aspose.HTML für Java speichern](/html/de/java/saving-html-documents/save-svg-document/)
 - [Wie man SVG mit Aspose.HTML für Java in XPS konvertiert](/html/de/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [SVG‑Dokument im .NET‑Format PNG mit Aspose.HTML rendern](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
+- [SVG‑Dokument im .NET‑Format PNG mit Aspose.HTML rendern](/html/de/net/rendering-html-documents/render-svg-doc-as-png/)

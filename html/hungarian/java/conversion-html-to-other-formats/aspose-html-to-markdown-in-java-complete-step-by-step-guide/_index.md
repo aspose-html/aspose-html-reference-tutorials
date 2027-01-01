@@ -187,4 +187,4 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Markdown HTML-re Java - Konvertálás Aspose.HTML használatával](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML konvertálása Markdown-ra Aspose.HTML for Java segítségével](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown HTML-re Java - Konvertálás Aspose.HTML használatával](/html/spanish/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Markdown HTML-re Java - Konvertálás Aspose.HTML használatával](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)

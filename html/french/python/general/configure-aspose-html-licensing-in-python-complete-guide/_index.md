@@ -261,4 +261,4 @@ Vous avez d’autres questions sur la **licence Aspose.HTML** ou besoin d’aide
 
 - [Appliquer une licence mesurée en .NET avec Aspose.HTML](/html/fr/net/licensing-and-initialization/apply-metered-license/)
 - [Comment utiliser Aspose pour rendre du HTML en PNG – Guide pas à pas](/html/fr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
+- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/fr/net/)

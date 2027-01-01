@@ -260,4 +260,4 @@ Artık **configure aspose html licensing** sürecini, paketi kurmaktan **apply A
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/tr/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
+- [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/tr/net/)

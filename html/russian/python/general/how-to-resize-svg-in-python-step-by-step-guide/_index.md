@@ -237,6 +237,6 @@ batch_resize("assets/icons", "assets/icons_resized", 64)
 
 Следующие учебники покрывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Преобразовать SVG в изображение с помощью Aspose.HTML в .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Преобразовать SVG в PDF с помощью Aspose.HTML в .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Отобразить SVG‑документ как PNG с помощью Aspose.HTML в .NET](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Преобразовать SVG в изображение с помощью Aspose.HTML в .NET](/html/ru/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Преобразовать SVG в PDF с помощью Aspose.HTML в .NET](/html/ru/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Отобразить SVG‑документ как PNG с помощью Aspose.HTML в .NET](/html/ru/net/rendering-html-documents/render-svg-doc-as-png/)
