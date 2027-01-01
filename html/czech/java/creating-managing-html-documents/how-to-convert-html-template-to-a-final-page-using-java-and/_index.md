@@ -269,6 +269,6 @@ Neváhejte přizpůsobit kód pro své vlastní projekty, experimentovat s různ
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením krok za krokem, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést HTML do PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Jak převést HTML do MHTML pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Jak použít Aspose – hromadný převod HTML do PDF v Javě](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Jak převést HTML do PDF v Javě – pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak převést HTML do MHTML pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Jak použít Aspose – hromadný převod HTML do PDF v Javě](/html/cs/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

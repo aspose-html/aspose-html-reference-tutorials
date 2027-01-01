@@ -259,6 +259,6 @@ Každé z těchto témat se dotýká našich sekundárních klíčových slov �
 
 ## Co byste se měli naučit dál?
 
-- [Uložit SVG dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Jak převést SVG na XPS pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Uložit SVG dokument v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-svg-document/)
+- [Jak převést SVG na XPS pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Renderovat SVG dokument do formátu PNG v .NET s Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)

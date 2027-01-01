@@ -272,6 +272,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [كيفية عرض HTML كـ PNG – دليل C# كامل](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [كيفية عرض HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/ar/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [كيفية عرض HTML كـ PNG – دليل C# كامل](/html/ar/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [كيفية عرض HTML إلى PNG باستخدام Aspose – دليل كامل](/html/ar/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

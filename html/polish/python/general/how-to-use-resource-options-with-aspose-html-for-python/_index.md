@@ -234,6 +234,6 @@ O: Nie. Zasoby inline są częścią oryginalnego HTML i zawsze są przetwarzane
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Add Handler with Aspose.HTML for Java](/html/pl/java/message-handling-networking/custom-message-handler/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/pl/java/data-handling-stream-management/)

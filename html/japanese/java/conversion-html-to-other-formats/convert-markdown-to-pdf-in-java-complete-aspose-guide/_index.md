@@ -257,6 +257,6 @@ public class MarkdownMhtmlConverter {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自のプロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Markdown to HTML Java - Aspose.HTMLで変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Markdown to HTML Java - Aspose.HTMLで変換](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

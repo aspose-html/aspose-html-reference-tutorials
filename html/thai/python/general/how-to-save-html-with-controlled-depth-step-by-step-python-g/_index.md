@@ -233,6 +233,6 @@ Happy coding!
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document in Aspose.HTML for Java](/html/th/java/saving-html-documents/save-html-document/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/th/java/saving-html-documents/save-html-to-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/th/java/editing-html-documents/edit-html-document-tree/)

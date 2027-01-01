@@ -266,6 +266,6 @@ htmlDoc.Save(outputPath, new JpegSaveOptions(imageOptions) { Quality = 90 });
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/ar/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/ar/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Create PNG from HTML – Full C# Rendering Guide](/html/ar/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

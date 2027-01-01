@@ -274,6 +274,6 @@ Bu **HTML'den PDF'ye eğitim**de şunları yaptık:
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Yazı Tiplerini Yapılandırma](/html/english/java/configuring-environment/configure-fonts/)
-- [HTML'yi PDF'ye Dönüştürme Java - Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Yazı Tiplerini Yapılandırma](/html/tr/java/configuring-environment/configure-fonts/)
+- [HTML'yi PDF'ye Dönüştürme Java - Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/tr/java/advanced-usage/css-extensions-adding-title-page-number/)

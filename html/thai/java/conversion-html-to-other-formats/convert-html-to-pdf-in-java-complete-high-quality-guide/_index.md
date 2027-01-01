@@ -226,6 +226,6 @@ public class PdfConversionExample {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/th/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/th/java/configuring-environment/configure-fonts/)
+- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/th/java/configuring-environment/set-user-style-sheet/)

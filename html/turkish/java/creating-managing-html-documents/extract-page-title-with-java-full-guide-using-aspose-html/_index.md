@@ -235,6 +235,6 @@ Daha büyük bir tarayıcı oluşturmak mı istiyorsunuz? Bir iş parçacığı 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Load HTML Documents from URL in Aspose.HTML for Java](/html/tr/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/tr/java/creating-managing-html-documents/handle-document-load-events/)
+- [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/tr/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

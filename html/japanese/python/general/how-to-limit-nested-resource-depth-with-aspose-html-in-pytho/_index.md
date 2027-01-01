@@ -198,6 +198,6 @@ Python で Aspose.HTML を使用する際に、`ResourceHandlingOptions` の `ma
 
 以下のチュートリアルは、本ガイドで示した手法に関連するトピックを扱っており、ステップバイステップのコード例と解説が含まれています。これらを活用して、API の追加機能を習得したり、代替実装アプローチを自プロジェクトに取り入れたりしてください。
 
-- [Aspose HTML のカスタムリソースハンドラ – ストリームへ保存ガイド](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Java 用 Aspose.HTML のメッセージハンドリングとネットワーキング](/html/english/java/message-handling-networking/)
+- [Aspose HTML のカスタムリソースハンドラ – ストリームへ保存ガイド](/html/ja/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Java 用 Aspose.HTML のメッセージハンドリングとネットワーキング](/html/ja/java/message-handling-networking/)

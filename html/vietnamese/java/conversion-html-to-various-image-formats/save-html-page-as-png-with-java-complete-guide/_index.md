@@ -235,6 +235,6 @@ Chúc lập trình vui vẻ, và mong rằng các screenshot của bạn luôn p
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/vi/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/vi/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

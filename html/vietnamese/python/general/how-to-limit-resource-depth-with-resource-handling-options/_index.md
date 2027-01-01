@@ -182,6 +182,6 @@ Bạn đã học cách **giới hạn độ sâu tài nguyên** và **áp dụng
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-- [Create resource handling options and load an HTML document in Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
-- [How to Save HTML with Controlled Depth – Step‑by‑Step Python Guide](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
+- [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/vi/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Create resource handling options and load an HTML document in Python](/html/vi/python/general/create-resource-handling-options-and-load-an-html-document-i/)
+- [How to Save HTML with Controlled Depth – Step‑by‑Step Python Guide](/html/vi/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)

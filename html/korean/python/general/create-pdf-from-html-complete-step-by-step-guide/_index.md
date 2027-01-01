@@ -196,6 +196,6 @@ PDF 뷰어(Adobe Reader, Foxit, 혹은 브라우저)로 열어 확인해 보세�
 
 다음 튜토리얼들은 이번 가이드에서 시연한 기술을 기반으로 하여, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/ko/java/configuring-environment/implement-sandboxing/)
+- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/ko/java/configuring-environment/set-user-style-sheet/)

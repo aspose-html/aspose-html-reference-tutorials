@@ -241,5 +241,5 @@ Kodlamaktan keyif alın, bir sorunla karşılaşırsanız yorum bırakmaktan çe
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.HTML for Java'da Mesaj İşleme ve Ağ Bağlantısı](/html/english/java/message-handling-networking/)
-- [Aspose.HTML for Java'da Veri İşleme ve Akış Yönetimi](/html/english/java/data-handling-stream-management/)
+- [Aspose.HTML for Java'da Mesaj İşleme ve Ağ Bağlantısı](/html/tr/java/message-handling-networking/)
+- [Aspose.HTML for Java'da Veri İşleme ve Akış Yönetimi](/html/tr/java/data-handling-stream-management/)

@@ -327,5 +327,5 @@ Odtud můžete rozšířit řešení pro dávkové zpracování složek, integro
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
-- [Převod EPUB do PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/cs/)
+- [Převod EPUB do PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-epub-to-pdf/)

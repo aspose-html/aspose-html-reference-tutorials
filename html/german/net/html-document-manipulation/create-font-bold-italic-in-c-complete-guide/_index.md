@@ -176,5 +176,5 @@ Passen Sie das Beispiel gern an, integrieren Sie es in eine größere Web‑Gene
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man Schriftarten programmgesteuert in C# kombiniert – Schritt‑für‑Schritt‑Anleitung](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [PDF aus HTML erstellen – Benutzer‑Stylesheet in Aspose.HTML für Java festlegen](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [PDF aus HTML erstellen – Benutzer‑Stylesheet in Aspose.HTML für Java festlegen](/html/de/java/configuring-environment/set-user-style-sheet/)
 - [Wie man Schriftarten beim Konvertieren von EPUB zu PDF in Java einbettet](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

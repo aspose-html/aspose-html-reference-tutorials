@@ -220,6 +220,6 @@ print(f"Processed HTML saved to {output_path}")
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [ตัวจัดการทรัพยากรแบบกำหนดเองใน Aspose HTML – คู่มือบันทึกเป็นสตรีม](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [วิธีการบีบอัด HTML ใน C# – โหลด HTML และใช้ตัวจัดการแบบกำหนดเอง](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
-- [โหลด HTML ด้วย URL ใน .NET ด้วย Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
+- [ตัวจัดการทรัพยากรแบบกำหนดเองใน Aspose HTML – คู่มือบันทึกเป็นสตรีม](/html/th/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [วิธีการบีบอัด HTML ใน C# – โหลด HTML และใช้ตัวจัดการแบบกำหนดเอง](/html/th/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
+- [โหลด HTML ด้วย URL ใน .NET ด้วย Aspose.HTML](/html/th/net/html-document-manipulation/load-html-using-url/)

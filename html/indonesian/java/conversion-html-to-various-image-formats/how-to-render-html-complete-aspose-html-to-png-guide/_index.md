@@ -144,6 +144,6 @@ Selamat coding, semoga screenshot Anda selalu pixel‑perfect!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Mengonversi HTML ke PNG dengan Aspose.HTML Message Handlers di Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [Mengonversi HTML ke PNG dengan Aspose.HTML untuk Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Cara Mengonversi HTML ke JPEG Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Mengonversi HTML ke PNG dengan Aspose.HTML Message Handlers di Java](/html/id/java/configuring-environment/use-message-handlers/)
+- [Mengonversi HTML ke PNG dengan Aspose.HTML untuk Java](/html/id/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Cara Mengonversi HTML ke JPEG Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

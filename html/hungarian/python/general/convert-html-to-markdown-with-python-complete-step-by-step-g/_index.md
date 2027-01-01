@@ -245,6 +245,6 @@ Van kérdésed, vagy találtál egy okos trükköt? Írj egy megjegyzést alul, 
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra építenek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy további API funkciókat saját projektjeidben is felfedezhess.
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)

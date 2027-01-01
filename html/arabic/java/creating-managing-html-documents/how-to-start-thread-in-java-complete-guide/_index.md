@@ -231,6 +231,6 @@ Worker-2: 2567
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [مجموعة خيوط ثابتة في جافا – تنظيف HTML متوازي باستخدام ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [كيفية تعديل HTML باستخدام Aspose.HTML لجافا](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [كيفية تحويل HTML إلى PDF في جافا – باستخدام Aspose.HTML لجافا](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [مجموعة خيوط ثابتة في جافا – تنظيف HTML متوازي باستخدام ExecutorService](/html/ar/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [كيفية تعديل HTML باستخدام Aspose.HTML لجافا](/html/ar/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [كيفية تحويل HTML إلى PDF في جافا – باستخدام Aspose.HTML لجافا](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)

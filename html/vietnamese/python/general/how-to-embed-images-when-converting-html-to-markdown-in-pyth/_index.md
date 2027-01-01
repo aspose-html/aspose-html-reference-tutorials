@@ -211,6 +211,6 @@ Bạn có thể tự do điều chỉnh script cho yêu cầu dự án của mì
 
 Những hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-- [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [How to Set Offset When Converting HTML to Markdown in Java](/html/vi/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Convert markdown to html – Java guide with PDF output](/html/vi/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/vi/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -180,6 +180,6 @@ Em seguida, considere explorar técnicas de **análise de documentos HTML** como
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como renderizar HTML – Guia completo com manipulador de recursos personalizado](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Como salvar HTML em C# – Guia completo usando um manipulador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Manipulador de recursos personalizado no Aspose HTML – Guia de salvar em stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Como renderizar HTML – Guia completo com manipulador de recursos personalizado](/html/pt/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Como salvar HTML em C# – Guia completo usando um manipulador de recursos personalizado](/html/pt/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Manipulador de recursos personalizado no Aspose HTML – Guia de salvar em stream](/html/pt/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

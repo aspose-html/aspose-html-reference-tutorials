@@ -232,6 +232,6 @@ load_options.network_options = network_opts
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-- [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
+- [Message Handling and Networking in Aspose.HTML for Java](/html/el/java/message-handling-networking/)
+- [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/el/java/custom-schema-message-handling/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/el/java/data-handling-stream-management/)

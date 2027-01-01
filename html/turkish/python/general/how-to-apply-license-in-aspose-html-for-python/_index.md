@@ -226,6 +226,6 @@ Bu betiği çalıştırdığınızda:
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Convert HTML to PDF with Aspose HTML – Async Java Guide](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/tr/net/licensing-and-initialization/apply-metered-license/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Convert HTML to PDF with Aspose HTML – Async Java Guide](/html/tr/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)

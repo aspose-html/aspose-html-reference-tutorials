@@ -295,6 +295,6 @@ Có câu hỏi hay trường hợp sử dụng thú vị? Để lại bình lu�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/vi/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-epub-to-pdf/)

@@ -152,6 +152,6 @@ Sorularınız mı var? Yorum bırakın, akıcı kodlamalar!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları ele alır. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document in Aspose.HTML for Java](/html/tr/java/saving-html-documents/save-html-document/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/tr/java/saving-html-documents/save-html-to-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/tr/java/editing-html-documents/edit-html-document-tree/)

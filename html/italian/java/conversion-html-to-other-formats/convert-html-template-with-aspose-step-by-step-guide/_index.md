@@ -272,6 +272,6 @@ Sentiti libero di sperimentare con diverse strutture XML e design di modello. Pi
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Come convertire HTML in PDF con Java – Utilizzando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Come convertire HTML in MHTML con Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Come convertire HTML in JPEG usando Aspose.HTML per Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Come convertire HTML in PDF con Java – Utilizzando Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Come convertire HTML in MHTML con Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Come convertire HTML in JPEG usando Aspose.HTML per Java](/html/it/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

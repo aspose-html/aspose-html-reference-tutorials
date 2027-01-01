@@ -197,6 +197,6 @@ Van kérdésed a szélhelyzetekkel kapcsolatban, vagy szeretnél egy okos trükk
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/hu/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/hu/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/hu/java/creating-managing-html-documents/handle-document-load-events/)

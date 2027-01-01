@@ -161,6 +161,6 @@ md_options.features = link_only_features
 
 ไฟล์ Markdown ที่ได้จะมีลิงก์แสดงแยกบรรทัดตามตัวอย่างข้างต้น
 
-- [แปลง HTML เป็น Markdown ด้วย Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [แปลง HTML เป็น Markdown ด้วย .NET และ Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [แปลง HTML เป็น Markdown ด้วย Aspose.HTML สำหรับ Java](/html/th/java/saving-html-documents/convert-html-to-markdown/)
+- [แปลง HTML เป็น Markdown ด้วย .NET และ Aspose.HTML](/html/th/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -266,6 +266,6 @@ Máte nějaký netradiční nápad, který byste chtěli sdílet? Zanechte komen
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou ovládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Uložení HTML dokumentu do souboru v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Pokročilé načítání souborů pro HTML dokumenty v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Uložení HTML dokumentu do souboru v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-html-to-file/)
+- [Pokročilé načítání souborů pro HTML dokumenty v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

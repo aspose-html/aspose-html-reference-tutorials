@@ -255,6 +255,6 @@ Vous avez d’autres questions sur Aspose.HTML ou la manipulation d’HTML en .N
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches alternatives dans vos propres projets.
 
-- [Ajouter un élément au corps avec Aspose.HTML pour Java en utilisant un observateur de mutation DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Comment modifier du HTML avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Ajouter un élément au corps avec Aspose.HTML pour Java en utilisant un observateur de mutation DOM](/html/fr/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/fr/java/editing-html-documents/add-inline-css-html-documents/)
+- [Comment modifier du HTML avec Aspose.HTML pour Java](/html/fr/java/editing-html-documents/advanced-html-document-tree-editing/)

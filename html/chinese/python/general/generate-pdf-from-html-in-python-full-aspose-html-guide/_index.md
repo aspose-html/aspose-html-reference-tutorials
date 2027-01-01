@@ -288,6 +288,6 @@ if __name__ == "__main__":
 
 ## 相关教程
 
-- [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/english/)
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [.NET 中使用 Aspose.HTML 将 HTML 转换为 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/zh/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [.NET 中使用 Aspose.HTML 将 HTML 转换为 PDF](/html/zh/net/html-extensions-and-conversions/convert-html-to-pdf/)

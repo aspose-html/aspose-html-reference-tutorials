@@ -333,6 +333,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Save HTML as ZIP – Complete C# Tutorial](/html/ar/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/ar/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/ar/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

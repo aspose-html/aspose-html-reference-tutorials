@@ -260,6 +260,6 @@ Most már tudod, **hogyan olvass be HTML dokumentumot Pythonban** egy kompakt `H
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/hu/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/hu/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/hu/java/saving-html-documents/save-html-to-file/)

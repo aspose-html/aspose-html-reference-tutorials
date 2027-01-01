@@ -221,6 +221,6 @@ public IActionResult DownloadZip()
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как упаковать HTML в ZIP на C# – Сохранить HTML в Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Сохранить HTML как ZIP – Полное руководство C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Сохранить HTML в ZIP на C# – Полный пример в памяти](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Как упаковать HTML в ZIP на C# – Сохранить HTML в Zip](/html/ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Сохранить HTML как ZIP – Полное руководство C#](/html/ru/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Сохранить HTML в ZIP на C# – Полный пример в памяти](/html/ru/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

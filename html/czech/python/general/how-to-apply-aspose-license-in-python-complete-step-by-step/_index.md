@@ -266,6 +266,6 @@ Klidně experimentujte s různými strukturami složek, proměnnými prostředí
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/cs/net/licensing-and-initialization/apply-metered-license/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/cs/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

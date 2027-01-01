@@ -216,6 +216,6 @@ Conversion completed: output.pdf
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Μετατροπή HTML σε PDF Java – Ρύθμιση Περιβάλλοντος στο Aspose.HTML](/html/english/java/configuring-environment/)
-- [Ορισμός Μεγέθους Σελίδας PDF - Μετατροπή HTML σε PDF σε Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Μετατροπή HTML σε PDF Java – Ρύθμιση Περιβάλλοντος στο Aspose.HTML](/html/el/java/configuring-environment/)
+- [Ορισμός Μεγέθους Σελίδας PDF - Μετατροπή HTML σε PDF σε Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

@@ -271,6 +271,6 @@ Temel konuları öğrendiğinize göre, aşağıdaki adımları düşünün:
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.HTML for Java Kullanarak HTML Nasıl Düzenlenir](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Java’da HTML Sorgulama – Tam Öğretici](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Java’da HTML’yi PDF’ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java Kullanarak HTML Nasıl Düzenlenir](/html/tr/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Java’da HTML Sorgulama – Tam Öğretici](/html/tr/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Java’da HTML’yi PDF’ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -172,6 +172,6 @@ Feel free to experiment with different depth values and resource limits to find 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.HTML for Python에서 리소스 옵션 사용 방법](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
-- [리소스 제한으로 HTML 문서 저장 – 완전한 Python 가이드](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
-- [Aspose.HTML Python에서 max_handling_depth 설정 – 완전 가이드](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Aspose.HTML for Python에서 리소스 옵션 사용 방법](/html/ko/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
+- [리소스 제한으로 HTML 문서 저장 – 완전한 Python 가이드](/html/ko/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
+- [Aspose.HTML Python에서 max_handling_depth 설정 – 완전 가이드](/html/ko/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)

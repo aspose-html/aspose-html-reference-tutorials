@@ -224,6 +224,6 @@ class Program
 
 ## สิ่งที่คุณควรเรียนต่อไป
 
-- [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่า ฟอนต์สำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/th/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/th/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่า ฟอนต์สำหรับ HTML‑to‑PDF Java](/html/th/java/configuring-environment/configure-fonts/)

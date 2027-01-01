@@ -184,6 +184,6 @@ for html_file in source_dir.glob("*.html"):
 
 以下教學與本指南緊密相關，能進一步擴展你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，或探索其他實作方式。
 
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-html/)

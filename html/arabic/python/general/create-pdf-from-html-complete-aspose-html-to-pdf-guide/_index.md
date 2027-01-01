@@ -262,6 +262,6 @@ python full_example.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [إنشاء PDF من HTML باستخدام Aspose.HTML for Java – بيئة معزولة](/html/english/java/configuring-environment/implement-sandboxing/)
-- [إنشاء PDF من HTML – تعيين ورقة أنماط المستخدم في Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [إنشاء PDF من HTML باستخدام Aspose.HTML for Java – بيئة معزولة](/html/ar/java/configuring-environment/implement-sandboxing/)
+- [إنشاء PDF من HTML – تعيين ورقة أنماط المستخدم في Aspose.HTML for Java](/html/ar/java/configuring-environment/set-user-style-sheet/)

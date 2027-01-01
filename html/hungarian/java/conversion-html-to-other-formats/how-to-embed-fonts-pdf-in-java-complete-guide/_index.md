@@ -186,6 +186,6 @@ Ha elakadsz, hagyj egy megjegyzést alább, vagy böngészd át az Aspose.HTML J
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Adjust PDF Page Size with Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/hu/java/configuring-environment/configure-fonts/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Adjust PDF Page Size with Aspose.HTML for Java](/html/hu/java/advanced-usage/adjust-pdf-page-size/)

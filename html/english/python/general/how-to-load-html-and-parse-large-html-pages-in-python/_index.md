@@ -238,6 +238,6 @@ Experiment with these variations to tailor the solution to your specific workloa
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Load HTML File Python – Set Max Depth & Parse Large Files](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [How to Limit Resources in Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [How to configure HTML resource handling in Python and load an HTML document](/html/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Load HTML File Python – Set Max Depth & Parse Large Files](/html/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [How to Limit Resources in Aspose.HTML Python](/html/python/general/how-to-limit-resources-in-aspose-html-python/)

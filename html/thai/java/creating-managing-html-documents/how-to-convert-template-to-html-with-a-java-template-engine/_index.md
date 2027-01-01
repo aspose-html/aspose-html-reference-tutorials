@@ -360,6 +360,6 @@ class Template {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่อธิบายในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [วิธีแก้ไข HTML ด้วย Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [แปลง HTML เป็น String ด้วย Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [วิธีแก้ไข HTML ด้วย Aspose.HTML for Java](/html/th/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [แปลง HTML เป็น String ด้วย Aspose.HTML for Java](/html/th/java/editing-html-documents/manage-inner-outer-html-properties/)

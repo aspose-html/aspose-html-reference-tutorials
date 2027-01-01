@@ -231,6 +231,6 @@ Van kérdésed vagy egy szuper felhasználási eseted, amit megosztanál? Írj e
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelenlegi útmutató technikáira építenek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [How to Zip HTML in C# – Save HTML to Zip](/html/hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/hu/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

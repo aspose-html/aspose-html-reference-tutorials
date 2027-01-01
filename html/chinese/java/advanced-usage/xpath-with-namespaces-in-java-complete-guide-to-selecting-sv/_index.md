@@ -238,6 +238,6 @@ java -cp ".:path/to/aspose-html.jar" XPathNamespaceDemo
 
 以下教程涵盖了与本指南紧密相关的主题，帮助你在项目中进一步扩展技巧。每篇资源都提供完整可运行的代码示例和逐步解释，助你掌握更多 API 功能并探索替代实现方案。
 
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/zh/java/editing-html-documents/edit-html-document-tree/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/zh/java/creating-managing-html-documents/handle-document-load-events/)
+- [Save SVG Document in Aspose.HTML for Java](/html/zh/java/saving-html-documents/save-svg-document/)

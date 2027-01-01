@@ -209,6 +209,6 @@ if __name__ == "__main__":
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบอื่นในโปรเจคของคุณ.
 
-- [วิธีกำหนดการจัดการทรัพยากร HTML ใน Python และโหลดเอกสาร HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [วิธีแยกวิเคราะห์ HTML ใน Python – คู่มือฉบับสมบูรณ์](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [วิธีโหลด HTML ใน Python – คู่มือแบบขั้นตอนต่อขั้นตอน](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [วิธีกำหนดการจัดการทรัพยากร HTML ใน Python และโหลดเอกสาร HTML](/html/th/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [วิธีแยกวิเคราะห์ HTML ใน Python – คู่มือฉบับสมบูรณ์](/html/th/python/general/how-to-parse-html-in-python-complete-guide/)
+- [วิธีโหลด HTML ใน Python – คู่มือแบบขั้นตอนต่อขั้นตอน](/html/th/python/general/how-to-load-html-in-python-step-by-step-guide/)

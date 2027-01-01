@@ -257,6 +257,6 @@ Depth limit applied: 3
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Aspose.HTML for Java 中的消息处理与网络](/html/english/java/message-handling-networking/)
-- [如何在 Aspose.HTML for Java 中添加处理器](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Aspose.HTML for Java 中的数据处理与流管理](/html/english/java/data-handling-stream-management/)
+- [Aspose.HTML for Java 中的消息处理与网络](/html/zh/java/message-handling-networking/)
+- [如何在 Aspose.HTML for Java 中添加处理器](/html/zh/java/message-handling-networking/custom-message-handler/)
+- [Aspose.HTML for Java 中的数据处理与流管理](/html/zh/java/data-handling-stream-management/)

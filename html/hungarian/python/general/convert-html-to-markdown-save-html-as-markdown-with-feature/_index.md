@@ -226,6 +226,6 @@ Van kérdésed arról, *hogyan konvertáljuk a html‑t* egy konkrét szituáci�
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)

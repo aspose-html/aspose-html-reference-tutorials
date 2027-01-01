@@ -212,6 +212,6 @@ Sentiti libero di sperimentare con diverse sorgenti HTML, dimensioni di pagina e
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Creare un pool di thread fisso per la conversione parallela da HTML a PDF](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-- [Come abilitare JavaScript in Aspose HTML – Caricare HTML e ottenere testo](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Come convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Creare un pool di thread fisso per la conversione parallela da HTML a PDF](/html/it/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
+- [Come abilitare JavaScript in Aspose HTML – Caricare HTML e ottenere testo](/html/it/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

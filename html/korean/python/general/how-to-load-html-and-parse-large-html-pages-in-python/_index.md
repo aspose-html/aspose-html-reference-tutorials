@@ -234,6 +234,6 @@ H2: Installation
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 맞는 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Python에서 HTML 리소스 처리를 구성하고 HTML 문서를 로드하는 방법](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [HTML 파일 로드 Python – 최대 깊이 설정 및 대용량 파일 파싱](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [Aspose.HTML Python에서 리소스 제한하는 방법](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [Python에서 HTML 리소스 처리를 구성하고 HTML 문서를 로드하는 방법](/html/ko/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [HTML 파일 로드 Python – 최대 깊이 설정 및 대용량 파일 파싱](/html/ko/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [Aspose.HTML Python에서 리소스 제한하는 방법](/html/ko/python/general/how-to-limit-resources-in-aspose-html-python/)

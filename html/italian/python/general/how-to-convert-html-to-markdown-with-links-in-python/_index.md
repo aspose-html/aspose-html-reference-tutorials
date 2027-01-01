@@ -233,6 +233,6 @@ Sentiti libero di sperimentare con le opzioni, combinarle con script di post‑p
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come usare Aspose – Convertire HTML in Markdown ed estrarre link](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
-- [Come esportare i link: Convertire HTML in Markdown con Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
-- [Convertire HTML in Markdown con Aspose – Guida completa Python](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
+- [Come usare Aspose – Convertire HTML in Markdown ed estrarre link](/html/it/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
+- [Come esportare i link: Convertire HTML in Markdown con Aspose.Words](/html/it/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
+- [Convertire HTML in Markdown con Aspose – Guida completa Python](/html/it/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)

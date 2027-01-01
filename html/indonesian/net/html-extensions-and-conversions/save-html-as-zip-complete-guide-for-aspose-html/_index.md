@@ -215,6 +215,6 @@ Silakan bereksperimen: ganti `MyResourceHandler` dengan kompresor yang memperkec
 
 ## Tutorial Terkait
 
-- [Cara Meng‑zip HTML di C# – Simpan HTML ke Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Simpan HTML sebagai ZIP – Tutorial Lengkap C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Simpan HTML ke ZIP di C# – Contoh In‑Memory Lengkap](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Cara Meng‑zip HTML di C# – Simpan HTML ke Zip](/html/id/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Simpan HTML sebagai ZIP – Tutorial Lengkap C#](/html/id/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Simpan HTML ke ZIP di C# – Contoh In‑Memory Lengkap](/html/id/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

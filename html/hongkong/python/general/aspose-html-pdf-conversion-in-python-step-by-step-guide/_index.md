@@ -286,6 +286,6 @@ A: 在 CSS 中使用 `@font-face` 嵌入自訂字型。只要字型檔可被存�
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並探索在不同平台上的實作方式。
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/zh-hant/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf/)

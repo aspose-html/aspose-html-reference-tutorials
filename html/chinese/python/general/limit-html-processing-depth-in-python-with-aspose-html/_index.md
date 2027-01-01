@@ -183,6 +183,6 @@ Processed HTML saved to processed.html
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式，每篇均提供完整可运行的代码示例和逐步说明。
 
-- [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Memory Stream Provider in .NET with Aspose.HTML](/html/zh/net/advanced-features/memory-stream-provider/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/zh/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/zh/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)

@@ -235,6 +235,6 @@ Jika Anda menemui kendala atau memiliki ide untuk ekstensi, tinggalkan komentar 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/id/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/id/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Render HTML as PNG in .NET with Aspose.HTML](/html/id/net/rendering-html-documents/render-html-as-png/)

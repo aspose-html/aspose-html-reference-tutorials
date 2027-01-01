@@ -262,6 +262,6 @@ Hai domande su un caso limite specifico? Lascia un commento qui sotto e risolver
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Convert HTML to Markdown in .NET with Aspose.HTML](/html/it/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/it/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

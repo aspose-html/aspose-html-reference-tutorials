@@ -273,6 +273,6 @@ Kami baru saja melewati contoh lengkap, end‑to‑end yang menunjukkan cara **c
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Save SVG Document in Aspose.HTML for Java](/html/id/java/saving-html-documents/save-svg-document/)
+- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/id/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/id/java/conversion-html-to-other-formats/convert-svg-to-image/)

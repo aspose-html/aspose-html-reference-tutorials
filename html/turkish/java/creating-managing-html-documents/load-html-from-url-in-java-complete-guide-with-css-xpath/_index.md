@@ -291,6 +291,6 @@ Seçicileri istediğiniz gibi özelleştirmekten çekinmeyin.
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve benzer konuları kapsayan tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/tr/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/tr/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/tr/java/creating-managing-html-documents/handle-document-load-events/)

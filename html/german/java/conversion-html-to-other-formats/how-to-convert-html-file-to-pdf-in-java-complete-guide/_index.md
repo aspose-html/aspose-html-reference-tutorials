@@ -238,6 +238,6 @@ Haben Sie Fragen oder möchten Sie einen cleveren Trick teilen? Hinterlassen Sie
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML zu PDF Java – Umgebung konfigurieren in Aspose.HTML](/html/english/java/configuring-environment/)
-- [PDF aus HTML erstellen – Benutzer‑Stylesheet setzen in Aspose.HTML für Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [PDF‑Seitengröße festlegen – HTML zu PDF in Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [HTML zu PDF Java – Umgebung konfigurieren in Aspose.HTML](/html/de/java/configuring-environment/)
+- [PDF aus HTML erstellen – Benutzer‑Stylesheet setzen in Aspose.HTML für Java](/html/de/java/configuring-environment/set-user-style-sheet/)
+- [PDF‑Seitengröße festlegen – HTML zu PDF in Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

@@ -332,6 +332,6 @@ zipStream.Position = 0; // Ready for further processing, e.g., sending over HTTP
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [إنشاء HTML من سلسلة في C# – دليل معالج موارد مخصص](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [قراءة ملف ZIP في Java – درس معالج رسائل Aspose.HTML](/html/english/java/handling-zip-files/zip-archive-message-handler/)
+- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/ar/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [إنشاء HTML من سلسلة في C# – دليل معالج موارد مخصص](/html/ar/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [قراءة ملف ZIP في Java – درس معالج رسائل Aspose.HTML](/html/ar/java/handling-zip-files/zip-archive-message-handler/)

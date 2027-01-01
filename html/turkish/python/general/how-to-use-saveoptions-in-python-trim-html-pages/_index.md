@@ -205,6 +205,6 @@ Bir deneyin, farklı `max_handling_depth` değerleriyle oynayın ve kırpılmı�
 
 ## İlgili Öğreticiler
 
-- [C#’ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML’yi PNG Olarak Render Etme – Tam C# Kılavuzu](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [C#’ta HTML’yi Zip’lemek – HTML’yi Zip’e Kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [C#’ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML’yi PNG Olarak Render Etme – Tam C# Kılavuzu](/html/tr/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [C#’ta HTML’yi Zip’lemek – HTML’yi Zip’e Kaydet](/html/tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

@@ -192,6 +192,6 @@ Jangan ragu bereksperimen dengan nilai kedalaman yang berbeda, menggabungkan pen
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/id/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/id/)

@@ -286,6 +286,6 @@ A: Включите пользовательские шрифты в CSS с по
 
 Следующие руководства охватывают близкие темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Преобразовать HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/english/)
-- [Как конвертировать HTML в PDF на Java – Используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Преобразовать HTML в PDF в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Преобразовать HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/ru/)
+- [Как конвертировать HTML в PDF на Java – Используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Преобразовать HTML в PDF в .NET с Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-pdf/)

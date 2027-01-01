@@ -218,6 +218,6 @@ Kísérletezzen ezekkel a variációkkal, hogy a projekt követelményeihez legj
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási módokat saját projektjeiben.
 
-- [Hogyan mentse el a HTML‑t C#‑ban – Egyedi erőforrás‑kezelők & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [HTML mentése ZIP‑be C#‑ban – Teljes memória‑alapú példa](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [HTML ZIP‑elése C#‑ban – Teljes lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)
+- [Hogyan mentse el a HTML‑t C#‑ban – Egyedi erőforrás‑kezelők & ZIP](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [HTML mentése ZIP‑be C#‑ban – Teljes memória‑alapú példa](/html/hu/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [HTML ZIP‑elése C#‑ban – Teljes lépésről‑lépésre útmutató](/html/hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)

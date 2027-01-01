@@ -293,6 +293,6 @@ Heb je een vraag of een cool use‑case? Laat een reactie achter—happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/nl/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-epub-to-pdf/)

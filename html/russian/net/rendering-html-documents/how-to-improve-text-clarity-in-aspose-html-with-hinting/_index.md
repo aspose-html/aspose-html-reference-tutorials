@@ -281,6 +281,6 @@ namespace TextClarityDemo
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как отрендерить HTML в PNG с помощью Aspose – Полное руководство](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Как использовать Aspose для рендеринга HTML в PNG – Пошаговое руководство](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Создать HTML‑документ со стилизованным текстом и экспортировать в PDF – Полное руководство](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Как отрендерить HTML в PNG с помощью Aspose – Полное руководство](/html/ru/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Как использовать Aspose для рендеринга HTML в PNG – Пошаговое руководство](/html/ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Создать HTML‑документ со стилизованным текстом и экспортировать в PDF – Полное руководство](/html/ru/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

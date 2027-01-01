@@ -186,6 +186,6 @@ Si vous rencontrez des difficultés, laissez un commentaire ci‑dessous ou expl
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment utiliser Aspose.HTML pour configurer les polices pour HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Comment convertir HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Ajuster la taille de page PDF avec Aspose.HTML pour Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
+- [Comment utiliser Aspose.HTML pour configurer les polices pour HTML‑to‑PDF Java](/html/fr/java/configuring-environment/configure-fonts/)
+- [Comment convertir HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Ajuster la taille de page PDF avec Aspose.HTML pour Java](/html/fr/java/advanced-usage/adjust-pdf-page-size/)

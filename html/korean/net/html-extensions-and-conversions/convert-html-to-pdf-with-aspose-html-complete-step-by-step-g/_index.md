@@ -303,6 +303,6 @@ Happy coding!
 
 다음 튜토리얼들은 이번 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [HTML을 PDF로 변환하는 Java 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML 를 사용해 Java에서 HTML‑to‑PDF 폰트 구성 방법](/html/english/java/configuring-environment/configure-fonts/)
-- [HTML을 PDF로 변환하는 Java - Aspose.HTML 로 페이지 여백 설정](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [HTML을 PDF로 변환하는 Java 방법 – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML 를 사용해 Java에서 HTML‑to‑PDF 폰트 구성 방법](/html/ko/java/configuring-environment/configure-fonts/)
+- [HTML을 PDF로 변환하는 Java - Aspose.HTML 로 페이지 여백 설정](/html/ko/java/advanced-usage/css-extensions-adding-title-page-number/)

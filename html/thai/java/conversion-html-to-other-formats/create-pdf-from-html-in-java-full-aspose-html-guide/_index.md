@@ -264,6 +264,6 @@ pdfOptions.setPdfStandard(PdfStandard.PDF_A_1B);
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนพร้อมตั้งค่าขนาดหน้า](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าแบบอักษรสำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนพร้อมตั้งค่าขนาดหน้า](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าแบบอักษรสำหรับ HTML‑to‑PDF Java](/html/th/java/configuring-environment/configure-fonts/)

@@ -289,6 +289,6 @@ Känn dig fri att justera selectorerna.
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/sv/java/creating-managing-html-documents/handle-document-load-events/)

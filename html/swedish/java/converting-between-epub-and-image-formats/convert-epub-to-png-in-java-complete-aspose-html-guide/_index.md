@@ -213,6 +213,6 @@ Lycka till med kodandet, och njut av att förvandla e‑böcker till skarpa bild
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera EPUB till bild med Aspose.HTML för Java – Ange anpassad sidstorlek](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-- [Hur man konverterar EPUB till PDF med Java – Använder Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Hur man konverterar EPUB till XPS med Aspose.HTML för Java](/html/english/java/converting-epub-to-xps/)
+- [Konvertera EPUB till bild med Aspose.HTML för Java – Ange anpassad sidstorlek](/html/sv/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [Hur man konverterar EPUB till PDF med Java – Använder Aspose.HTML](/html/sv/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Hur man konverterar EPUB till XPS med Aspose.HTML för Java](/html/sv/java/converting-epub-to-xps/)

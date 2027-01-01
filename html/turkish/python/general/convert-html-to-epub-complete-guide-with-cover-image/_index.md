@@ -203,6 +203,6 @@ Mutlu e‑kitap oluşturma! 🚀
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Java ile EPUB'u PDF'ye Dönüştürme – Aspose.HTML Kullanarak](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Aspose.HTML for Java ile EPUB'u PDF ve Görsellere Dönüştürme](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Aspose HTML Java – EPUB'u XPS'e Dönüştürme Öğreticisi](/html/english/java/conversion-epub-to-xps/)
+- [Java ile EPUB'u PDF'ye Dönüştürme – Aspose.HTML Kullanarak](/html/tr/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Aspose.HTML for Java ile EPUB'u PDF ve Görsellere Dönüştürme](/html/tr/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Aspose HTML Java – EPUB'u XPS'e Dönüştürme Öğreticisi](/html/tr/java/conversion-epub-to-xps/)

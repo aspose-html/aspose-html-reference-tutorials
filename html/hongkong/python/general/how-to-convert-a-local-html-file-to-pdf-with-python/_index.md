@@ -186,6 +186,6 @@ else:
 
 以下教學涵蓋與本指南技術緊密相關的主題，並以完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整步驟指南](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
-- [.NET 使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整步驟指南](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/zh-hant/)
+- [.NET 使用 Aspose.HTML 轉換 HTML 為 PDF](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf/)

@@ -202,6 +202,6 @@ Aspose のライセンス取得が難しい場合でも、Jsoup を使って DOM
 
 ## 関連チュートリアル
 
-- [Java で HTML をクエリする方法 – 完全チュートリアル](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [CSS を追加する方法 – Aspose.HTML for Java で HTML ドキュメントにインライン CSS を追加](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [CSS を編集する方法 – Aspose.HTML for Java で高度な外部 CSS 編集](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Java で HTML をクエリする方法 – 完全チュートリアル](/html/ja/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [CSS を追加する方法 – Aspose.HTML for Java で HTML ドキュメントにインライン CSS を追加](/html/ja/java/editing-html-documents/add-inline-css-html-documents/)
+- [CSS を編集する方法 – Aspose.HTML for Java で高度な外部 CSS 編集](/html/ja/java/editing-html-documents/advanced-external-css-editing/)

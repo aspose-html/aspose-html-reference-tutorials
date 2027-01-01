@@ -263,6 +263,6 @@ python full_example.py
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [HTML को PDF में बदलना Java – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java – सैंडबॉक्स के साथ PDF बनाना](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Aspose.HTML for Java – यूज़र स्टाइल शीट सेट करना](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [HTML को PDF में बदलना Java – Aspose.HTML for Java का उपयोग करके](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java – सैंडबॉक्स के साथ PDF बनाना](/html/hi/java/configuring-environment/implement-sandboxing/)
+- [Aspose.HTML for Java – यूज़र स्टाइल शीट सेट करना](/html/hi/java/configuring-environment/set-user-style-sheet/)

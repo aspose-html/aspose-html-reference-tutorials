@@ -219,6 +219,6 @@ Happy coding, and enjoy turning those web pages into sleek PDFs!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/nl/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Create PDF from HTML – C# Step‑by‑Step Guide](/html/nl/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

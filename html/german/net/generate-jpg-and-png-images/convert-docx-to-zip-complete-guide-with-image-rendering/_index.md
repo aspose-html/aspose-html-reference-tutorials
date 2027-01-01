@@ -283,6 +283,6 @@ Haben Sie weitere Szenarien im Kopf? Hinterlassen Sie einen Kommentar, und wir s
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man Aspose verwendet, um HTML zu PNG zu rendern – Schritt‑für‑Schritt‑Anleitung](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML als PNG rendern – Vollständiger C#‑Leitfaden](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [HTML zu PNG mit Aspose rendern – Vollständiger Leitfaden](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Wie man Aspose verwendet, um HTML zu PNG zu rendern – Schritt‑für‑Schritt‑Anleitung](/html/de/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML als PNG rendern – Vollständiger C#‑Leitfaden](/html/de/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [HTML zu PNG mit Aspose rendern – Vollständiger Leitfaden](/html/de/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

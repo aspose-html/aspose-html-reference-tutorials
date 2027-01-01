@@ -244,6 +244,6 @@ print(f"✅ HTMLDocument saved to {output_file.resolve()}")
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/ko/java/saving-html-documents/save-html-to-file/)
+- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/ko/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Create HTML Documents from String in Aspose.HTML for Java](/html/ko/java/creating-managing-html-documents/create-html-documents-from-string/)

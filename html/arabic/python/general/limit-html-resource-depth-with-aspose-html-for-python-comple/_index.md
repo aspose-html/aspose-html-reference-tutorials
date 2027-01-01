@@ -241,5 +241,5 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
+- [Message Handling and Networking in Aspose.HTML for Java](/html/ar/java/message-handling-networking/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/ar/java/data-handling-stream-management/)

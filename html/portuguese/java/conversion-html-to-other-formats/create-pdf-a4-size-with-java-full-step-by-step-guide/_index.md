@@ -301,6 +301,6 @@ Sinta‑se à vontade para experimentar e, se encontrar algum problema, deixe um
 
 ## Tutoriais Relacionados
 
-- [Converter HTML para PDF em Java – Guia Passo a Passo com Configurações de Tamanho de Página](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Ajustar Tamanho de Página PDF com Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-- [Criar PDF a partir de HTML – Definir Folha de Estilo do Usuário no Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Converter HTML para PDF em Java – Guia Passo a Passo com Configurações de Tamanho de Página](/html/pt/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Ajustar Tamanho de Página PDF com Aspose.HTML for Java](/html/pt/java/advanced-usage/adjust-pdf-page-size/)
+- [Criar PDF a partir de HTML – Definir Folha de Estilo do Usuário no Aspose.HTML for Java](/html/pt/java/configuring-environment/set-user-style-sheet/)

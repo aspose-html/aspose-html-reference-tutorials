@@ -248,6 +248,6 @@ Van kérdésed vagy elakadtál egy széljegyzetnél? Írj egy megjegyzést aláb
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket alkalmazhass saját projektjeidben.
 
-- [HTML konvertálása Markdown-re Aspose.HTML for Java használatával](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML konvertálása Markdown-re .NET-ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown HTML-re Java - Konvertálás az Aspose.HTML segítségével](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML konvertálása Markdown-re Aspose.HTML for Java használatával](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML konvertálása Markdown-re .NET-ben az Aspose.HTML segítségével](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown HTML-re Java - Konvertálás az Aspose.HTML segítségével](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)

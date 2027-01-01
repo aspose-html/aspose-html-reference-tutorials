@@ -240,6 +240,6 @@ Vous disposez désormais d'une base solide pour tout scénario où vous devez tr
 
 ## Prochaines étapes et sujets associés
 
-- [Comment convertir HTML en PDF Java – Utilisation d'Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Enregistrer le document HTML dans Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Comment utiliser Aspose.HTML pour configurer les polices pour HTML‑vers‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Comment convertir HTML en PDF Java – Utilisation d'Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Enregistrer le document HTML dans Aspose.HTML pour Java](/html/fr/java/saving-html-documents/save-html-document/)
+- [Comment utiliser Aspose.HTML pour configurer les polices pour HTML‑vers‑PDF Java](/html/fr/java/configuring-environment/configure-fonts/)

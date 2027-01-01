@@ -281,6 +281,6 @@ Artık **HTML'yi PDF'ye dönüştürmek** için **sabit thread pool** kullanan, 
 
 ## Sonraki Öğrenmeniz Gerekenler?
 
-- [Java’da HTML'yi PDF'ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Java’da HTML'yi PDF'ye Dönüştürme – Aspose.HTML'de Ortamı Yapılandırma](/html/english/java/configuring-environment/)
-- [Java’da HTML'yi PDF'ye Dönüştürme – Sayfa Boyutu Ayarlarıyla Adım Adım Kılavuz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Java’da HTML'yi PDF'ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Java’da HTML'yi PDF'ye Dönüştürme – Aspose.HTML'de Ortamı Yapılandırma](/html/tr/java/configuring-environment/)
+- [Java’da HTML'yi PDF'ye Dönüştürme – Sayfa Boyutu Ayarlarıyla Adım Adım Kılavuz](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

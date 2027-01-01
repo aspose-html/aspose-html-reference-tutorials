@@ -273,5 +273,5 @@ Chúc bạn lập trình vui vẻ, và tận hưởng sự đơn giản khi chuy
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi HTML sang PDF trong Python – hướng dẫn đầy đủ với xuất Markdown](/html/english/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
-- [Chuyển đổi HTML sang PDF trong Python bằng Aspose HTML Converter](/html/english/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)
+- [Chuyển đổi HTML sang PDF trong Python – hướng dẫn đầy đủ với xuất Markdown](/html/vi/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
+- [Chuyển đổi HTML sang PDF trong Python bằng Aspose HTML Converter](/html/vi/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)

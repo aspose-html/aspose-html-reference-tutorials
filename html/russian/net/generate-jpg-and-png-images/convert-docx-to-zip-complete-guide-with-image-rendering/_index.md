@@ -283,6 +283,6 @@ FontSettings.GetInstance().SetFontsFolder("/usr/share/fonts/truetype", true);
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/ru/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/ru/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

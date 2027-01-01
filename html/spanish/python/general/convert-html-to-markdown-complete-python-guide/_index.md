@@ -233,6 +233,6 @@ Pruébalo, ajusta las banderas de características y observa cómo tu flujo de t
 
 ## Tutoriales relacionados
 
-- [Markdown a HTML Java - Convertir con Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Convertir HTML a Markdown en Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Convertir HTML a Markdown en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown a HTML Java - Convertir con Aspose.HTML](/html/es/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convertir HTML a Markdown en Aspose.HTML para Java](/html/es/java/saving-html-documents/convert-html-to-markdown/)
+- [Convertir HTML a Markdown en .NET con Aspose.HTML](/html/es/net/html-extensions-and-conversions/convert-html-to-markdown/)

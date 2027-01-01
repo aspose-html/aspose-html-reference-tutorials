@@ -222,6 +222,6 @@ Running `python svg_to_png
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีแปลง SVG เป็น Raster ใน Python – คู่มือฉบับสมบูรณ์](/html/english/python/general/how-to-rasterize-svg-in-python-complete-guide/)
-- [แปลง SVG เป็น PNG ใน Python – คู่มือส่งออกความละเอียดสูง](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
-- [สร้างเอกสาร SVG ใน Python – คู่มือแปลง SVG เป็น PNG](/html/english/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)
+- [วิธีแปลง SVG เป็น Raster ใน Python – คู่มือฉบับสมบูรณ์](/html/th/python/general/how-to-rasterize-svg-in-python-complete-guide/)
+- [แปลง SVG เป็น PNG ใน Python – คู่มือส่งออกความละเอียดสูง](/html/th/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
+- [สร้างเอกสาร SVG ใน Python – คู่มือแปลง SVG เป็น PNG](/html/th/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)

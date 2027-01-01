@@ -209,6 +209,6 @@ for filename in os.listdir(input_dir):
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-- [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [How to Set Offset When Converting HTML to Markdown in Java](/html/zh/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Convert markdown to html – Java guide with PDF output](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html/)

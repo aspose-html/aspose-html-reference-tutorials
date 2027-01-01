@@ -186,6 +186,6 @@ Selamat coding, dan jaga pipeline HTML Anda tetap ramping!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Penyedia Memory Stream di .NET dengan Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Lengkap Langkah‑per‑Langkah](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Penyedia Memory Stream di .NET dengan Aspose.HTML](/html/id/net/advanced-features/memory-stream-provider/)
+- [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/id/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Lengkap Langkah‑per‑Langkah](/html/id/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)

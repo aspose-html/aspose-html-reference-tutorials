@@ -231,6 +231,6 @@ Experimentera med olika djupvärden och observera hur antalet laddade resurser f
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-- [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
+- [Message Handling and Networking in Aspose.HTML for Java](/html/sv/java/message-handling-networking/)
+- [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/sv/java/custom-schema-message-handling/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/sv/java/data-handling-stream-management/)

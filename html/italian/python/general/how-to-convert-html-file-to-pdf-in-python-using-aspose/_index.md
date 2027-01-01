@@ -212,6 +212,6 @@ Sentiti libero di sperimentare con layout, font e opzioni di sicurezza diversi�
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci alternativi nei tuoi progetti.
 
-- [Converti HTML in PDF con Aspose.HTML – Guida completa alla manipolazione](/html/english/)
-- [Converti HTML in PDF con Aspose.HTML – Guida completa passo‑per‑passo](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [convert html to pdf – Tutorial completi di Aspose.HTML](/html/english/java/)
+- [Converti HTML in PDF con Aspose.HTML – Guida completa alla manipolazione](/html/it/)
+- [Converti HTML in PDF con Aspose.HTML – Guida completa passo‑per‑passo](/html/it/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [convert html to pdf – Tutorial completi di Aspose.HTML](/html/it/java/)

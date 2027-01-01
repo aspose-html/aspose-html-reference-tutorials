@@ -277,6 +277,6 @@ Boldog kódolást, és legyen
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan használja az Aspose-t HTML PNG-re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML PNG-re renderelése Aspose-szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [PNG létrehozása HTML-ből – Teljes C# renderelési útmutató](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Hogyan használja az Aspose-t HTML PNG-re rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML PNG-re renderelése Aspose-szal – Teljes útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [PNG létrehozása HTML-ből – Teljes C# renderelési útmutató](/html/hu/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

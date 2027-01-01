@@ -201,6 +201,6 @@ A continuación, explora temas adicionales del **tutorial de SVG Python** como d
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear y gestionar documentos SVG en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Guardar documento SVG en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg a png java – Convertir SVG a imagen con Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Crear y gestionar documentos SVG en Aspose.HTML para Java](/html/es/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Guardar documento SVG en Aspose.HTML para Java](/html/es/java/saving-html-documents/save-svg-document/)
+- [svg a png java – Convertir SVG a imagen con Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-svg-to-image/)

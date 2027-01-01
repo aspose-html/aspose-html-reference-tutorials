@@ -213,6 +213,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Samouczek HTML do obrazu – renderuj HTML do PNG w C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Utwórz PNG z HTML przy użyciu Aspose.Html – przewodnik krok po kroku](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
+- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/pl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Samouczek HTML do obrazu – renderuj HTML do PNG w C#](/html/pl/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Utwórz PNG z HTML przy użyciu Aspose.Html – przewodnik krok po kroku](/html/pl/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)

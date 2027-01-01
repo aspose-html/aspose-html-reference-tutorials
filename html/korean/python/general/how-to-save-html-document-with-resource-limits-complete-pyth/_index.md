@@ -258,6 +258,6 @@ CSS/JS 없이 정적 마크업만 필요하면 `rh.max_handling_depth = 0`으로
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/ko/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Zip HTML in C# – Save HTML to Zip](/html/ko/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Save HTML Document in Aspose.HTML for Java](/html/ko/java/saving-html-documents/save-html-document/)

@@ -282,6 +282,6 @@ All resources processed.
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全な動作サンプルとステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/ja/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/ja/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

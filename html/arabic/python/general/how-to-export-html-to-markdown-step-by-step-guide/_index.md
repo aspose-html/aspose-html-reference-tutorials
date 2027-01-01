@@ -253,6 +253,6 @@ if __name__ == "__main__":
 
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
-- [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/ar/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/ar/java/saving-html-documents/convert-html-to-markdown/)
+- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)

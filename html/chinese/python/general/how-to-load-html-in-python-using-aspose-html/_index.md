@@ -206,6 +206,6 @@ String title: Generated Page
 
 以下教程涵盖与本指南技术密切相关的主题，构建在已演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [如何在 Aspose.HTML 中使用处理程序 – 加载 HTML，保存为 ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
-- [如何在 Aspose HTML 中启用 JavaScript – 加载 HTML 并获取文本](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/zh/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何在 Aspose.HTML 中使用处理程序 – 加载 HTML，保存为 ZIP](/html/zh/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
+- [如何在 Aspose HTML 中启用 JavaScript – 加载 HTML 并获取文本](/html/zh/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

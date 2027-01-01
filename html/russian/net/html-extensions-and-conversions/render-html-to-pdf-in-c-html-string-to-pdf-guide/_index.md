@@ -281,6 +281,6 @@ Debug PDF saved as debug_output.pdf
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert SVG to PDF in .NET with Aspose.HTML](/html/ru/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

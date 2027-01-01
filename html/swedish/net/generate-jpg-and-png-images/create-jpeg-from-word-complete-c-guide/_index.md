@@ -275,6 +275,6 @@ Har du fler frågor eller ett coolt användningsfall? Lämna en kommentar nedan,
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [konvertera docx till png – skapa zip‑arkiv c#‑handledning](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [Hur man aktiverar kantutjämning vid konvertering av DOCX till PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Konvertera HTML till JPEG i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
+- [konvertera docx till png – skapa zip‑arkiv c#‑handledning](/html/sv/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Hur man aktiverar kantutjämning vid konvertering av DOCX till PNG/JPG](/html/sv/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Konvertera HTML till JPEG i .NET med Aspose.HTML](/html/sv/net/html-extensions-and-conversions/convert-html-to-jpeg/)

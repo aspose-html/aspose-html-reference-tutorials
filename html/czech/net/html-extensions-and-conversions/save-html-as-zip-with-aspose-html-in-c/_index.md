@@ -266,6 +266,6 @@ Neváhejte experimentovat s většími HTML payloady, různými typy zdrojů neb
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/cs/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [How to Zip HTML in C# – Save HTML to Zip](/html/cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Save HTML as ZIP – Complete C# Tutorial](/html/cs/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

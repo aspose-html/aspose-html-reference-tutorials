@@ -234,6 +234,6 @@ Feliz codificação, e que seus arquivos ZIP estejam sempre limpos e completos!
 
 ## O Que Você Deve Aprender a Seguir?
 
-- [Como Compactar HTML em C# – Salvar HTML em Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Como Salvar HTML em C# – Guia Completo Usando um Manipulador de Recursos Personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Como Renderizar HTML como PNG – Guia Completo em C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Como Compactar HTML em C# – Salvar HTML em Zip](/html/pt/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Como Salvar HTML em C# – Guia Completo Usando um Manipulador de Recursos Personalizado](/html/pt/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Como Renderizar HTML como PNG – Guia Completo em C#](/html/pt/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

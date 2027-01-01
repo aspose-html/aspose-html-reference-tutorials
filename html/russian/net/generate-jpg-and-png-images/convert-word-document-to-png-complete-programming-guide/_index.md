@@ -217,6 +217,6 @@ YOUR_DIRECTORY/page_3_antialiased.png
 
 ## Связанные руководства
 
-- [конвертация docx в png – создание zip‑архива c# руководство](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [Как включить сглаживание при конвертации DOCX в PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Как использовать Aspose для рендеринга HTML в PNG – пошаговое руководство](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [конвертация docx в png – создание zip‑архива c# руководство](/html/ru/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Как включить сглаживание при конвертации DOCX в PNG/JPG](/html/ru/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Как использовать Aspose для рендеринга HTML в PNG – пошаговое руководство](/html/ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

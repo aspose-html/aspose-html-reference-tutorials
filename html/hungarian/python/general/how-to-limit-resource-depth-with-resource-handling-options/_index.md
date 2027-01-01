@@ -182,6 +182,6 @@ Megtanultad, hogyan **korlátozd az erőforrás mélységét** és **alkalmazd a
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állítsuk be a max_handling_depth értékét az Aspose.HTML Python‑ban – Teljes útmutató](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-- [Erőforráskezelési beállítások létrehozása és HTML-dokumentum betöltése Python‑ban](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
-- [HTML mentése szabályozott mélységgel – Lépésről‑lépésre Python‑útmutató](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
+- [Hogyan állítsuk be a max_handling_depth értékét az Aspose.HTML Python‑ban – Teljes útmutató](/html/hu/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Erőforráskezelési beállítások létrehozása és HTML-dokumentum betöltése Python‑ban](/html/hu/python/general/create-resource-handling-options-and-load-an-html-document-i/)
+- [HTML mentése szabályozott mélységgel – Lépésről‑lépésre Python‑útmutató](/html/hu/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)

@@ -265,6 +265,6 @@ Neváhejte experimentovat s volitelnými nastaveními a nechte schopnosti konver
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Convert HTML to PNG in .NET with Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-png/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

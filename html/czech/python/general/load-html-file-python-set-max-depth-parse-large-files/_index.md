@@ -221,6 +221,6 @@ class HTMLDocument:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
 
-- [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Pokročilé načítání souborů pro HTML dokumenty v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-- [Uložit HTML dokument do souboru v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Pokročilé načítání souborů pro HTML dokumenty v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Uložit HTML dokument do souboru v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-html-to-file/)

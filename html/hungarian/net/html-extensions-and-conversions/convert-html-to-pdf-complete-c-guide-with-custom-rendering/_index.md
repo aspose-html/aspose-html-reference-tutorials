@@ -294,6 +294,6 @@ Van kérdésed vagy egy izgalmas felhasználási eset? Írj egy megjegyzést al�
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása PDF‑be .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF‑be – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [EPUB konvertálása PDF‑be .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [HTML konvertálása PDF‑be .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF‑be – Teljes útmutató](/html/hu/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [EPUB konvertálása PDF‑be .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-epub-to-pdf/)

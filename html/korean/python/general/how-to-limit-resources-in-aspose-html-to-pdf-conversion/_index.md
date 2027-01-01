@@ -232,6 +232,6 @@ else:
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 기반으로 하며, 유사한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.HTML를 사용하여 HTML‑to‑PDF Java용 폰트 구성 방법](/html/english/java/configuring-environment/configure-fonts/)
-- [HTML을 PDF로 변환 Java – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Java에서 HTML을 PDF로 변환 – 페이지 크기 설정이 포함된 단계별 가이드](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Aspose.HTML를 사용하여 HTML‑to‑PDF Java용 폰트 구성 방법](/html/ko/java/configuring-environment/configure-fonts/)
+- [HTML을 PDF로 변환 Java – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Java에서 HTML을 PDF로 변환 – 페이지 크기 설정이 포함된 단계별 가이드](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

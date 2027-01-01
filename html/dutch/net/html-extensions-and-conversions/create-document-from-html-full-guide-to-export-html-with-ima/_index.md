@@ -297,6 +297,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML zippen in C# – HTML opslaan als Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML opslaan als ZIP – Complete C# tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [HTML opslaan in C# – Complete gids met een aangepaste Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML zippen in C# – HTML opslaan als Zip](/html/nl/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML opslaan als ZIP – Complete C# tutorial](/html/nl/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [HTML opslaan in C# – Complete gids met een aangepaste Resource Handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

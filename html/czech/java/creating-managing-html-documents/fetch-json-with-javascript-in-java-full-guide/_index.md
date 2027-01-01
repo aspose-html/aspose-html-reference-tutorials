@@ -212,6 +212,6 @@ Vyzkoušejte to, upravte skript a nechte Java‑stranné vykreslování udělat 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytváření HTML dokumentů asynchronně v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Zpracování událostí načtení dokumentu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Vytvoření sandboxu pro HTML v Javě – krok za krokem](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Vytváření HTML dokumentů asynchronně v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/create-html-documents-async/)
+- [Zpracování událostí načtení dokumentu v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/handle-document-load-events/)
+- [Vytvoření sandboxu pro HTML v Javě – krok za krokem](/html/cs/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

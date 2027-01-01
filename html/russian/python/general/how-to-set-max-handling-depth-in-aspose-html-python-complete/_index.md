@@ -260,6 +260,6 @@ Depth limit applied: 3
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Обработка сообщений и сетевое взаимодействие в Aspose.HTML для Java](/html/english/java/message-handling-networking/)
-- [Как добавить обработчик в Aspose.HTML для Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Обработка данных и управление потоками в Aspose.HTML для Java](/html/english/java/data-handling-stream-management/)
+- [Обработка сообщений и сетевое взаимодействие в Aspose.HTML для Java](/html/ru/java/message-handling-networking/)
+- [Как добавить обработчик в Aspose.HTML для Java](/html/ru/java/message-handling-networking/custom-message-handler/)
+- [Обработка данных и управление потоками в Aspose.HTML для Java](/html/ru/java/data-handling-stream-management/)

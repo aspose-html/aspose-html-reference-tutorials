@@ -260,6 +260,6 @@ Sorularınız varsa – karmaşık CSS, font gömme veya bunu bir web servisine 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan örnekler sunar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/tr/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Convert SVG to PDF in .NET with Aspose.HTML](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

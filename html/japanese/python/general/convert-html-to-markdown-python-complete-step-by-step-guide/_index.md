@@ -241,6 +241,6 @@ Aspose.HTML for Python を使えば、**convert html to markdown python** が非
 
 ## 関連チュートリアル
 
-- [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML for .NET で HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown を HTML に変換（Java） - Aspose.HTML で実装](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java で HTML を Markdown に変換](/html/ja/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML for .NET で HTML を Markdown に変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown を HTML に変換（Java） - Aspose.HTML で実装](/html/ja/java/conversion-html-to-other-formats/convert-markdown-to-html/)

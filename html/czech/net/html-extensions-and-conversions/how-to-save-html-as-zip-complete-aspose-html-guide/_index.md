@@ -281,6 +281,6 @@ Neváhejte experimentovat a zanechte komentář, pokud narazíte na potíže. Š
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Uložit HTML jako ZIP – Kompletní C# tutoriál](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Uložit HTML jako ZIP – Kompletní C# tutoriál](/html/cs/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

@@ -261,6 +261,6 @@ Teste, ajuste a lógica de nomenclatura para se adequar ao seu pipeline de ativo
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Save SVG Document in Aspose.HTML for Java](/html/pt/java/saving-html-documents/save-svg-document/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/pt/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convert SVG to PDF in .NET with Aspose.HTML](/html/pt/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

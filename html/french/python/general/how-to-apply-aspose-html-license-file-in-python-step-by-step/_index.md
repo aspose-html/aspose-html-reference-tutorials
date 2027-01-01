@@ -222,6 +222,6 @@ Vous savez maintenant comment **appliquer le fichier de licence Aspose.HTML** en
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Appliquer une licence à compte‑cumulatif en .NET avec Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [Appliquer une licence à compte‑cumulatif en .NET avec Aspose.HTML](/html/fr/net/licensing-and-initialization/apply-metered-license/)
 - [Appliquer une licence à compte‑cumulatif avec Aspose.HTML en .NET](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Utiliser une licence à compte‑cumulatif en .NET avec Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)

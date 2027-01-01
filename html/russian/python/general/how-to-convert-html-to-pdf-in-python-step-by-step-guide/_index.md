@@ -265,6 +265,6 @@ asyncio.run(async_convert())
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Конвертировать HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/english/)
-- [Конвертировать HTML в PDF в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Создать PDF из HTML – Пошаговое руководство C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Конвертировать HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/ru/)
+- [Конвертировать HTML в PDF в .NET с Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Создать PDF из HTML – Пошаговое руководство C#](/html/ru/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

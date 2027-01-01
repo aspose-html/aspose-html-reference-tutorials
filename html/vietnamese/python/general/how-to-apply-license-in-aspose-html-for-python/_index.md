@@ -226,6 +226,6 @@ Chạy script này sẽ:
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Áp dụng giấy phép Metered trong .NET với Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Cách sử dụng Aspose để render HTML sang PNG – Hướng dẫn từng bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Cách chuyển đổi HTML sang PDF với Aspose HTML – Hướng dẫn Async Java](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [Áp dụng giấy phép Metered trong .NET với Aspose.HTML](/html/vi/net/licensing-and-initialization/apply-metered-license/)
+- [Cách sử dụng Aspose để render HTML sang PNG – Hướng dẫn từng bước](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cách chuyển đổi HTML sang PDF với Aspose HTML – Hướng dẫn Async Java](/html/vi/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)

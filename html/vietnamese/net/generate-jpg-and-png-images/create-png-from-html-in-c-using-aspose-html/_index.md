@@ -277,6 +277,6 @@ Hãy thử nghiệm với DPI, màu nền, và render đa trang để phù hợp
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Render HTML dưới dạng PNG trong .NET với Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [Cách Render HTML thành PNG – Hướng dẫn C# đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Tạo PNG từ HTML – Hướng dẫn Render C# toàn diện](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Render HTML dưới dạng PNG trong .NET với Aspose.HTML](/html/vi/net/rendering-html-documents/render-html-as-png/)
+- [Cách Render HTML thành PNG – Hướng dẫn C# đầy đủ](/html/vi/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Tạo PNG từ HTML – Hướng dẫn Render C# toàn diện](/html/vi/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

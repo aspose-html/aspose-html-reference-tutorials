@@ -270,6 +270,6 @@ Nyisd meg az `output.pdf`‑t bármely nézővel, és láthatod a `https://examp
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Titkosított PDF generálása PdfDevice segítségével .NET‑ben az Aspose.HTML használatával](/html/english/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
-- [EPUB konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Titkosított PDF generálása PdfDevice segítségével .NET‑ben az Aspose.HTML használatával](/html/hu/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
+- [EPUB konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/hu/net/html-extensions-and-conversions/convert-epub-to-pdf/)

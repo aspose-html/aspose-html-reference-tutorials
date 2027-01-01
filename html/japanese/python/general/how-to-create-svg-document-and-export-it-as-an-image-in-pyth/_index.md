@@ -198,6 +198,6 @@ Python で **SVGドキュメントを作成** し、**SVGをファイルに保�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを試したりするのに役立ちます。
 
-- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/ja/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Save SVG Document in Aspose.HTML for Java](/html/ja/java/saving-html-documents/save-svg-document/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-svg-to-image/)

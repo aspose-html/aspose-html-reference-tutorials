@@ -243,6 +243,6 @@ Prêt à automatiser votre pipeline graphique ? Essayez de convertir tout un r
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [svg to png java – Convertir SVG en image avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Créer un PNG à partir d'un SVG en Java – Guide complet étape par étape](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
-- [Rendre un document SVG en PNG avec .NET et Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – Convertir SVG en image avec Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Créer un PNG à partir d'un SVG en Java – Guide complet étape par étape](/html/fr/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
+- [Rendre un document SVG en PNG avec .NET et Aspose.HTML](/html/fr/net/rendering-html-documents/render-svg-doc-as-png/)

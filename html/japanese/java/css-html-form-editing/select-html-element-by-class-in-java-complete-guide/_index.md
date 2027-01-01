@@ -293,6 +293,6 @@ Computed color: rgb(34, 34, 34)
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.HTML for JavaでファイルからHTMLドキュメントを読み込む](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for JavaでHTMLドキュメントにCSS（インラインCSS）を追加する方法](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Aspose.HTML for JavaでファイルからHTMLドキュメントを読み込む](/html/ja/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/ja/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for JavaでHTMLドキュメントにCSS（インラインCSS）を追加する方法](/html/ja/java/editing-html-documents/add-inline-css-html-documents/)

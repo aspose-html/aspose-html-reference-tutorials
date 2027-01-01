@@ -216,6 +216,6 @@ Buon coding, e sentiti libero di sperimentare con diversi elementi per padronegg
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑paso per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci alternativi nei tuoi progetti.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/it/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/it/java/editing-html-documents/edit-html-document-tree/)
+- [How to Parse HTML Java – Load, Query & Count Elements](/html/it/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)

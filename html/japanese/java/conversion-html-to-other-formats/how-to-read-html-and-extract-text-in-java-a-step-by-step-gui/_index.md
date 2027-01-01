@@ -297,6 +297,6 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [JavaでXPathを使用する方法 – HTMLを読み取りテキストを抽出する](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-- [JavaでHTMLを解析する方法 – HTML記事からテキストを抽出する](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [JavaでHTMLからテキストを抽出する – 完全ステップバイステップガイド](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
+- [JavaでXPathを使用する方法 – HTMLを読み取りテキストを抽出する](/html/ja/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [JavaでHTMLを解析する方法 – HTML記事からテキストを抽出する](/html/ja/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [JavaでHTMLからテキストを抽出する – 完全ステップバイステップガイド](/html/ja/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)

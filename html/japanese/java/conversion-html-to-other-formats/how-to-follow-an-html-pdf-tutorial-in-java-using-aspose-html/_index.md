@@ -241,5 +241,5 @@ if (pdfFile.exists() && pdfFile.length() > 0) {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [HTML を PDF に変換する Java – Aspose.HTML の環境設定](/html/english/java/configuring-environment/)
-- [HTML を PDF に変換する方法 Java – Aspose.HTML for Java の使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML を PDF に変換する Java – Aspose.HTML の環境設定](/html/ja/java/configuring-environment/)
+- [HTML を PDF に変換する方法 Java – Aspose.HTML for Java の使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)

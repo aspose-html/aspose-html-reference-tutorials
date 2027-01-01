@@ -272,6 +272,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 동작 코드를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 HTML 저장 방법 – 사용자 정의 리소스 핸들러를 이용한 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML을 PNG로 렌더링하는 방법 – 완전 C# 가이드](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [C#에서 HTML 저장 방법 – 사용자 정의 리소스 핸들러를 이용한 완전 가이드](/html/ko/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML을 PNG로 렌더링하는 방법 – 완전 C# 가이드](/html/ko/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/ko/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

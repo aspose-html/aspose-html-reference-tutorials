@@ -305,6 +305,6 @@ Masz więcej pytań o zasoby osadzone lub licencjonowanie? Zostaw komentarz i po
 
 ## Powiązane tutoriale
 
-- [Zastosuj licencję metrowaną w .NET z Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Tworzenie HTML ze stringa w C# – Przewodnik po własnym obsługiwaniu zasobów](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Javy](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Zastosuj licencję metrowaną w .NET z Aspose.HTML](/html/pl/net/licensing-and-initialization/apply-metered-license/)
+- [Tworzenie HTML ze stringa w C# – Przewodnik po własnym obsługiwaniu zasobów](/html/pl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Javy](/html/pl/java/creating-managing-html-documents/load-html-documents-from-file/)

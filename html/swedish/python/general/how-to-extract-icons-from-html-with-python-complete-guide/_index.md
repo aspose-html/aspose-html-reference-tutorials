@@ -242,6 +242,6 @@ Experimentera gärna, och om du stöter på konstigheter, lämna en kommentar ne
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man frågar HTML i Java – Komplett handledning](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Hur man redigerar HTML-dokumentträd i Aspose.HTML för Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Spara HTML-dokument till fil i Aspose.HTML för Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Hur man frågar HTML i Java – Komplett handledning](/html/sv/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Hur man redigerar HTML-dokumentträd i Aspose.HTML för Java](/html/sv/java/editing-html-documents/edit-html-document-tree/)
+- [Spara HTML-dokument till fil i Aspose.HTML för Java](/html/sv/java/saving-html-documents/save-html-to-file/)

@@ -247,6 +247,6 @@ Có đoạn HTML khó xử lý? Để lại bình luận bên dưới, chúng t�
 
 ## Các hướng dẫn liên quan
 
-- [Thêm phần tử vào Body với Aspose.HTML cho Java bằng DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cách chuyển đổi HTML sang JPEG bằng Aspose.HTML cho Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Thêm phần tử vào Body với Aspose.HTML cho Java bằng DOM Mutation Observer](/html/vi/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cách chuyển đổi HTML sang JPEG bằng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

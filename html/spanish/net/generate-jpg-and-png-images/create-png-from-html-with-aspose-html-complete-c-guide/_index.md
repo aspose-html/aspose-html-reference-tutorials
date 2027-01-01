@@ -263,6 +263,6 @@ Ahora que dominas cómo **crear PNG a partir de HTML**, quizá quieras explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo renderizar HTML a PNG con Aspose – Guía completa](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Cómo renderizar HTML como PNG – Guía completa en C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Crear PNG a partir de HTML – Guía completa de renderizado en C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Cómo renderizar HTML a PNG con Aspose – Guía completa](/html/es/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Cómo renderizar HTML como PNG – Guía completa en C#](/html/es/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Crear PNG a partir de HTML – Guía completa de renderizado en C#](/html/es/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

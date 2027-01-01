@@ -318,6 +318,6 @@ Nyugodtan kísérletezzen különböző tárolási stratégiákkal, és ossza me
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan mentse el a HTML-t C#‑ban – Teljes útmutató egyedi erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML létrehozása karakterláncból C#‑ban – Egyedi erőforráskezelő útmutató](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Hogyan zip‑elje a HTML-t C#‑ban – HTML mentése ZIP‑be](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Hogyan mentse el a HTML-t C#‑ban – Teljes útmutató egyedi erőforráskezelő használatával](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML létrehozása karakterláncból C#‑ban – Egyedi erőforráskezelő útmutató](/html/hu/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Hogyan zip‑elje a HTML-t C#‑ban – HTML mentése ZIP‑be](/html/hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

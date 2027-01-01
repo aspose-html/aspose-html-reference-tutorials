@@ -231,6 +231,6 @@ Siéntete libre de experimentar: cambia la ruta del archivo, aumenta el número 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Pool de hilos fijo en Java – Limpieza paralela de HTML con ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [Cómo editar HTML usando Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Pool de hilos fijo en Java – Limpieza paralela de HTML con ExecutorService](/html/es/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Cómo editar HTML usando Aspose.HTML para Java](/html/es/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)

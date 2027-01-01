@@ -229,6 +229,6 @@ public class SandboxExample {
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索项目中的其他实现思路，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.HTML 为 HTML‑to‑PDF Java 配置字体](/html/english/java/configuring-environment/configure-fonts/)
-- [从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML 为 HTML‑to‑PDF Java 配置字体](/html/zh/java/configuring-environment/configure-fonts/)
+- [从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表](/html/zh/java/configuring-environment/set-user-style-sheet/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -304,6 +304,6 @@ Yolları değiştirmekten, farklı öğeler denemekten veya hatta
 
 Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-* [Aspose.HTML for Java’da HTML Belge Ağacını Düzenleme](/html/english/java/editing-html-documents/edit-html-document-tree/)
-* [DOM Mutasyon Gözlemcisi Kullanarak Aspose.HTML for Java’da Gövdeye Eleman Ekleme](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-* [Aspose.HTML for Java’da Dosyadan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+* [Aspose.HTML for Java’da HTML Belge Ağacını Düzenleme](/html/tr/java/editing-html-documents/edit-html-document-tree/)
+* [DOM Mutasyon Gözlemcisi Kullanarak Aspose.HTML for Java’da Gövdeye Eleman Ekleme](/html/tr/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+* [Aspose.HTML for Java’da Dosyadan HTML Belgeleri Yükleme](/html/tr/java/creating-managing-html-documents/load-html-documents-from-file/)

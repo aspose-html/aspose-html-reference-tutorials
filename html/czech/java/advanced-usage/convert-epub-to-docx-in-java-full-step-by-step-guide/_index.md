@@ -213,6 +213,6 @@ Pokud otevřete Word soubor a stisknete `Ctrl+End`, přejdete na úplný konec p
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, abyste mohli zvládnout další funkce API a prozkoumat alternativní přístupy ve svých projektech.
 
-- [Jak převést EPUB do PDF pomocí Javy – s využitím Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Aspose HTML Java – Převod EPUB do XPS tutoriál](/html/english/java/converting-epub-to-xps/)
-- [Převod EPUB na obrázky pomocí Aspose HTML pro Javu](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Jak převést EPUB do PDF pomocí Javy – s využitím Aspose.HTML](/html/cs/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Aspose HTML Java – Převod EPUB do XPS tutoriál](/html/cs/java/converting-epub-to-xps/)
+- [Převod EPUB na obrázky pomocí Aspose HTML pro Javu](/html/cs/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

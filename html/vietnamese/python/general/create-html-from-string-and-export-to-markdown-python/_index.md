@@ -261,6 +261,6 @@ Bạn có thể tự do điều chỉnh mã cho các ngôn ngữ hoặc framewor
 
 Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo HTML từ Chuỗi trong C# – Hướng dẫn Trình xử lý Tài nguyên Tùy chỉnh](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Chuyển đổi HTML sang Markdown trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Tạo HTML từ Chuỗi trong C# – Hướng dẫn Trình xử lý Tài nguyên Tùy chỉnh](/html/vi/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/vi/java/saving-html-documents/convert-html-to-markdown/)
+- [Chuyển đổi HTML sang Markdown trong .NET với Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-html-to-markdown/)

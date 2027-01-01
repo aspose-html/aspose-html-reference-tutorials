@@ -249,6 +249,6 @@ Kod parçacığını istediğiniz gibi uyarlamaktan, deneyiminizi yorumlarda pay
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.HTML Python'da lisans nasıl yüklenir – Tam Adım‑Adım Kılavuz](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [Aspose Lisansı Nasıl Ayarlanır – Tam Python Kılavuzu](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [Python'da Aspose HTML Lisanslamasını Yapılandırma – Tam Kılavuz](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [Aspose.HTML Python'da lisans nasıl yüklenir – Tam Adım‑Adım Kılavuz](/html/tr/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Aspose Lisansı Nasıl Ayarlanır – Tam Python Kılavuzu](/html/tr/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [Python'da Aspose HTML Lisanslamasını Yapılandırma – Tam Kılavuz](/html/tr/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

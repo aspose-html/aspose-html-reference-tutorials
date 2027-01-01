@@ -246,6 +246,6 @@ test_conversion()
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Конвертировать HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Конвертировать HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Конвертировать HTML в Markdown — Полное руководство по C#](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- [Конвертировать HTML в Markdown в Aspose.HTML для Java](/html/ru/java/saving-html-documents/convert-html-to-markdown/)
+- [Конвертировать HTML в Markdown в .NET с Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Конвертировать HTML в Markdown — Полное руководство по C#](/html/ru/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)

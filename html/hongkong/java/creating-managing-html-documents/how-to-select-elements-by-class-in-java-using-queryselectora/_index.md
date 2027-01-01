@@ -236,6 +236,6 @@ A: 取得每個 `Element` 後，可呼叫 `link.attr("href", "newUrl")` 變更�
 
 以下教學與本指南所示技巧緊密相關，提供完整的程式碼範例與逐步說明，協助您精通更多 API 功能並在專案中嘗試不同實作方式。
 
-- [如何在 Java 中查詢 HTML – 選取元素、依屬性篩選並取得文字](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [遍歷 NodeList Java – 讀取 HTML 並取得 Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [如何在 Java 中查詢 HTML – 選取元素、依屬性篩選並取得文字](/html/zh-hant/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [遍歷 NodeList Java – 讀取 HTML 並取得 Image src](/html/zh-hant/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/zh-hant/java/creating-managing-html-documents/load-html-documents-from-file/)

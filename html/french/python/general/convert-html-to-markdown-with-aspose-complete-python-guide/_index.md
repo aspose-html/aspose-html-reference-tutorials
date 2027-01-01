@@ -311,6 +311,6 @@ Des questions sur le **convertisseur aspose html** ou envie de partager un cas d
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Convertir du HTML en Markdown en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown vers HTML Java - Convertir avec Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Convertir du HTML en Markdown avec Aspose.HTML pour Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
+- [Convertir du HTML en Markdown en .NET avec Aspose.HTML](/html/fr/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown vers HTML Java - Convertir avec Aspose.HTML](/html/fr/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convertir du HTML en Markdown avec Aspose.HTML pour Java](/html/fr/java/saving-html-documents/convert-html-to-markdown/)

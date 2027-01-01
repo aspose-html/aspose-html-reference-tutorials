@@ -212,6 +212,6 @@ Máte otázky ohledně ladění výkonu nebo přidání vodoznaků? Zanechte kom
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/cs/java/configuring-environment/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/cs/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/cs/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

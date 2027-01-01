@@ -289,6 +289,6 @@ Si encuentras algún problema o tienes ideas para extensiones, deja un comentari
 
 ## Tutoriales relacionados
 
-- [Cómo usar Aspose para renderizar HTML a PNG – Guía Paso‑a‑Paso](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cómo usar Aspose para renderizar HTML a PNG – Guía Paso‑a‑Paso](/html/es/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cómo convertir HTML a JPEG usando Aspose.HTML para Java](/html/english/java/conversion-html-to-various-image-forms/convert-html-to-jpeg/)
-- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)

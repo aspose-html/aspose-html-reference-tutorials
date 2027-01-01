@@ -233,6 +233,6 @@ Document title: Sample Big Page
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอน‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณเอง
 
-- [วิธีบันทึก HTML ใน C# – คู่มือครบถ้วนโดยใช้ตัวจัดการทรัพยากรแบบกำหนดเอง](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [วิธีเพิ่มตัวจัดการกับ Aspose.HTML สำหรับ Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [การจัดการข้อมูลและสตรีมใน Aspose.HTML สำหรับ Java](/html/english/java/data-handling-stream-management/)
+- [วิธีบันทึก HTML ใน C# – คู่มือครบถ้วนโดยใช้ตัวจัดการทรัพยากรแบบกำหนดเอง](/html/th/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [วิธีเพิ่มตัวจัดการกับ Aspose.HTML สำหรับ Java](/html/th/java/message-handling-networking/custom-message-handler/)
+- [การจัดการข้อมูลและสตรีมใน Aspose.HTML สำหรับ Java](/html/th/java/data-handling-stream-management/)

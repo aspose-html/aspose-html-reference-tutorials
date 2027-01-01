@@ -226,6 +226,6 @@ Jetzt, da Sie **HTML in PDF** mit benutzerdefinierten Schriftarteinstellungen ko
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML in PDF konvertieren in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML‑Dokument mit formatiertem Text erstellen und nach PDF exportieren – Vollständige Anleitung](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [SVG in PDF konvertieren in .NET mit Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [HTML in PDF konvertieren in .NET mit Aspose.HTML](/html/de/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML‑Dokument mit formatiertem Text erstellen und nach PDF exportieren – Vollständige Anleitung](/html/de/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [SVG in PDF konvertieren in .NET mit Aspose.HTML](/html/de/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

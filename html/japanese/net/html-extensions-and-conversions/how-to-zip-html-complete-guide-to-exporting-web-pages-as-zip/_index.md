@@ -264,6 +264,6 @@ Aspose.HTML を使用した **HTML の zip 方法** を、メモリストリー�
 
 ## 関連チュートリアル
 
-- [C# で HTML を Zip する方法 – HTML を Zip に保存](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML を ZIP として保存 – 完全 C# チュートリアル](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [C# で HTML を ZIP に保存 – 完全インメモリ例](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [C# で HTML を Zip する方法 – HTML を Zip に保存](/html/ja/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML を ZIP として保存 – 完全 C# チュートリアル](/html/ja/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [C# で HTML を ZIP に保存 – 完全インメモリ例](/html/ja/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

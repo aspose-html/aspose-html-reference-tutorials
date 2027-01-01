@@ -214,6 +214,6 @@ All conversions completed successfully.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/el/java/configuring-environment/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/el/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/el/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

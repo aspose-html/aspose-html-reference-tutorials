@@ -277,6 +277,6 @@ response = requests.get(url, headers=headers, timeout=10)
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 작동 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 HTML 저장 방법 – 커스텀 리소스 핸들러를 이용한 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Aspose.HTML for Java를 사용한 HTML 편집 방법](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Java에서 HTML을 PDF로 변환 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [C#에서 HTML 저장 방법 – 커스텀 리소스 핸들러를 이용한 완전 가이드](/html/ko/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Aspose.HTML for Java를 사용한 HTML 편집 방법](/html/ko/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Java에서 HTML을 PDF로 변환 – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)

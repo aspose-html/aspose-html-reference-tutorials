@@ -264,6 +264,6 @@ public class TemplateRunner {
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎延伸技巧。每個資源都提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [在 Aspose.HTML for Java 中儲存 HTML 文件](/html/english/java/saving-html-documents/save-html-document/)
-- [在 Aspose.HTML for Java 中的資料處理與串流管理](/html/english/java/data-handling-stream-management/)
+- [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/zh-hant/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [在 Aspose.HTML for Java 中儲存 HTML 文件](/html/zh-hant/java/saving-html-documents/save-html-document/)
+- [在 Aspose.HTML for Java 中的資料處理與串流管理](/html/zh-hant/java/data-handling-stream-management/)

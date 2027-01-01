@@ -222,6 +222,6 @@ Happy coding, en laat gerust een reactie achter als je ergens tegenaan loopt!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/nl/java/configuring-environment/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/nl/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

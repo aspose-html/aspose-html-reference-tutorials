@@ -198,6 +198,6 @@ PNG 提供无损质量，适合截图、徽标或任何需要清晰边缘的图�
 
 以下教程涵盖了与本指南紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中使用的替代实现方式。每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [HTML to PNG Java - 使用 Aspose.HTML 将 HTML 转换为 PNG](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [HTML to Image Java – 使用 Aspose.HTML 将 HTML 转换为 TIFF](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [在 Java 中使用 Aspose.HTML 消息处理程序将 HTML 转换为 PNG](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML to PNG Java - 使用 Aspose.HTML 将 HTML 转换为 PNG](/html/zh/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [HTML to Image Java – 使用 Aspose.HTML 将 HTML 转换为 TIFF](/html/zh/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [在 Java 中使用 Aspose.HTML 消息处理程序将 HTML 转换为 PNG](/html/zh/java/configuring-environment/use-message-handlers/)

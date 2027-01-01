@@ -291,6 +291,6 @@ mvn compile exec:java -Dexec.mainClass="com.example.pdfconverter.HtmlToPdfConver
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как конвертировать HTML в PDF в Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Создать PDF из HTML в Java – полное пошаговое руководство](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [урок html to pdf: конвертировать HTML в PDF в Java одной строкой](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+- [Как конвертировать HTML в PDF в Java – используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Создать PDF из HTML в Java – полное пошаговое руководство](/html/ru/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [урок html to pdf: конвертировать HTML в PDF в Java одной строкой](/html/ru/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)

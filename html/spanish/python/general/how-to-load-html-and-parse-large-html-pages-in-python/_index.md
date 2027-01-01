@@ -236,6 +236,6 @@ Experimenta con estas variaciones para adaptar la solución a tu carga de trabaj
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo configurar el manejo de recursos HTML en Python y cargar un documento HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Cargar archivo HTML Python – Establecer profundidad máxima y analizar archivos grandes](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [Cómo limitar recursos en Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [Cómo configurar el manejo de recursos HTML en Python y cargar un documento HTML](/html/es/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Cargar archivo HTML Python – Establecer profundidad máxima y analizar archivos grandes](/html/es/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [Cómo limitar recursos en Aspose.HTML Python](/html/es/python/general/how-to-limit-resources-in-aspose-html-python/)

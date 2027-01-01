@@ -150,6 +150,6 @@ save_opts.resource_handling_options = resource_opts
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [บันทึกเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-document/)
-- [บันทึกเอกสาร HTML ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [วิธีแก้ไขโครงสร้างต้นไม้ของเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [บันทึกเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/saving-html-documents/save-html-document/)
+- [บันทึกเอกสาร HTML ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/th/java/saving-html-documents/save-html-to-file/)
+- [วิธีแก้ไขโครงสร้างต้นไม้ของเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/editing-html-documents/edit-html-document-tree/)

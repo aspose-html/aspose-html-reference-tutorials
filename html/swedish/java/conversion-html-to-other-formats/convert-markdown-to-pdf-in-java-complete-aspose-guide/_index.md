@@ -214,6 +214,6 @@ Nedan är det kompletta, självständiga Java‑programmet som du kan kopiera oc
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Markdown till HTML Java – Konvertera med Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Hur man konverterar HTML till PDF Java – med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hur man konverterar HTML till MHTML med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Markdown till HTML Java – Konvertera med Aspose.HTML](/html/sv/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Hur man konverterar HTML till PDF Java – med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hur man konverterar HTML till MHTML med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

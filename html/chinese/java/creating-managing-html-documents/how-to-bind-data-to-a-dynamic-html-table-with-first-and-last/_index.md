@@ -307,6 +307,6 @@ if (items.length === 0) {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。
 
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/zh/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/zh/java/editing-html-documents/edit-html-document-tree/)
+- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/zh/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

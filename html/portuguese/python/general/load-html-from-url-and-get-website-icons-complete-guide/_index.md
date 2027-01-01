@@ -197,6 +197,6 @@ Tem dúvidas sobre casos de borda ou quer compartilhar um ajuste inteligente? De
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/pt/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/pt/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/pt/java/creating-managing-html-documents/handle-document-load-events/)

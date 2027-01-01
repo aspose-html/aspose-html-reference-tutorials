@@ -262,6 +262,6 @@ Nyugodtan kísérletezz, törj el dolgokat, majd térj vissza ehhez az útmutat�
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan konvertáljunk HTML-t JPEG-re az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Oldalmargók beállítása az Aspose.HTML‑el](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Hogyan konvertáljunk HTML-t JPEG-re az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Oldalmargók beállítása az Aspose.HTML‑el](/html/hu/java/advanced-usage/css-extensions-adding-title-page-number/)

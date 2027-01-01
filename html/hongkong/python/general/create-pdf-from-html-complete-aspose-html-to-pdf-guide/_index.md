@@ -264,6 +264,6 @@ python full_example.py
 
 以下教學與本指南的技巧密切相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [如何將 HTML 轉換為 PDF（Java） – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [使用 Aspose.HTML for Java 從 HTML 建立 PDF – 沙盒環境](/html/english/java/configuring-environment/implement-sandboxing/)
-- [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [如何將 HTML 轉換為 PDF（Java） – 使用 Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [使用 Aspose.HTML for Java 從 HTML 建立 PDF – 沙盒環境](/html/zh-hant/java/configuring-environment/implement-sandboxing/)
+- [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/zh-hant/java/configuring-environment/set-user-style-sheet/)

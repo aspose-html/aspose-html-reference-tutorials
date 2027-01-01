@@ -223,6 +223,6 @@ print(f"Memory after save: {process.memory_info().rss / 1024**2:.2f} MB")
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करती हैं।
 
-- [HTML दस्तावेज़ लोड करना Java – XPath & CSS के साथ पूर्ण गाइड](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [URL के माध्यम से HTML लोड करना .NET में Aspose.HTML के साथ](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Aspose HTML में JavaScript कैसे सक्षम करें – HTML लोड करें और टेक्स्ट प्राप्त करें](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [HTML दस्तावेज़ लोड करना Java – XPath & CSS के साथ पूर्ण गाइड](/html/hi/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [URL के माध्यम से HTML लोड करना .NET में Aspose.HTML के साथ](/html/hi/net/html-document-manipulation/load-html-using-url/)
+- [Aspose HTML में JavaScript कैसे सक्षम करें – HTML लोड करें और टेक्स्ट प्राप्त करें](/html/hi/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

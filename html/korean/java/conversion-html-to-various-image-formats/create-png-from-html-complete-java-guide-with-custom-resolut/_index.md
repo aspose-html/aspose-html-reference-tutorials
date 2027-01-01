@@ -240,6 +240,6 @@ Java 로 **HTML에서 PNG를 만들**는 데 필요한 모든 과정을 살펴�
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방법을 탐색하는 데 도움이 됩니다.
 
-- [HTML to PNG Java - Aspose.HTML 로 HTML을 PNG 로 변환](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Aspose.HTML Message Handlers 로 Java 에서 HTML을 PNG 로 변환](/html/english/java/configuring-environment/use-message-handlers/)
-- [svg to png java – Aspose.HTML for Java 로 SVG 를 이미지로 변환](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [HTML to PNG Java - Aspose.HTML 로 HTML을 PNG 로 변환](/html/ko/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Aspose.HTML Message Handlers 로 Java 에서 HTML을 PNG 로 변환](/html/ko/java/configuring-environment/use-message-handlers/)
+- [svg to png java – Aspose.HTML for Java 로 SVG 를 이미지로 변환](/html/ko/java/conversion-html-to-other-formats/convert-svg-to-image/)

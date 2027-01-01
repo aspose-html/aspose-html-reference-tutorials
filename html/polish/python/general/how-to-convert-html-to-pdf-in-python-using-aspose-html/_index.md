@@ -211,6 +211,6 @@ Następnie zapoznaj się z powiązanymi tematami, takimi jak **converting HTML d
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwersja HTML do PDF z Aspose.HTML – Pełny przewodnik manipulacji](/html/english/)
-- [Jak konwertować HTML do PDF w Javie – użycie Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Konwersja HTML do PDF w .NET z Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Konwersja HTML do PDF z Aspose.HTML – Pełny przewodnik manipulacji](/html/pl/)
+- [Jak konwertować HTML do PDF w Javie – użycie Aspose.HTML dla Javy](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Konwersja HTML do PDF w .NET z Aspose.HTML](/html/pl/net/html-extensions-and-conversions/convert-html-to-pdf/)

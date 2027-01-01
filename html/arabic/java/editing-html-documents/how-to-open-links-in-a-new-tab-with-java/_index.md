@@ -217,6 +217,6 @@ public class LinkUpdater {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام CSS في Java – تحميل HTML، عد الروابط وتقييم XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
-- [كيفية تحليل HTML في Java – استخراج النص من مقالات HTML](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [إنشاء عنصر HTML جديد باستخدام Java – دليل Aspose.HTML الكامل](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [كيفية استخدام CSS في Java – تحميل HTML، عد الروابط وتقييم XPath](/html/ar/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
+- [كيفية تحليل HTML في Java – استخراج النص من مقالات HTML](/html/ar/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [إنشاء عنصر HTML جديد باستخدام Java – دليل Aspose.HTML الكامل](/html/ar/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

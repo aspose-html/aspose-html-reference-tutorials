@@ -191,6 +191,6 @@ Buona programmazione!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare HTML e aggiungere un elemento di stile CSS – Guida passo‑passo](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
-- [Come aggiungere CSS – CSS inline ai documenti HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Come aggiungere child in Java DOM – Guida completa Aspose.HTML](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [Come creare HTML e aggiungere un elemento di stile CSS – Guida passo‑passo](/html/it/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
+- [Come aggiungere CSS – CSS inline ai documenti HTML in Aspose.HTML per Java](/html/it/java/editing-html-documents/add-inline-css-html-documents/)
+- [Come aggiungere child in Java DOM – Guida completa Aspose.HTML](/html/it/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)

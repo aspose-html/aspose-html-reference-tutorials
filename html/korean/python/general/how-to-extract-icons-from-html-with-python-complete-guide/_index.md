@@ -241,6 +241,6 @@ Python을 사용해 정적 HTML 어디에서든 **아이콘을 추출하는 방�
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하며, 다양한 구현 방법을 탐구할 수 있도록 도와줍니다.
 
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [How to Query HTML in Java – Complete Tutorial](/html/ko/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/ko/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/ko/java/saving-html-documents/save-html-to-file/)

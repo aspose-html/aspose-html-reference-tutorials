@@ -211,6 +211,6 @@ for filename in os.listdir(input_dir):
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы реализации в ваших проектах.
 
-- [Как задать смещение при конвертации HTML в Markdown на Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-- [Конвертация markdown в html – руководство для Java с выводом PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-- [Markdown в HTML на Java — конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Как задать смещение при конвертации HTML в Markdown на Java](/html/ru/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
+- [Конвертация markdown в html – руководство для Java с выводом PDF](/html/ru/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Markdown в HTML на Java — конвертация с Aspose.HTML](/html/ru/java/conversion-html-to-other-formats/convert-markdown-to-html/)

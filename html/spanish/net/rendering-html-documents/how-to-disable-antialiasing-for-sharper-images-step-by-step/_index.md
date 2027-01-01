@@ -218,6 +218,6 @@ Si encontraste útil esta guía, dale un pulgar arriba, compártela con un compa
 
 ## Tutoriales relacionados
 
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML5 and Canvas Rendering with Aspose.HTML for Java](/html/english/java/html5-canvas-rendering/)
-- [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/es/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML5 and Canvas Rendering with Aspose.HTML for Java](/html/es/java/html5-canvas-rendering/)
+- [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/es/java/html5-canvas-rendering/html5-canvas/)

@@ -256,6 +256,6 @@ Hai altre domande sulla **licenza Aspose.HTML** o hai bisogno di aiuto per l'int
 
 ## Cosa dovresti imparare dopo?
 
-- [Applica licenza a consumo in .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑a‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Applica licenza a consumo in .NET con Aspose.HTML](/html/it/net/licensing-and-initialization/apply-metered-license/)
+- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑a‑passo](/html/it/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Tutorial e esempio completo di Aspose.HTML per .NET](/html/indonesian/net/)

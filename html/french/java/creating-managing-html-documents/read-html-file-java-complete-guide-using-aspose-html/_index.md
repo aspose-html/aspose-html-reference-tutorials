@@ -278,6 +278,6 @@ Des questions ou envie de partager un cas d'utilisation intéressant ? Laissez u
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Charger des documents HTML depuis un fichier dans Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Comment interroger le HTML en Java – Tutoriel complet](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Chargement avancé de fichiers pour les documents HTML dans Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Charger des documents HTML depuis un fichier dans Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Comment interroger le HTML en Java – Tutoriel complet](/html/fr/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Chargement avancé de fichiers pour les documents HTML dans Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

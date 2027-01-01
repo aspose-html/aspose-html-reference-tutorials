@@ -238,6 +238,6 @@ Image size: (800, 600) (pixels), mode: RGB
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل SVG إلى PNG في بايثون – دليل التصدير عالي الدقة](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
-- [تحويل SVG إلى PNG في بايثون – دليل خطوة بخطوة كامل](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
-- [تحويل SVG إلى PNG في بايثون باستخدام Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [تحويل SVG إلى PNG في بايثون – دليل التصدير عالي الدقة](/html/ar/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
+- [تحويل SVG إلى PNG في بايثون – دليل خطوة بخطوة كامل](/html/ar/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
+- [تحويل SVG إلى PNG في بايثون باستخدام Aspose.HTML](/html/ar/python/general/convert-svg-to-png-in-python-using-aspose-html/)

@@ -239,6 +239,6 @@ Następnie, eksploruj powiązane tematy, takie jak **parsowanie dynamicznej tre�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapytać HTML w Javie – wybierać elementy, filtrować po atrybucie i pobierać tekst](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [Iteracja NodeList w Javie – odczyt HTML i pobieranie src obrazu](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Javy](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Jak zapytać HTML w Javie – wybierać elementy, filtrować po atrybucie i pobierać tekst](/html/pl/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [Iteracja NodeList w Javie – odczyt HTML i pobieranie src obrazu](/html/pl/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Javy](/html/pl/java/creating-managing-html-documents/load-html-documents-from-file/)

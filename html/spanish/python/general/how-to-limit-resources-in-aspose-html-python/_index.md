@@ -202,6 +202,6 @@ En este tutorial cubrimos **cómo limitar recursos** al usar Aspose.HTML para Py
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer tiempo de espera – Gestionar el tiempo de espera de red en Aspose.HTML para Java](/html/english/java/message-handling-networking/network-timeout/)
-- [Cómo establecer tiempo de espera en el servicio de tiempo de ejecución de Aspose.HTML para Java](/html/english/java/configuring-environment/configure-runtime-service/)
-- [Cómo establecer juego de caracteres en Aspose.HTML para Java](/html/english/java/configuring-environment/set-character-set/)
+- [Cómo establecer tiempo de espera – Gestionar el tiempo de espera de red en Aspose.HTML para Java](/html/es/java/message-handling-networking/network-timeout/)
+- [Cómo establecer tiempo de espera en el servicio de tiempo de ejecución de Aspose.HTML para Java](/html/es/java/configuring-environment/configure-runtime-service/)
+- [Cómo establecer juego de caracteres en Aspose.HTML para Java](/html/es/java/configuring-environment/set-character-set/)

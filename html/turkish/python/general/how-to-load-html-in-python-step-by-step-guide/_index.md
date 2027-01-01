@@ -221,6 +221,6 @@ Kodlamanın tadını çıkarın! Bir sorunla karşılaşırsanız veya paylaşac
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Dosyadan HTML Belgelerini Yükleme – Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Java’da HTML Sorgulama – Tam Kılavuz](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Java için Aspose.HTML Kullanarak HTML Düzenleme](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Dosyadan HTML Belgelerini Yükleme – Aspose.HTML for Java](/html/tr/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Java’da HTML Sorgulama – Tam Kılavuz](/html/tr/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Java için Aspose.HTML Kullanarak HTML Düzenleme](/html/tr/java/editing-html-documents/advanced-html-document-tree-editing/)

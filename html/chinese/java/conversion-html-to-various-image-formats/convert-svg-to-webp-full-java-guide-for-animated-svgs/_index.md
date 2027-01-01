@@ -235,6 +235,6 @@ Conversion complete! WebP saved to YOUR_DIRECTORY/animation.webp
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在项目中进一步扩展技术栈。每篇资源都提供完整可运行的代码示例以及逐步解释，助你掌握更多 API 功能并探索替代实现方案。
 
-- [Convert html to webp – Complete Java Guide with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Convert html to webp – Complete Java Guide with Aspose.HTML](/html/zh/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/zh/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [How to Convert SVG to XPS with Aspose.HTML for Java](/html/zh/java/conversion-html-to-other-formats/convert-svg-to-xps/)

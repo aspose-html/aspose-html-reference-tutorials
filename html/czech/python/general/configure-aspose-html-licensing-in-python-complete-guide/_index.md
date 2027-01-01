@@ -259,6 +259,6 @@ Máte další otázky ohledně **licencování Aspose.HTML** nebo potřebujete p
 
 ## Co byste se měli naučit dál?
 
-- [Použít měřenou licenci v .NET s Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Jak použít Aspose k renderování HTML do PNG – krok za krokem](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Použít měřenou licenci v .NET s Aspose.HTML](/html/cs/net/licensing-and-initialization/apply-metered-license/)
+- [Jak použít Aspose k renderování HTML do PNG – krok za krokem](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Kompletní tutoriál a příklady Aspose.HTML pro .NET](/html/indonesian/net/)

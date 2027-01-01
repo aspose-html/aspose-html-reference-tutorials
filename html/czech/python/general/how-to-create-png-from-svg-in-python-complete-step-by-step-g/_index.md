@@ -238,6 +238,6 @@ Jste připraveni automatizovat svůj grafický pipeline? Zkuste dnes převést c
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [svg to png java – Převod SVG na obrázek pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Vytvořit PNG ze SVG v Java – Kompletní průvodce krok za krokem](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
-- [Renderovat SVG dokument jako PNG v .NET s Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [svg to png java – Převod SVG na obrázek pomocí Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Vytvořit PNG ze SVG v Java – Kompletní průvodce krok za krokem](/html/cs/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
+- [Renderovat SVG dokument jako PNG v .NET s Aspose.HTML](/html/cs/net/rendering-html-documents/render-svg-doc-as-png/)

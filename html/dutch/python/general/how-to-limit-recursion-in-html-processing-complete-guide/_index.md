@@ -248,5 +248,5 @@ Heb je meer vragen over recursielimieten, resource handling, of alternatieve bib
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [How to Zip HTML in C# – Save HTML to Zip](/html/nl/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/nl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

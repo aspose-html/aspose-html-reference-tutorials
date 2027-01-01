@@ -263,6 +263,6 @@ Cobalah, sesuaikan logika penamaan agar cocok dengan pipeline aset Anda, dan sak
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Simpan Dokumen SVG di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg ke png java – Konversi SVG ke Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Konversi SVG ke PDF di .NET dengan Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Simpan Dokumen SVG di Aspose.HTML untuk Java](/html/id/java/saving-html-documents/save-svg-document/)
+- [svg ke png java – Konversi SVG ke Gambar dengan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Konversi SVG ke PDF di .NET dengan Aspose.HTML](/html/id/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

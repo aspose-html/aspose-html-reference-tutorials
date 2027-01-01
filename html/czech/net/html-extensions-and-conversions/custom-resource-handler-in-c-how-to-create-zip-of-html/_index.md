@@ -296,6 +296,6 @@ Právě jsme probrali vše, co potřebujete k **custom resource handler** řeše
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, abyste si osvojili další funkce API a prozkoumali alternativní implementační přístupy ve svých projektech.
 
-- [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Vytvořit HTML ze stringu v C# – Průvodce vlastním manipulátorem zdrojů](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Vytvořit HTML ze stringu v C# – Průvodce vlastním manipulátorem zdrojů](/html/cs/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

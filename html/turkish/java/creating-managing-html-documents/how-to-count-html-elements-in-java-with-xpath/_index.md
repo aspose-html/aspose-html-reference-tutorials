@@ -202,6 +202,6 @@ Farklı XPath ifadeleri ve belge yapılarıyla denemeler yapmaktan çekinmeyin�
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [HTML Java'yi Ayrıştırma – Yükleme, Sorgulama ve Öğeleri Sayma](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Java'da HTML sorgulama – Öğeleri seçme, öznitelikle filtreleme ve metin alma](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [HTML Belgesi Java'yı Yükleme – XPath & CSS ile Tam Kılavuz](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [HTML Java'yi Ayrıştırma – Yükleme, Sorgulama ve Öğeleri Sayma](/html/tr/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Java'da HTML sorgulama – Öğeleri seçme, öznitelikle filtreleme ve metin alma](/html/tr/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [HTML Belgesi Java'yı Yükleme – XPath & CSS ile Tam Kılavuz](/html/tr/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)

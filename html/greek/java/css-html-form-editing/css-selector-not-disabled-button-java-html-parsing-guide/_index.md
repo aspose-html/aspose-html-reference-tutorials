@@ -179,6 +179,6 @@ NodeList visibleSpecialLinks = specialLinks.querySelectorAll("a:not([hidden])");
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Προσθέσετε CSS – Ενσωματωμένο CSS σε Έγγραφα HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Πώς να Επεξεργαστείτε CSS - Προηγμένη Εξωτερική Επεξεργασία CSS με Aspose.HTML για Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Δημιουργία εγγράφου html java με εσωτερικό CSS χρησιμοποιώντας Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Πώς να Προσθέσετε CSS – Ενσωματωμένο CSS σε Έγγραφα HTML στο Aspose.HTML για Java](/html/el/java/editing-html-documents/add-inline-css-html-documents/)
+- [Πώς να Επεξεργαστείτε CSS - Προηγμένη Εξωτερική Επεξεργασία CSS με Aspose.HTML για Java](/html/el/java/editing-html-documents/advanced-external-css-editing/)
+- [Δημιουργία εγγράφου html java με εσωτερικό CSS χρησιμοποιώντας Aspose.HTML](/html/el/java/editing-html-documents/implement-internal-css-html-documents/)

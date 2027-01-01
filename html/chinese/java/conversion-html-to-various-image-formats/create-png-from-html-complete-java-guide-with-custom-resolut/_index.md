@@ -238,6 +238,6 @@ conversionOptions.setBackgroundColor(java.awt.Color.TRANSPARENT);
 
 以下教程与本指南紧密相关，进一步深化所演示的技术。每篇资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [HTML to PNG Java - 使用 Aspose.HTML 将 HTML 转换为 PNG](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [使用 Aspose.HTML 消息处理器在 Java 中转换 HTML 为 PNG](/html/english/java/configuring-environment/use-message-handlers/)
-- [svg to png java – 使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [HTML to PNG Java - 使用 Aspose.HTML 将 HTML 转换为 PNG](/html/zh/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [使用 Aspose.HTML 消息处理器在 Java 中转换 HTML 为 PNG](/html/zh/java/configuring-environment/use-message-handlers/)
+- [svg to png java – 使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/zh/java/conversion-html-to-other-formats/convert-svg-to-image/)

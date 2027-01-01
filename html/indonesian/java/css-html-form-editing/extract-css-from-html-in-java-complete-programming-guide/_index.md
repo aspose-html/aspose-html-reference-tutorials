@@ -204,6 +204,6 @@ Got questions or a tricky HTML snippet you can’t crack? Drop a comment below, 
 
 ## Tutorial Terkait
 
-- [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cara Mengedit CSS - Pengeditan CSS Eksternal Lanjutan dengan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/id/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cara Mengedit CSS - Pengeditan CSS Eksternal Lanjutan dengan Aspose.HTML untuk Java](/html/id/java/editing-html-documents/advanced-external-css-editing/)

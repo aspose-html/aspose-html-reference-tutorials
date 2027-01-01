@@ -190,5 +190,5 @@ Ekstensi ini dibangun di atas konsep yang sama yang ditunjukkan di sini dan memu
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/id/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/id/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)

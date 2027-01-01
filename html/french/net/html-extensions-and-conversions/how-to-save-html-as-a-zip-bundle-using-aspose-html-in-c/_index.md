@@ -221,6 +221,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment zipper du HTML en C# – Enregistrer le HTML en Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Enregistrer du HTML en ZIP – Tutoriel complet C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Enregistrer du HTML en ZIP en C# – Exemple complet en mémoire](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Comment zipper du HTML en C# – Enregistrer le HTML en Zip](/html/fr/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Enregistrer du HTML en ZIP – Tutoriel complet C#](/html/fr/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Enregistrer du HTML en ZIP en C# – Exemple complet en mémoire](/html/fr/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

@@ -269,6 +269,6 @@ Setelah menjalankan program, buka `render.png`. Anda akan melihat halaman asli d
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Cara Merender HTML sebagai PNG – Panduan Lengkap C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Cara Merender HTML sebagai PNG – Panduan Lengkap C#](/html/id/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/id/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

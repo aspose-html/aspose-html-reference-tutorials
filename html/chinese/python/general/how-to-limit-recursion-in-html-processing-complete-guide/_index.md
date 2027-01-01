@@ -244,5 +244,5 @@ if __name__ == "__main__":
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供完整可运行的代码示例和逐步解释。
 
-- [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [How to Zip HTML in C# – Save HTML to Zip](/html/zh/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [How to Render HTML as PNG – Complete C# Guide](/html/zh/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

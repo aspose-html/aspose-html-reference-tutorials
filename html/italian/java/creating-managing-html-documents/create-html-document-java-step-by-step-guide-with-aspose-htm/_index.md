@@ -240,6 +240,6 @@ Hai un'idea particolare da condividere? Forse devi generare tabelle o incorporar
 
 ## Tutorial correlati
 
-- [Salva documento HTML su file in Aspose.HTML per Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Salva documento HTML in Aspose.HTML per Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Come modificare l'albero del documento HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Salva documento HTML su file in Aspose.HTML per Java](/html/it/java/saving-html-documents/save-html-to-file/)
+- [Salva documento HTML in Aspose.HTML per Java](/html/it/java/saving-html-documents/save-html-document/)
+- [Come modificare l'albero del documento HTML in Aspose.HTML per Java](/html/it/java/editing-html-documents/edit-html-document-tree/)

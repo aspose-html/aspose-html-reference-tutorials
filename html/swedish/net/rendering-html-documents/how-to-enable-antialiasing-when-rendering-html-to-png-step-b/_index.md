@@ -280,6 +280,6 @@ Om du stöter på problem eller har idéer för utökningar, lämna gärna en ko
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/sv/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/sv/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/sv/java/converting-html-to-various-image-formats/convert-html-to-png/)

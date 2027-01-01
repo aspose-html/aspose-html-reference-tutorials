@@ -190,6 +190,6 @@ Viel Spaß beim Coden, und mögen Ihre PDFs frei von Wasserzeichen bleiben!
 
 ## Verwandte Tutorials
 
-- [Metered-Lizenz in .NET mit Aspose.HTML anwenden](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Wie man Aspose verwendet, um HTML nach PNG zu rendern – Schritt‑für‑Schritt‑Anleitung](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Wie man Timeout in Aspose.HTML für Java Runtime Service festlegt](/html/english/java/configuring-environment/configure-runtime-service/)
+- [Metered-Lizenz in .NET mit Aspose.HTML anwenden](/html/de/net/licensing-and-initialization/apply-metered-license/)
+- [Wie man Aspose verwendet, um HTML nach PNG zu rendern – Schritt‑für‑Schritt‑Anleitung](/html/de/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Wie man Timeout in Aspose.HTML für Java Runtime Service festlegt](/html/de/java/configuring-environment/configure-runtime-service/)

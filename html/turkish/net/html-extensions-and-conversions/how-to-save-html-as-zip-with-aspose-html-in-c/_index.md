@@ -217,6 +217,6 @@ Bu varyasyonları projenizin gereksinimlerine göre deneyin.
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Save HTML in C# – Custom Resource Handlers & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [How to Zip HTML in C# – Complete Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)
+- [How to Save HTML in C# – Custom Resource Handlers & ZIP](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/tr/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [How to Zip HTML in C# – Complete Step‑by‑Step Guide](/html/tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)

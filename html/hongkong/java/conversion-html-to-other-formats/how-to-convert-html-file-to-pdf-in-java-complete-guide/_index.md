@@ -233,6 +233,6 @@ Converter.convert(sourceHtml, device);
 
 以下教學與本指南所示技巧緊密相關，能幫助您進一步掌握 API 功能並探索其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您在專案中靈活運用。
 
-- [將 HTML 轉換為 PDF（Java） – 在 Aspose.HTML 中設定環境](/html/english/java/configuring-environment/)
-- [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [設定 PDF 頁面大小 – 在 Java 中將 HTML 轉換為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [將 HTML 轉換為 PDF（Java） – 在 Aspose.HTML 中設定環境](/html/zh-hant/java/configuring-environment/)
+- [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/zh-hant/java/configuring-environment/set-user-style-sheet/)
+- [設定 PDF 頁面大小 – 在 Java 中將 HTML 轉換為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

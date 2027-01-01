@@ -171,6 +171,6 @@ public class DomManipulation {
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы реализации в ваших проектах.
 
-- [Создать новый html‑элемент с Java – Полное руководство Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-- [Добавить дочерний элемент в body в Java – Полный учебник Aspose.HTML](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
-- [Добавить элемент в body с помощью Aspose.HTML для Java, используя наблюдатель мутаций DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Создать новый html‑элемент с Java – Полное руководство Aspose.HTML](/html/ru/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Добавить дочерний элемент в body в Java – Полный учебник Aspose.HTML](/html/ru/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
+- [Добавить элемент в body с помощью Aspose.HTML для Java, используя наблюдатель мутаций DOM](/html/ru/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

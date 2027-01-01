@@ -237,6 +237,6 @@ $ python convert_svg_to_png.py ./assets/vector_image.svg ./output/vector_image.p
 
 ## 相关教程
 
-- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/zh/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Rendern Sie SVG-Dokumente als PNG in .NET mit Aspose.HTML](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Convertir un documento SVG en formato PNG en .NET con Aspose.HTML](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)

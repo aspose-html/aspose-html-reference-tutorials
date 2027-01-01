@@ -236,6 +236,6 @@ Bu sorunları erken ele almak, ileride sayısız hata ayıklama oturumundan sizi
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [HTML'den PDF Oluşturma – C# Adım Adım Kılavuz](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Stilize Metinli HTML Belgesi Oluşturma ve PDF Olarak Dışa Aktarma – Tam Kılavuz](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [HTML'den PDF Oluşturma – C# Adım Adım Kılavuz](/html/tr/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Stilize Metinli HTML Belgesi Oluşturma ve PDF Olarak Dışa Aktarma – Tam Kılavuz](/html/tr/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

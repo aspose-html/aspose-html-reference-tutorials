@@ -273,6 +273,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [วิธีเรนเดอร์ HTML เป็น PNG – คู่มือ C# เต็มรูปแบบ](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [วิธีเรนเดอร์ HTML ไปเป็น PNG ด้วย Aspose – คู่มือเต็ม](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/th/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [วิธีเรนเดอร์ HTML เป็น PNG – คู่มือ C# เต็มรูปแบบ](/html/th/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [วิธีเรนเดอร์ HTML ไปเป็น PNG ด้วย Aspose – คู่มือเต็ม](/html/th/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

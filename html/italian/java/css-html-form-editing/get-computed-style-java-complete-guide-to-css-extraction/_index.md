@@ -218,6 +218,6 @@ Se questa guida ti è stata utile, condividila, lascia un commento, o esplora gl
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Interrogare HTML in Java – Tutorial Completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Come Modificare l’Albero del Documento HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Come Aggiungere CSS – CSS Inline ai Documenti HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Come Interrogare HTML in Java – Tutorial Completo](/html/it/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Come Modificare l’Albero del Documento HTML in Aspose.HTML per Java](/html/it/java/editing-html-documents/edit-html-document-tree/)
+- [Come Aggiungere CSS – CSS Inline ai Documenti HTML in Aspose.HTML per Java](/html/it/java/editing-html-documents/add-inline-css-html-documents/)

@@ -235,6 +235,6 @@ Converter.convert(sourceHtml, device);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Set PDF Page Size - Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/ar/java/configuring-environment/)
+- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/ar/java/configuring-environment/set-user-style-sheet/)
+- [Set PDF Page Size - Convert HTML to PDF in Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

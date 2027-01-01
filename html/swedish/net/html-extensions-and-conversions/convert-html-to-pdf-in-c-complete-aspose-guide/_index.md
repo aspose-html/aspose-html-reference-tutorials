@@ -263,6 +263,6 @@ Känn dig fri att experimentera – byt
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera HTML till PDF i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Konvertera EPUB till PDF i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Konvertera SVG till PDF i .NET med Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Konvertera HTML till PDF i .NET med Aspose.HTML](/html/sv/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Konvertera EPUB till PDF i .NET med Aspose.HTML](/html/sv/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Konvertera SVG till PDF i .NET med Aspose.HTML](/html/sv/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

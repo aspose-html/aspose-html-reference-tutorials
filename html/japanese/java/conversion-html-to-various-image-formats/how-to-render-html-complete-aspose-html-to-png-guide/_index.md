@@ -142,6 +142,6 @@ Happy coding, and may your screenshots always be pixel‑perfect!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/ja/java/configuring-environment/use-message-handlers/)
+- [Convert HTML to PNG with Aspose.HTML for Java](/html/ja/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

@@ -266,6 +266,6 @@ Ejecuta el programa (`dotnet run`) y observa cómo la salida de la consola confi
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar Aspose para renderizar HTML a PNG – Guía paso a paso](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Cómo renderizar HTML a PNG con Aspose – Guía completa](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Renderizar HTML como PNG en .NET con Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Cómo usar Aspose para renderizar HTML a PNG – Guía paso a paso](/html/es/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cómo renderizar HTML a PNG con Aspose – Guía completa](/html/es/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Renderizar HTML como PNG en .NET con Aspose.HTML](/html/es/net/rendering-html-documents/render-html-as-png/)

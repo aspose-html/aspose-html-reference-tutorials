@@ -232,6 +232,6 @@ public class SandboxExample {
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现思路：
 
-- [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convert HTML to PNG with Aspose.HTML for Java](/html/zh/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/zh/java/configuring-environment/use-message-handlers/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/zh/java/conversion-html-to-other-formats/convert-svg-to-image/)

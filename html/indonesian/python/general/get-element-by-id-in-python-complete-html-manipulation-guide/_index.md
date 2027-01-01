@@ -274,6 +274,6 @@ Setelah menguasai dasar‑dasarnya, pertimbangkan langkah selanjutnya berikut:
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/id/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/id/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)

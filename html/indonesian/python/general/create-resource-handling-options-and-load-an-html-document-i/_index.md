@@ -220,6 +220,6 @@ Silakan bereksperimen dengan nilai kedalaman yang berbeda, handler unduhan khusu
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/id/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/id/net/html-document-manipulation/load-html-using-url/)
+- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/id/net/html-document-manipulation/load-html-using-remote-server/)

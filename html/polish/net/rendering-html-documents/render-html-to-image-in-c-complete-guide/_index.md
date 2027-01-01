@@ -212,6 +212,6 @@ Co dalej? Spróbuj zamienić renderer na bezgłowy silnik Chromium (np. Puppetee
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Jak renderować HTML jako PNG – kompletny przewodnik C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Renderowanie HTML jako PNG w .NET z Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/pl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Jak renderować HTML jako PNG – kompletny przewodnik C#](/html/pl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Renderowanie HTML jako PNG w .NET z Aspose.HTML](/html/pl/net/rendering-html-documents/render-html-as-png/)

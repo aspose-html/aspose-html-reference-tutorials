@@ -201,6 +201,6 @@ print(html_from_md[:200])
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى Markdown – دليل Python خطوة بخطوة](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
-- [تحويل HTML إلى Markdown باستخدام Python – دليل كامل](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-- [تحويل HTML إلى Markdown في Python – حفظ HTML كـ Markdown باستخدام Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
+- [تحويل HTML إلى Markdown – دليل Python خطوة بخطوة](/html/ar/python/general/convert-html-to-markdown-step-by-step-python-guide/)
+- [تحويل HTML إلى Markdown باستخدام Python – دليل كامل](/html/ar/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- [تحويل HTML إلى Markdown في Python – حفظ HTML كـ Markdown باستخدام Aspose.HTML](/html/ar/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)

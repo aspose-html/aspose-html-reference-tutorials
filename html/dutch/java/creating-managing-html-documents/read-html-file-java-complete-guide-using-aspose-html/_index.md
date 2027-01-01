@@ -278,6 +278,6 @@ Vragen of een cool use‑case? Laat een reactie achter, en happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken in deze gids. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/nl/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Query HTML in Java – Complete Tutorial](/html/nl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/nl/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

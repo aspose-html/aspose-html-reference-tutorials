@@ -197,6 +197,6 @@ Miłego kodowania i niech Twoje wektory zawsze pozostają ostre!
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Save SVG Document in Aspose.HTML for Java](/html/pl/java/saving-html-documents/save-svg-document/)
+- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/pl/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/pl/java/conversion-html-to-other-formats/convert-svg-to-image/)

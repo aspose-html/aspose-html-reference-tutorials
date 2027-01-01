@@ -277,6 +277,6 @@ public class PdfController {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [HTML を PDF に変換する方法 Java – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML を使って HTML‑to‑PDF Java 用フォントを設定する方法](/html/english/java/configuring-environment/configure-fonts/)
-- [HTML を PDF に変換する Java - Aspose.HTML でページ余白を設定](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [HTML を PDF に変換する方法 Java – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML を使って HTML‑to‑PDF Java 用フォントを設定する方法](/html/ja/java/configuring-environment/configure-fonts/)
+- [HTML を PDF に変換する Java - Aspose.HTML でページ余白を設定](/html/ja/java/advanced-usage/css-extensions-adding-title-page-number/)

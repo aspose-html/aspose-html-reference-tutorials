@@ -191,6 +191,6 @@ Sonraki adımda, **cihaz‑piksel oranlarına** göre **viewport’u dinamik ola
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Use Sandbox – Set User Agent & Get Viewport Size](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-- [How to create Aspose sandbox java – complete guide](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
-- [How to Use Sandbox for HTML to PDF Java – Step‑by‑Step Guide](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
+- [How to Use Sandbox – Set User Agent & Get Viewport Size](/html/tr/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
+- [How to create Aspose sandbox java – complete guide](/html/tr/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
+- [How to Use Sandbox for HTML to PDF Java – Step‑by‑Step Guide](/html/tr/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)

@@ -262,6 +262,6 @@ imageOptions.Resolution = 300; // DPI
 
 以下教學涵蓋與本指南技術密切相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何使用 Aspose 渲染 HTML 為 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [在 .NET 中使用 Aspose.HTML 將 HTML 渲染為 PNG](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [HTML 轉影像教學 – 在 C# 中渲染 HTML 為 PNG](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [如何使用 Aspose 渲染 HTML 為 PNG – 完整指南](/html/zh-hant/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [在 .NET 中使用 Aspose.HTML 將 HTML 渲染為 PNG](/html/zh-hant/net/rendering-html-documents/render-html-as-png/)
+- [HTML 轉影像教學 – 在 C# 中渲染 HTML 為 PNG](/html/zh-hant/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)

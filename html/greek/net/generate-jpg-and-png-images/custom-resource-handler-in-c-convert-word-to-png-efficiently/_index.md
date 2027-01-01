@@ -285,6 +285,6 @@ class MemoryDocumentHandler : ResourceHandler
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Χρήση Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Δημιουργία HTML από String σε C# – Οδηγός Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Δημιουργία PNG από HTML – Πλήρης Οδηγός Rendering σε C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Χρήση Custom Resource Handler](/html/el/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Δημιουργία HTML από String σε C# – Οδηγός Custom Resource Handler](/html/el/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Δημιουργία PNG από HTML – Πλήρης Οδηγός Rendering σε C#](/html/el/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

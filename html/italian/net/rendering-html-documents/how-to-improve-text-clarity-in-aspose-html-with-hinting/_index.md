@@ -283,6 +283,6 @@ Buon coding e goditi testi più nitidi in ogni rendering di Aspose.HTML!
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Come renderizzare HTML in PNG con Aspose – Guida completa](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑a‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Creare documento HTML con testo formattato ed esportare in PDF – Guida completa](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Come renderizzare HTML in PNG con Aspose – Guida completa](/html/it/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑a‑passo](/html/it/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Creare documento HTML con testo formattato ed esportare in PDF – Guida completa](/html/it/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

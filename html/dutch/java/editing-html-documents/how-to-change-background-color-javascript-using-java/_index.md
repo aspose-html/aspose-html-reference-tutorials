@@ -232,6 +232,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Get Computed Style Java – Haal achtergrondkleur uit HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-- [Hoe HTML te laden, apparaat‑DPI in te stellen & achtergrondkleur te lezen](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [HTML genereren vanuit JavaScript in Java – Complete stapsgewijze gids](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
+- [Get Computed Style Java – Haal achtergrondkleur uit HTML](/html/nl/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [Hoe HTML te laden, apparaat‑DPI in te stellen & achtergrondkleur te lezen](/html/nl/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [HTML genereren vanuit JavaScript in Java – Complete stapsgewijze gids](/html/nl/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)

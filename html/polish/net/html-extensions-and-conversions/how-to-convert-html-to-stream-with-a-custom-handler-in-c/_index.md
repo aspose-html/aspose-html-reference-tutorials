@@ -284,6 +284,6 @@ Masz teraz kompletny, gotowy do produkcji wzorzec, aby **przekonwertować HTML n
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Aspose HTML Save Options: Save HTML to Stream in C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
-- [How to Save HTML in C# with Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/pl/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Aspose HTML Save Options: Save HTML to Stream in C#](/html/pl/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
+- [How to Save HTML in C# with Custom Resource Handler](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)

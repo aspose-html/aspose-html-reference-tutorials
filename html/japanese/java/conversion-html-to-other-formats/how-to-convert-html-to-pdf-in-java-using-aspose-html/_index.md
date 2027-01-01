@@ -211,6 +211,6 @@ Feel free to experiment with the options, and let the conversion logic become a 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert HTML to PDF Java – Aspose.HTML の環境設定](/html/english/java/configuring-environment/)
-- [Convert HTML to PDF in Java – フォント埋め込み完全ガイド](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [How to Convert HTML to PDF Java - Aspose.HTML でページ余白を設定する](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Convert HTML to PDF Java – Aspose.HTML の環境設定](/html/ja/java/configuring-environment/)
+- [Convert HTML to PDF in Java – フォント埋め込み完全ガイド](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [How to Convert HTML to PDF Java - Aspose.HTML でページ余白を設定する](/html/ja/java/advanced-usage/css-extensions-adding-title-page-number/)

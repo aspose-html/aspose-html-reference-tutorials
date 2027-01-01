@@ -268,6 +268,6 @@ Haben Sie eine Variante, die Sie teilen möchten? Hinterlassen Sie unten einen K
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML‑Dokumente aus Datei laden in Aspose.HTML für Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [HTML‑Dokument in Datei speichern in Aspose.HTML für Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Erweitertes Laden von Dateien für HTML‑Dokumente in Aspose.HTML für Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [HTML‑Dokumente aus Datei laden in Aspose.HTML für Java](/html/de/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [HTML‑Dokument in Datei speichern in Aspose.HTML für Java](/html/de/java/saving-html-documents/save-html-to-file/)
+- [Erweitertes Laden von Dateien für HTML‑Dokumente in Aspose.HTML für Java](/html/de/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

@@ -243,5 +243,5 @@ if (pdfFile.exists() && pdfFile.length() > 0) {
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/zh/java/configuring-environment/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)

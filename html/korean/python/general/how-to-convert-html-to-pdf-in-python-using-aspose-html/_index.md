@@ -212,6 +212,6 @@ for html_file in html_files:
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 한 연관 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
-- [Aspose.HTML으로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
-- [Aspose.HTML for Java를 사용한 HTML → PDF 변환](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML으로 .NET에서 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML으로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/ko/)
+- [Aspose.HTML for Java를 사용한 HTML → PDF 변환](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML으로 .NET에서 HTML을 PDF로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf/)

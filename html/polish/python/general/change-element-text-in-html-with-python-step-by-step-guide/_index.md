@@ -215,6 +215,6 @@ Miłego kodowania i zachęcamy do eksperymentowania z różnymi elementami, aby 
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/pl/java/editing-html-documents/edit-html-document-tree/)
+- [How to Parse HTML Java – Load, Query & Count Elements](/html/pl/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)

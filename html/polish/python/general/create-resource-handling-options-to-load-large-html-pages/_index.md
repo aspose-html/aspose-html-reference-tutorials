@@ -179,6 +179,6 @@ Następnie rozważ zgłębienie technik **parsowania dokumentów HTML**, takich 
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak renderować HTML – Kompletny przewodnik z własnym obsługiwaczem zasobów](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Jak zapisać HTML w C# – Kompletny przewodnik z własnym obsługiwaczem zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Własny obsługiwacz zasobów w Aspose HTML – Przewodnik zapisu do strumienia](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Jak renderować HTML – Kompletny przewodnik z własnym obsługiwaczem zasobów](/html/pl/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Jak zapisać HTML w C# – Kompletny przewodnik z własnym obsługiwaczem zasobów](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Własny obsługiwacz zasobów w Aspose HTML – Przewodnik zapisu do strumienia](/html/pl/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

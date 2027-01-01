@@ -284,6 +284,6 @@ Response.ContentType = "text/html";
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα επεξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Aspose HTML Save Options: Save HTML to Stream in C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
-- [How to Save HTML in C# with Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/el/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Aspose HTML Save Options: Save HTML to Stream in C#](/html/el/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
+- [How to Save HTML in C# with Custom Resource Handler](/html/el/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)

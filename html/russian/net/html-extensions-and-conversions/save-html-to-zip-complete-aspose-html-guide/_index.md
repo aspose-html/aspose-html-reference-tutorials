@@ -270,6 +270,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как упаковать HTML в ZIP на C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Сохранить HTML как ZIP – Полное руководство C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Сохранить HTML в ZIP на C# – Полный пример в памяти](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Как упаковать HTML в ZIP на C# – Save HTML to Zip](/html/ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Сохранить HTML как ZIP – Полное руководство C#](/html/ru/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Сохранить HTML в ZIP на C# – Полный пример в памяти](/html/ru/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

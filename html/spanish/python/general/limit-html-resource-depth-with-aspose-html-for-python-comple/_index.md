@@ -245,5 +245,5 @@ Ahora puedes integrar este script en pipelines más grandes—ya sea generando P
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Manejo de mensajes y networking en Aspose.HTML para Java](/html/english/java/message-handling-networking/)
-- [Manejo de datos y gestión de flujos en Aspose.HTML para Java](/html/english/java/data-handling-stream-management/)
+- [Manejo de mensajes y networking en Aspose.HTML para Java](/html/es/java/message-handling-networking/)
+- [Manejo de datos y gestión de flujos en Aspose.HTML para Java](/html/es/java/data-handling-stream-management/)

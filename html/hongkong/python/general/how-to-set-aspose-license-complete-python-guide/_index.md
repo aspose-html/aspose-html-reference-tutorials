@@ -186,6 +186,6 @@ A: 每個產品都有各自的環境變數（`ASPOSE_PDF_LICENSE_PATH`、`ASPOSE
 
 ## 相關教學
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/zh-hant/net/licensing-and-initialization/apply-metered-license/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/zh-hant/java/configuring-environment/configure-runtime-service/)

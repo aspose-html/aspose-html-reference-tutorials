@@ -242,6 +242,6 @@ namespace WordToPngDemo
 
 ## 相關教學
 
-- [如何在將 DOCX 轉換為 PNG/JPG 時啟用抗鋸齒](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [convert docx to png – 建立 zip 壓縮檔的 C# 教學](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何在將 DOCX 轉換為 PNG/JPG 時啟用抗鋸齒](/html/zh-hant/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [convert docx to png – 建立 zip 壓縮檔的 C# 教學](/html/zh-hant/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟指南](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

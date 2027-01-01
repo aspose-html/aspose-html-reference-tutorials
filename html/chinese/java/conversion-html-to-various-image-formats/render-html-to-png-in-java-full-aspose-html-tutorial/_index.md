@@ -262,6 +262,6 @@ public class HtmlToPngDemo {
 
 ## 相关教程
 
-- [HTML 转 PNG Java - 使用 Aspose.HTML 将 HTML 转换为 PNG](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [使用 Aspose.HTML for Java 将 HTML 转换为 PNG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [在 Java 中使用 Aspose.HTML 消息处理程序将 HTML 转换为 PNG](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML 转 PNG Java - 使用 Aspose.HTML 将 HTML 转换为 PNG](/html/zh/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [使用 Aspose.HTML for Java 将 HTML 转换为 PNG](/html/zh/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [在 Java 中使用 Aspose.HTML 消息处理程序将 HTML 转换为 PNG](/html/zh/java/configuring-environment/use-message-handlers/)

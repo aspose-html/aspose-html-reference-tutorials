@@ -222,6 +222,6 @@ All SVG files have been extracted successfully.
 
 ## 관련 튜토리얼
 
-- [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Convert SVG to Image in .NET with Aspose.HTML](/html/ko/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Convert SVG to PDF in .NET with Aspose.HTML](/html/ko/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Create and Manage SVG Documents in Aspose.HTML for Java](/html/ko/java/creating-managing-html-documents/create-manage-svg-documents/)

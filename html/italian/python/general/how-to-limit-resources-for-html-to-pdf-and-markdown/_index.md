@@ -180,6 +180,6 @@ Successivamente, esplora funzionalità avanzate come **iniezione di CSS personal
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/it/java/configuring-environment/configure-fonts/)
+- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

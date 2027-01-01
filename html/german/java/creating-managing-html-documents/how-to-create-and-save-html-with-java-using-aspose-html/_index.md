@@ -209,6 +209,6 @@ Als Nächstes können Sie verwandte Themen erkunden, etwa **how to generate HTML
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [HTML aus Code mit Aspose.HTML für Java erstellen und speichern](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Wie man ein HTML‑Dokument in Aspose.HTML für Java speichert](/html/english/java/saving-html-documents/save-html-document/)
-- [Neues HTML‑Element mit Java erstellen – Vollständiger Aspose.HTML‑Leitfaden](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [HTML aus Code mit Aspose.HTML für Java erstellen und speichern](/html/de/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Wie man ein HTML‑Dokument in Aspose.HTML für Java speichert](/html/de/java/saving-html-documents/save-html-document/)
+- [Neues HTML‑Element mit Java erstellen – Vollständiger Aspose.HTML‑Leitfaden](/html/de/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

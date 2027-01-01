@@ -219,6 +219,6 @@ Neváhejte experimentovat s možnostmi a nechte logiku konverze přizpůsobit va
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod HTML do PDF v Javě – Nastavení velikosti stránky PDF, rozlišení a uložení HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [HTML to PDF Tutoriál: Převod webových stránek do PDF pomocí Java](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
-- [html to pdf tutorial: Převod HTML do PDF v Javě jedním řádkem](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+- [Převod HTML do PDF v Javě – Nastavení velikosti stránky PDF, rozlišení a uložení HTML](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [HTML to PDF Tutoriál: Převod webových stránek do PDF pomocí Java](/html/cs/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
+- [html to pdf tutorial: Převod HTML do PDF v Javě jedním řádkem](/html/cs/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)

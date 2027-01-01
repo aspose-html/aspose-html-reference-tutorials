@@ -267,6 +267,6 @@ Chúng ta đã khám phá **cách trích xuất SVG** từ HTML, **lưu tệp SV
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [Save SVG Document in Aspose.HTML for Java](/html/vi/java/saving-html-documents/save-svg-document/)
+- [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/vi/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/vi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

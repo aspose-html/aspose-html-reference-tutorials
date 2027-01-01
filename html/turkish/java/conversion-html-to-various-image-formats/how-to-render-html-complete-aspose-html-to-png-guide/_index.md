@@ -144,6 +144,6 @@ Denemekten çekinmeyin—bellek sınırını değiştirin, sıkıştırma ile oy
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/tr/java/configuring-environment/use-message-handlers/)
+- [Convert HTML to PNG with Aspose.HTML for Java](/html/tr/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

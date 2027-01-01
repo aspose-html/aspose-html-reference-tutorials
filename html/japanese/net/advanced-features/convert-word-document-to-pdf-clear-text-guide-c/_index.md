@@ -232,6 +232,6 @@ namespace WordToPdfClearText
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.HTML を使用した .NET での HTML から PDF への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML を使用した .NET での EPUB から PDF への変換](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Aspose.HTML を使用した .NET での SVG から PDF への変換](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML を使用した .NET での HTML から PDF への変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML を使用した .NET での EPUB から PDF への変換](/html/ja/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Aspose.HTML を使用した .NET での SVG から PDF への変換](/html/ja/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

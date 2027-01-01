@@ -255,6 +255,6 @@ Viel Spaß beim Coden, und möge Ihre Threads immer am Leben bleiben (bis Sie si
 
 ## Verwandte Tutorials
 
-- [Fixed thread pool java – Parallel HTML‑Bereinigung mit ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [Wie man HTML in Java abfragt – Komplettes Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Wie man Aspose.HTML für Java verwendet – Beherrschung des HTML5‑Canvas‑Renderings](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Fixed thread pool java – Parallel HTML‑Bereinigung mit ExecutorService](/html/de/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Wie man HTML in Java abfragt – Komplettes Tutorial](/html/de/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Wie man Aspose.HTML für Java verwendet – Beherrschung des HTML5‑Canvas‑Renderings](/html/de/java/html5-canvas-rendering/html5-canvas/)

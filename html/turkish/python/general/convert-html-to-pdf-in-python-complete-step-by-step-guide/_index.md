@@ -267,6 +267,6 @@ Sorularınız varsa aşağıdaki yorumları bırakın veya betiği GitHub'da ça
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/tr/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/tr/java/configuring-environment/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)

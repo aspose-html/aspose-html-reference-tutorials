@@ -216,6 +216,6 @@ Boldog kódolást, és nyugodtan kísérletezzen különböző elemekkel, hogy m
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeiben.
 
-- [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java‑ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [HTML dokumentumfa szerkesztése az Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [HTML Java elemzés – betöltés, lekérdezés és elemek számlálása](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java‑ban](/html/hu/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [HTML dokumentumfa szerkesztése az Aspose.HTML for Java‑ban](/html/hu/java/editing-html-documents/edit-html-document-tree/)
+- [HTML Java elemzés – betöltés, lekérdezés és elemek számlálása](/html/hu/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)

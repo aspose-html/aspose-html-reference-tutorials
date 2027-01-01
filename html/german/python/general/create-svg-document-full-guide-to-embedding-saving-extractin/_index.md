@@ -277,6 +277,6 @@ Viel Spaß beim Vektor‑Coding!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [SVG-Dokument in Aspose.HTML für Java speichern](/html/english/java/saving-html-documents/save-svg-document/)
-- [SVG-Dokumente in Aspose.HTML für Java erstellen und verwalten](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Wie man SVG zu XPS mit Aspose.HTML für Java konvertiert](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [SVG-Dokument in Aspose.HTML für Java speichern](/html/de/java/saving-html-documents/save-svg-document/)
+- [SVG-Dokumente in Aspose.HTML für Java erstellen und verwalten](/html/de/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Wie man SVG zu XPS mit Aspose.HTML für Java konvertiert](/html/de/java/conversion-html-to-other-formats/convert-svg-to-xps/)

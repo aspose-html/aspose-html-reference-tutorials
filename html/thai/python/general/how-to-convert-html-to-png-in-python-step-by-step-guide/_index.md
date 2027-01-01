@@ -290,6 +290,6 @@ verify_png(png_path)
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [แปลง HTML เป็น PNG – คู่มือ Python ฉบับสมบูรณ์](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [แปลง HTML เป็น PNG ด้วย Python – คู่มือการบันทึกสตรีมแบบสมบูรณ์](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [แปลง SVG เป็น PNG ด้วย Python โดยใช้ Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [แปลง HTML เป็น PNG – คู่มือ Python ฉบับสมบูรณ์](/html/th/python/general/convert-html-to-png-complete-python-guide/)
+- [แปลง HTML เป็น PNG ด้วย Python – คู่มือการบันทึกสตรีมแบบสมบูรณ์](/html/th/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [แปลง SVG เป็น PNG ด้วย Python โดยใช้ Aspose.HTML](/html/th/python/general/convert-svg-to-png-in-python-using-aspose-html/)

@@ -335,6 +335,6 @@ Aspose.HTML попытается загрузить удалённый ресу�
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сохранить HTML в C# – Полное руководство с использованием Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Создать HTML из строки в C# – Руководство по Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Чтение ZIP‑файла Java – Руководство по Aspose.HTML Message Handler](/html/english/java/handling-zip-files/zip-archive-message-handler/)
+- [Как сохранить HTML в C# – Полное руководство с использованием Custom Resource Handler](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Создать HTML из строки в C# – Руководство по Custom Resource Handler](/html/ru/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Чтение ZIP‑файла Java – Руководство по Aspose.HTML Message Handler](/html/ru/java/handling-zip-files/zip-archive-message-handler/)

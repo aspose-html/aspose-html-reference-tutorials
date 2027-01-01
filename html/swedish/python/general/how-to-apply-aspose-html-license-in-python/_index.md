@@ -247,6 +247,6 @@ Känn dig fri att anpassa kodsnutten, dela dina erfarenheter i kommentarerna ell
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [hur man laddar licens i Aspose.HTML Python – Komplett steg‑för‑steg‑guide](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [Hur man ställer in Aspose‑licens – Komplett Python‑guide](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [Konfigurera Aspose HTML‑licensiering i Python – Komplett guide](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [hur man laddar licens i Aspose.HTML Python – Komplett steg‑för‑steg‑guide](/html/sv/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Hur man ställer in Aspose‑licens – Komplett Python‑guide](/html/sv/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [Konfigurera Aspose HTML‑licensiering i Python – Komplett guide](/html/sv/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

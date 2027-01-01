@@ -231,6 +231,6 @@ Có câu hỏi về an toàn thread, executor services, hay thư viện phân t�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Fixed thread pool java – Làm sạch HTML song song với ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [Cách chỉnh sửa HTML bằng Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Cách chuyển HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Fixed thread pool java – Làm sạch HTML song song với ExecutorService](/html/vi/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Cách chỉnh sửa HTML bằng Aspose.HTML cho Java](/html/vi/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Cách chuyển HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)

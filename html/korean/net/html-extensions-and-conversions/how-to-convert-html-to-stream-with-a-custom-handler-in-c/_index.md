@@ -282,6 +282,6 @@ Response.ContentType = "text/html";
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose HTML에서 커스텀 리소스 핸들러 – 스트림 저장 가이드](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Aspose HTML 저장 옵션: C#에서 HTML을 스트림으로 저장](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
-- [C#에서 커스텀 리소스 핸들러로 HTML 저장하는 방법](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
+- [Aspose HTML에서 커스텀 리소스 핸들러 – 스트림 저장 가이드](/html/ko/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Aspose HTML 저장 옵션: C#에서 HTML을 스트림으로 저장](/html/ko/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
+- [C#에서 커스텀 리소스 핸들러로 HTML 저장하는 방법](/html/ko/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)

@@ -204,6 +204,6 @@ public class HtmlToImageTutorial {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [HTML to PNG Java - Aspose.HTML を使用して HTML を PNG に変換](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [HTML to Image Java – Aspose.HTML を使用して HTML を TIFF に変換](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML to PNG Java - Aspose.HTML を使用して HTML を PNG に変換](/html/ja/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [HTML to Image Java – Aspose.HTML を使用して HTML を TIFF に変換](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

@@ -268,6 +268,6 @@ public class TemplateRunner {
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/pt/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Save HTML Document in Aspose.HTML for Java](/html/pt/java/saving-html-documents/save-html-document/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/pt/java/data-handling-stream-management/)

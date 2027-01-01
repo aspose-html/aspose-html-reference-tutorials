@@ -270,6 +270,6 @@ Co dalej? Spróbuj kompresować wiele stron w jednym archiwum, dodać ochronę h
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [How to Zip HTML in C# – Save HTML to Zip](/html/pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Save HTML as ZIP – Complete C# Tutorial](/html/pl/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/pl/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

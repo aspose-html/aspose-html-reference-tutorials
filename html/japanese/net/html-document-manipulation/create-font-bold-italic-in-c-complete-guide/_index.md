@@ -172,5 +172,5 @@ class Program
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装を試したりするのに役立ちます。
 
 - [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/ja/java/configuring-environment/set-user-style-sheet/)
 - [Cara Menyematkan Font Saat Mengonversi EPUB ke PDF di Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

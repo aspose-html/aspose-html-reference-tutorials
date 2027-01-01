@@ -266,6 +266,6 @@ Voel je vrij om te experimenteren — verwissel
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies te beheersen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [EPUB naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [SVG naar PDF converteren in .NET met Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [HTML naar PDF converteren in .NET met Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [EPUB naar PDF converteren in .NET met Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [SVG naar PDF converteren in .NET met Aspose.HTML](/html/nl/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

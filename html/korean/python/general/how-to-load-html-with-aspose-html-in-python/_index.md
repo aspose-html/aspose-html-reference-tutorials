@@ -266,6 +266,6 @@ python load_html_demo.py
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하는 주제들을 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
-- [HTML Java 파싱 방법 – 로드, 쿼리 및 요소 카운트](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Aspose.HTML for Java에서 HTML 문서 트리 편집하기](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java에서 문서 로드 이벤트 처리](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [HTML Java 파싱 방법 – 로드, 쿼리 및 요소 카운트](/html/ko/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Aspose.HTML for Java에서 HTML 문서 트리 편집하기](/html/ko/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java에서 문서 로드 이벤트 처리](/html/ko/java/creating-managing-html-documents/handle-document-load-events/)

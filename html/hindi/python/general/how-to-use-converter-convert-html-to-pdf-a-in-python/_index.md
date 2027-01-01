@@ -236,6 +236,6 @@ Feel free to experiment—change the compliance level, swap out the font, or hoo
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण हेरफेर गाइड](/html/english/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण हेरफेर गाइड](/html/hi/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/hi/java/configuring-environment/configure-fonts/)

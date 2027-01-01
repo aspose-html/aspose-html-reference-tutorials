@@ -234,6 +234,6 @@ A: 完全可以。將讀取檔案的步驟改為 `requests.get(page_url).text`�
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何在 Java 中查詢 HTML – 完整教學](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [在 Aspose.HTML for Java 中將 HTML 文件儲存為檔案](/html/english/java/saving-html-documents/save-html-to-file/)
+- [如何在 Java 中查詢 HTML – 完整教學](/html/zh-hant/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/zh-hant/java/editing-html-documents/edit-html-document-tree/)
+- [在 Aspose.HTML for Java 中將 HTML 文件儲存為檔案](/html/zh-hant/java/saving-html-documents/save-html-to-file/)

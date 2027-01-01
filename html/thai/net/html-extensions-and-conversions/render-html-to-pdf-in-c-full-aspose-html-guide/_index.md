@@ -268,6 +268,6 @@ Running the program prints something like:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ
 
-- [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [สร้าง PDF ที่เข้ารหัสโดย PdfDevice ใน .NET ด้วย Aspose.HTML](/html/english/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
-- [แปลง EPUB เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/th/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [สร้าง PDF ที่เข้ารหัสโดย PdfDevice ใน .NET ด้วย Aspose.HTML](/html/th/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
+- [แปลง EPUB เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/th/net/html-extensions-and-conversions/convert-epub-to-pdf/)

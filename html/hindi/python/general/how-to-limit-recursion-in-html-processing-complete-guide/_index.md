@@ -228,5 +228,5 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [C# में HTML को ज़िप कैसे करें – HTML को ज़िप में सहेजें](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML को PNG के रूप में रेंडर कैसे करें – पूर्ण C# गाइड](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [C# में HTML को ज़िप कैसे करें – HTML को ज़िप में सहेजें](/html/hi/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML को PNG के रूप में रेंडर कैसे करें – पूर्ण C# गाइड](/html/hi/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

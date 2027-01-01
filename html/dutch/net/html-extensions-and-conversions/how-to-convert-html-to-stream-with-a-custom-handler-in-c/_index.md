@@ -284,6 +284,6 @@ Je hebt nu een compleet, productie‑klaar patroon om **HTML naar stream te conv
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Aspose HTML Save Options: Save HTML to Stream in C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
-- [How to Save HTML in C# with Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/nl/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Aspose HTML Save Options: Save HTML to Stream in C#](/html/nl/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
+- [How to Save HTML in C# with Custom Resource Handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)

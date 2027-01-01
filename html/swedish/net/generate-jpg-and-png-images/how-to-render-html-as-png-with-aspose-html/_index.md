@@ -236,6 +236,6 @@ Har du fler frågor om rendering, licensiering eller prestandajusteringar? Lämn
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/sv/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/sv/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hanterare](/html/sv/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

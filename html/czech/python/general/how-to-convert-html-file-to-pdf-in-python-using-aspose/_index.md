@@ -211,6 +211,6 @@ Nebojte se experimentovat s různými rozvrženími, fonty a bezpečnostními mo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [convert html to pdf – Comprehensive Aspose.HTML Tutorials](/html/english/java/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/cs/)
+- [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [convert html to pdf – Comprehensive Aspose.HTML Tutorials](/html/cs/java/)

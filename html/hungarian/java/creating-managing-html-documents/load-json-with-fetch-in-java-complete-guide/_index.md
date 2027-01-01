@@ -262,6 +262,6 @@ Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan futtass JavaScript-et Java-ban – Teljes útmutató](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Hogyan kérdezz le HTML-t Java-ban – Teljes tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [HTML dokumentumok betöltése URL‑ről az Aspose.HTML for Java‑ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Hogyan futtass JavaScript-et Java-ban – Teljes útmutató](/html/hu/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Hogyan kérdezz le HTML-t Java-ban – Teljes tutorial](/html/hu/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [HTML dokumentumok betöltése URL‑ről az Aspose.HTML for Java‑ban](/html/hu/java/creating-managing-html-documents/load-html-documents-from-url/)

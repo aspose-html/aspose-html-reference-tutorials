@@ -267,6 +267,6 @@ namespace HtmlToPdfDemo
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.HTML을 사용한 .NET에서 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML을 사용한 .NET에서 PdfDevice로 암호화된 PDF 생성](/html/english/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
-- [Aspose.HTML을 사용한 .NET에서 EPUB을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Aspose.HTML을 사용한 .NET에서 HTML을 PDF로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML을 사용한 .NET에서 PdfDevice로 암호화된 PDF 생성](/html/ko/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
+- [Aspose.HTML을 사용한 .NET에서 EPUB을 PDF로 변환](/html/ko/net/html-extensions-and-conversions/convert-epub-to-pdf/)

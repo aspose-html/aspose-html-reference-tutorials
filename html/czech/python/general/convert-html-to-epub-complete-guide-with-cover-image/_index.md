@@ -222,6 +222,6 @@ Převod HTML na EPUB nemusí být obtížný. S několika řádky kódu můžete
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést EPUB na PDF pomocí Javy – Použití Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Převod EPUB na PDF a obrázky s Aspose.HTML pro Javu](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Aspose HTML Java – Tutoriál převodu EPUB na XPS](/html/english/java/conversion-epub-to-xps/)
+- [Jak převést EPUB na PDF pomocí Javy – Použití Aspose.HTML](/html/cs/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Převod EPUB na PDF a obrázky s Aspose.HTML pro Javu](/html/cs/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Aspose HTML Java – Tutoriál převodu EPUB na XPS](/html/cs/java/conversion-epub-to-xps/)

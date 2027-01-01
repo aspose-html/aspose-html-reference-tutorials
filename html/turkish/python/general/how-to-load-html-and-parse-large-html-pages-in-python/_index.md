@@ -238,6 +238,6 @@ Bu varyasyonları deneyerek çözümü kendi iş yükünüze göre özelleştiri
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Python'da HTML kaynak yönetimini yapılandırma ve bir HTML belgesi yükleme](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [HTML Dosyasını Python'da Yükleme – Maksimum Derinlik Ayarla & Büyük Dosyaları Ayrıştır](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [Aspose.HTML Python'da Kaynakları Sınırlama](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [Python'da HTML kaynak yönetimini yapılandırma ve bir HTML belgesi yükleme](/html/tr/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [HTML Dosyasını Python'da Yükleme – Maksimum Derinlik Ayarla & Büyük Dosyaları Ayrıştır](/html/tr/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [Aspose.HTML Python'da Kaynakları Sınırlama](/html/tr/python/general/how-to-limit-resources-in-aspose-html-python/)

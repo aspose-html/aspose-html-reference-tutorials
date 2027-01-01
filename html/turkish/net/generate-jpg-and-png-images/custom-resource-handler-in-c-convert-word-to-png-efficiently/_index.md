@@ -305,6 +305,6 @@ Proje klasörünüzde `dotnet run` komutunu verin. Her şey doğru bağlandıysa
 
 Aşağıdaki tutoriallar, bu rehberde gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir, böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/tr/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Create PNG from HTML – Full C# Rendering Guide](/html/tr/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

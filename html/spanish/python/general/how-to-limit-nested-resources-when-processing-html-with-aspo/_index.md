@@ -231,6 +231,6 @@ Experimente con diferentes valores de profundidad y observe cómo cambia la cant
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Manejo de Mensajes y Redes en Aspose.HTML para Java](/html/english/java/message-handling-networking/)
-- [Filtro de Esquema Personalizado y Manejo de Mensajes en Aspose.HTML para Java](/html/english/java/custom-schema-message-handling/)
-- [Manejo de Datos y Gestión de Flujos en Aspose.HTML para Java](/html/english/java/data-handling-stream-management/)
+- [Manejo de Mensajes y Redes en Aspose.HTML para Java](/html/es/java/message-handling-networking/)
+- [Filtro de Esquema Personalizado y Manejo de Mensajes en Aspose.HTML para Java](/html/es/java/custom-schema-message-handling/)
+- [Manejo de Datos y Gestión de Flujos en Aspose.HTML para Java](/html/es/java/data-handling-stream-management/)

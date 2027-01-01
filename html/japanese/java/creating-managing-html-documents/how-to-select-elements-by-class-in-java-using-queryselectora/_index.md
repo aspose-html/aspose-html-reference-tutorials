@@ -233,6 +233,6 @@ A: 各 `Element` を取得した後、`link.attr("href", "newUrl")` を呼び出
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [JavaでHTMLをクエリする方法 – 要素を選択し、属性でフィルタリングし、テキストを取得](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [NodeList Java を反復 – HTML を読み込み画像 src を取得](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Aspose.HTML for Java でファイルから HTML ドキュメントをロード](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [JavaでHTMLをクエリする方法 – 要素を選択し、属性でフィルタリングし、テキストを取得](/html/ja/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [NodeList Java を反復 – HTML を読み込み画像 src を取得](/html/ja/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Aspose.HTML for Java でファイルから HTML ドキュメントをロード](/html/ja/java/creating-managing-html-documents/load-html-documents-from-file/)

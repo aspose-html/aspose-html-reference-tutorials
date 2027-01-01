@@ -288,6 +288,6 @@ Successivamente, esplora argomenti correlati come il **HTMLDocument loading** co
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea HTML da stringa in C# – Guida al gestore di risorse personalizzato](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Gestore di risorse personalizzato in C# – Tutorial per convertire HTML in ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [Come salvare HTML in C# – Guida completa usando un gestore di risorse personalizzato](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Crea HTML da stringa in C# – Guida al gestore di risorse personalizzato](/html/it/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Gestore di risorse personalizzato in C# – Tutorial per convertire HTML in ZIP](/html/it/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [Come salvare HTML in C# – Guida completa usando un gestore di risorse personalizzato](/html/it/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

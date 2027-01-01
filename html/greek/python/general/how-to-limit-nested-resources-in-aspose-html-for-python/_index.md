@@ -228,6 +228,6 @@ options.resource_handling_event_handler = lambda sender, args: \
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/el/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/el/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/el/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

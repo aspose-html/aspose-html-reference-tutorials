@@ -232,6 +232,6 @@ Další kroky? Zkuste exportovat do jiných formátů (HTML, PDF) výměnou `Mar
 
 ## Co byste se měli naučit dál?
 
-- [Markdown na HTML Java — převod pomocí Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [convert docx to png — vytvoření zip archivu c# tutoriál](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Markdown na HTML Java — převod pomocí Aspose.HTML](/html/cs/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Převod HTML na Markdown v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/convert-html-to-markdown/)
+- [convert docx to png — vytvoření zip archivu c# tutoriál](/html/cs/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

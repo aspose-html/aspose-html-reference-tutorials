@@ -266,6 +266,6 @@ En este tutorial cubrimos **cómo cargar html** usando **Aspose.HTML for Python*
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo analizar HTML Java – Cargar, Consultar y Contar Elementos](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Manejar eventos de carga de documentos en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Cómo analizar HTML Java – Cargar, Consultar y Contar Elementos](/html/es/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/edit-html-document-tree/)
+- [Manejar eventos de carga de documentos en Aspose.HTML para Java](/html/es/java/creating-managing-html-documents/handle-document-load-events/)

@@ -269,6 +269,6 @@ options.pdf_security.user_password = "user456"
 
 ## 相關教學
 
-- [如何在 Java 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose.HTML 為 Java 的 HTML‑to‑PDF 設定字型](/html/english/java/configuring-environment/configure-fonts/)
-- [將 HTML 轉換為 PDF – 在 Aspose.HTML for Java 中執行 Web 請求](/html/english/java/message-handling-networking/web-request-execution/)
+- [如何在 Java 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML 為 Java 的 HTML‑to‑PDF 設定字型](/html/zh-hant/java/configuring-environment/configure-fonts/)
+- [將 HTML 轉換為 PDF – 在 Aspose.HTML for Java 中執行 Web 請求](/html/zh-hant/java/message-handling-networking/web-request-execution/)

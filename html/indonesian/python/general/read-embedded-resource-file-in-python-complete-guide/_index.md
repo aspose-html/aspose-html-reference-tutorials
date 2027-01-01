@@ -307,6 +307,6 @@ Masih ada pertanyaan tentang sumber daya tersemat atau lisensi? Tinggalkan komen
 
 ## Tutorial Terkait
 
-- [Terapkan Lisensi Metered di .NET dengan Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Buat HTML dari String di C# – Panduan Penangan Sumber Daya Kustom](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Terapkan Lisensi Metered di .NET dengan Aspose.HTML](/html/id/net/licensing-and-initialization/apply-metered-license/)
+- [Buat HTML dari String di C# – Panduan Penangan Sumber Daya Kustom](/html/id/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-file/)

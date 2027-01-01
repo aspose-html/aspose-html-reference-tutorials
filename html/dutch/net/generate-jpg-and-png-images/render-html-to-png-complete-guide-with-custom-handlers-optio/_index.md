@@ -275,6 +275,6 @@ Probeer het, pas de instellingen aan, en laat de gerenderde afbeeldingen het woo
 
 ## Gerelateerde tutorials
 
-- [Hoe HTML te renderen als PNG – Complete C# gids](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze gids](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [PNG maken vanuit HTML – Volledige C# rendergids](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Hoe HTML te renderen als PNG – Complete C# gids](/html/nl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze gids](/html/nl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [PNG maken vanuit HTML – Volledige C# rendergids](/html/nl/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

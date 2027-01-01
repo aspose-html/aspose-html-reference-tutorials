@@ -235,6 +235,6 @@ Bon codage ! 🚀
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Créer un document html java avec CSS interne en utilisant Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [Ajouter un élément au corps avec Aspose.HTML pour Java en utilisant un observateur de mutation DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Créer un document HTML avec texte stylisé et exporter en PDF – Guide complet](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Créer un document html java avec CSS interne en utilisant Aspose.HTML](/html/fr/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Ajouter un élément au corps avec Aspose.HTML pour Java en utilisant un observateur de mutation DOM](/html/fr/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Créer un document HTML avec texte stylisé et exporter en PDF – Guide complet](/html/fr/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

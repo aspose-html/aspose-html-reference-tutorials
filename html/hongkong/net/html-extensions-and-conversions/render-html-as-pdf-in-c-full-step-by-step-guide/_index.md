@@ -291,6 +291,6 @@ namespace HtmlToPdfDemo
 
 ## 相關教學
 
-- [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [建立帶樣式文字的 HTML 文件並匯出為 PDF – 完整指南](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
+- [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [建立帶樣式文字的 HTML 文件並匯出為 PDF – 完整指南](/html/zh-hant/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/zh-hant/)

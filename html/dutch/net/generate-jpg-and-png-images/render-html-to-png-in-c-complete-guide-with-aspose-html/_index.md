@@ -260,6 +260,6 @@ Veel plezier met coderen, en voel je vrij om een reactie achter te laten als je 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Render HTML als PNG in .NET met Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [Hoe HTML als PNG renderen – Complete C#‑gids](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [HTML naar PNG converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Render HTML als PNG in .NET met Aspose.HTML](/html/nl/net/rendering-html-documents/render-html-as-png/)
+- [Hoe HTML als PNG renderen – Complete C#‑gids](/html/nl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [HTML naar PNG converteren in .NET met Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-html-to-png/)

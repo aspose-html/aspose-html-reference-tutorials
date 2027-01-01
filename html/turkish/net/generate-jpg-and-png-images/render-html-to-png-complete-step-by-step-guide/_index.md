@@ -217,6 +217,6 @@ Belirli bir uç durum hakkında sorularınız mı var ya da render hattını aya
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose ile HTML'yi PNG'ye Render Etme – Adım‑Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML'yi PNG Olarak Render Etme – Tam C# Kılavuzu](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Adım‑Adım Kılavuz](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/tr/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML'yi PNG Olarak Render Etme – Tam C# Kılavuzu](/html/tr/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

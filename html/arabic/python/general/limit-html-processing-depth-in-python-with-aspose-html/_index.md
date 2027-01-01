@@ -185,6 +185,6 @@ Processed HTML saved to processed.html
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروح خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [موفر تدفق الذاكرة في .NET مع Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [كيفية استخدام Aspose لتصيير HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل كامل خطوة بخطوة](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [موفر تدفق الذاكرة في .NET مع Aspose.HTML](/html/ar/net/advanced-features/memory-stream-provider/)
+- [كيفية استخدام Aspose لتصيير HTML إلى PNG – دليل خطوة بخطوة](/html/ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل كامل خطوة بخطوة](/html/ar/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)

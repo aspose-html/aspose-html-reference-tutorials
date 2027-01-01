@@ -266,6 +266,6 @@ DPI を上げるとファイルは大きくなりますが、高解像度スク�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [.NET で Aspose.HTML を使用して HTML を PNG としてレンダリング](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [HTML から画像へのチュートリアル – C# で HTML を PNG にレンダリング](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [.NET で Aspose.HTML を使用して HTML を PNG としてレンダリング](/html/ja/net/rendering-html-documents/render-html-as-png/)
+- [HTML から画像へのチュートリアル – C# で HTML を PNG にレンダリング](/html/ja/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)

@@ -211,6 +211,6 @@ public class JsAsyncExample {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [สร้างเอกสาร HTML แบบอะซิงโครนัสใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [จัดการเหตุการณ์โหลดเอกสารใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [สร้าง sandbox สำหรับ HTML ใน Java – คู่มือขั้นตอนโดยละเอียด](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [สร้างเอกสาร HTML แบบอะซิงโครนัสใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/create-html-documents-async/)
+- [จัดการเหตุการณ์โหลดเอกสารใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/handle-document-load-events/)
+- [สร้าง sandbox สำหรับ HTML ใน Java – คู่มือขั้นตอนโดยละเอียด](/html/th/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

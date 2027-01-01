@@ -200,6 +200,6 @@ Kết hợp mọi thứ lại, đây là chương trình hoàn chỉnh, sẵn s�
 
 Các hướng dẫn sau đây đề cập tới các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [select element by class in Java – Complete How‑To Guide](/html/vi/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/vi/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/vi/java/editing-html-documents/advanced-external-css-editing/)

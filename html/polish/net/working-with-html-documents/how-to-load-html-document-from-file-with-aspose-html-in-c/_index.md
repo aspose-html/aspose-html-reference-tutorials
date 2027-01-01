@@ -243,6 +243,6 @@ Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wczytywanie HTML przy użyciu zdalnego serwera w .NET z Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Wczytywanie HTML przy użyciu URL w .NET z Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego handlera zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Wczytywanie HTML przy użyciu zdalnego serwera w .NET z Aspose.HTML](/html/pl/net/html-document-manipulation/load-html-using-remote-server/)
+- [Wczytywanie HTML przy użyciu URL w .NET z Aspose.HTML](/html/pl/net/html-document-manipulation/load-html-using-url/)
+- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego handlera zasobów](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

@@ -277,6 +277,6 @@ A: 在完成**convert html template**步骤后，将生成的 HTML 交给 PDF �
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 MHTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [使用 Aspose.HTML for Java 将 HTML 转换为字符串](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 MHTML](/html/zh/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [使用 Aspose.HTML for Java 将 HTML 转换为字符串](/html/zh/java/editing-html-documents/manage-inner-outer-html-properties/)

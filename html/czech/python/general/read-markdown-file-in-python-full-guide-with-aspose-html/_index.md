@@ -258,6 +258,6 @@ To je kompletní odpověď na otázku “**how to get h1** a **print heading tex
 
 ## Související tutoriály
 
-- [Markdown do HTML Java – Převod pomocí Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Markdown do HTML Java – Převod pomocí Aspose.HTML](/html/cs/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Použití Aspose.HTML pro Java k převodu HTML na Markdown](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
 - [Převod HTML na Markdown v Aspose.HTML pro Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)

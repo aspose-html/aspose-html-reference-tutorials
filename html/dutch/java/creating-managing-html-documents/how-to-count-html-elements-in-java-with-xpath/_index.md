@@ -202,6 +202,6 @@ Voel je vrij om te experimenteren met verschillende XPath‑expressies en docume
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML te parseren in Java – Laden, Queryen & Elementen tellen](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Hoe HTML te queryen in Java – Elementen selecteren, filteren op attribuut, en tekst ophalen](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [HTML-document laden in Java – Complete gids met XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Hoe HTML te parseren in Java – Laden, Queryen & Elementen tellen](/html/nl/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Hoe HTML te queryen in Java – Elementen selecteren, filteren op attribuut, en tekst ophalen](/html/nl/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [HTML-document laden in Java – Complete gids met XPath & CSS](/html/nl/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)

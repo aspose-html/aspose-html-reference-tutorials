@@ -231,6 +231,6 @@ document.save("output/full-page.png", opts);
 
 以下教學涵蓋與本指南技術密切相關的主題，並以完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [HTML 轉 PNG Java - 使用 Aspose.HTML 轉換 HTML 為 PNG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [如何使用 Aspose 渲染 HTML 為 PNG – 步驟指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML 轉 PNG Java - 使用 Aspose.HTML 轉換 HTML 為 PNG](/html/zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG](/html/zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [如何使用 Aspose 渲染 HTML 為 PNG – 步驟指南](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

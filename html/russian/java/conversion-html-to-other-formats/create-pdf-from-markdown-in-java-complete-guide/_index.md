@@ -202,6 +202,6 @@ mvn compile exec:java -Dexec.mainClass="com.example.MdToPdfExample"
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Markdown в HTML Java — Конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Как конвертировать HTML в PDF Java — Используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Как использовать Aspose.HTML для настройки шрифтов при конвертации HTML‑в‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Markdown в HTML Java — Конвертация с Aspose.HTML](/html/ru/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Как конвертировать HTML в PDF Java — Используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Как использовать Aspose.HTML для настройки шрифтов при конвертации HTML‑в‑PDF Java](/html/ru/java/configuring-environment/configure-fonts/)

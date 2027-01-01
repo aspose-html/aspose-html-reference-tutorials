@@ -257,6 +257,6 @@ A `result.pdf` megnyitása hűségesen megjeleníti az eredeti HTML‑t, beleér
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML PDF konvertálása Aspose.HTML‑vel – Teljes manipulációs útmutató](/html/english/)
-- [HTML PDF konvertálása Java‑val – Aspose.HTML használata Java‑hoz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML PDF konvertálása Java‑val – Környezet konfigurálása Aspose.HTML‑ben](/html/english/java/configuring-environment/)
+- [HTML PDF konvertálása Aspose.HTML‑vel – Teljes manipulációs útmutató](/html/hu/)
+- [HTML PDF konvertálása Java‑val – Aspose.HTML használata Java‑hoz](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML PDF konvertálása Java‑val – Környezet konfigurálása Aspose.HTML‑ben](/html/hu/java/configuring-environment/)

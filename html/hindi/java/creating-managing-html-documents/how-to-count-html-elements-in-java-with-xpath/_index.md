@@ -203,6 +203,6 @@ Found 0 logo images.
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [How to Parse HTML Java – Load, Query & Count Elements](/html/hi/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/hi/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/hi/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)

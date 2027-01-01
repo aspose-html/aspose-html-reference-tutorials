@@ -275,6 +275,6 @@ Las posibilidades son infinitas, y con Aspose.HTML tienes un motor robusto que s
 
 ## Tutoriales Relacionados
 
-- [Cómo renderizar HTML a PNG con Aspose – Guía completa](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Cómo usar Aspose para renderizar HTML a PNG – Guía paso a paso](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Cómo renderizar HTML como PNG – Guía completa en C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Cómo renderizar HTML a PNG con Aspose – Guía completa](/html/es/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Cómo usar Aspose para renderizar HTML a PNG – Guía paso a paso](/html/es/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cómo renderizar HTML como PNG – Guía completa en C#](/html/es/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

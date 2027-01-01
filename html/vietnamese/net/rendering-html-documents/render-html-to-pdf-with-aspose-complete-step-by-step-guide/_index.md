@@ -224,6 +224,6 @@ Có câu hỏi hay bố cục khó khăn mà bạn chưa giải quyết? Để l
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convert SVG to PDF in .NET with Aspose.HTML](/html/vi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/vi/java/configuring-environment/configure-fonts/)

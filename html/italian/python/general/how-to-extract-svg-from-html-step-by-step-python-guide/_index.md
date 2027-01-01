@@ -260,6 +260,6 @@ Provalo, adatta la logica di denominazione al tuo flusso di asset, e osserva com
 
 ## Cosa dovresti imparare dopo?
 
-- [Salva documento SVG in Aspose.HTML per Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – Converti SVG in immagine con Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Converti SVG in PDF in .NET con Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Salva documento SVG in Aspose.HTML per Java](/html/it/java/saving-html-documents/save-svg-document/)
+- [svg to png java – Converti SVG in immagine con Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Converti SVG in PDF in .NET con Aspose.HTML](/html/it/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

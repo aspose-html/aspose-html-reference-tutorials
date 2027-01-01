@@ -237,6 +237,6 @@ A: หลังจากได้ `Element` แต่ละอันแล้ว
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธี query HTML ใน Java – เลือกองค์ประกอบ, กรองตามแอตทริบิวต์, และดึงข้อความ](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [วนซ้ำ NodeList Java – อ่าน HTML & ดึง src ของรูปภาพ](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [วิธี query HTML ใน Java – เลือกองค์ประกอบ, กรองตามแอตทริบิวต์, และดึงข้อความ](/html/th/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [วนซ้ำ NodeList Java – อ่าน HTML & ดึง src ของรูปภาพ](/html/th/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/th/java/creating-managing-html-documents/load-html-documents-from-file/)

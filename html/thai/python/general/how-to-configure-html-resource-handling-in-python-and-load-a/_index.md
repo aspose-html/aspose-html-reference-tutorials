@@ -181,6 +181,6 @@ python configure_html_resource_handling_example.py
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายเป็นขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/th/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/th/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/th/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

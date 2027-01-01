@@ -254,6 +254,6 @@ Provalo, modifica le opzioni per adattarle alle esigenze del tuo progetto, e sco
 
 ## Tutorial correlati
 
-- [Come convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Converti HTML in PDF con Aspose.HTML – Guida completa alla manipolazione](/html/english/)
+- [Come convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑passo](/html/it/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Converti HTML in PDF con Aspose.HTML – Guida completa alla manipolazione](/html/it/)

@@ -232,6 +232,6 @@ Experimente, ajuste a viewport ou o user‑agent para corresponder ao seu públi
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como usar Aspose.HTML para configurar fontes para HTML‑para‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Criar PDF a partir de HTML – Definir folha de estilo do usuário no Aspose.HTML para Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Como converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Como usar Aspose.HTML para configurar fontes para HTML‑para‑PDF Java](/html/pt/java/configuring-environment/configure-fonts/)
+- [Criar PDF a partir de HTML – Definir folha de estilo do usuário no Aspose.HTML para Java](/html/pt/java/configuring-environment/set-user-style-sheet/)
+- [Como converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/pt/java/conversion-html-to-other-formats/convert-html-to-pdf/)

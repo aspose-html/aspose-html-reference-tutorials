@@ -173,6 +173,6 @@ Teraz wiesz, jak **utworzyć markdown z HTML** przy użyciu zwięzłego skryptu 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które budują na technikach przedstawionych w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertuj HTML do Markdown w Aspose.HTML dla Javy](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Konwertuj HTML do Markdown w .NET z Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Konwertuj markdown do html – przewodnik Java z wyjściem PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Konwertuj HTML do Markdown w Aspose.HTML dla Javy](/html/pl/java/saving-html-documents/convert-html-to-markdown/)
+- [Konwertuj HTML do Markdown w .NET z Aspose.HTML](/html/pl/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Konwertuj markdown do html – przewodnik Java z wyjściem PDF](/html/pl/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

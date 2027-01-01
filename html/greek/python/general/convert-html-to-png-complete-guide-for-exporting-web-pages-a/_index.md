@@ -201,6 +201,6 @@ for html_file in html_files:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [HTML σε PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [HTML σε Εικόνα Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [Convert HTML to PNG με Aspose.HTML Message Handlers σε Java](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML σε PNG Java - Convert HTML to PNG with Aspose.HTML](/html/el/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [HTML σε Εικόνα Java – Convert HTML to TIFF with Aspose.HTML](/html/el/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Convert HTML to PNG με Aspose.HTML Message Handlers σε Java](/html/el/java/configuring-environment/use-message-handlers/)

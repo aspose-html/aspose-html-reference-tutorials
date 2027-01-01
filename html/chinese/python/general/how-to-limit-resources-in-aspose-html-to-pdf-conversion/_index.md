@@ -230,6 +230,6 @@ else:
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步深入。每篇资源都提供完整的可运行代码示例和逐步解释，助你掌握更多 API 功能并探索在项目中的不同实现方式。
 
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/zh/java/configuring-environment/configure-fonts/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

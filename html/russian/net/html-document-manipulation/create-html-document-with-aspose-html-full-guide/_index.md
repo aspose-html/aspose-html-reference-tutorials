@@ -231,6 +231,6 @@ class Program
 
 ## Что стоит изучить дальше?
 
-- [Создать html документ java с внутренним CSS с использованием Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [Добавить элемент в тело с Aspose.HTML для Java, используя наблюдатель мутаций DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Создать HTML‑документ со стилизованным текстом и экспортировать в PDF – Полное руководство](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Создать html документ java с внутренним CSS с использованием Aspose.HTML](/html/ru/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Добавить элемент в тело с Aspose.HTML для Java, используя наблюдатель мутаций DOM](/html/ru/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Создать HTML‑документ со стилизованным текстом и экспортировать в PDF – Полное руководство](/html/ru/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

@@ -307,6 +307,6 @@ if (items.length === 0) {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.HTML for Java で CSS を追加する方法 – HTML ドキュメントへのインライン CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Aspose.HTML for Java で HTML ドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose HTML で JavaScript を有効化する方法 – HTML の読み込みとテキスト取得](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Aspose.HTML for Java で CSS を追加する方法 – HTML ドキュメントへのインライン CSS](/html/ja/java/editing-html-documents/add-inline-css-html-documents/)
+- [Aspose.HTML for Java で HTML ドキュメントツリーを編集する方法](/html/ja/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose HTML で JavaScript を有効化する方法 – HTML の読み込みとテキスト取得](/html/ja/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

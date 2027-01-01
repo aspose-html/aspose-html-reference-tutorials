@@ -246,6 +246,6 @@ class Program
 
 ## Σχετικά Tutorials
 
-- [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Μετατροπή EPUB σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/el/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Μετατροπή EPUB σε PDF σε .NET με Aspose.HTML](/html/el/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML](/html/el/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

@@ -273,6 +273,6 @@ namespace HtmlToPngDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Απόδοση HTML ως PNG σε .NET με Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [Πώς να Αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Δημιουργία PNG από HTML – Πλήρης Οδηγός Απόδοσης C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Απόδοση HTML ως PNG σε .NET με Aspose.HTML](/html/el/net/rendering-html-documents/render-html-as-png/)
+- [Πώς να Αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/el/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Δημιουργία PNG από HTML – Πλήρης Οδηγός Απόδοσης C#](/html/el/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

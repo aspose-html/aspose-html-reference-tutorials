@@ -261,6 +261,6 @@ htmlDoc.Save(outputPath, new JpegSaveOptions(imageOptions) { Quality = 90 });
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML を PNG としてレンダリングする方法 – 完全な C# ガイド](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [HTML から PNG を作成 – 完全な C# レンダリングガイド](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML を PNG としてレンダリングする方法 – 完全な C# ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [HTML から PNG を作成 – 完全な C# レンダリングガイド](/html/ja/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

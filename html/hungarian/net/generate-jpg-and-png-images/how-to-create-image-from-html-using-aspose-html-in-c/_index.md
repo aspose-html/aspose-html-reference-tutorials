@@ -213,6 +213,6 @@ Nyugodtan kísérletezzen a beállításokkal, és hagyja, hogy az Aspose.HTML r
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan használjuk az Aspose-t HTML PNG‑re rendereléséhez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML‑kép oktató – HTML renderelése PNG‑re C#‑ban](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [PNG létrehozása HTML‑ből Aspose.Html‑al – Lépésről‑lépésre útmutató](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
+- [Hogyan használjuk az Aspose-t HTML PNG‑re rendereléséhez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML‑kép oktató – HTML renderelése PNG‑re C#‑ban](/html/hu/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [PNG létrehozása HTML‑ből Aspose.Html‑al – Lépésről‑lépésre útmutató](/html/hu/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)

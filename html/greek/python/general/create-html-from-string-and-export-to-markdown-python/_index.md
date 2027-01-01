@@ -262,6 +262,6 @@ test_markdown_file(output_path)
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες λειτουργίες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Δημιουργία HTML από Συμβολοσειρά σε C# – Οδηγός Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Μετατροπή HTML σε Markdown στο Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Μετατροπή HTML σε Markdown στο .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Δημιουργία HTML από Συμβολοσειρά σε C# – Οδηγός Προσαρμοσμένου Διαχειριστή Πόρων](/html/el/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Μετατροπή HTML σε Markdown στο Aspose.HTML για Java](/html/el/java/saving-html-documents/convert-html-to-markdown/)
+- [Μετατροπή HTML σε Markdown στο .NET με Aspose.HTML](/html/el/net/html-extensions-and-conversions/convert-html-to-markdown/)

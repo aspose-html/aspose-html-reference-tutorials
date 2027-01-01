@@ -201,6 +201,6 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 
 Следующие учебные материалы охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/ru/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Message Handling and Networking in Aspose.HTML for Java](/html/ru/java/message-handling-networking/)

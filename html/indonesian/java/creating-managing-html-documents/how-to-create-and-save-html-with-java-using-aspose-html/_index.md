@@ -207,6 +207,6 @@ Selanjutnya, jelajahi topik terkait seperti **cara menghasilkan HTML Java** deng
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat HTML dari Kode dengan Aspose.HTML untuk Java dan Simpan](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Cara Menyimpan Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Buat elemen HTML baru dengan Java – Panduan Lengkap Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Buat HTML dari Kode dengan Aspose.HTML untuk Java dan Simpan](/html/id/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Cara Menyimpan Dokumen HTML di Aspose.HTML untuk Java](/html/id/java/saving-html-documents/save-html-document/)
+- [Buat elemen HTML baru dengan Java – Panduan Lengkap Aspose.HTML](/html/id/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

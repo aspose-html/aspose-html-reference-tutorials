@@ -234,6 +234,6 @@ else:
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в своих проектах.
 
-- [Как использовать Aspose.HTML для настройки шрифтов при конвертации HTML‑в‑PDF на Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Как конвертировать HTML в PDF на Java — используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Конвертация HTML в PDF на Java — пошаговое руководство с настройкой размеров страниц](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Как использовать Aspose.HTML для настройки шрифтов при конвертации HTML‑в‑PDF на Java](/html/ru/java/configuring-environment/configure-fonts/)
+- [Как конвертировать HTML в PDF на Java — используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Конвертация HTML в PDF на Java — пошаговое руководство с настройкой размеров страниц](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

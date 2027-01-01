@@ -223,6 +223,6 @@ Bir sonraki meydan okumaya hazır mısınız? Sayfadaki tüm başlıkların font
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/tr/java/editing-html-documents/edit-html-document-tree/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/tr/java/creating-managing-html-documents/handle-document-load-events/)
+- [Save HTML Document in Aspose.HTML for Java](/html/tr/java/saving-html-documents/save-html-document/)

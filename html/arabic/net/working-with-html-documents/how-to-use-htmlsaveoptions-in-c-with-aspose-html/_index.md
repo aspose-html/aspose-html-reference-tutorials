@@ -296,6 +296,6 @@ HTML saved successfully to 'YOUR_DIRECTORY/output.html'.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ HTML باستخدام Aspose.Html – دليل C# كامل](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [كيفية استخدام Aspose لتحويل HTML إلى PNG في C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [كيفية حفظ HTML باستخدام Aspose.Html – دليل C# كامل](/html/ar/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [كيفية استخدام Aspose لتحويل HTML إلى PNG في C#](/html/ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

@@ -270,6 +270,6 @@ if __name__ == "__main__":
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [كيفية تحرير HTML باستخدام Aspose.HTML للـ Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [كيفية استعلام HTML في Java – دليل كامل](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [كيفية تحرير HTML باستخدام Aspose.HTML للـ Java](/html/ar/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [كيفية استعلام HTML في Java – دليل كامل](/html/ar/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)

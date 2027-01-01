@@ -204,6 +204,6 @@ Console.WriteLine(resultHtml);
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πάροχος Μνήμης Ροής σε .NET με Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Δημιουργία Πάροχου Ροής σε .NET με Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Δημιουργία Εγγράφου HTML με Στυλιζαρισμένο Κείμενο και Εξαγωγή σε PDF – Πλήρης Οδηγός](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Πάροχος Μνήμης Ροής σε .NET με Aspose.HTML](/html/el/net/advanced-features/memory-stream-provider/)
+- [Δημιουργία Πάροχου Ροής σε .NET με Aspose.HTML](/html/el/net/advanced-features/create-stream-provider/)
+- [Δημιουργία Εγγράφου HTML με Στυλιζαρισμένο Κείμενο και Εξαγωγή σε PDF – Πλήρης Οδηγός](/html/el/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

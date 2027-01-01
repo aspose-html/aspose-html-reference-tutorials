@@ -236,6 +236,6 @@ Heb je vragen of een lastig SVG‑geval dat je wilt delen? Laat een reactie acht
 
 ## Wat moet je hierna leren?
 
-- [element selecteren op klasse in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Element toevoegen aan body met Aspose.HTML voor Java via een DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Hoe SVG naar XPS converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [element selecteren op klasse in Java – Complete How‑To Guide](/html/nl/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Element toevoegen aan body met Aspose.HTML voor Java via een DOM Mutation Observer](/html/nl/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Hoe SVG naar XPS converteren met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-xps/)

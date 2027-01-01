@@ -280,6 +280,6 @@ java -cp ".:libs/*" ParallelConversionDemo
 
 ## สิ่งที่คุณควรเรียนต่อไป  
 
-- [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)  
-- [แปลง HTML เป็น PDF Java – การตั้งค่าสภาพแวดล้อมใน Aspose.HTML](/html/english/java/configuring-environment/)  
-- [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนโดยละเอียดพร้อมตั้งค่าขนาดหน้า](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)  
+- [แปลง HTML เป็น PDF Java – การตั้งค่าสภาพแวดล้อมใน Aspose.HTML](/html/th/java/configuring-environment/)  
+- [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนโดยละเอียดพร้อมตั้งค่าขนาดหน้า](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

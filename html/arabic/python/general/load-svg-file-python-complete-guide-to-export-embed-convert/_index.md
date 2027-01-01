@@ -232,6 +232,6 @@ Resized PNG saved.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [تحويل SVG إلى صورة في .NET باستخدام Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [تحويل SVG إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [تحويل SVG إلى XPS في .NET باستخدام Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
+- [تحويل SVG إلى صورة في .NET باستخدام Aspose.HTML](/html/ar/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [تحويل SVG إلى PDF في .NET باستخدام Aspose.HTML](/html/ar/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [تحويل SVG إلى XPS في .NET باستخدام Aspose.HTML](/html/ar/net/canvas-and-image-manipulation/convert-svg-to-xps/)

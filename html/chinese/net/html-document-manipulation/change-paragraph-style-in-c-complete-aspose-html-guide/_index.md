@@ -259,6 +259,6 @@ paragraph.ClassName = "highlight";
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 URL 在 .NET 中加载 HTML（Aspose.HTML）](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [使用远程服务器在 .NET 中加载 HTML（Aspose.HTML）](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [在 .NET 中异步加载 HTML 文档（Aspose.HTML）](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
+- [使用 URL 在 .NET 中加载 HTML（Aspose.HTML）](/html/zh/net/html-document-manipulation/load-html-using-url/)
+- [使用远程服务器在 .NET 中加载 HTML（Aspose.HTML）](/html/zh/net/html-document-manipulation/load-html-using-remote-server/)
+- [在 .NET 中异步加载 HTML 文档（Aspose.HTML）](/html/zh/net/html-document-manipulation/load-html-doc-asynchronously/)

@@ -244,6 +244,6 @@ Ne yapabilirsiniz? Şunları eklemeyi deneyin:
 
 ## İlgili Öğreticiler
 
-- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML ile .NET'te EPUB'u PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Aspose.HTML ile .NET'te SVG'yi PDF'ye Dönüştürme](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML ile .NET'te EPUB'u PDF'ye Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Aspose.HTML ile .NET'te SVG'yi PDF'ye Dönüştürme](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

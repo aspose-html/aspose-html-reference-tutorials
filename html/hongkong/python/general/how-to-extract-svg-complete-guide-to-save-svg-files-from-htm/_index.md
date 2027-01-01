@@ -262,6 +262,6 @@ Saved YOUR_DIRECTORY/svg_output/svg_1.svg
 
 以下教學涵蓋與本指南密切相關的主題，建立在所示技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [在 Aspose.HTML for Java 中保存 SVG 文件](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg 轉 png java – 使用 Aspose.HTML for Java 將 SVG 轉換為圖像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [svg 轉 pdf java – 使用 Aspose.HTML for Java 從 SVG 產生 PDF](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [在 Aspose.HTML for Java 中保存 SVG 文件](/html/zh-hant/java/saving-html-documents/save-svg-document/)
+- [svg 轉 png java – 使用 Aspose.HTML for Java 將 SVG 轉換為圖像](/html/zh-hant/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [svg 轉 pdf java – 使用 Aspose.HTML for Java 從 SVG 產生 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

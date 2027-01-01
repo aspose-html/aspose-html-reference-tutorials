@@ -198,6 +198,6 @@ A: GroupDocs.Viewer स्थैतिक HTML को रेंडर करत�
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन तरीकों का अन्वेषण करने में मदद करेंगे।
 
-- [HTML को PDF में बदलने का तरीका Java – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML को PDF में बदलने का तरीका Java – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/english/java/configuring-environment/)
-- [HTML को PDF में बदलने का तरीका – Aspose.HTML for Java में वेब अनुरोध निष्पादन](/html/english/java/message-handling-networking/web-request-execution/)
+- [HTML को PDF में बदलने का तरीका Java – Aspose.HTML for Java का उपयोग करके](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML को PDF में बदलने का तरीका Java – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/hi/java/configuring-environment/)
+- [HTML को PDF में बदलने का तरीका – Aspose.HTML for Java में वेब अनुरोध निष्पादन](/html/hi/java/message-handling-networking/web-request-execution/)

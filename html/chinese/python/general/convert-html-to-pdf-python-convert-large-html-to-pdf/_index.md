@@ -256,6 +256,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在实际项目中进一步掌握 API 功能并探索替代实现方案。每个资源均提供完整可运行的代码示例和逐步说明。
 
-- [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/english/)
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/zh/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PDF](/html/zh/net/html-extensions-and-conversions/convert-html-to-pdf/)

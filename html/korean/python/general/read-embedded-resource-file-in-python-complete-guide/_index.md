@@ -305,6 +305,6 @@ Python에서 **임베디드 리소스 파일 읽기**에 필요한 모든 과정
 
 ## Related Tutorials
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/ko/net/licensing-and-initialization/apply-metered-license/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/ko/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/ko/java/creating-managing-html-documents/load-html-documents-from-file/)

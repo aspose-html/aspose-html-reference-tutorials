@@ -227,6 +227,6 @@ A: Markdown 無法表現所有 HTML 特性（例如複雜的 CSS）。轉換會�
 
 以下教學涵蓋與本指南技術緊密相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose.HTML for Java 將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [使用 Aspose.HTML for .NET 將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown 轉 HTML（Java）- 使用 Aspose.HTML 轉換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [使用 Aspose.HTML for Java 將 HTML 轉換為 Markdown](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [使用 Aspose.HTML for .NET 將 HTML 轉換為 Markdown](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown 轉 HTML（Java）- 使用 Aspose.HTML 轉換](/html/zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-html/)

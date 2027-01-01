@@ -264,6 +264,6 @@ A: ページネーションは別の課題です。表示したいコレクシ�
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [.NET の Aspose.HTML を使用した JSON での HTML マージ](/html/english/net/html-document-manipulation/merge-html-with-json/)
-- [.NET の Aspose.HTML を使用した XML での HTML マージ](/html/english/net/html-document-manipulation/merge-html-with-xml/)
-- [Aspose.HTML for Java で HTML ドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [.NET の Aspose.HTML を使用した JSON での HTML マージ](/html/ja/net/html-document-manipulation/merge-html-with-json/)
+- [.NET の Aspose.HTML を使用した XML での HTML マージ](/html/ja/net/html-document-manipulation/merge-html-with-xml/)
+- [Aspose.HTML for Java で HTML ドキュメントツリーを編集する方法](/html/ja/java/editing-html-documents/edit-html-document-tree/)

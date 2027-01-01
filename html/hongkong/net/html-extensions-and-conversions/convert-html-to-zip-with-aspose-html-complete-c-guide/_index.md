@@ -330,6 +330,6 @@ Aspose.HTML 會使用預設的網路設定嘗試下載遠端資源。若你的�
 
 以下教學與本指南緊密相關，能進一步深化你對 API 的運用，並探索在實務專案中的其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Read ZIP File Java – Aspose.HTML Message Handler Tutorial](/html/english/java/handling-zip-files/zip-archive-message-handler/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Create HTML from String in C# – Custom Resource Handler Guide](/html/zh-hant/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Read ZIP File Java – Aspose.HTML Message Handler Tutorial](/html/zh-hant/java/handling-zip-files/zip-archive-message-handler/)

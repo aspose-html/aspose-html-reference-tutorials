@@ -257,6 +257,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术密切相关的主题，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/zh/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/zh/java/configuring-environment/)

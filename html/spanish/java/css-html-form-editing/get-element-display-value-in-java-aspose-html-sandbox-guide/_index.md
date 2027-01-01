@@ -226,6 +226,6 @@ Recuerda, el mismo enfoque funciona para cualquier propiedad CSS—simplemente r
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo consultar HTML en Java – Tutorial completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Seleccionar elemento por clase en Java – Guía completa](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Cómo consultar HTML en Java – Tutorial completo](/html/es/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Seleccionar elemento por clase en Java – Guía completa](/html/es/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/edit-html-document-tree/)

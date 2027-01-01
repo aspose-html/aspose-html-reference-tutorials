@@ -217,6 +217,6 @@ Heb je vragen over een specifiek randgeval of heb je hulp nodig bij het afstemme
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze Gids](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Hoe HTML naar PNG te renderen met Aspose – Complete Gids](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Hoe HTML als PNG te renderen – Complete C# Gids](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze Gids](/html/nl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hoe HTML naar PNG te renderen met Aspose – Complete Gids](/html/nl/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Hoe HTML als PNG te renderen – Complete C# Gids](/html/nl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

@@ -237,6 +237,6 @@ Image size: (800, 600) (pixels), mode: RGB
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供完整可运行的代码示例和逐步解释。
 
-- [Convert SVG to PNG in Python – High‑Resolution Export Guide](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
-- [Convert SVG to PNG in Python – Complete Step‑by‑Step Guide](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
-- [Convert SVG to PNG in Python using Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [Convert SVG to PNG in Python – High‑Resolution Export Guide](/html/zh/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
+- [Convert SVG to PNG in Python – Complete Step‑by‑Step Guide](/html/zh/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
+- [Convert SVG to PNG in Python using Aspose.HTML](/html/zh/python/general/convert-svg-to-png-in-python-using-aspose-html/)

@@ -245,6 +245,6 @@ Haben Sie Fragen zum Umgang mit größeren Templates oder zur Integration mit Ji
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML‑Dokument in Datei speichern in Aspose.HTML für Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [SVG‑Dokumente in Aspose.HTML für Java erstellen und verwalten](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [HTML‑Dokumente aus String in Aspose.HTML für Java erstellen](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [HTML‑Dokument in Datei speichern in Aspose.HTML für Java](/html/de/java/saving-html-documents/save-html-to-file/)
+- [SVG‑Dokumente in Aspose.HTML für Java erstellen und verwalten](/html/de/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [HTML‑Dokumente aus String in Aspose.HTML für Java erstellen](/html/de/java/creating-managing-html-documents/create-html-documents-from-string/)

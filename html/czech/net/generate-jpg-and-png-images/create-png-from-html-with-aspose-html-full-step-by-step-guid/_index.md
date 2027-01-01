@@ -275,6 +275,6 @@ Neváhejte experimentovat s nastavením DPI, částečným renderováním nebo s
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak použít Aspose k renderování HTML do PNG – Průvodce krok za krokem](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Jak renderovat HTML do PNG s Aspose – Kompletní průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Vytvořit PNG z HTML – Kompletní C# průvodce renderováním](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Jak použít Aspose k renderování HTML do PNG – Průvodce krok za krokem](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Jak renderovat HTML do PNG s Aspose – Kompletní průvodce](/html/cs/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Vytvořit PNG z HTML – Kompletní C# průvodce renderováním](/html/cs/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

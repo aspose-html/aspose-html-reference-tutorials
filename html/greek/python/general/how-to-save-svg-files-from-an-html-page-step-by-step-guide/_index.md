@@ -245,6 +245,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση εγγράφου SVG στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg σε png java – Μετατροπή SVG σε εικόνα με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Πώς να μετατρέψετε SVG σε XPS με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Αποθήκευση εγγράφου SVG στο Aspose.HTML για Java](/html/el/java/saving-html-documents/save-svg-document/)
+- [svg σε png java – Μετατροπή SVG σε εικόνα με Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Πώς να μετατρέψετε SVG σε XPS με Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-xps/)

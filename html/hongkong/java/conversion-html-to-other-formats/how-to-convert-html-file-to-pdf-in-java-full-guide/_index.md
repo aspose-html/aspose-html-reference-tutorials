@@ -285,6 +285,6 @@ System.out.println(new String(header, 0, Math.min(header.length, 8))); // prints
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本教學示範的技巧之上。每個資源皆包含完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 Java 中將 HTML 轉換為 PDF – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [在 Java 中將 HTML 轉 PDF – 在 Aspose.HTML 中設定環境](/html/english/java/configuring-environment/)
-- [在 Java 中將 HTML 轉 PDF – 逐步指南與頁面尺寸設定](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [如何在 Java 中將 HTML 轉換為 PDF – 使用 Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [在 Java 中將 HTML 轉 PDF – 在 Aspose.HTML 中設定環境](/html/zh-hant/java/configuring-environment/)
+- [在 Java 中將 HTML 轉 PDF – 逐步指南與頁面尺寸設定](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

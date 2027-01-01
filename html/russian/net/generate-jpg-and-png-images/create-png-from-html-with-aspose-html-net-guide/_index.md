@@ -244,6 +244,6 @@ for (int i = 0; i < htmlList.Length; i++)
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Render HTML as PNG in .NET with Aspose.HTML](/html/ru/net/rendering-html-documents/render-html-as-png/)
+- [Convert HTML to PNG in .NET with Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-png/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/ru/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

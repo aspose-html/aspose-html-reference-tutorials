@@ -229,6 +229,6 @@ Aspose.HTML이 지원하는 다른 언어(C#, Java 등)용 코드로 변형하�
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [How to Save HTML as GIF with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Save HTML as GIF with Aspose.HTML for Java](/html/ko/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/ko/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -220,6 +220,6 @@ Van még kérdésed a **convert html image java** szituációkkal kapcsolatban? 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML képpé Java – HTML konvertálása TIFF-re Aspose.HTML használatával](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [svg to png java – SVG konvertálása képpé Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [EPUB konvertálása képpé Aspose.HTML for Java használatával – Egyedi oldalméret beállítása](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [HTML képpé Java – HTML konvertálása TIFF-re Aspose.HTML használatával](/html/hu/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [svg to png java – SVG konvertálása képpé Aspose.HTML for Java segítségével](/html/hu/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [EPUB konvertálása képpé Aspose.HTML for Java használatával – Egyedi oldalméret beállítása](/html/hu/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)

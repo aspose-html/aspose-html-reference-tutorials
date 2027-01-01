@@ -269,6 +269,6 @@ Kodu kendi projeleriniz için uyarlamaktan, farklı veri kaynaklarıyla denemele
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java ile HTML'yi PDF'ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java ile HTML'yi MHTML'ye Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Aspose Kullanımı – Java'da HTML'yi PDF'ye Toplu Dönüştürme](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Java ile HTML'yi PDF'ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java ile HTML'yi MHTML'ye Dönüştürme](/html/tr/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Aspose Kullanımı – Java'da HTML'yi PDF'ye Toplu Dönüştürme](/html/tr/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

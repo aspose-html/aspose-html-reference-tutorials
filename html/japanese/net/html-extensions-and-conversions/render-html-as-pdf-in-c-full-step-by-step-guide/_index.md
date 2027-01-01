@@ -282,6 +282,6 @@ What’s next? Try experimenting with:
 
 ## 関連チュートリアル
 
-- [Aspose.HTML を使用した .NET での HTML から PDF への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [スタイル付きテキストで HTML ドキュメントを作成し、PDF にエクスポートする – 完全ガイド](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Aspose.HTML を使用した HTML から PDF への変換 – 完全操作ガイド](/html/english/)
+- [Aspose.HTML を使用した .NET での HTML から PDF への変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [スタイル付きテキストで HTML ドキュメントを作成し、PDF にエクスポートする – 完全ガイド](/html/ja/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Aspose.HTML を使用した HTML から PDF への変換 – 完全操作ガイド](/html/ja/)

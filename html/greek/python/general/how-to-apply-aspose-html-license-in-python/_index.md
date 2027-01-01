@@ -249,6 +249,6 @@ Aspose HTML license applied – ready for use.
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [how to load license in Aspose.HTML Python – Complete Step‑by‑Step Guide](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [How to Set Aspose License – Complete Python Guide](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [Configure Aspose HTML Licensing in Python – Complete Guide](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [how to load license in Aspose.HTML Python – Complete Step‑by‑Step Guide](/html/el/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [How to Set Aspose License – Complete Python Guide](/html/el/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [Configure Aspose HTML Licensing in Python – Complete Guide](/html/el/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

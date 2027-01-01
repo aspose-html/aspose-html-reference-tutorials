@@ -258,6 +258,6 @@ Got questions or a tricky CSP scenario? Drop a comment below, and let’s troubl
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Create Empty HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/java/configuring-environment/implement-sandboxing/)
+- [Create Empty HTML Documents in Aspose.HTML for Java](/html/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Create HTML Documents from String in Aspose.HTML for Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)

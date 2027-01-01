@@ -222,6 +222,6 @@ Voici le *unique* fichier Java que vous pouvez compiler et exécuter. Remplacez 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment convertir HTML en PDF Java – Utilisation d'Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Créer un PDF à partir de HTML – Définir une feuille de style utilisateur dans Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [Créer un PDF à partir de HTML avec Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
+- [Comment convertir HTML en PDF Java – Utilisation d'Aspose.HTML for Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Créer un PDF à partir de HTML – Définir une feuille de style utilisateur dans Aspose.HTML for Java](/html/fr/java/configuring-environment/set-user-style-sheet/)
+- [Créer un PDF à partir de HTML avec Aspose.HTML for Java – Sandbox](/html/fr/java/configuring-environment/implement-sandboxing/)

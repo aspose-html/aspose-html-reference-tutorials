@@ -189,6 +189,6 @@ Nyugodtan kísérletezz a renderelési opciókkal, próbálj ki különböző be
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket vizsgálhass saját projektjeidben.
 
-- [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML renderelése PNG‑re az Aspose‑szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML konvertálása PNG‑re .NET‑ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML renderelése PNG‑re az Aspose‑szal – Teljes útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML konvertálása PNG‑re .NET‑ben az Aspose.HTML segítségével](/html/hu/net/html-extensions-and-conversions/convert-html-to-png/)

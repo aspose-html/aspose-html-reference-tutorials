@@ -304,6 +304,6 @@ public class HtmlJsDemo {
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa tomma HTML-dokument i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Skapa HTML-dokument från sträng i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Spara HTML-dokument i Aspose.HTML för Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Skapa tomma HTML-dokument i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Skapa HTML-dokument från sträng i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Spara HTML-dokument i Aspose.HTML för Java](/html/sv/java/saving-html-documents/save-html-document/)

@@ -317,6 +317,6 @@ Console.WriteLine(resultHtml);
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วยตัวจัดการทรัพยากรแบบกำหนดเอง](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [สร้าง HTML จากสตริงใน C# – คู่มือตัวจัดการทรัพยากรแบบกำหนดเอง](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [วิธีบีบอัด HTML เป็น Zip ใน C# – บันทึก HTML เป็น Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วยตัวจัดการทรัพยากรแบบกำหนดเอง](/html/th/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [สร้าง HTML จากสตริงใน C# – คู่มือตัวจัดการทรัพยากรแบบกำหนดเอง](/html/th/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [วิธีบีบอัด HTML เป็น Zip ใน C# – บันทึก HTML เป็น Zip](/html/th/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

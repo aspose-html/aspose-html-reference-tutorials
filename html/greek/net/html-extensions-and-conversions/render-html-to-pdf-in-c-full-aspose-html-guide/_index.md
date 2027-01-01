@@ -269,6 +269,6 @@ Running the program prints something like:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Δημιουργία Κρυπτογραφημένου PDF με PdfDevice σε .NET με Aspose.HTML](/html/english/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
-- [Μετατροπή EPUB σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/el/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Δημιουργία Κρυπτογραφημένου PDF με PdfDevice σε .NET με Aspose.HTML](/html/el/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
+- [Μετατροπή EPUB σε PDF σε .NET με Aspose.HTML](/html/el/net/html-extensions-and-conversions/convert-epub-to-pdf/)

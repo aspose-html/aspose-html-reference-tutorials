@@ -191,6 +191,6 @@ Happy coding, and may your PDFs stay watermark‑free!
 
 ## Tutorial correlati
 
-- [Applica licenza a consumo in .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑a‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Come impostare il timeout in Aspose.HTML per il servizio di runtime Java](/html/english/java/configuring-environment/configure-runtime-service/)
+- [Applica licenza a consumo in .NET con Aspose.HTML](/html/it/net/licensing-and-initialization/apply-metered-license/)
+- [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑a‑passo](/html/it/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Come impostare il timeout in Aspose.HTML per il servizio di runtime Java](/html/it/java/configuring-environment/configure-runtime-service/)

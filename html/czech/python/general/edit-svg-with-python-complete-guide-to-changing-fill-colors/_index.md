@@ -228,6 +228,6 @@ Neváhejte experimentovat, sdílet své poznatky nebo klást otázky v komentá�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit SVG dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-svg-document/)
+- [Uložit SVG dokument v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-svg-document/)
 - [Renderování SVG dokumentu jako PNG v .NET s Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
 - [svg na png java – Převod SVG na obrázek pomocí Aspose.HTML for Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)

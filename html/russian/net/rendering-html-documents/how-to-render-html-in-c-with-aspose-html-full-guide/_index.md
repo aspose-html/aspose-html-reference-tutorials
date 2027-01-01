@@ -288,6 +288,6 @@ namespace HtmlRenderDemo
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как сохранить HTML с Aspose.Html – Полное руководство C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Как использовать Aspose для рендеринга HTML в PNG на C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Как использовать Aspose для рендеринга HTML в PNG – Пошаговый гид](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Как сохранить HTML с Aspose.Html – Полное руководство C#](/html/ru/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Как использовать Aspose для рендеринга HTML в PNG на C#](/html/ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Как использовать Aspose для рендеринга HTML в PNG – Пошаговый гид](/html/ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

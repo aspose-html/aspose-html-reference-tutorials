@@ -221,6 +221,6 @@ A: 脚注会渲染为内联引用（`[^1]`），并在文件末尾生成脚注�
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在已演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [为 EPUB 转 XPS 指定 Aspose HTML 保存选项](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
+- [为 EPUB 转 XPS 指定 Aspose HTML 保存选项](/html/zh/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [在 Java 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)

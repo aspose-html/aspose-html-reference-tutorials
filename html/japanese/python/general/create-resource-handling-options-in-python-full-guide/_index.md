@@ -230,6 +230,6 @@ Loaded 'YOUR_DIRECTORY/preview_page.html' with max depth 1.
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [C#でHTMLを保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [JavaでHTMLのサンドボックスを作成 – ステップバイステップガイド](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/ja/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [C#でHTMLを保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [JavaでHTMLのサンドボックスを作成 – ステップバイステップガイド](/html/ja/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

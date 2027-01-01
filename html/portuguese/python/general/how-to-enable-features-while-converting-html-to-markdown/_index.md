@@ -206,6 +206,6 @@ Sinta-se à vontade para experimentar diferentes conjuntos de recursos e compart
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Converter HTML para Markdown no Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown para HTML Java - Converter com Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Como habilitar JavaScript no Aspose HTML – Carregar HTML e obter texto](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Converter HTML para Markdown no Aspose.HTML para Java](/html/pt/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown para HTML Java - Converter com Aspose.HTML](/html/pt/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Como habilitar JavaScript no Aspose HTML – Carregar HTML e obter texto](/html/pt/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

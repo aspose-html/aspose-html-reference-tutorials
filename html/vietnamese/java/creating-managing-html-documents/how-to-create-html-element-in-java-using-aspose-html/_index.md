@@ -171,6 +171,6 @@ Tiếp theo, hãy khám phá các chủ đề liên quan như **sửa đổi thu
 
 Các hướng dẫn dưới đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-- [append child to body in Java – Full Aspose.HTML Tutorial](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
-- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Create new html element with Java – Full Aspose.HTML Guide](/html/vi/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [append child to body in Java – Full Aspose.HTML Tutorial](/html/vi/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
+- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/vi/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

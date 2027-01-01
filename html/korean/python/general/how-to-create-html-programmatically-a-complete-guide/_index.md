@@ -189,6 +189,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [HTML 만들기 및 CSS 스타일 요소 추가 – 단계별 가이드](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
-- [CSS 추가 – Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 적용](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Java DOM에서 자식 요소 추가 – 완전 Aspose.HTML 가이드](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [HTML 만들기 및 CSS 스타일 요소 추가 – 단계별 가이드](/html/ko/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
+- [CSS 추가 – Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 적용](/html/ko/java/editing-html-documents/add-inline-css-html-documents/)
+- [Java DOM에서 자식 요소 추가 – 완전 Aspose.HTML 가이드](/html/ko/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)

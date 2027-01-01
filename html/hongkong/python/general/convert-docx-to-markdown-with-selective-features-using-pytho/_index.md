@@ -211,5 +211,5 @@ options.features = [
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技巧。每個資源都提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [Markdown 轉 HTML（Java） - 使用 Aspose.HTML 轉換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [將 Markdown 轉 PDF（Java） – 完整指南](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
+- [Markdown 轉 HTML（Java） - 使用 Aspose.HTML 轉換](/html/zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [將 Markdown 轉 PDF（Java） – 完整指南](/html/zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)

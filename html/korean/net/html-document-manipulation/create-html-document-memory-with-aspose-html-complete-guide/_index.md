@@ -176,6 +176,6 @@ Generated HTML:
 
 다음 튜토리얼들은 이 가이드에서 보여준 기법을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.HTML을 사용한 .NET에서 스트림 제공자 만들기](/html/english/net/advanced-features/create-stream-provider/)
-- [Aspose.HTML을 사용한 .NET에서 메모리 스트림 제공자](/html/english/net/advanced-features/memory-stream-provider/)
-- [Aspose.HTML for Java를 사용한 스트림에서 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Aspose.HTML을 사용한 .NET에서 스트림 제공자 만들기](/html/ko/net/advanced-features/create-stream-provider/)
+- [Aspose.HTML을 사용한 .NET에서 메모리 스트림 제공자](/html/ko/net/advanced-features/memory-stream-provider/)
+- [Aspose.HTML for Java를 사용한 스트림에서 HTML 문서 로드](/html/ko/java/creating-managing-html-documents/load-html-documents-from-stream/)

@@ -244,6 +244,6 @@ if __name__ == "__main__":
 
 ## 相關教學
 
-- [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [在 Aspose.HTML for Java 中為 HTML 文件新增 CSS – 行內 CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/zh-hant/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/zh-hant/java/editing-html-documents/edit-html-document-tree/)
+- [在 Aspose.HTML for Java 中為 HTML 文件新增 CSS – 行內 CSS](/html/zh-hant/java/editing-html-documents/add-inline-css-html-documents/)

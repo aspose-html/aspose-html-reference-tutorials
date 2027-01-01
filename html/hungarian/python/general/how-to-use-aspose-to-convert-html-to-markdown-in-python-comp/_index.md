@@ -206,6 +206,6 @@ Készen állsz a következő lépésre? Próbáld meg összekapcsolni ezt a konv
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [HTML konvertálása Markdown-re Aspose.HTML használatával Java-ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML konvertálása Markdown-re .NET-ben Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown to HTML Java - Konvertálás Aspose.HTML használatával](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML konvertálása Markdown-re Aspose.HTML használatával Java-ban](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML konvertálása Markdown-re .NET-ben Aspose.HTML használatával](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown to HTML Java - Konvertálás Aspose.HTML használatával](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)

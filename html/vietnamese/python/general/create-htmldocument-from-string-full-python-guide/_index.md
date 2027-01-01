@@ -245,6 +245,6 @@ Có câu hỏi về việc xử lý các mẫu lớn hơn hoặc tích hợp v�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu tài liệu HTML vào tệp trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Tạo và quản lý tài liệu SVG trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Tạo tài liệu HTML từ chuỗi trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Lưu tài liệu HTML vào tệp trong Aspose.HTML cho Java](/html/vi/java/saving-html-documents/save-html-to-file/)
+- [Tạo và quản lý tài liệu SVG trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Tạo tài liệu HTML từ chuỗi trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/create-html-documents-from-string/)

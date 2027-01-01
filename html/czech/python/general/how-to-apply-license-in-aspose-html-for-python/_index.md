@@ -224,6 +224,6 @@ Spuštěním tohoto skriptu se:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Použít měřenou licenci v .NET s Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Jak použít Aspose k renderování HTML do PNG – krok za krokem](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Jak převést HTML do PDF pomocí Aspose HTML – Asynchronní průvodce pro Java](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [Použít měřenou licenci v .NET s Aspose.HTML](/html/cs/net/licensing-and-initialization/apply-metered-license/)
+- [Jak použít Aspose k renderování HTML do PNG – krok za krokem](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Jak převést HTML do PDF pomocí Aspose HTML – Asynchronní průvodce pro Java](/html/cs/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)

@@ -255,6 +255,6 @@ public class SvgToAnimatedGif {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [svg to png java – Преобразование SVG в изображение с помощью Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Создание и управление SVG‑документами в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Как создать GIF из HTML с помощью Aspose.HTML для Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-gif/)
+- [svg to png java – Преобразование SVG в изображение с помощью Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Создание и управление SVG‑документами в Aspose.HTML для Java](/html/ru/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Как создать GIF из HTML с помощью Aspose.HTML для Java](/html/ru/java/converting-html-to-various-image-formats/convert-html-to-gif/)

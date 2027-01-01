@@ -267,6 +267,6 @@ if __name__ == "__main__":
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [svg to pdf java – Δημιουργία PDF από SVG με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML](/html/el/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [svg to pdf java – Δημιουργία PDF από SVG με Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
 - [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML (Ισπανικά)](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

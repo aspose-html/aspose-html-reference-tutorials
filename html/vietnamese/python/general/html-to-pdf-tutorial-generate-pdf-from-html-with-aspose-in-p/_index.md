@@ -221,6 +221,6 @@ Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn render hoàn h
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn Manipulation đầy đủ](/html/english/)
-- [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Tạo PDF từ HTML – Hướng dẫn C# từng bước](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn Manipulation đầy đủ](/html/vi/)
+- [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Tạo PDF từ HTML – Hướng dẫn C# từng bước](/html/vi/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

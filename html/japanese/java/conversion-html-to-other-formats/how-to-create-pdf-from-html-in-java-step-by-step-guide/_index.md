@@ -292,6 +292,6 @@ mvn compile exec:java -Dexec.mainClass="com.example.pdfconverter.HtmlToPdfConver
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [HTMLをPDFに変換する方法 Java – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [JavaでHTMLからPDFを作成 – 完全なステップバイステップガイド](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [html to pdf チュートリアル: JavaでHTMLを1行でPDFに変換](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+- [HTMLをPDFに変換する方法 Java – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [JavaでHTMLからPDFを作成 – 完全なステップバイステップガイド](/html/ja/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [html to pdf チュートリアル: JavaでHTMLを1行でPDFに変換](/html/ja/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)

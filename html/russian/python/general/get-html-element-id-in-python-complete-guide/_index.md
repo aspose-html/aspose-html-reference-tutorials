@@ -246,6 +246,6 @@ elements = [document.get_element_by_id(i) for i in ids if document.get_element_b
 
 ## Связанные руководства
 
-- [Добавить элемент в body с Aspose.HTML для Java, используя DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Как конвертировать HTML в JPEG с помощью Aspose.HTML для Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Добавить элемент в body с Aspose.HTML для Java, используя DOM Mutation Observer](/html/ru/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Как конвертировать HTML в JPEG с помощью Aspose.HTML для Java](/html/ru/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

@@ -235,6 +235,6 @@ Bạn cứ thoải mái để lại bình luận nếu gặp khó khăn hoặc p
 
 ## Các Bài Hướng Dẫn Liên Quan
 
-- [Cách Lưu HTML trong C# – Hướng Dẫn Toàn Diện Sử Dụng Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Tạo HTML từ Chuỗi trong C# – Hướng Dẫn Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Cách Render HTML thành PNG – Hướng Dẫn C# Toàn Diện](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Cách Lưu HTML trong C# – Hướng Dẫn Toàn Diện Sử Dụng Custom Resource Handler](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Tạo HTML từ Chuỗi trong C# – Hướng Dẫn Custom Resource Handler](/html/vi/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Cách Render HTML thành PNG – Hướng Dẫn C# Toàn Diện](/html/vi/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

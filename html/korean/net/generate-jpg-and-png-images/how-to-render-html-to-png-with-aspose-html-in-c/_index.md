@@ -268,6 +268,6 @@ DPI를 높이면 파일 크기가 커지지만 고해상도 화면에서 선명�
 
 다음 튜토리얼은 이 가이드에서 배운 기술을 기반으로 하며, 관련 주제를 자세히 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [Aspose와 함께 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Aspose.HTML을 사용해 .NET에서 HTML을 PNG로 렌더링](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [HTML to Image 튜토리얼 – C#에서 HTML을 PNG로 렌더링](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Aspose와 함께 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/ko/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose.HTML을 사용해 .NET에서 HTML을 PNG로 렌더링](/html/ko/net/rendering-html-documents/render-html-as-png/)
+- [HTML to Image 튜토리얼 – C#에서 HTML을 PNG로 렌더링](/html/ko/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)

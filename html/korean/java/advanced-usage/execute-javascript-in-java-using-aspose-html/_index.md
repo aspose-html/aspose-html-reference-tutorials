@@ -208,6 +208,6 @@ public class JsExecutionExample {
 
 ## 다음에 배울 내용은?
 
-- [Java에서 JavaScript 실행 – 완전 가이드](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Aspose.HTML for Java에서 파일로 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for Java에서 HTML 문서 트리 편집](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Java에서 JavaScript 실행 – 완전 가이드](/html/ko/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Aspose.HTML for Java에서 파일로 HTML 문서 로드](/html/ko/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for Java에서 HTML 문서 트리 편집](/html/ko/java/editing-html-documents/edit-html-document-tree/)

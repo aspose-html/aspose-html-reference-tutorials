@@ -310,6 +310,6 @@ Bây giờ bạn đã biết **cách ràng buộc dữ liệu** vào một **b�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/vi/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/vi/java/editing-html-documents/edit-html-document-tree/)
+- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/vi/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

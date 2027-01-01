@@ -236,6 +236,6 @@ H2: Installation
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆包含完整可運作的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [如何在 Python 中設定 HTML 資源處理並載入 HTML 文件](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [載入 HTML 檔案 Python – 設定最大深度與解析大型檔案](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [如何在 Aspose.HTML Python 中限制資源](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [如何在 Python 中設定 HTML 資源處理並載入 HTML 文件](/html/zh-hant/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [載入 HTML 檔案 Python – 設定最大深度與解析大型檔案](/html/zh-hant/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [如何在 Aspose.HTML Python 中限制資源](/html/zh-hant/python/general/how-to-limit-resources-in-aspose-html-python/)

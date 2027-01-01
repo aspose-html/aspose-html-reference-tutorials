@@ -235,6 +235,6 @@ Daha fazla sorunuz veya zor bir senaryonuz mu var? Aşağıya bir yorum bırakı
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML ile .NET'te EPUB'u PDF'ye Dönüştür](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Aspose.HTML ile .NET'te SVG'yi PDF'ye Dönüştür](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML ile .NET'te EPUB'u PDF'ye Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Aspose.HTML ile .NET'te SVG'yi PDF'ye Dönüştür](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

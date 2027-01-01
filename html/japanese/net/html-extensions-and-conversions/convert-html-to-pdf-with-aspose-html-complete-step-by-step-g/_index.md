@@ -302,6 +302,6 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するテーマを深く掘り下げたものです。各リソースには、ステップバイステップの解説と完全動作コード例が含まれています。
 
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/ja/java/configuring-environment/configure-fonts/)
+- [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/ja/java/advanced-usage/css-extensions-adding-title-page-number/)

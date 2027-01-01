@@ -198,6 +198,6 @@ Farklı `MarkdownFeatures` bayraklarıyla denemeler yapmaktan ve sonuçlarınız
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.HTML for Java'da HTML'yi Markdown'e Dönüştürme](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET'te Aspose.HTML ile HTML'yi Markdown'e Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown'ı html'ye Dönüştür – Java rehberi ve PDF çıktısı](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Aspose.HTML for Java'da HTML'yi Markdown'e Dönüştürme](/html/tr/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET'te Aspose.HTML ile HTML'yi Markdown'e Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown'ı html'ye Dönüştür – Java rehberi ve PDF çıktısı](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

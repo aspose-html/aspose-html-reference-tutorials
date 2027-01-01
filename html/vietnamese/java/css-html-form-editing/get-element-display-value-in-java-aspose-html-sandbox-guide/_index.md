@@ -225,6 +225,6 @@ Có câu hỏi về các trường hợp đặc biệt, hoặc muốn xem cách 
 
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Truy Vấn HTML trong Java – Hướng Dẫn Đầy Đủ](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Cách Truy Vấn HTML trong Java – Hướng Dẫn Đầy Đủ](/html/vi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [select element by class in Java – Complete How‑To Guide](/html/vi/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/vi/java/editing-html-documents/edit-html-document-tree/)

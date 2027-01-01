@@ -220,6 +220,6 @@ Fetched 8 external resources (max depth = 3).
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณเอง
 
-- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/th/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/th/net/html-document-manipulation/load-html-using-url/)
+- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/th/net/html-document-manipulation/load-html-using-remote-server/)

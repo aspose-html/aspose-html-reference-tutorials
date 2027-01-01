@@ -233,6 +233,6 @@ Silakan bereksperimen dengan opsi-opsi, menggabungkannya dengan skrip post‑pro
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menggunakan Aspose – Mengonversi HTML ke Markdown dan Mengekstrak Tautan](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
-- [Cara Mengekspor Tautan: Mengonversi HTML ke Markdown dengan Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
-- [Mengonversi HTML ke Markdown dengan Aspose – Panduan Python Lengkap](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
+- [Cara Menggunakan Aspose – Mengonversi HTML ke Markdown dan Mengekstrak Tautan](/html/id/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
+- [Cara Mengekspor Tautan: Mengonversi HTML ke Markdown dengan Aspose.Words](/html/id/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
+- [Mengonversi HTML ke Markdown dengan Aspose – Panduan Python Lengkap](/html/id/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)

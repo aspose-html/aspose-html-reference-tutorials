@@ -217,6 +217,6 @@ Happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [PDF maken van HTML met Aspose.HTML voor Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [HTML naar PDF converteren – Webverzoekuitvoering in Aspose.HTML voor Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [PDF maken van HTML met Aspose.HTML voor Java – Sandbox](/html/nl/java/configuring-environment/implement-sandboxing/)
+- [HTML naar PDF converteren – Webverzoekuitvoering in Aspose.HTML voor Java](/html/nl/java/message-handling-networking/web-request-execution/)
 - [HTML5 en Canvas Rendering met Aspose.HTML voor Java](/html/swedish/java/html5-canvas-rendering/)

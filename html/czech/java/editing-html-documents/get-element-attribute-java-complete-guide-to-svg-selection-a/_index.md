@@ -247,6 +247,6 @@ Máte otázky nebo obtížný SVG případ, který byste chtěli sdílet? Zanech
 
 ## Co byste se měli naučit dál?
 
-- [vybrat element podle třídy v Java – kompletní průvodce](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Přidat element do těla pomocí Aspose.HTML pro Java s DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Jak převést SVG na XPS s Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [vybrat element podle třídy v Java – kompletní průvodce](/html/cs/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Přidat element do těla pomocí Aspose.HTML pro Java s DOM Mutation Observer](/html/cs/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Jak převést SVG na XPS s Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-svg-to-xps/)

@@ -307,6 +307,6 @@ Thử nghiệm với các nguồn tài nguyên và cài đặt nén khác nhau �
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu HTML dưới dạng ZIP – Hướng dẫn C# đầy đủ](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng bộ xử lý tài nguyên tùy chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Tạo HTML từ chuỗi trong C# – Hướng dẫn bộ xử lý tài nguyên tùy chỉnh](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Lưu HTML dưới dạng ZIP – Hướng dẫn C# đầy đủ](/html/vi/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng bộ xử lý tài nguyên tùy chỉnh](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Tạo HTML từ chuỗi trong C# – Hướng dẫn bộ xử lý tài nguyên tùy chỉnh](/html/vi/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

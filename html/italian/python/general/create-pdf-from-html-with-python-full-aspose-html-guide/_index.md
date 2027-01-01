@@ -273,6 +273,6 @@ Provalo, mettilo alla prova, e poi miglioralo—non c'è modo migliore per conso
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti HTML in PDF in .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Come usare Aspose.HTML per configurare i font per HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Crea PDF da HTML – Imposta foglio di stile utente in Aspose.HTML per Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Converti HTML in PDF in .NET con Aspose.HTML](/html/it/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Come usare Aspose.HTML per configurare i font per HTML‑to‑PDF Java](/html/it/java/configuring-environment/configure-fonts/)
+- [Crea PDF da HTML – Imposta foglio di stile utente in Aspose.HTML per Java](/html/it/java/configuring-environment/set-user-style-sheet/)

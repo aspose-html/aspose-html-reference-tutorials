@@ -200,6 +200,6 @@ Har du frågor eller vill dela ett coolt användningsfall? Lämna en kommentar n
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man kör JavaScript i Java – Komplett guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Hur man lägger till CSS – Inline CSS till HTML‑dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Hur man lägger till en handler med Aspose.HTML för Java](/html/english/java/message-handling-networking/custom-message-handler/)
+- [Hur man kör JavaScript i Java – Komplett guide](/html/sv/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Hur man lägger till CSS – Inline CSS till HTML‑dokument i Aspose.HTML för Java](/html/sv/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hur man lägger till en handler med Aspose.HTML för Java](/html/sv/java/message-handling-networking/custom-message-handler/)

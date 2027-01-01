@@ -236,6 +236,6 @@ Tem perguntas ou um caso SVG complicado que gostaria de compartilhar? Deixe um c
 
 ## O que você deve aprender a seguir?
 
-- [selecionar elemento por classe em Java – Guia Completo de Como‑Fazer](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Adicionar Elemento ao Body com Aspose.HTML para Java usando um Observador de Mutação DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Como Converter SVG para XPS com Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [selecionar elemento por classe em Java – Guia Completo de Como‑Fazer](/html/pt/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Adicionar Elemento ao Body com Aspose.HTML para Java usando um Observador de Mutação DOM](/html/pt/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Como Converter SVG para XPS com Aspose.HTML para Java](/html/pt/java/conversion-html-to-other-formats/convert-svg-to-xps/)

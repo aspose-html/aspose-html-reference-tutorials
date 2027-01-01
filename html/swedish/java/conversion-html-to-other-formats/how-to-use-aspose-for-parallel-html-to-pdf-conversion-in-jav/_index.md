@@ -244,6 +244,6 @@ Lycka till med kodandet, och må dina PDF‑filer alltid renderas exakt som du f
 
 ## Relaterade handledningar
 
-- [Hur man använder Aspose.HTML för att konfigurera typsnitt för HTML‑till‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Hur man ställer in timeout – hantera nätverkstimeout i Aspose.HTML för Java](/html/english/java/message-handling-networking/network-timeout/)
-- [Hur man konverterar HTML till PDF Java – med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hur man använder Aspose.HTML för att konfigurera typsnitt för HTML‑till‑PDF Java](/html/sv/java/configuring-environment/configure-fonts/)
+- [Hur man ställer in timeout – hantera nätverkstimeout i Aspose.HTML för Java](/html/sv/java/message-handling-networking/network-timeout/)
+- [Hur man konverterar HTML till PDF Java – med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)

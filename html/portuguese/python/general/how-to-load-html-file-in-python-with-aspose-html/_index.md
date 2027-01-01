@@ -190,6 +190,6 @@ Bom código!
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Converter HTML para PDF com Aspose.HTML – Guia completo de manipulação](/html/english/)
-- [Carregar documentos HTML a partir de arquivo no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Como converter HTML para PDF em Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Converter HTML para PDF com Aspose.HTML – Guia completo de manipulação](/html/pt/)
+- [Carregar documentos HTML a partir de arquivo no Aspose.HTML para Java](/html/pt/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Como converter HTML para PDF em Java – Usando Aspose.HTML para Java](/html/pt/java/conversion-html-to-other-formats/convert-html-to-pdf/)

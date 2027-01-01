@@ -221,6 +221,6 @@ Lycka till med kodandet!
 
 De följande handledningarna behandlar närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/sv/net/html-document-manipulation/load-html-using-remote-server/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/sv/net/html-document-manipulation/load-html-using-url/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/sv/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

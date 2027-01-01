@@ -172,6 +172,6 @@ Poniżej znajduje się kompletny program, który możesz skopiować do nowego pr
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak renderować HTML do obrazu w C# – Kompletny przewodnik](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
-- [Samouczek HTML do obrazu – Renderowanie HTML do PNG w C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Jak używać Aspose do renderowania HTML do PNG – Przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Jak renderować HTML do obrazu w C# – Kompletny przewodnik](/html/pl/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
+- [Samouczek HTML do obrazu – Renderowanie HTML do PNG w C#](/html/pl/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Jak używać Aspose do renderowania HTML do PNG – Przewodnik krok po kroku](/html/pl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

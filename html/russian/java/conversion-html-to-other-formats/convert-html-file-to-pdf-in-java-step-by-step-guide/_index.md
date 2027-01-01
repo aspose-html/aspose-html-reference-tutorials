@@ -211,6 +211,6 @@ public static void convertStringToPdf(String htmlContent, String pdfPath) throws
 
 Следующие руководства охватывают тесно связанные темы, опираясь на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Конвертировать HTML в PDF Java – Настройка окружения в Aspose.HTML](/html/english/java/configuring-environment/)
-- [Как конвертировать HTML в PDF Java – Установка полей страницы с Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Конвертировать HTML в PDF на Java – Установка размера страницы PDF, разрешения и сохранение HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [Конвертировать HTML в PDF Java – Настройка окружения в Aspose.HTML](/html/ru/java/configuring-environment/)
+- [Как конвертировать HTML в PDF Java – Установка полей страницы с Aspose.HTML](/html/ru/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Конвертировать HTML в PDF на Java – Установка размера страницы PDF, разрешения и сохранение HTML](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)

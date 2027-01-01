@@ -188,6 +188,6 @@ A: प्रत्येक प्रोडक्ट अपना एनवा�
 
 ## संबंधित ट्यूटोरियल
 
-- [Aspose.HTML के साथ .NET में मीटरड लाइसेंस लागू करें](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [HTML को PNG में रेंडर करने के लिए Aspose का उपयोग कैसे करें – स्टेप‑बाय‑स्टेप गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose.HTML के लिए Java रनटाइम सर्विस में टाइमआउट कैसे सेट करें](/html/english/java/configuring-environment/configure-runtime-service/)
+- [Aspose.HTML के साथ .NET में मीटरड लाइसेंस लागू करें](/html/hi/net/licensing-and-initialization/apply-metered-license/)
+- [HTML को PNG में रेंडर करने के लिए Aspose का उपयोग कैसे करें – स्टेप‑बाय‑स्टेप गाइड](/html/hi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.HTML के लिए Java रनटाइम सर्विस में टाइमआउट कैसे सेट करें](/html/hi/java/configuring-environment/configure-runtime-service/)

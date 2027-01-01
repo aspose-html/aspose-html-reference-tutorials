@@ -212,6 +212,6 @@ Pruébalo, ajusta el script y deja que el renderizado del lado Java haga el trab
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/es/java/creating-managing-html-documents/create-html-documents-async/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/es/java/creating-managing-html-documents/handle-document-load-events/)
+- [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/es/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

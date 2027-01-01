@@ -226,6 +226,6 @@ Feel free to experiment with different depth values and share your findings in t
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

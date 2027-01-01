@@ -299,6 +299,6 @@ A: Χρησιμοποιήστε `conversionOptions.getFontSettings().setEmbedFon
 
 ## Σχετικά Μαθήματα
 
-- [Μετατροπή HTML σε PDF με Java – Οδηγός Βήμα‑βήμα με Ρυθμίσεις Μεγέθους Σελίδας](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Ρύθμιση Μεγέθους Σελίδας PDF με Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-- [Δημιουργία PDF από HTML – Ορισμός Προσωπικού Φύλλου Στυλ σε Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Μετατροπή HTML σε PDF με Java – Οδηγός Βήμα‑βήμα με Ρυθμίσεις Μεγέθους Σελίδας](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Ρύθμιση Μεγέθους Σελίδας PDF με Aspose.HTML for Java](/html/el/java/advanced-usage/adjust-pdf-page-size/)
+- [Δημιουργία PDF από HTML – Ορισμός Προσωπικού Φύλλου Στυλ σε Aspose.HTML for Java](/html/el/java/configuring-environment/set-user-style-sheet/)

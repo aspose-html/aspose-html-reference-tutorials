@@ -272,6 +272,6 @@ Jetzt, wo Sie die Grundlagen beherrschen, denken Sie an folgende nächste Schrit
 
 ## What Should You Learn Next?
 
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/de/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Query HTML in Java – Complete Tutorial](/html/de/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -237,6 +237,6 @@ Fragen oder ein cooles Anwendungsbeispiel? Hinterlassen Sie einen Kommentar unte
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Wie man den HTML‑Dokumentbaum in Aspose.HTML für Java bearbeitet](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Wie man HTML zu PDF in Java konvertiert – mit Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Wie man HTML zu JPEG mit Aspose.HTML für Java konvertiert](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Wie man den HTML‑Dokumentbaum in Aspose.HTML für Java bearbeitet](/html/de/java/editing-html-documents/edit-html-document-tree/)
+- [Wie man HTML zu PDF in Java konvertiert – mit Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Wie man HTML zu JPEG mit Aspose.HTML für Java konvertiert](/html/de/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

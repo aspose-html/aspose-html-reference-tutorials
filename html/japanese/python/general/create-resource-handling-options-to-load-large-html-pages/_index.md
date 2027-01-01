@@ -176,6 +176,6 @@ Root children count: 42
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/ja/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/ja/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)

@@ -223,6 +223,6 @@ Boa codificação!
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Carregar HTML usando um servidor remoto em .NET com Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Carregar HTML usando URL em .NET com Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Como salvar HTML em C# – Guia completo usando um manipulador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Carregar HTML usando um servidor remoto em .NET com Aspose.HTML](/html/pt/net/html-document-manipulation/load-html-using-remote-server/)
+- [Carregar HTML usando URL em .NET com Aspose.HTML](/html/pt/net/html-document-manipulation/load-html-using-url/)
+- [Como salvar HTML em C# – Guia completo usando um manipulador de recursos personalizado](/html/pt/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

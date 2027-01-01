@@ -311,6 +311,6 @@ Je weet nu **hoe data te binden** aan een **dynamische HTML‑tabel**, rijen voo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe CSS toe te voegen – Inline CSS aan HTML‑documenten in Aspose.HTML voor Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Hoe de HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Hoe JavaScript in te schakelen in Aspose HTML – HTML laden & tekst ophalen](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Hoe CSS toe te voegen – Inline CSS aan HTML‑documenten in Aspose.HTML voor Java](/html/nl/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hoe de HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/nl/java/editing-html-documents/edit-html-document-tree/)
+- [Hoe JavaScript in te schakelen in Aspose HTML – HTML laden & tekst ophalen](/html/nl/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

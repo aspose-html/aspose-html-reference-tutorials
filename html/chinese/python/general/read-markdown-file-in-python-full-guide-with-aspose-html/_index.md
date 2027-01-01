@@ -258,6 +258,6 @@ First heading: My Awesome Project
 
 ## 相关教程
 
-- [Markdown 转 HTML Java - 使用 Aspose.HTML 转换](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Markdown 转 HTML Java - 使用 Aspose.HTML 转换](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [使用 Aspose.HTML for Java 将 HTML 转换为 Markdown](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
 - [将 HTML 转换为 Markdown（Aspose.HTML for Java）](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)

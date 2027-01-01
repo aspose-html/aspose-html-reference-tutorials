@@ -261,6 +261,6 @@ Sinta‑se à vontade para adaptar o código para outras linguagens ou framework
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar HTML a partir de String em C# – Guia de Manipulador de Recurso Personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Converter HTML para Markdown no Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Converter HTML para Markdown em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Criar HTML a partir de String em C# – Guia de Manipulador de Recurso Personalizado](/html/pt/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Converter HTML para Markdown no Aspose.HTML para Java](/html/pt/java/saving-html-documents/convert-html-to-markdown/)
+- [Converter HTML para Markdown em .NET com Aspose.HTML](/html/pt/net/html-extensions-and-conversions/convert-html-to-markdown/)

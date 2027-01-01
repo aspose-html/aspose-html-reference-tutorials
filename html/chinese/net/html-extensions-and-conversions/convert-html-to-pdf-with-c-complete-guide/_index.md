@@ -243,6 +243,6 @@ class Program
 
 ## 相关教程
 
-- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [在 .NET 中使用 Aspose.HTML 将 EPUB 转换为 PDF](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [在 .NET 中使用 Aspose.HTML 将 SVG 转换为 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PDF](/html/zh/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [在 .NET 中使用 Aspose.HTML 将 EPUB 转换为 PDF](/html/zh/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [在 .NET 中使用 Aspose.HTML 将 SVG 转换为 PDF](/html/zh/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

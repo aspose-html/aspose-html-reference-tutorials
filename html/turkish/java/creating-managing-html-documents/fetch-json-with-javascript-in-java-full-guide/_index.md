@@ -281,6 +281,6 @@ The following tutorials cover closely related topics that build on the technique
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.HTML for Java'da HTML Belgelerini Asenkron Olarak Oluşturma](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Aspose.HTML for Java'da Belge Yükleme Olaylarını İşleme](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Java'da HTML için Sandbox Oluşturma – Adım Adım Kılavuz](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Aspose.HTML for Java'da HTML Belgelerini Asenkron Olarak Oluşturma](/html/tr/java/creating-managing-html-documents/create-html-documents-async/)
+- [Aspose.HTML for Java'da Belge Yükleme Olaylarını İşleme](/html/tr/java/creating-managing-html-documents/handle-document-load-events/)
+- [Java'da HTML için Sandbox Oluşturma – Adım Adım Kılavuz](/html/tr/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

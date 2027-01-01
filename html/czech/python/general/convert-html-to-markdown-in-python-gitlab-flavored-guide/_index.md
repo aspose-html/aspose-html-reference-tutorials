@@ -207,6 +207,6 @@ MD_OUTPUT = "YOUR_DIRECTORY/sample.md"      # <-- change
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Markdown na HTML Java – Převod pomocí Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Převod HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown na HTML Java – Převod pomocí Aspose.HTML](/html/cs/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Převod HTML na Markdown v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/convert-html-to-markdown/)
+- [Převod HTML na Markdown v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-markdown/)

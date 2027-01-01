@@ -201,6 +201,6 @@ Dále prozkoumejte další témata **SVG Python tutorial**, jako je kreslení ce
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok za krokem vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytváření a správa SVG dokumentů v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Uložení SVG dokumentu v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg na png java – Převod SVG na obrázek s Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Vytváření a správa SVG dokumentů v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Uložení SVG dokumentu v Aspose.HTML pro Java](/html/cs/java/saving-html-documents/save-svg-document/)
+- [svg na png java – Převod SVG na obrázek s Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-svg-to-image/)

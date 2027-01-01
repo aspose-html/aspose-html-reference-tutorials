@@ -213,6 +213,6 @@ public static void convertStringToPdf(String htmlContent, String pdfPath) throws
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [แปลง HTML เป็น PDF Java – การตั้งค่าสภาพแวดล้อมใน Aspose.HTML](/html/english/java/configuring-environment/)
-- [วิธีแปลง HTML เป็น PDF Java - ตั้งค่าขอบหน้าด้วย Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [แปลง HTML เป็น PDF ใน Java – ตั้งค่าขนาดหน้า PDF, ความละเอียด, และบันทึก HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [แปลง HTML เป็น PDF Java – การตั้งค่าสภาพแวดล้อมใน Aspose.HTML](/html/th/java/configuring-environment/)
+- [วิธีแปลง HTML เป็น PDF Java - ตั้งค่าขอบหน้าด้วย Aspose.HTML](/html/th/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [แปลง HTML เป็น PDF ใน Java – ตั้งค่าขนาดหน้า PDF, ความละเอียด, และบันทึก HTML](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)

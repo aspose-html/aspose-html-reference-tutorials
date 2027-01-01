@@ -262,6 +262,6 @@ Kenar durumları, lisanslama veya performans hakkında sorularınız mı var? A�
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java ile HTML'den PDF Oluştur – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [HTML'den PDF Oluştur – Aspose.HTML for Java'da Kullanıcı Stil Sayfası Ayarla](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java ile HTML'den PDF Oluştur – Sandbox](/html/tr/java/configuring-environment/implement-sandboxing/)
+- [HTML'den PDF Oluştur – Aspose.HTML for Java'da Kullanıcı Stil Sayfası Ayarla](/html/tr/java/configuring-environment/set-user-style-sheet/)

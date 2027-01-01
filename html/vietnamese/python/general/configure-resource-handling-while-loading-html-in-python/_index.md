@@ -172,6 +172,6 @@ Bạn có thể tự do thử nghiệm với các giá trị độ sâu và gi�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng tùy chọn tài nguyên với Aspose.HTML cho Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
-- [Cách lưu tài liệu HTML với giới hạn tài nguyên – Hướng dẫn Python đầy đủ](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
-- [Cách đặt max_handling_depth trong Aspose.HTML Python – Hướng dẫn đầy đủ](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Cách sử dụng tùy chọn tài nguyên với Aspose.HTML cho Python](/html/vi/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
+- [Cách lưu tài liệu HTML với giới hạn tài nguyên – Hướng dẫn Python đầy đủ](/html/vi/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
+- [Cách đặt max_handling_depth trong Aspose.HTML Python – Hướng dẫn đầy đủ](/html/vi/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)

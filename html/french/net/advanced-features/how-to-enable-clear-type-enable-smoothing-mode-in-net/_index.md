@@ -205,6 +205,6 @@ Voici un extrait de projet WinForms autonome que vous pouvez coller dans une nou
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment activer l’anti‑aliasing en C# – Bords lisses](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [Comment activer l’anti‑aliasing lors de la conversion DOCX en PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Comment rendre du HTML en PNG – Guide complet C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Comment activer l’anti‑aliasing en C# – Bords lisses](/html/fr/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [Comment activer l’anti‑aliasing lors de la conversion DOCX en PNG/JPG](/html/fr/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Comment rendre du HTML en PNG – Guide complet C#](/html/fr/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

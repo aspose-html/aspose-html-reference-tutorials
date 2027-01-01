@@ -230,5 +230,5 @@ pdf_options.jpeg_quality = 80  # quality range: 0‑100
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل html إلى pdf بايثون – تحويل html كبير إلى pdf](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
-- [كيفية استخدام المحول – تحويل HTML إلى PDF/A في بايثون](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
+- [تحويل html إلى pdf بايثون – تحويل html كبير إلى pdf](/html/ar/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
+- [كيفية استخدام المحول – تحويل HTML إلى PDF/A في بايثون](/html/ar/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)

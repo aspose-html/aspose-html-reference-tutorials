@@ -229,6 +229,6 @@ Document title: Sample Big Page
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。每个资源都提供完整可运行的代码示例和逐步解释。
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Add Handler with Aspose.HTML for Java](/html/zh/java/message-handling-networking/custom-message-handler/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/zh/java/data-handling-stream-management/)

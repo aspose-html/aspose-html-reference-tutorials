@@ -229,5 +229,5 @@ Genom att följa den här handledningen har du lärt dig hur du **save HTML as P
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [convert html to pdf python – convert large html to pdf](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
-- [how to use converter – Convert HTML to PDF/A in Python](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
+- [convert html to pdf python – convert large html to pdf](/html/sv/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
+- [how to use converter – Convert HTML to PDF/A in Python](/html/sv/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)

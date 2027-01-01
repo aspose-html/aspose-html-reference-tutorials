@@ -221,6 +221,6 @@ Nyní víte, jak **načíst velké HTML** soubory v Pythonu a zároveň použít
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vlastní obslužná rutina zdrojů v Aspose HTML – Průvodce ukládáním do proudu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Jak zkomprimovat HTML v C# – Načíst HTML a použít vlastní obslužnou rutinu](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
-- [Načíst HTML pomocí URL v .NET s Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
+- [Vlastní obslužná rutina zdrojů v Aspose HTML – Průvodce ukládáním do proudu](/html/cs/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Jak zkomprimovat HTML v C# – Načíst HTML a použít vlastní obslužnou rutinu](/html/cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
+- [Načíst HTML pomocí URL v .NET s Aspose.HTML](/html/cs/net/html-document-manipulation/load-html-using-url/)

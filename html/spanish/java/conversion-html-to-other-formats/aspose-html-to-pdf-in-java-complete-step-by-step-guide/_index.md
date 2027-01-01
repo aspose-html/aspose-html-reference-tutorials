@@ -260,6 +260,6 @@ Ahora dispone de una solución completa y lista para producción para **aspose h
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Convertir HTML a PDF Java – Configurando el entorno en Aspose.HTML](/html/english/java/configuring-environment/)
-- [Cómo usar Aspose.HTML para configurar fuentes para HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Crear PDF desde HTML – Establecer hoja de estilo de usuario en Aspose.HTML para Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Convertir HTML a PDF Java – Configurando el entorno en Aspose.HTML](/html/es/java/configuring-environment/)
+- [Cómo usar Aspose.HTML para configurar fuentes para HTML‑to‑PDF Java](/html/es/java/configuring-environment/configure-fonts/)
+- [Crear PDF desde HTML – Establecer hoja de estilo de usuario en Aspose.HTML para Java](/html/es/java/configuring-environment/set-user-style-sheet/)

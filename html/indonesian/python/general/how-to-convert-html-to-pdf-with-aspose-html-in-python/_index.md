@@ -192,6 +192,6 @@ Menjelajahi area ini memperluas penguasaan Anda atas alur kerja **html to pdf py
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Langkah‑per‑Langkah Lengkap](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Manipulasi Lengkap](/html/english/)
-- [Konversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Langkah‑per‑Langkah Lengkap](/html/id/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Manipulasi Lengkap](/html/id/)
+- [Konversi HTML ke PDF di .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-html-to-pdf/)

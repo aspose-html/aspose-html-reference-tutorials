@@ -222,6 +222,6 @@ Ces extensions vous permettent de créer des pipelines de documents complets tou
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Appliquer une licence à comptage dans .NET avec Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [Appliquer une licence à comptage dans .NET avec Aspose.HTML](/html/fr/net/licensing-and-initialization/apply-metered-license/)
 - [Appliquer une licence à comptage dans .NET avec Aspose.HTML](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Utiliser une licence à comptage dans .NET avec Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)

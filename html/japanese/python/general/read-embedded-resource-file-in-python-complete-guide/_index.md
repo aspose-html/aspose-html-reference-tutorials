@@ -305,6 +305,6 @@ Python で **埋め込みリソースファイルを読む** 方法、パッケ�
 
 ## Related Tutorials
 
-- [.NETで Aspose.HTML の従量課金ライセンスを適用する](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Java向け Aspose.HTML でファイルからHTMLドキュメントをロード](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [.NETで Aspose.HTML の従量課金ライセンスを適用する](/html/ja/net/licensing-and-initialization/apply-metered-license/)
+- [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/ja/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Java向け Aspose.HTML でファイルからHTMLドキュメントをロード](/html/ja/java/creating-managing-html-documents/load-html-documents-from-file/)

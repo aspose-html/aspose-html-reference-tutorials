@@ -237,6 +237,6 @@ Có câu hỏi hoặc muốn chia sẻ một trường hợp sử dụng thú v�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/vi/java/editing-html-documents/edit-html-document-tree/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/vi/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

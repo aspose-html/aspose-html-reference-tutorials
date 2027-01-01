@@ -259,6 +259,6 @@ Siéntete libre de experimentar—cambia el CDN, ajusta las directivas, o desact
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear PDF desde HTML usando Aspose.HTML para Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Crear documentos HTML vacíos en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Crear documentos HTML a partir de una cadena en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Crear PDF desde HTML usando Aspose.HTML para Java – Sandbox](/html/es/java/configuring-environment/implement-sandboxing/)
+- [Crear documentos HTML vacíos en Aspose.HTML para Java](/html/es/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Crear documentos HTML a partir de una cadena en Aspose.HTML para Java](/html/es/java/creating-managing-html-documents/create-html-documents-from-string/)

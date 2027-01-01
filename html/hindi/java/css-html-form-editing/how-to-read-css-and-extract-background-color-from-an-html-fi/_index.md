@@ -256,6 +256,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [जावा में CSS प्रॉपर्टी कैसे प्राप्त करें – तत्व का बैकग्राउंड रंग पढ़ें](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
-- [जावा में getcomputedstyle का उपयोग कैसे करें – बैकग्राउंड रंग और अन्य CSS निकालें](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
-- [जावा में CSS कैसे पढ़ें – गणना किए गए स्टाइल्स को चरण‑दर‑चरण निकालें](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
+- [जावा में CSS प्रॉपर्टी कैसे प्राप्त करें – तत्व का बैकग्राउंड रंग पढ़ें](/html/hi/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
+- [जावा में getcomputedstyle का उपयोग कैसे करें – बैकग्राउंड रंग और अन्य CSS निकालें](/html/hi/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
+- [जावा में CSS कैसे पढ़ें – गणना किए गए स्टाइल्स को चरण‑दर‑चरण निकालें](/html/hi/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)

@@ -225,6 +225,6 @@ class Program
 
 以下教學與本指南所示技術密切相關，能幫助您進一步掌握 API 功能並探索在專案中使用的其他實作方式。每個資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [如何使用 C# 將 HTML 渲染為圖像 – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
-- [HTML 轉圖像教學 – 在 C# 中將 HTML 渲染為 PNG](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何使用 C# 將 HTML 渲染為圖像 – 完整指南](/html/zh-hant/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
+- [HTML 轉圖像教學 – 在 C# 中將 HTML 渲染為 PNG](/html/zh-hant/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟指南](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

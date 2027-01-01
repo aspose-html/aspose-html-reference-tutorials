@@ -266,6 +266,6 @@ Känn dig fri att experimentera med större HTML‑payloads, olika resurstyp­er
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Anpassad resurs‑hanterare i C# – Konvertera HTML till ZIP‑handledning](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [Hur man zippar HTML i C# – Spara HTML till Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Spara HTML som ZIP – Komplett C#‑handledning](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Anpassad resurs‑hanterare i C# – Konvertera HTML till ZIP‑handledning](/html/sv/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [Hur man zippar HTML i C# – Spara HTML till Zip](/html/sv/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Spara HTML som ZIP – Komplett C#‑handledning](/html/sv/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

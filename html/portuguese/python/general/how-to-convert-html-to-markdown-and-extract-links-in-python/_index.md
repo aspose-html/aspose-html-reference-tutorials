@@ -230,6 +230,6 @@ Feliz codificação!
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Convert HTML to Markdown Python – extract links & paragraphs](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
-- [Convert HTML to Markdown in Python – GitLab Flavored Guide](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
-- [Convert HTML to Markdown with Python – Complete Guide](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- [Convert HTML to Markdown Python – extract links & paragraphs](/html/pt/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
+- [Convert HTML to Markdown in Python – GitLab Flavored Guide](/html/pt/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
+- [Convert HTML to Markdown with Python – Complete Guide](/html/pt/python/general/convert-html-to-markdown-with-python-complete-guide/)

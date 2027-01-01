@@ -251,6 +251,6 @@ License loaded successfully – Aspose.HTML is ready.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
-- [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/el/net/licensing-and-initialization/apply-metered-license/)
+- [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/el/java/configuring-environment/configure-runtime-service/)
+- [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/el/java/configuring-environment/setup-network-service/)

@@ -195,6 +195,6 @@ Sırada ne var? Sıkıştırılmış küçük resimler oluşturmak için `PNGSav
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose Kullanarak HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML'den PNG'ye Java - Aspose.HTML ile HTML'yi PNG'ye Dönüştür](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose Kullanarak HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML'den PNG'ye Java - Aspose.HTML ile HTML'yi PNG'ye Dönüştür](/html/tr/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/tr/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

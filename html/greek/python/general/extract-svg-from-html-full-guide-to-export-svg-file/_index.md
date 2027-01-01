@@ -160,6 +160,6 @@ for (var i = 0; i < svgElements.length; i++) {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση Εγγράφου SVG στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Πώς να Μετατρέψετε SVG σε XPS με το Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Αποθήκευση Εγγράφου SVG στο Aspose.HTML για Java](/html/el/java/saving-html-documents/save-svg-document/)
+- [Πώς να Μετατρέψετε SVG σε XPS με το Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Δημιουργία PDF από SVG με Aspose.HTML για Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

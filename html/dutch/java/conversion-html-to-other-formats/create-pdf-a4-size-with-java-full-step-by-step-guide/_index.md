@@ -299,6 +299,6 @@ Voel je vrij om te experimenteren, en als je tegen een probleem aanloopt, laat d
 
 ## Gerelateerde tutorials
 
-- [HTML naar PDF converteren in Java – Stapsgewijze gids met paginagrootte‑instellingen](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [PDF-paginagrootte aanpassen met Aspose.HTML voor Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-- [PDF maken van HTML – Gebruikers‑stylesheet instellen in Aspose.HTML voor Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [HTML naar PDF converteren in Java – Stapsgewijze gids met paginagrootte‑instellingen](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [PDF-paginagrootte aanpassen met Aspose.HTML voor Java](/html/nl/java/advanced-usage/adjust-pdf-page-size/)
+- [PDF maken van HTML – Gebruikers‑stylesheet instellen in Aspose.HTML voor Java](/html/nl/java/configuring-environment/set-user-style-sheet/)

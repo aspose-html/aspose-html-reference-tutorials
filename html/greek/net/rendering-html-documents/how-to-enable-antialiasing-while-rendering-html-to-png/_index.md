@@ -232,6 +232,6 @@ ConvertHtmlToPng("sample.html", "output.png");
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να αποδώσετε HTML σε PNG με Aspose – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Πώς να αποδώσετε HTML σε PNG – Πλήρης Οδηγός βήμα‑βήμα](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-- [Πώς να ορίσετε DPI κατά τη μετατροπή HTML σε PNG – Πλήρης Οδηγός](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
+- [Πώς να αποδώσετε HTML σε PNG με Aspose – Πλήρης Οδηγός](/html/el/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Πώς να αποδώσετε HTML σε PNG – Πλήρης Οδηγός βήμα‑βήμα](/html/el/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [Πώς να ορίσετε DPI κατά τη μετατροπή HTML σε PNG – Πλήρης Οδηγός](/html/el/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)

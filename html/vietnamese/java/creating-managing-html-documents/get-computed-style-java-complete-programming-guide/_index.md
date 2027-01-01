@@ -224,6 +224,6 @@ Chúc lập trình vui vẻ!
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chỉnh sửa cây tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Xử lý sự kiện tải tài liệu trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Lưu tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Cách chỉnh sửa cây tài liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/edit-html-document-tree/)
+- [Xử lý sự kiện tải tài liệu trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/handle-document-load-events/)
+- [Lưu tài liệu HTML trong Aspose.HTML cho Java](/html/vi/java/saving-html-documents/save-html-document/)

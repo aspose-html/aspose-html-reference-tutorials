@@ -137,6 +137,6 @@ Dưới đây là một script tự chứa mà bạn có thể sao chép, dán v
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Chuyển đổi HTML sang Markdown trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown sang HTML Java - Chuyển đổi với Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/vi/java/saving-html-documents/convert-html-to-markdown/)
+- [Chuyển đổi HTML sang Markdown trong .NET với Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown sang HTML Java - Chuyển đổi với Aspose.HTML](/html/vi/java/conversion-html-to-other-formats/convert-markdown-to-html/)

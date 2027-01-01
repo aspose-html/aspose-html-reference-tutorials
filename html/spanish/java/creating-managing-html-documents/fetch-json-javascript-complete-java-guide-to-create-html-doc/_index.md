@@ -306,6 +306,6 @@ Hemos recorrido un flujo completo de **fetch json javascript** usando Java puro 
 
 ## Tutoriales relacionados
 
-- [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/es/java/creating-managing-html-documents/create-html-documents-async/)
+- [Create HTML Documents from String in Aspose.HTML for Java](/html/es/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/es/java/configuring-environment/setup-network-service/)

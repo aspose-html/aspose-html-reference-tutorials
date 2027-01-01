@@ -281,6 +281,6 @@ Hãy thử nghiệm, chỉnh sửa CSS, và xem các số thay đổi như thế
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cách Chỉnh Sửa CSS - Chỉnh Sửa CSS Ngoại Tiên Tiến với Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Tạo tài liệu html java với CSS nội bộ bằng Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cách Chỉnh Sửa CSS - Chỉnh Sửa CSS Ngoại Tiên Tiến với Aspose.HTML cho Java](/html/vi/java/editing-html-documents/advanced-external-css-editing/)
+- [Tạo tài liệu html java với CSS nội bộ bằng Aspose.HTML](/html/vi/java/editing-html-documents/implement-internal-css-html-documents/)

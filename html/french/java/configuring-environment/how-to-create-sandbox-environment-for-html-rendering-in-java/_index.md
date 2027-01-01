@@ -191,6 +191,6 @@ Ensuite, explorez les sujets connexes tels que **comment définir le viewport** 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment utiliser Sandbox – définir l'agent utilisateur et obtenir la taille du viewport](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-- [Comment créer un sandbox Aspose java – guide complet](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
-- [Comment utiliser Sandbox pour HTML vers PDF Java – guide étape par étape](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
+- [Comment utiliser Sandbox – définir l'agent utilisateur et obtenir la taille du viewport](/html/fr/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
+- [Comment créer un sandbox Aspose java – guide complet](/html/fr/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
+- [Comment utiliser Sandbox pour HTML vers PDF Java – guide étape par étape](/html/fr/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)

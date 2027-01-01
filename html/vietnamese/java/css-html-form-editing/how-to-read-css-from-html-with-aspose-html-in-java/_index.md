@@ -262,6 +262,6 @@ Chúc lập trình vui vẻ, và hãy tự do thử nghiệm các bộ chọn v�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lấy CSS trong Java – Truy xuất Style đã tính toán với Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
-- [cách đọc css trong Java – Hướng dẫn đầy đủ với Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
-- [Lấy Computed Style Java – Trích xuất màu nền từ HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [Cách lấy CSS trong Java – Truy xuất Style đã tính toán với Aspose.HTML](/html/vi/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
+- [cách đọc css trong Java – Hướng dẫn đầy đủ với Aspose.HTML](/html/vi/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
+- [Lấy Computed Style Java – Trích xuất màu nền từ HTML](/html/vi/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)

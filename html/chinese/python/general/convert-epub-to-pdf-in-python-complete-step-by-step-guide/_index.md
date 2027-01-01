@@ -257,6 +257,6 @@ A: 能。该库是纯 Python 实现，仅依赖底层操作系统进行文件 I/
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方式。
 
-- [自定义 PDF 页面尺寸 - 为 EPUB 转 PDF 指定 PDF 保存选项](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [在 Java 中将 EPUB 转 PDF 时如何嵌入字体](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [使用 Aspose.HTML for Java 将 EPUB 转换为 PDF 和图像](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [自定义 PDF 页面尺寸 - 为 EPUB 转 PDF 指定 PDF 保存选项](/html/zh/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [在 Java 中将 EPUB 转 PDF 时如何嵌入字体](/html/zh/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [使用 Aspose.HTML for Java 将 EPUB 转换为 PDF 和图像](/html/zh/java/conversion-epub-to-image-and-pdf/)

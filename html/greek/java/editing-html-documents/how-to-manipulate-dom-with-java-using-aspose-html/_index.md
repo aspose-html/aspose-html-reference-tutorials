@@ -254,6 +254,6 @@ DOM manipulation completed. Check afterScript.html.
 
 Τα παρακάτω tutorials καλύπτουν θέματα στενά συναφή που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-- [How to Enable JavaScript in Java – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/el/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [How to Enable JavaScript in Java – Complete Aspose.HTML Guide](/html/el/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/el/java/editing-html-documents/advanced-html-document-tree-editing/)

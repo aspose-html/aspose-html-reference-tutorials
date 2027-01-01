@@ -196,6 +196,6 @@ Spojením všeho dohromady získáte kompletní, připravený program. Vložte j
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [vybrat element podle třídy v Javě – Kompletní průvodce](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Jak upravit CSS – Pokročilé externí úpravy CSS s Aspose.HTML pro Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [vybrat element podle třídy v Javě – Kompletní průvodce](/html/cs/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/cs/java/editing-html-documents/add-inline-css-html-documents/)
+- [Jak upravit CSS – Pokročilé externí úpravy CSS s Aspose.HTML pro Java](/html/cs/java/editing-html-documents/advanced-external-css-editing/)

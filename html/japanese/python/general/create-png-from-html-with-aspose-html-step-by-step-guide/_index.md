@@ -283,6 +283,6 @@ if __name__ == "__main__":
 
 ## 関連チュートリアル
 
-- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップ‑バイ‑ステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose.HTML for Java を使用して HTML を JPEG に変換する方法](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Aspose.HTML for Java を使用して HTML を PDF に変換する方法](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップ‑バイ‑ステップガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.HTML for Java を使用して HTML を JPEG に変換する方法](/html/ja/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Aspose.HTML for Java を使用して HTML を PDF に変換する方法](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -224,6 +224,6 @@ Buona programmazione!
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come modificare l'albero del documento HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Gestire gli eventi di caricamento del documento in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Salvare il documento HTML in Aspose.HTML per Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Come modificare l'albero del documento HTML in Aspose.HTML per Java](/html/it/java/editing-html-documents/edit-html-document-tree/)
+- [Gestire gli eventi di caricamento del documento in Aspose.HTML per Java](/html/it/java/creating-managing-html-documents/handle-document-load-events/)
+- [Salvare il documento HTML in Aspose.HTML per Java](/html/it/java/saving-html-documents/save-html-document/)

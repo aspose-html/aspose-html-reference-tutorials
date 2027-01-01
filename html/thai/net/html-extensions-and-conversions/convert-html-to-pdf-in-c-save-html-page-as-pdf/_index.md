@@ -263,6 +263,6 @@ class Program
 
 ## บทความที่เกี่ยวข้อง
 
-- [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [แปลง EPUB เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [แปลง HTML เป็น PDF ด้วย Aspose.HTML – คู่มือการจัดการเต็มรูปแบบ](/html/english/)
+- [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/th/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [แปลง EPUB เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/th/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [แปลง HTML เป็น PDF ด้วย Aspose.HTML – คู่มือการจัดการเต็มรูปแบบ](/html/th/)

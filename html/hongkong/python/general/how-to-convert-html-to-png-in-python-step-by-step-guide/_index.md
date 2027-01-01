@@ -290,6 +290,6 @@ verify_png(png_path)
 
 以下教學與本指南緊密相關，能進一步延伸所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [將 HTML 轉換為 PNG – 完整 Python 教程](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [在 Python 中將 HTML 轉換為 PNG – 完整串流儲存指南](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [使用 Aspose.HTML 在 Python 中將 SVG 轉換為 PNG](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [將 HTML 轉換為 PNG – 完整 Python 教程](/html/zh-hant/python/general/convert-html-to-png-complete-python-guide/)
+- [在 Python 中將 HTML 轉換為 PNG – 完整串流儲存指南](/html/zh-hant/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [使用 Aspose.HTML 在 Python 中將 SVG 轉換為 PNG](/html/zh-hant/python/general/convert-svg-to-png-in-python-using-aspose-html/)

@@ -220,6 +220,6 @@ Hãy tự do thử nghiệm với các giá trị độ sâu khác nhau, các ha
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Render HTML – Hướng dẫn đầy đủ với Trình xử lý Tài nguyên Tùy chỉnh](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Tải HTML bằng URL trong .NET với Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Tải HTML bằng Máy chủ Remote trong .NET với Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Cách Render HTML – Hướng dẫn đầy đủ với Trình xử lý Tài nguyên Tùy chỉnh](/html/vi/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Tải HTML bằng URL trong .NET với Aspose.HTML](/html/vi/net/html-document-manipulation/load-html-using-url/)
+- [Tải HTML bằng Máy chủ Remote trong .NET với Aspose.HTML](/html/vi/net/html-document-manipulation/load-html-using-remote-server/)

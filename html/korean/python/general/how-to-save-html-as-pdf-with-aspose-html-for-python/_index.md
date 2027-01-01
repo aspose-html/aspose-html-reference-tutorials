@@ -210,6 +210,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.HTML을 사용한 HTML → PDF 변환 – 전체 조작 가이드](/html/english/)
-- [HTML을 PDF로 변환하는 Java 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [.NET에서 Aspose.HTML을 사용한 HTML → PDF 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML을 사용한 HTML → PDF 변환 – 전체 조작 가이드](/html/ko/)
+- [HTML을 PDF로 변환하는 Java 방법 – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [.NET에서 Aspose.HTML을 사용한 HTML → PDF 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-pdf/)

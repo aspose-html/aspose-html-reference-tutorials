@@ -300,6 +300,6 @@ Console hiển thị cả việc trích xuất đơn giản và chi tiết
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Use XPath in Java – Read HTML and Extract Text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-- [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Extract text from HTML with Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
+- [How to Use XPath in Java – Read HTML and Extract Text](/html/vi/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [How to Parse HTML in Java – Extract Text from HTML Articles](/html/vi/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Extract text from HTML with Java – Complete Step‑by‑Step Guide](/html/vi/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)

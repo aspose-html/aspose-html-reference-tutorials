@@ -220,6 +220,6 @@ Buon coding! Se incontri un problema o hai un caso d'uso interessante da condivi
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Caricare documenti HTML da file in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Come interrogare HTML in Java – Tutorial completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Come modificare HTML usando Aspose.HTML per Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Caricare documenti HTML da file in Aspose.HTML per Java](/html/it/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Come interrogare HTML in Java – Tutorial completo](/html/it/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Come modificare HTML usando Aspose.HTML per Java](/html/it/java/editing-html-documents/advanced-html-document-tree-editing/)

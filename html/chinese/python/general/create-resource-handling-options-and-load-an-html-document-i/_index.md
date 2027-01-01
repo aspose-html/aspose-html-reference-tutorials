@@ -218,6 +218,6 @@ Fetched 8 external resources (max depth = 3).
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 的其他功能，并在项目中探索替代实现方案。每个资源都提供完整可运行的代码示例和逐步解释。
 
-- [如何渲染 HTML – 带自定义资源处理程序的完整指南](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [在 .NET 中使用 URL 加载 HTML（Aspose.HTML）](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [在 .NET 中使用远程服务器加载 HTML（Aspose.HTML）](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [如何渲染 HTML – 带自定义资源处理程序的完整指南](/html/zh/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [在 .NET 中使用 URL 加载 HTML（Aspose.HTML）](/html/zh/net/html-document-manipulation/load-html-using-url/)
+- [在 .NET 中使用远程服务器加载 HTML（Aspose.HTML）](/html/zh/net/html-document-manipulation/load-html-using-remote-server/)

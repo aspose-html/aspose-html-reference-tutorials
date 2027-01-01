@@ -212,6 +212,6 @@ Silakan bereksperimen dengan berbagai sumber HTML, ukuran halaman, dan metadata 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Buat Fixed Thread Pool untuk Konversi HTML ke PDF Paralel](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-- [Cara Mengaktifkan JavaScript di Aspose HTML – Muat HTML & Dapatkan Teks](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Buat Fixed Thread Pool untuk Konversi HTML ke PDF Paralel](/html/id/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
+- [Cara Mengaktifkan JavaScript di Aspose HTML – Muat HTML & Dapatkan Teks](/html/id/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

@@ -221,6 +221,6 @@ public class ComputedStyleExample {
 
 以下教程涵盖与本指南密切相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/zh/java/editing-html-documents/edit-html-document-tree/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/zh/java/creating-managing-html-documents/handle-document-load-events/)
+- [Save HTML Document in Aspose.HTML for Java](/html/zh/java/saving-html-documents/save-html-document/)

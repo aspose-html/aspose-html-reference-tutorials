@@ -238,6 +238,6 @@ Kodlamanın tadını çıkarın ve herhangi bir sorunla karşılaşırsanız yor
 
 ## İlgili Öğreticiler
 
-- [Aspose ile HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Aspose.HTML for Java'da Veri İşleme ve Akış Yönetimi](/html/english/java/data-handling-stream-management/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/tr/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose.HTML for Java'da Veri İşleme ve Akış Yönetimi](/html/tr/java/data-handling-stream-management/)

@@ -188,6 +188,6 @@ Diğer görüntü formatlarıyla ilgileniyorsanız, JPEG, BMP ve TIFF seçenekle
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın konuları kapsayan içeriklerdir. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [HTML'den PNG'ye Java - Aspose.HTML ile HTML'yi PNG'ye Dönüştür](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [.NET'te Aspose.HTML ile HTML'yi PNG'ye Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [Java için Aspose.HTML Kullanarak HTML'yi JPEG'ye Dönüştürme](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML'den PNG'ye Java - Aspose.HTML ile HTML'yi PNG'ye Dönüştür](/html/tr/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [.NET'te Aspose.HTML ile HTML'yi PNG'ye Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Java için Aspose.HTML Kullanarak HTML'yi JPEG'ye Dönüştürme](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

@@ -256,6 +256,6 @@ class Program
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Salva HTML come ZIP – Tutorial C# completo](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Salva HTML in ZIP in C# – Esempio completo in memoria](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [Come comprimere HTML in C# – Salva HTML in Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Salva HTML come ZIP – Tutorial C# completo](/html/it/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Salva HTML in ZIP in C# – Esempio completo in memoria](/html/it/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Come comprimere HTML in C# – Salva HTML in Zip](/html/it/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

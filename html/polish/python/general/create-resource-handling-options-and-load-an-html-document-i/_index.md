@@ -218,6 +218,6 @@ Teraz wiesz, jak **create resource handling options**, skonfigurować bezpieczn�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/pl/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/pl/net/html-document-manipulation/load-html-using-url/)
+- [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/pl/net/html-document-manipulation/load-html-using-remote-server/)

@@ -253,6 +253,6 @@ Ha bármilyen problémába ütköztél, vagy ötleted van a minta továbbfejlesz
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tovább építik a jelen útmutatóban bemutatott technikákat. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy mesterségbeli API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [HTML dokumentumok betöltése URL‑ről az Aspose.HTML for Java‑ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [HTML dokumentumok betöltése stream‑ből az Aspose.HTML for Java‑ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java‑ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [HTML dokumentumok betöltése URL‑ről az Aspose.HTML for Java‑ban](/html/hu/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [HTML dokumentumok betöltése stream‑ből az Aspose.HTML for Java‑ban](/html/hu/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java‑ban](/html/hu/java/creating-managing-html-documents/load-html-documents-from-file/)

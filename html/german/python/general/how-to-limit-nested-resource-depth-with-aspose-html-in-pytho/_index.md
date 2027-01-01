@@ -198,6 +198,6 @@ Bereit, mehr zu entdecken? Versuchen Sie, die Tiefenbegrenzung mit `max_resource
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Benutzerdefinierter Ressourcen‑Handler in Aspose HTML – Leitfaden zum Speichern in einen Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Wie man HTML in C# speichert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Nachrichten‑Handling und Netzwerk in Aspose.HTML für Java](/html/english/java/message-handling-networking/)
+- [Benutzerdefinierter Ressourcen‑Handler in Aspose HTML – Leitfaden zum Speichern in einen Stream](/html/de/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Wie man HTML in C# speichert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Nachrichten‑Handling und Netzwerk in Aspose.HTML für Java](/html/de/java/message-handling-networking/)

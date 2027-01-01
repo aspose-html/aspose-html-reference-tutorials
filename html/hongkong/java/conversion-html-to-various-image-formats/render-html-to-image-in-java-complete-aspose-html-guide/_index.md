@@ -208,6 +208,6 @@ imgOpts.setBackgroundColor(java.awt.Color.TRANSPARENT);
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並探索其他實作方式。
 
-- [使用 Aspose.HTML for Java 將 HTML 轉換為 PNG](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [使用 Aspose.HTML 訊息處理程式在 Java 中將 HTML 轉換為 PNG](/html/english/java/configuring-environment/use-message-handlers/)
-- [HTML 轉圖像 Java – 使用 Aspose.HTML 將 HTML 轉換為 TIFF](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [使用 Aspose.HTML for Java 將 HTML 轉換為 PNG](/html/zh-hant/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [使用 Aspose.HTML 訊息處理程式在 Java 中將 HTML 轉換為 PNG](/html/zh-hant/java/configuring-environment/use-message-handlers/)
+- [HTML 轉圖像 Java – 使用 Aspose.HTML 將 HTML 轉換為 TIFF](/html/zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)

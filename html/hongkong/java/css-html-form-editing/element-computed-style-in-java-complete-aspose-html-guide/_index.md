@@ -181,6 +181,6 @@ for (String name : computedStyle) {
 
 以下教學涵蓋與本指南密切相關的主題，進一步延伸所示技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Query HTML in Java – Complete Tutorial](/html/zh-hant/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [select element by class in Java – Complete How‑To Guide](/html/zh-hant/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/zh-hant/java/editing-html-documents/add-inline-css-html-documents/)

@@ -260,6 +260,6 @@ Bu, **html’yi nasıl dönüştürürsünüz** sorusunun temiz ve tekrarlanabil
 
 ## İlgili Eğitimler
 
-- [Aspose.HTML for Java’da HTML’yi Markdown’a Dönüştürme](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET’te Aspose.HTML ile HTML’yi Markdown’a Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Java’da Markdown’dan HTML’e - Aspose.HTML ile Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java’da HTML’yi Markdown’a Dönüştürme](/html/tr/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET’te Aspose.HTML ile HTML’yi Markdown’a Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Java’da Markdown’dan HTML’e - Aspose.HTML ile Dönüştürme](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -240,6 +240,6 @@ Masih ada pertanyaan atau tata letak HTML yang sulit diatur? Tinggalkan komentar
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Mengonversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Mengonversi EPUB ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Mengonversi SVG ke PDF di .NET dengan Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Mengonversi HTML ke PDF di .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Mengonversi EPUB ke PDF di .NET dengan Aspose.HTML](/html/id/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Mengonversi SVG ke PDF di .NET dengan Aspose.HTML](/html/id/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

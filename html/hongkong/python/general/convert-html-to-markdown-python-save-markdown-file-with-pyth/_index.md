@@ -252,6 +252,6 @@ Got questions or want to share a cool use‑case? Drop a comment below—happy c
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [在 .NET 使用 Aspose.HTML 將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown 轉 HTML（Java）— 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [在 .NET 使用 Aspose.HTML 將 HTML 轉換為 Markdown](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown 轉 HTML（Java）— 使用 Aspose.HTML](/html/zh-hant/java/conversion-html-to-other-formats/convert-markdown-to-html/)

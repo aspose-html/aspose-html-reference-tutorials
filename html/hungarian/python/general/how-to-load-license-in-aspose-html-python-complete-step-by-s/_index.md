@@ -234,6 +234,6 @@ Van kérdésed vagy elakadtál? Írj egy megjegyzést alább, és jó kódolást
 
 ## Kapcsolódó oktatóanyagok
 
-- [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Apply Metered License in .NET with Aspose.HTML](/html/hu/net/licensing-and-initialization/apply-metered-license/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/hu/net/html-document-manipulation/load-html-using-url/)
+- [How to Render HTML to PNG with Aspose – Complete Guide](/html/hu/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

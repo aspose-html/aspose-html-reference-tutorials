@@ -236,6 +236,6 @@ H2: Installation
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تكوين معالجة موارد HTML في بايثون وتحميل مستند HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [تحميل ملف HTML بايثون – تعيين الحد الأقصى للعمق وتحليل الملفات الكبيرة](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [كيفية تحديد الموارد في Aspose.HTML بايثون](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [كيفية تكوين معالجة موارد HTML في بايثون وتحميل مستند HTML](/html/ar/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [تحميل ملف HTML بايثون – تعيين الحد الأقصى للعمق وتحليل الملفات الكبيرة](/html/ar/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [كيفية تحديد الموارد في Aspose.HTML بايثون](/html/ar/python/general/how-to-limit-resources-in-aspose-html-python/)

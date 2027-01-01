@@ -251,6 +251,6 @@ Następnie poznaj pokrewne tematy, takie jak **odczyt html w pythonie** w celu w
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [How to Save HTML with Aspose.Html – Complete C# Guide](/html/pl/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/pl/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)

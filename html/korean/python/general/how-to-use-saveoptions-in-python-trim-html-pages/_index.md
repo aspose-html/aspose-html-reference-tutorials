@@ -223,6 +223,6 @@ if __name__ == "__main__":
 
 ## Related Tutorials
 
-- [C#에서 HTML 저장하기 – 사용자 정의 리소스 핸들러 사용 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML을 PNG로 렌더링하기 – 완전 C# 가이드](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [C#에서 HTML을 Zip으로 압축하기 – HTML을 Zip에 저장](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [C#에서 HTML 저장하기 – 사용자 정의 리소스 핸들러 사용 완전 가이드](/html/ko/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML을 PNG로 렌더링하기 – 완전 C# 가이드](/html/ko/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [C#에서 HTML을 Zip으로 압축하기 – HTML을 Zip에 저장](/html/ko/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

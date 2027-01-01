@@ -190,6 +190,6 @@ Hai domande o un caso d'uso interessante da condividere? Lascia un commento qui 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci alternativi nei tuoi progetti.
 
-- [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Create Stream Provider in .NET with Aspose.HTML](/html/it/net/advanced-features/create-stream-provider/)
+- [Memory Stream Provider in .NET with Aspose.HTML](/html/it/net/advanced-features/memory-stream-provider/)
+- [Load HTML Documents from Stream with Aspose.HTML for Java](/html/it/java/creating-managing-html-documents/load-html-documents-from-stream/)

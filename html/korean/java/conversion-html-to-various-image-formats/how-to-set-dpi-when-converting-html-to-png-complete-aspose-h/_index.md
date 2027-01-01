@@ -243,6 +243,6 @@ Files.list(Paths.get("C:/temp/html"))
 
 다음 튜토리얼에서는 이번 가이드에서 다룬 기술을 확장하는 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [How to Convert HTML to BMP with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-bmp/)
+- [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/ko/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [How to Convert HTML to BMP with Aspose.HTML for Java](/html/ko/java/conversion-html-to-various-image-formats/convert-html-to-bmp/)

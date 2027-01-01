@@ -277,6 +277,6 @@ Vyzkoušejte to, upravte nastavení a nechte vykreslené obrázky mluvit za vás
 
 ## Související tutoriály
 
-- [Jak renderovat HTML jako PNG – Kompletní C# průvodce](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Jak použít Aspose k renderování HTML do PNG – Krok za krokem průvodce](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Vytvořit PNG z HTML – Kompletní C# průvodce renderováním](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Jak renderovat HTML jako PNG – Kompletní C# průvodce](/html/cs/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Jak použít Aspose k renderování HTML do PNG – Krok za krokem průvodce](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Vytvořit PNG z HTML – Kompletní C# průvodce renderováním](/html/cs/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

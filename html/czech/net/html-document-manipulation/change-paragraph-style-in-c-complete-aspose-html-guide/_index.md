@@ -250,6 +250,6 @@ Vyzkoušejte je a rychle uvidíte, jak flexibilní může být Aspose.HTML pro j
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Načtení HTML pomocí URL v .NET s Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Načtení HTML pomocí vzdáleného serveru v .NET s Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [Asynchronní načítání HTML dokumentů v .NET s Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
+- [Načtení HTML pomocí URL v .NET s Aspose.HTML](/html/cs/net/html-document-manipulation/load-html-using-url/)
+- [Načtení HTML pomocí vzdáleného serveru v .NET s Aspose.HTML](/html/cs/net/html-document-manipulation/load-html-using-remote-server/)
+- [Asynchronní načítání HTML dokumentů v .NET s Aspose.HTML](/html/cs/net/html-document-manipulation/load-html-doc-asynchronously/)

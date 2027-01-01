@@ -237,6 +237,6 @@ Webpage saved successfully as MHTML at: output/example.mhtml
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم استعراضها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Save HTML to MHTML in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-mhtml/)
-- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Save HTML to MHTML in Aspose.HTML for Java](/html/ar/java/saving-html-documents/save-html-to-mhtml/)
+- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Save HTML Document in Aspose.HTML for Java](/html/ar/java/saving-html-documents/save-html-document/)

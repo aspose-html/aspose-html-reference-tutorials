@@ -256,6 +256,6 @@ Happy coding, en vergeet niet je succesverhalen te delen in de reacties!
 
 ## Wat moet je hierna leren?
 
-- [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze handleiding](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Hoe HTML naar PNG te renderen met Aspose – Complete gids](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Hoe CSS te bewerken – Geavanceerde externe CSS‑bewerking met Aspose.HTML voor Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze handleiding](/html/nl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hoe HTML naar PNG te renderen met Aspose – Complete gids](/html/nl/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Hoe CSS te bewerken – Geavanceerde externe CSS‑bewerking met Aspose.HTML voor Java](/html/nl/java/editing-html-documents/advanced-external-css-editing/)

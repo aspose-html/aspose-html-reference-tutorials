@@ -217,6 +217,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ HTML في C# – معالجات موارد مخصصة & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [حفظ HTML إلى ZIP في C# – مثال كامل قائم على الذاكرة](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [كيفية ضغط HTML في C# – دليل خطوة بخطوة كامل](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)
+- [كيفية حفظ HTML في C# – معالجات موارد مخصصة & ZIP](/html/ar/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [حفظ HTML إلى ZIP في C# – مثال كامل قائم على الذاكرة](/html/ar/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [كيفية ضغط HTML في C# – دليل خطوة بخطوة كامل](/html/ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)

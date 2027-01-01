@@ -275,6 +275,6 @@ Sonraki adımda şunları keşfedebilirsiniz:
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML'yi MHTML'ye Dönüştürme Aspose.HTML for Java ile](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [HTML'yi Dize'ye Dönüştürme Aspose.HTML for Java Kullanarak](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML'yi MHTML'ye Dönüştürme Aspose.HTML for Java ile](/html/tr/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [HTML'yi Dize'ye Dönüştürme Aspose.HTML for Java Kullanarak](/html/tr/java/editing-html-documents/manage-inner-outer-html-properties/)

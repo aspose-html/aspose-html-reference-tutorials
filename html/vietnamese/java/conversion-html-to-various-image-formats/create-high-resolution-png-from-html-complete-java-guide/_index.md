@@ -270,6 +270,6 @@ Chúng tôi vừa trình bày mọi thứ bạn cần để **tạo png độ ph
 
 ## Hướng Dẫn Liên Quan
 
-- [HTML sang PNG Java - Chuyển đổi HTML sang PNG với Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Cách Sử Dụng Aspose Để Render HTML sang PNG – Hướng Dẫn Bước‑bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Chuyển Đổi HTML sang PNG với Aspose.HTML Message Handlers trong Java](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML sang PNG Java - Chuyển đổi HTML sang PNG với Aspose.HTML](/html/vi/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Cách Sử Dụng Aspose Để Render HTML sang PNG – Hướng Dẫn Bước‑bước](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Chuyển Đổi HTML sang PNG với Aspose.HTML Message Handlers trong Java](/html/vi/java/configuring-environment/use-message-handlers/)

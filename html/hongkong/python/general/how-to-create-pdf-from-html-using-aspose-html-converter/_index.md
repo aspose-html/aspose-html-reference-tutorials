@@ -208,6 +208,6 @@ for filename in os.listdir(folder):
 
 以下教學與本指南緊密相關，能進一步深化您對相關 API 功能的掌握，並提供其他實作方式的範例：
 
-- [如何將 HTML 轉換為 PDF（Java） – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose – 在 Java 中批次將 HTML 轉換為 PDF](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
+- [如何將 HTML 轉換為 PDF（Java） – 使用 Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose – 在 Java 中批次將 HTML 轉換為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/zh-hant/)

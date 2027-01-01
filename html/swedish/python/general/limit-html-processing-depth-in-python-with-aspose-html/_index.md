@@ -183,6 +183,6 @@ Happy coding, and keep your HTML pipelines lean!
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Memory Stream Provider i .NET med Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Hur du använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Konvertera HTML till PDF med Aspose.HTML – Full steg‑för‑steg‑guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Memory Stream Provider i .NET med Aspose.HTML](/html/sv/net/advanced-features/memory-stream-provider/)
+- [Hur du använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/sv/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Konvertera HTML till PDF med Aspose.HTML – Full steg‑för‑steg‑guide](/html/sv/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)

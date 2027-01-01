@@ -241,6 +241,6 @@ Nyugodtan kísérletezz a beállításokkal, adj hozzá egyedi CSS‑kezelést, 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Markdown HTML-re Java - Konvertálás Aspose.HTML használatával](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [HTML konvertálása Markdownra Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML konvertálása Markdownra .NET-ben Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown HTML-re Java - Konvertálás Aspose.HTML használatával](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML konvertálása Markdownra Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML konvertálása Markdownra .NET-ben Aspose.HTML használatával](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)

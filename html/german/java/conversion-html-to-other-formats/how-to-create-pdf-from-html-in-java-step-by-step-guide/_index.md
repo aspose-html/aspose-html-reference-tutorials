@@ -295,6 +295,6 @@ Viel Spaß beim Coden und genießen Sie den reibungslosen Workflow, HTML in hoch
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man HTML zu PDF in Java konvertiert – Verwendung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [PDF aus HTML in Java erstellen – Vollständiger Schritt‑für‑Schritt‑Leitfaden](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [html‑to‑pdf‑Tutorial: HTML in Java mit einem Aufruf in PDF konvertieren](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+- [Wie man HTML zu PDF in Java konvertiert – Verwendung von Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [PDF aus HTML in Java erstellen – Vollständiger Schritt‑für‑Schritt‑Leitfaden](/html/de/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [html‑to‑pdf‑Tutorial: HTML in Java mit einem Aufruf in PDF konvertieren](/html/de/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)

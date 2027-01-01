@@ -249,6 +249,6 @@ Silakan sesuaikan potongan kode, bagikan pengalaman Anda di komentar, atau buka 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [cara memuat lisensi di Aspose.HTML Python – Panduan Langkah‑demi‑Langkah Lengkap](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [Cara Menetapkan Lisensi Aspose – Panduan Python Lengkap](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [Konfigurasi Lisensi Aspose HTML di Python – Panduan Lengkap](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [cara memuat lisensi di Aspose.HTML Python – Panduan Langkah‑demi‑Langkah Lengkap](/html/id/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Cara Menetapkan Lisensi Aspose – Panduan Python Lengkap](/html/id/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [Konfigurasi Lisensi Aspose HTML di Python – Panduan Lengkap](/html/id/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

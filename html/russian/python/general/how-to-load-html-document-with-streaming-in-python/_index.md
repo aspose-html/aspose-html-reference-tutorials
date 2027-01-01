@@ -223,6 +223,6 @@ print(f"Memory after save: {process.memory_info().rss / 1024**2:.2f} MB")
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Загрузить HTML‑документ Java – Полное руководство с XPath и CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Загрузить HTML‑документ Java – Полное руководство с XPath и CSS](/html/ru/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/ru/net/html-document-manipulation/load-html-using-url/)
+- [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/ru/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

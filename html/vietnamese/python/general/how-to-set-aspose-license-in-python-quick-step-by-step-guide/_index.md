@@ -196,5 +196,5 @@ Nếu bạn gặp bất kỳ khó khăn nào, hãy xem lại phần **kích ho�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Áp Dụng Giấy Phép Được Định Mức trong .NET với Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Cách Sử Dụng Aspose Để Render HTML sang PNG – Hướng Dẫn Từng Bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Áp Dụng Giấy Phép Được Định Mức trong .NET với Aspose.HTML](/html/vi/net/licensing-and-initialization/apply-metered-license/)
+- [Cách Sử Dụng Aspose Để Render HTML sang PNG – Hướng Dẫn Từng Bước](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

@@ -301,6 +301,6 @@ HTML saved as ZIP at: C:\path\to\YOUR_DIRECTORY\output.zip
 
 以下教學與本指南所示技術緊密相關，能進一步深化您的掌握。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您在專案中探索更多 API 功能與替代實作方式。
 
-- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/zh-hant/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [How to Render HTML – Complete Guide with Custom Resource Handler](/html/zh-hant/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)

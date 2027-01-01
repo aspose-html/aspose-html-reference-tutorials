@@ -234,6 +234,6 @@ Je hebt geleerd hoe je **HTML naar PNG kunt converteren** met Aspose.HTML voor P
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-- [Convert HTML to PNG – Batch Conversion Guide](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
+- [Convert HTML to PNG in .NET with Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-html-to-png/)
+- [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/nl/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [Convert HTML to PNG – Batch Conversion Guide](/html/nl/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)

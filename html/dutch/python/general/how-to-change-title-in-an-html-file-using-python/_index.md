@@ -248,6 +248,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **read html with pyt
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML opslaan met Aspose.Html – Complete C#‑gids](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Hoe HTML opslaan in C# – Complete gids met een aangepaste resource‑handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Hoe HTML renderen naar PNG – Complete stap‑voor‑stap‑gids](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [Hoe HTML opslaan met Aspose.Html – Complete C#‑gids](/html/nl/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Hoe HTML opslaan in C# – Complete gids met een aangepaste resource‑handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Hoe HTML renderen naar PNG – Complete stap‑voor‑stap‑gids](/html/nl/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)

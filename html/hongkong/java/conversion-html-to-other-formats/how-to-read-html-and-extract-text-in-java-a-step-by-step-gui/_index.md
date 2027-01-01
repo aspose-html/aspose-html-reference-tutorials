@@ -298,6 +298,6 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 
 以下教學涵蓋與本指南技術緊密相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與步驟說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [How to Use XPath in Java – Read HTML and Extract Text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-- [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Extract text from HTML with Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
+- [How to Use XPath in Java – Read HTML and Extract Text](/html/zh-hant/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [How to Parse HTML in Java – Extract Text from HTML Articles](/html/zh-hant/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Extract text from HTML with Java – Complete Step‑by‑Step Guide](/html/zh-hant/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)

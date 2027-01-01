@@ -334,6 +334,6 @@ Aspose.HTML zal proberen de externe resource te downloaden met de standaard netw
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe HTML op te slaan in C# – Complete gids met een aangepaste resource‑handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML maken vanuit string in C# – Gids voor aangepaste resource‑handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [ZIP‑bestand lezen in Java – Aspose.HTML Message Handler‑tutorial](/html/english/java/handling-zip-files/zip-archive-message-handler/)
+- [Hoe HTML op te slaan in C# – Complete gids met een aangepaste resource‑handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML maken vanuit string in C# – Gids voor aangepaste resource‑handler](/html/nl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [ZIP‑bestand lezen in Java – Aspose.HTML Message Handler‑tutorial](/html/nl/java/handling-zip-files/zip-archive-message-handler/)

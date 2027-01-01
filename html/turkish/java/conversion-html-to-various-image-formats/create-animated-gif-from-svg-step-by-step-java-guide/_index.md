@@ -254,6 +254,6 @@ Daha derine inmeye hazırsanız, gelişmiş SMIL işleme için Aspose'un **svg'y
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [svg to png java – Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Aspose.HTML for Java'da SVG Belgeleri Oluşturma ve Yönetme](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Aspose.HTML for Java kullanarak html'den gif oluşturma](/html/english/java/converting-html-to-various-image-formats/convert-html-to-gif/)
+- [svg to png java – Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştürme](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Aspose.HTML for Java'da SVG Belgeleri Oluşturma ve Yönetme](/html/tr/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Aspose.HTML for Java kullanarak html'den gif oluşturma](/html/tr/java/converting-html-to-various-image-formats/convert-html-to-gif/)

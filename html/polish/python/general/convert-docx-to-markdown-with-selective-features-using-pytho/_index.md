@@ -213,5 +213,5 @@ Miłego kodowania i ciesz się czystymi, bogatymi w linki plikami Markdown wygen
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Markdown do HTML Java - Konwertuj przy użyciu Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Konwertuj Markdown do PDF w Java – Kompletny przewodnik](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
+- [Markdown do HTML Java - Konwertuj przy użyciu Aspose.HTML](/html/pl/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Konwertuj Markdown do PDF w Java – Kompletny przewodnik](/html/pl/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)

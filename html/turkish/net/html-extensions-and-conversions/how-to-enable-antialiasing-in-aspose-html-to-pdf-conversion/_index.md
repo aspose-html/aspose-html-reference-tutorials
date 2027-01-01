@@ -265,6 +265,6 @@ Aspose HTML'den PDF'ye dönüşüm hattında **antialiasing'i nasıl etkinleşti
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.HTML ile HTML'den PDF'ye Dönüştürme – Tam Manipülasyon Kılavuzu](/html/english/)
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML ile HTML‑to‑PDF Java için Fontları Yapılandırma](/html/english/java/configuring-environment/configure-fonts/)
+- [Aspose.HTML ile HTML'den PDF'ye Dönüştürme – Tam Manipülasyon Kılavuzu](/html/tr/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML ile HTML‑to‑PDF Java için Fontları Yapılandırma](/html/tr/java/configuring-environment/configure-fonts/)

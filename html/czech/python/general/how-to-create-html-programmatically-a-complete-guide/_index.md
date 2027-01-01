@@ -190,6 +190,6 @@ Dále prozkoumejte související témata, jako jsou **how to add head elements**
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit HTML a přidat CSS stylový element – krok za krokem průvodce](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
-- [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Jak připojit podřízený element v Java DOM – kompletní průvodce Aspose.HTML](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [Jak vytvořit HTML a přidat CSS stylový element – krok za krokem průvodce](/html/cs/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
+- [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/cs/java/editing-html-documents/add-inline-css-html-documents/)
+- [Jak připojit podřízený element v Java DOM – kompletní průvodce Aspose.HTML](/html/cs/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)

@@ -223,6 +223,6 @@ Ezek a kiegészítések lehetővé teszik, hogy teljes körű dokumentumcsőveze
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeiben.
 
-- [Metered licenc alkalmazása .NET-ben az Aspose.HTML segítségével](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [Metered licenc alkalmazása .NET-ben az Aspose.HTML segítségével](/html/hu/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Metered licenc alkalmazása .NET-ben az Aspose.HTML segítségével](/html/swedish/net/licensing-and-initialization/apply-metered-license/)

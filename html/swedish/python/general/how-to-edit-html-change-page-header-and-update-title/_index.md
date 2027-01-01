@@ -286,6 +286,6 @@ Ge det ett försök, justera parametrarna, och låt automatiseringen göra det t
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man redigerar HTML-dokumentträd i Aspose.HTML för Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Hur man redigerar HTML med Aspose.HTML för Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Hur man lägger till CSS – Inline CSS till HTML-dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hur man redigerar HTML-dokumentträd i Aspose.HTML för Java](/html/sv/java/editing-html-documents/edit-html-document-tree/)
+- [Hur man redigerar HTML med Aspose.HTML för Java](/html/sv/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Hur man lägger till CSS – Inline CSS till HTML-dokument i Aspose.HTML för Java](/html/sv/java/editing-html-documents/add-inline-css-html-documents/)

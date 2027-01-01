@@ -285,6 +285,6 @@ java -cp ".;path/to/aspose-html.jar" ComputedStyleExample
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하고, 프로젝트에 다양한 API 기능을 적용할 수 있도록 도와줍니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 학습에 큰 도움이 됩니다.
 
-- [Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 추가하기](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Aspose.HTML for Java에서 고급 외부 CSS 편집하기](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Aspose.HTML을 사용해 내부 CSS가 포함된 HTML 문서 Java 만들기](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 추가하기](/html/ko/java/editing-html-documents/add-inline-css-html-documents/)
+- [Aspose.HTML for Java에서 고급 외부 CSS 편집하기](/html/ko/java/editing-html-documents/advanced-external-css-editing/)
+- [Aspose.HTML을 사용해 내부 CSS가 포함된 HTML 문서 Java 만들기](/html/ko/java/editing-html-documents/implement-internal-css-html-documents/)

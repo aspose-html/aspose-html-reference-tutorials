@@ -271,6 +271,6 @@ Converter.convert(htmlPath, pdfPath, options);
 
 以下教學涵蓋與本指南密切相關的主題，並提供完整的可執行程式碼範例與逐步說明，協助您掌握更多 API 功能，或在專案中探索其他實作方式。
 
-- [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose HTML – 非同步 Java 指南 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-- [如何使用 Aspose – 在 Java 中批次轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose HTML – 非同步 Java 指南 轉換 HTML 為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [如何使用 Aspose – 在 Java 中批次轉換 HTML 為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

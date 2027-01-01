@@ -211,6 +211,6 @@ Masz pytania dotyczące optymalizacji wydajności lub dodawania znaków wodnych?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertowanie HTML do PDF w Javie – Konfigurowanie środowiska w Aspose.HTML](/html/english/java/configuring-environment/)
-- [Jak konwertować HTML do PDF w Javie – Ustawianie marginesów strony z Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Stała pula wątków java – Równoległe czyszczenie HTML przy użyciu ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Konwertowanie HTML do PDF w Javie – Konfigurowanie środowiska w Aspose.HTML](/html/pl/java/configuring-environment/)
+- [Jak konwertować HTML do PDF w Javie – Ustawianie marginesów strony z Aspose.HTML](/html/pl/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Stała pula wątków java – Równoległe czyszczenie HTML przy użyciu ExecutorService](/html/pl/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

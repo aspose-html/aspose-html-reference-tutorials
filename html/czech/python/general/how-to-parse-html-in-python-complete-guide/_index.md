@@ -244,6 +244,6 @@ Jste připraveni na další výzvu? Zkuste rozšířit skript o:
 
 ## Související tutoriály
 
-- [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/cs/java/editing-html-documents/edit-html-document-tree/)
+- [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/cs/java/editing-html-documents/add-inline-css-html-documents/)

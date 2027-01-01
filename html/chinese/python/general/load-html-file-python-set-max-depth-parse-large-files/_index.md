@@ -219,6 +219,6 @@ class HTMLDocument:
 
 以下教程涵盖了与本指南技术紧密相关的主题，能够在此基础上进一步扩展你的技能。每个资源都包含完整的可运行代码示例以及逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for Java 中的高级文件加载](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-- [在 Aspose.HTML for Java 中将 HTML 文档保存到文件](/html/english/java/saving-html-documents/save-html-to-file/)
+- [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/zh/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for Java 中的高级文件加载](/html/zh/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [在 Aspose.HTML for Java 中将 HTML 文档保存到文件](/html/zh/java/saving-html-documents/save-html-to-file/)

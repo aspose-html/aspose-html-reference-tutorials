@@ -172,5 +172,5 @@ class Program
 以下教學涵蓋與本指南技術緊密相關的主題，並以完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
 - [在 C# 中以程式方式結合字體 – 步驟指南](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/zh-hant/java/configuring-environment/set-user-style-sheet/)
 - [在 Java 中將 EPUB 轉換為 PDF 時嵌入字體](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

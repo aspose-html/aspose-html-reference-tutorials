@@ -253,5 +253,5 @@ Conversion completed: PDF and Markdown files generated.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Convert HTML to PDF in Python – complete guide with Markdown export](/html/english/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
-- [Convert HTML to PDF in Python using Aspose HTML Converter](/html/english/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)
+- [Convert HTML to PDF in Python – complete guide with Markdown export](/html/el/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
+- [Convert HTML to PDF in Python using Aspose HTML Converter](/html/el/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)

@@ -199,6 +199,6 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Aspose HTML 中的自定义资源处理程序 – 保存到流指南](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Aspose.HTML for Java 中的消息处理与网络通信](/html/english/java/message-handling-networking/)
+- [Aspose HTML 中的自定义资源处理程序 – 保存到流指南](/html/zh/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Aspose.HTML for Java 中的消息处理与网络通信](/html/zh/java/message-handling-networking/)

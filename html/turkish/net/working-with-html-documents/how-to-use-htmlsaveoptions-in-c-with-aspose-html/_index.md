@@ -298,6 +298,6 @@ Buradan itibaren `ImageSavingMode`, `JavaScriptSavingMode` gibi diğer `HtmlSave
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Html ile HTML Kaydetme – Tam C# Kılavuzu](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Aspose ile HTML'yi C#'ta PNG'ye Render Etme](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Aspose ile HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.Html ile HTML Kaydetme – Tam C# Kılavuzu](/html/tr/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Aspose ile HTML'yi C#'ta PNG'ye Render Etme](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Aspose ile HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

@@ -223,6 +223,6 @@ Ahora sabes cómo **cargar HTML grande** en Python mientras aplicas **manejo de 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
-- [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
+- [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/es/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/es/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
+- [Load HTML Using URL in .NET with Aspose.HTML](/html/es/net/html-document-manipulation/load-html-using-url/)

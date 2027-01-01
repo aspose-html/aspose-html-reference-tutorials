@@ -296,6 +296,6 @@ Tem perguntas sobre **render html to png** ou precisa de ajuda para ajustar o ma
 
 ## Tutoriais Relacionados
 
-- [Como Usar Aspose para Renderizar HTML em PNG – Guia Passo a Passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Como Renderizar HTML em PNG com Aspose – Guia Completo](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Renderizar HTML como PNG em .NET com Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Como Usar Aspose para Renderizar HTML em PNG – Guia Passo a Passo](/html/pt/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Como Renderizar HTML em PNG com Aspose – Guia Completo](/html/pt/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Renderizar HTML como PNG em .NET com Aspose.HTML](/html/pt/net/rendering-html-documents/render-html-as-png/)

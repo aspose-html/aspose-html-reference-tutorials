@@ -270,6 +270,6 @@ url: /ar/java/creating-managing-html-documents/html-table-data-binding-tutorial-
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
-- [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Merge HTML with Json in .NET with Aspose.HTML](/html/ar/net/html-document-manipulation/merge-html-with-json/)
+- [Merge HTML with XML in .NET with Aspose.HTML](/html/ar/net/html-document-manipulation/merge-html-with-xml/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/ar/java/editing-html-documents/edit-html-document-tree/)

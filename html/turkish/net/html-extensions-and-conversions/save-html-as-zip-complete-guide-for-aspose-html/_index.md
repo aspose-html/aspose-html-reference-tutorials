@@ -215,6 +215,6 @@ Denemekten çekinmeyin: `MyResourceHandler`'ı resimleri küçülten bir sıkı�
 
 ## İlgili Öğreticiler
 
-- [C#'ta HTML Nasıl Zip'lenir – HTML'yi Zip'e Kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML'yi ZIP Olarak Kaydet – Tam C# Öğreticisi](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [C#'ta HTML'yi ZIP'e Kaydet – Tam Bellek İçi Örnek](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [C#'ta HTML Nasıl Zip'lenir – HTML'yi Zip'e Kaydet](/html/tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML'yi ZIP Olarak Kaydet – Tam C# Öğreticisi](/html/tr/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [C#'ta HTML'yi ZIP'e Kaydet – Tam Bellek İçi Örnek](/html/tr/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

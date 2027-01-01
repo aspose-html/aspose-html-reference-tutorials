@@ -291,6 +291,6 @@ verify_png(png_path)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή HTML σε PNG – Πλήρης Οδηγός Python](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [Μετατροπή HTML σε PNG με Python – Πλήρης Οδηγός Αποθήκευσης Streaming](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [Μετατροπή SVG σε PNG με Python χρησιμοποιώντας Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [Μετατροπή HTML σε PNG – Πλήρης Οδηγός Python](/html/el/python/general/convert-html-to-png-complete-python-guide/)
+- [Μετατροπή HTML σε PNG με Python – Πλήρης Οδηγός Αποθήκευσης Streaming](/html/el/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [Μετατροπή SVG σε PNG με Python χρησιμοποιώντας Aspose.HTML](/html/el/python/general/convert-svg-to-png-in-python-using-aspose-html/)

@@ -247,6 +247,6 @@ Eksperymentuj z tymi wariantami, a szybko opanujesz pracę z SVG w zautomatyzowa
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz dokument SVG w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – Konwertuj SVG na obraz przy użyciu Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Jak konwertować SVG do XPS przy użyciu Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Zapisz dokument SVG w Aspose.HTML dla Java](/html/pl/java/saving-html-documents/save-svg-document/)
+- [svg to png java – Konwertuj SVG na obraz przy użyciu Aspose.HTML dla Java](/html/pl/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Jak konwertować SVG do XPS przy użyciu Aspose.HTML dla Java](/html/pl/java/conversion-html-to-other-formats/convert-svg-to-xps/)

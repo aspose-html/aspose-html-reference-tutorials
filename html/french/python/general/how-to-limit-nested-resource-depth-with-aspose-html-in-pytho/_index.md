@@ -201,6 +201,6 @@ Prêt à explorer davantage ? Essayez de combiner la limite de profondeur avec
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Gestionnaire de ressources personnalisé dans Aspose HTML – Guide d’enregistrement vers un flux](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Gestion des messages et réseau dans Aspose.HTML pour Java](/html/english/java/message-handling-networking/)
+- [Gestionnaire de ressources personnalisé dans Aspose HTML – Guide d’enregistrement vers un flux](/html/fr/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/fr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Gestion des messages et réseau dans Aspose.HTML pour Java](/html/fr/java/message-handling-networking/)

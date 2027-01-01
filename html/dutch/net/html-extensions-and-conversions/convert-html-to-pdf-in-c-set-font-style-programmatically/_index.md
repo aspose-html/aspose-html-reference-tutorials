@@ -222,9 +222,9 @@ Nu je **HTML naar PDF kunt converteren** met aangepaste lettertype‑instellinge
 * **Watermerken toevoegen** – gebruik `PdfConversionOptions` om tekst of afbeeldingen te overleggen.  
 * **Batch‑conversie** – loop over een collectie HTML‑bestanden en hergebruik hetzelfde opties‑object.
 
-* [HTML naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-* [HTML‑document maken met gestylede tekst en exporteren naar PDF – volledige gids](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-* [SVG naar PDF converteren in .NET met Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+* [HTML naar PDF converteren in .NET met Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-html-to-pdf/)
+* [HTML‑document maken met gestylede tekst en exporteren naar PDF – volledige gids](/html/nl/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+* [SVG naar PDF converteren in .NET met Aspose.HTML](/html/nl/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 
 ## Wat moet je hierna leren?
 

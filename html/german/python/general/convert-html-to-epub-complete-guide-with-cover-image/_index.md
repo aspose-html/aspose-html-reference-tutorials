@@ -204,6 +204,6 @@ Viel Spaß beim Erstellen von E‑Books! 🚀
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man EPUB mit Java in PDF konvertiert – Verwendung von Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [EPUB in PDF und Bilder konvertieren mit Aspose.HTML für Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Aspose HTML Java – Tutorial zum Konvertieren von EPUB zu XPS](/html/english/java/conversion-epub-to-xps/)
+- [Wie man EPUB mit Java in PDF konvertiert – Verwendung von Aspose.HTML](/html/de/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [EPUB in PDF und Bilder konvertieren mit Aspose.HTML für Java](/html/de/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Aspose HTML Java – Tutorial zum Konvertieren von EPUB zu XPS](/html/de/java/conversion-epub-to-xps/)

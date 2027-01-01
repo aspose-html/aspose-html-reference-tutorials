@@ -220,6 +220,6 @@ Ez a teljes **convert HTML to PDF** munkafolyamat, egy tiszta, több szálon fut
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása PDF Java – Környezet beállítása az Aspose.HTML-ben](/html/english/java/configuring-environment/)
-- [Hogyan konvertáljunk HTML-t PDF-be Java – Aspose.HTML használata Java-hoz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Fixed thread pool java – Párhuzamos HTML tisztítás ExecutorService-szel](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [HTML konvertálása PDF Java – Környezet beállítása az Aspose.HTML-ben](/html/hu/java/configuring-environment/)
+- [Hogyan konvertáljunk HTML-t PDF-be Java – Aspose.HTML használata Java-hoz](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Fixed thread pool java – Párhuzamos HTML tisztítás ExecutorService-szel](/html/hu/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

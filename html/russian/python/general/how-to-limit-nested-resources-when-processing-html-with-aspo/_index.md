@@ -231,6 +231,6 @@ load_options.network_options = network_opts
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Обработка сообщений и сетевые операции в Aspose.HTML для Java](/html/english/java/message-handling-networking/)
-- [Пользовательский фильтр схем и обработка сообщений в Aspose.HTML для Java](/html/english/java/custom-schema-message-handling/)
-- [Обработка данных и управление потоками в Aspose.HTML для Java](/html/english/java/data-handling-stream-management/)
+- [Обработка сообщений и сетевые операции в Aspose.HTML для Java](/html/ru/java/message-handling-networking/)
+- [Пользовательский фильтр схем и обработка сообщений в Aspose.HTML для Java](/html/ru/java/custom-schema-message-handling/)
+- [Обработка данных и управление потоками в Aspose.HTML для Java](/html/ru/java/data-handling-stream-management/)

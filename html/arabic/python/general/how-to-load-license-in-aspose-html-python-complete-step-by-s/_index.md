@@ -229,6 +229,6 @@ License validation error: System.IO.FileNotFoundException: Could not find file '
 
 ## دروس ذات صلة
 
-- [تطبيق ترخيص مقاس في .NET مع Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [تحميل HTML باستخدام URL في .NET مع Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [كيفية عرض HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [تطبيق ترخيص مقاس في .NET مع Aspose.HTML](/html/ar/net/licensing-and-initialization/apply-metered-license/)
+- [تحميل HTML باستخدام URL في .NET مع Aspose.HTML](/html/ar/net/html-document-manipulation/load-html-using-url/)
+- [كيفية عرض HTML إلى PNG باستخدام Aspose – دليل كامل](/html/ar/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

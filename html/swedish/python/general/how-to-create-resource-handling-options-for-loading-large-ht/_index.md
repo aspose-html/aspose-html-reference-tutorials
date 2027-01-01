@@ -255,6 +255,6 @@ Känn dig fri att experimentera med olika `max_handling_depth`‑värden, slå p
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man sparar HTML i C# – Komplett guide med en anpassad resurshanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Skapa HTML från sträng i C# – Guide för anpassad resurshanterare](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Skapa HTML‑dokument med Aspose.HTML – Steg‑för‑steg‑guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [Hur man sparar HTML i C# – Komplett guide med en anpassad resurshanterare](/html/sv/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Skapa HTML från sträng i C# – Guide för anpassad resurshanterare](/html/sv/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Skapa HTML‑dokument med Aspose.HTML – Steg‑för‑steg‑guide](/html/sv/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

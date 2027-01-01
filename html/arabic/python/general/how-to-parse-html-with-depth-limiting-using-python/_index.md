@@ -210,6 +210,6 @@ python parse_report.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود العامل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحليل HTML في Java – التحميل، الاستعلام وعد العناصر](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [كيفية الاستعلام عن html في Java – تحميل HTML، محدد CSS، واستخراج العناوين](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
-- [كيفية تحرير شجرة مستند HTML في Aspose.HTML لـ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [كيفية تحليل HTML في Java – التحميل، الاستعلام وعد العناصر](/html/ar/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [كيفية الاستعلام عن html في Java – تحميل HTML، محدد CSS، واستخراج العناوين](/html/ar/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
+- [كيفية تحرير شجرة مستند HTML في Aspose.HTML لـ Java](/html/ar/java/editing-html-documents/edit-html-document-tree/)

@@ -213,6 +213,6 @@ Chúc lập trình vui vẻ, và tận hưởng việc biến e‑book thành nh
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [How to Convert EPUB to XPS using Aspose.HTML for Java](/html/english/java/converting-epub-to-xps/)
+- [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/vi/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/vi/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [How to Convert EPUB to XPS using Aspose.HTML for Java](/html/vi/java/converting-epub-to-xps/)

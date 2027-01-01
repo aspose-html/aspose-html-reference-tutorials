@@ -201,6 +201,6 @@ Vous avez d’autres questions ou une page difficile qui fait toujours exploser 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment définir le délai d’attente – Gérer le délai d’attente réseau dans Aspose.HTML pour Java](/html/english/java/message-handling-networking/network-timeout/)
-- [Comment définir le délai d’attente dans le service d’exécution Aspose.HTML pour Java](/html/english/java/configuring-environment/configure-runtime-service/)
-- [Comment définir le jeu de caractères dans Aspose.HTML pour Java](/html/english/java/configuring-environment/set-character-set/)
+- [Comment définir le délai d’attente – Gérer le délai d’attente réseau dans Aspose.HTML pour Java](/html/fr/java/message-handling-networking/network-timeout/)
+- [Comment définir le délai d’attente dans le service d’exécution Aspose.HTML pour Java](/html/fr/java/configuring-environment/configure-runtime-service/)
+- [Comment définir le jeu de caractères dans Aspose.HTML pour Java](/html/fr/java/configuring-environment/set-character-set/)

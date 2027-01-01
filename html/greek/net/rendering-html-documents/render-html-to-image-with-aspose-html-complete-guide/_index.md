@@ -275,6 +275,6 @@ HtmlRenderer.Render(url, device);
 
 ## Σχετικά Μαθήματα
 
-- [Πώς να αποδώσετε HTML σε PNG με Aspose – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG – Οδηγός βήμα‑βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Πώς να αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Πώς να αποδώσετε HTML σε PNG με Aspose – Πλήρης Οδηγός](/html/el/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG – Οδηγός βήμα‑βήμα](/html/el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Πώς να αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/el/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

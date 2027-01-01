@@ -231,6 +231,6 @@ namespace HtmlToPngDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を試したりするのに役立ちます。
 
-- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップ ガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose で HTML を PNG にレンダリングする完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [.NET で Aspose.HTML を使って HTML を PNG に変換する](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップ ガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose で HTML を PNG にレンダリングする完全ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [.NET で Aspose.HTML を使って HTML を PNG に変換する](/html/ja/net/rendering-html-documents/render-html-as-png/)

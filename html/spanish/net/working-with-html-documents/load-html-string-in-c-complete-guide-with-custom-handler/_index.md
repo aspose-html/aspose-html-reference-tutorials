@@ -318,6 +318,6 @@ Esta guía te mostró cómo **cargar cadena html** en un `HTMLDocument`, **crear
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo guardar HTML en C# – Guía completa usando un manejador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Crear HTML a partir de una cadena en C# – Guía de manejador de recursos personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Cómo comprimir HTML en C# – Guardar HTML en Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Cómo guardar HTML en C# – Guía completa usando un manejador de recursos personalizado](/html/es/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Crear HTML a partir de una cadena en C# – Guía de manejador de recursos personalizado](/html/es/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Cómo comprimir HTML en C# – Guardar HTML en Zip](/html/es/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

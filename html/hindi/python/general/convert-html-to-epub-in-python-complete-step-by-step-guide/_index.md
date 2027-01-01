@@ -287,6 +287,6 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स इस गाइड में दिखाए गए तकनीकों पर आधारित हैं और आपको अतिरिक्त API फीचर्स में महारत हासिल करने तथा अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [How to Convert EPUB to Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/hi/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/hi/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [How to Convert EPUB to Images with Aspose.HTML for Java](/html/hi/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

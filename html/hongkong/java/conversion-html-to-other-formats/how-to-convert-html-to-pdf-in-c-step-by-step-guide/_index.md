@@ -259,6 +259,6 @@ class Program
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與步驟說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
-- [在 C# 中從 HTML 建立 PDF – 完整步驟指南](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [使用 Aspose.HTML 將 HTML 轉換為 PDF – 完整步驟指南](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [使用 Aspose.HTML 將 HTML 轉換為 PDF – 完整操作指南](/html/english/)
+- [在 C# 中從 HTML 建立 PDF – 完整步驟指南](/html/zh-hant/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [使用 Aspose.HTML 將 HTML 轉換為 PDF – 完整步驟指南](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [使用 Aspose.HTML 將 HTML 轉換為 PDF – 完整操作指南](/html/zh-hant/)

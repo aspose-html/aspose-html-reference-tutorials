@@ -283,6 +283,6 @@ Oczywiście. Umieść logikę wczytywania i zapisu w pętli `foreach` przetwarza
 
 Teraz, gdy wiesz, jak **convert HTML to PDF**, rozważ zgłębienie poniższych tematów powiązanych:
 
-- [Jak przekonwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Javie](/html/english/java/configuring-environment/configure-fonts/)
-- [Jak przekonwertować HTML do PDF w Javie – ustawianie marginesów strony przy użyciu Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Jak przekonwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Javie](/html/pl/java/configuring-environment/configure-fonts/)
+- [Jak przekonwertować HTML do PDF w Javie – ustawianie marginesów strony przy użyciu Aspose.HTML](/html/pl/java/advanced-usage/css-extensions-adding-title-page-number/)

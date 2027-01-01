@@ -267,6 +267,6 @@ Conversion completed. Result saved to: YOUR_DIRECTORY/result.html
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как преобразовать HTML в PDF на Java – используя Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Как преобразовать HTML в MHTML с помощью Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Как использовать Aspose – пакетное преобразование HTML в PDF на Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Как преобразовать HTML в PDF на Java – используя Aspose.HTML for Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Как преобразовать HTML в MHTML с помощью Aspose.HTML for Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Как использовать Aspose – пакетное преобразование HTML в PDF на Java](/html/ru/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

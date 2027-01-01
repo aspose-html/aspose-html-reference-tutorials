@@ -246,6 +246,6 @@ El archivo `output.html` contendrá el marcado original; el CSS externo y la ima
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para que domines funcionalidades adicionales de la API y explores enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo Guardar HTML en C# – Guía Completa Usando un Manejador de Recursos Personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Crear HTML a partir de una Cadena en C# – Guía del Manejador de Recursos Personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Convertir HTML a PDF con Aspose.HTML – Guía de Manipulación Completa](/html/english/)
+- [Cómo Guardar HTML en C# – Guía Completa Usando un Manejador de Recursos Personalizado](/html/es/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Crear HTML a partir de una Cadena en C# – Guía del Manejador de Recursos Personalizado](/html/es/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Convertir HTML a PDF con Aspose.HTML – Guía de Manipulación Completa](/html/es/)

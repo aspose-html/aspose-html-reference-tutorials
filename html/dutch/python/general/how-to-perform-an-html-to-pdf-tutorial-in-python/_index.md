@@ -221,6 +221,6 @@ Voel je vrij om met de opties te experimenteren en laat de conversielogica passe
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML naar PDF converteren in Java – PDF‑paginasize, resolutie en HTML opslaan](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [HTML‑naar‑PDF tutorial: Webpagina’s naar PDF converteren met Java](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
-- [html to pdf tutorial: HTML naar PDF converteren in Java in één regel](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
+- [HTML naar PDF converteren in Java – PDF‑paginasize, resolutie en HTML opslaan](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [HTML‑naar‑PDF tutorial: Webpagina’s naar PDF converteren met Java](/html/nl/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
+- [html to pdf tutorial: HTML naar PDF converteren in Java in één regel](/html/nl/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)

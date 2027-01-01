@@ -237,6 +237,6 @@ Sonra, diğer tatlarla (GitHub, CommonMark) **HTML'den markdown'a dönüşüm** 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java için Aspose.HTML'de HTML'yi Markdown'a Dönüştür](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET'te Aspose.HTML ile HTML'yi Markdown'a Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown'ı HTML'e Dönüştür – PDF çıktılı Java rehberi](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
+- [Java için Aspose.HTML'de HTML'yi Markdown'a Dönüştür](/html/tr/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET'te Aspose.HTML ile HTML'yi Markdown'a Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown'ı HTML'e Dönüştür – PDF çıktılı Java rehberi](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)

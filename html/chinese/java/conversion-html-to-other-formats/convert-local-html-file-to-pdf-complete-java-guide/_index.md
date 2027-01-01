@@ -213,6 +213,6 @@ Conversion completed: output.pdf
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供完整的代码示例和逐步说明。
 
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [在 Aspose.HTML 中配置环境以进行 HTML 转 PDF](/html/english/java/configuring-environment/)
-- [设置 PDF 页面大小 - 在 Java 中将 HTML 转 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [在 Aspose.HTML 中配置环境以进行 HTML 转 PDF](/html/zh/java/configuring-environment/)
+- [设置 PDF 页面大小 - 在 Java 中将 HTML 转 PDF](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

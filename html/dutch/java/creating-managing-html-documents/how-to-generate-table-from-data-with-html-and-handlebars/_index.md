@@ -356,6 +356,6 @@ Voel je vrij om te experimenteren met verschillende JSON‑structuren, voorwaard
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML‑document maken met Java – JSON ophalen en inhoud genereren](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Gegevensverwerking en stream‑beheer in Aspose.HTML voor Java](/html/english/java/data-handling-stream-management/)
-- [HTML laden in Java – Stapsgewijze handleiding](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [HTML‑document maken met Java – JSON ophalen en inhoud genereren](/html/nl/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Gegevensverwerking en stream‑beheer in Aspose.HTML voor Java](/html/nl/java/data-handling-stream-management/)
+- [HTML laden in Java – Stapsgewijze handleiding](/html/nl/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)

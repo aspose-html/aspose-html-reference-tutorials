@@ -198,6 +198,6 @@ Sonraki adımda, hafif bir ayrıştırma için Jsoup ile **read html file java**
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini hâkim olmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [HTML Belgesi Java ile Yükleme – XPath ve CSS ile Tam Kılavuz](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [NodeList Java Döngüsü – HTML Oku ve Görüntü src'sini Al](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Java'da XPath Kullanımı – HTML Oku ve Metni Çıkar](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [HTML Belgesi Java ile Yükleme – XPath ve CSS ile Tam Kılavuz](/html/tr/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [NodeList Java Döngüsü – HTML Oku ve Görüntü src'sini Al](/html/tr/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Java'da XPath Kullanımı – HTML Oku ve Metni Çıkar](/html/tr/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

@@ -184,6 +184,6 @@ else:
 
 Τα παρακάτω tutorials καλύπτουν στενά συνδεδεμένα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-- [Create resource handling options and load an HTML document in Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
-- [How to Save HTML with Controlled Depth – Step‑by‑Step Python Guide](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
+- [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/el/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Create resource handling options and load an HTML document in Python](/html/el/python/general/create-resource-handling-options-and-load-an-html-document-i/)
+- [How to Save HTML with Controlled Depth – Step‑by‑Step Python Guide](/html/el/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)

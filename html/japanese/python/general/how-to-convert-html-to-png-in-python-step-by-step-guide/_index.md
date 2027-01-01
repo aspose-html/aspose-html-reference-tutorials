@@ -289,6 +289,6 @@ PNG がこれらのチェックを通過すれば、PDF 生成、メール添付
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [HTML を PNG に変換 – 完全 Python ガイド](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [Python で HTML を PNG に変換 – 完全ストリーミング保存ガイド](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [Aspose.HTML を使用して Python で SVG を PNG に変換](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [HTML を PNG に変換 – 完全 Python ガイド](/html/ja/python/general/convert-html-to-png-complete-python-guide/)
+- [Python で HTML を PNG に変換 – 完全ストリーミング保存ガイド](/html/ja/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [Aspose.HTML を使用して Python で SVG を PNG に変換](/html/ja/python/general/convert-svg-to-png-in-python-using-aspose-html/)

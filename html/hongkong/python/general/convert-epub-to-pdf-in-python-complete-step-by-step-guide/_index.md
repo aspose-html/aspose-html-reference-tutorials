@@ -259,6 +259,6 @@ If you hit any snags, drop a comment below—happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [自訂 PDF 頁面大小 - 為 EPUB 轉 PDF 指定 PDF Save Options](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [在 Java 中將 EPUB 轉 PDF 時如何嵌入字型](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [使用 Aspose.HTML for Java 將 EPUB 轉 PDF 與影像](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [自訂 PDF 頁面大小 - 為 EPUB 轉 PDF 指定 PDF Save Options](/html/zh-hant/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [在 Java 中將 EPUB 轉 PDF 時如何嵌入字型](/html/zh-hant/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [使用 Aspose.HTML for Java 將 EPUB 轉 PDF 與影像](/html/zh-hant/java/conversion-epub-to-image-and-pdf/)

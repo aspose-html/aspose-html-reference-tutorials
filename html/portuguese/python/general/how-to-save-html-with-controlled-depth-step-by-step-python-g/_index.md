@@ -221,6 +221,6 @@ Feliz codificação!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Salvar Documento HTML no Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Salvar Documento HTML em Arquivo no Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Como Editar a Árvore de Documento HTML no Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Salvar Documento HTML no Aspose.HTML para Java](/html/pt/java/saving-html-documents/save-html-document/)
+- [Salvar Documento HTML em Arquivo no Aspose.HTML para Java](/html/pt/java/saving-html-documents/save-html-to-file/)
+- [Como Editar a Árvore de Documento HTML no Aspose.HTML para Java](/html/pt/java/editing-html-documents/edit-html-document-tree/)

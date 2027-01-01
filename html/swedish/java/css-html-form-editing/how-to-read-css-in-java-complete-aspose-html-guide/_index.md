@@ -223,6 +223,6 @@ Var och en av dessa utökningar bygger på samma grundkoncept vi gick igenom: la
 
 ## Relaterade handledningar
 
-- [Hur man lägger till CSS – Inline‑CSS till HTML‑dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Hur man redigerar CSS – Avancerad extern CSS‑redigering med Aspose.HTML för Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Hur man frågar HTML i Java – Komplett handledning](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Hur man lägger till CSS – Inline‑CSS till HTML‑dokument i Aspose.HTML för Java](/html/sv/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hur man redigerar CSS – Avancerad extern CSS‑redigering med Aspose.HTML för Java](/html/sv/java/editing-html-documents/advanced-external-css-editing/)
+- [Hur man frågar HTML i Java – Komplett handledning](/html/sv/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

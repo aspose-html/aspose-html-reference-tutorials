@@ -273,6 +273,6 @@ Converter.convert(htmlPath, pdfPath, options);
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [HTML को PDF में Java के साथ कैसे कन्वर्ट करें – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose HTML के साथ HTML को PDF में कैसे कन्वर्ट करें – Async Java गाइड](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-- [Aspose का उपयोग कैसे करें – Java में HTML को PDF में बैच कन्वर्ट](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [HTML को PDF में Java के साथ कैसे कन्वर्ट करें – Aspose.HTML for Java का उपयोग करके](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose HTML के साथ HTML को PDF में कैसे कन्वर्ट करें – Async Java गाइड](/html/hi/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [Aspose का उपयोग कैसे करें – Java में HTML को PDF में बैच कन्वर्ट](/html/hi/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

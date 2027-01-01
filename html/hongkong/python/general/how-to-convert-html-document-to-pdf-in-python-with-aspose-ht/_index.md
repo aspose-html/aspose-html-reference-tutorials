@@ -227,5 +227,5 @@ pdf_options.jpeg_quality = 80  # quality range: 0‑100
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [convert html to pdf python – 轉換大型 html 為 pdf](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
-- [how to use converter – 在 Python 中將 HTML 轉換為 PDF/A](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
+- [convert html to pdf python – 轉換大型 html 為 pdf](/html/zh-hant/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
+- [how to use converter – 在 Python 中將 HTML 轉換為 PDF/A](/html/zh-hant/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)

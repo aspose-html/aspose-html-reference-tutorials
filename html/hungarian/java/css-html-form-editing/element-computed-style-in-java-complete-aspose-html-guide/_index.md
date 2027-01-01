@@ -182,6 +182,6 @@ Boldog kódolást, és nyugodtan tedd fel kérdéseidet vagy változataidat a le
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan kérdezzük le a HTML-t Java-ban – Teljes tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [elem kiválasztása osztály alapján Java-ban – Teljes útmutató](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Hogyan adjunk hozzá CSS-t – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hogyan kérdezzük le a HTML-t Java-ban – Teljes tutorial](/html/hu/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [elem kiválasztása osztály alapján Java-ban – Teljes útmutató](/html/hu/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Hogyan adjunk hozzá CSS-t – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/add-inline-css-html-documents/)

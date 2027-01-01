@@ -257,6 +257,6 @@ Si vous rencontrez des problèmes ou avez des idées pour étendre ce modèle, l
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Charger des documents HTML depuis une URL avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Charger des documents HTML depuis un flux avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Charger des documents HTML depuis un fichier avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Charger des documents HTML depuis une URL avec Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Charger des documents HTML depuis un flux avec Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Charger des documents HTML depuis un fichier avec Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/load-html-documents-from-file/)

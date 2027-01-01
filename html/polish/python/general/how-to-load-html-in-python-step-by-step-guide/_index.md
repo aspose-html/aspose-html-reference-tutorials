@@ -221,6 +221,6 @@ Miłego kodowania! Jeśli napotkasz problem lub masz ciekawy przypadek użycia d
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wczytywanie dokumentów HTML z pliku w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Jak zapytać HTML w Java – Kompletny samouczek](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Jak edytować HTML przy użyciu Aspose.HTML dla Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Wczytywanie dokumentów HTML z pliku w Aspose.HTML dla Java](/html/pl/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Jak zapytać HTML w Java – Kompletny samouczek](/html/pl/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Jak edytować HTML przy użyciu Aspose.HTML dla Java](/html/pl/java/editing-html-documents/advanced-html-document-tree-editing/)

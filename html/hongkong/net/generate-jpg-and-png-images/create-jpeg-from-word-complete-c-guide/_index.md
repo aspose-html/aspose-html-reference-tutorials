@@ -271,6 +271,6 @@ var document = new Document("protected.docx", loadOptions);
 
 以下教學涵蓋與本指南緊密相關的主題，並以示範的技巧為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [將 docx 轉換為 png – 建立 zip 壓縮檔 C# 教程](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [在將 DOCX 轉換為 PNG/JPG 時如何啟用抗鋸齒](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [使用 Aspose.HTML 在 .NET 中將 HTML 轉換為 JPEG](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
+- [將 docx 轉換為 png – 建立 zip 壓縮檔 C# 教程](/html/zh-hant/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [在將 DOCX 轉換為 PNG/JPG 時如何啟用抗鋸齒](/html/zh-hant/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [使用 Aspose.HTML 在 .NET 中將 HTML 轉換為 JPEG](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-jpeg/)

@@ -215,6 +215,6 @@ class Program
 
 以下教程涵盖与本指南演示的技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何在 C# 中保存 HTML – 自定义资源处理程序 & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [在 C# 中将 HTML 保存为 ZIP – 完整内存示例](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [如何在 C# 中压缩 HTML – 完整分步指南](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)
+- [如何在 C# 中保存 HTML – 自定义资源处理程序 & ZIP](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [在 C# 中将 HTML 保存为 ZIP – 完整内存示例](/html/zh/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [如何在 C# 中压缩 HTML – 完整分步指南](/html/zh/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)

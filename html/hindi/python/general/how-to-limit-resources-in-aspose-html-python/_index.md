@@ -200,6 +200,6 @@ print(f"Loaded pages: {len(doc.pages)}")
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन तरीकों की खोज करने में मदद करती हैं।
 
-- [कैसे सेट करें टाइमआउट – Aspose.HTML for Java में नेटवर्क टाइमआउट प्रबंधित करें](/html/english/java/message-handling-networking/network-timeout/)
-- [Aspose.HTML for Java रनटाइम सर्विस में टाइमआउट सेट करना](/html/english/java/configuring-environment/configure-runtime-service/)
-- [Aspose.HTML for Java में कैरेक्टर सेट कैसे सेट करें](/html/english/java/configuring-environment/set-character-set/)
+- [कैसे सेट करें टाइमआउट – Aspose.HTML for Java में नेटवर्क टाइमआउट प्रबंधित करें](/html/hi/java/message-handling-networking/network-timeout/)
+- [Aspose.HTML for Java रनटाइम सर्विस में टाइमआउट सेट करना](/html/hi/java/configuring-environment/configure-runtime-service/)
+- [Aspose.HTML for Java में कैरेक्टर सेट कैसे सेट करें](/html/hi/java/configuring-environment/set-character-set/)

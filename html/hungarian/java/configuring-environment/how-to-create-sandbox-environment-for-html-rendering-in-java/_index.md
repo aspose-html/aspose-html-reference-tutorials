@@ -191,6 +191,6 @@ Ezután fedezd fel a kapcsolódó témákat, például a **viewport dinamikus be
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Use Sandbox – Set User Agent & Get Viewport Size](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-- [How to create Aspose sandbox java – complete guide](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
-- [How to Use Sandbox for HTML to PDF Java – Step‑by‑Step Guide](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
+- [How to Use Sandbox – Set User Agent & Get Viewport Size](/html/hu/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
+- [How to create Aspose sandbox java – complete guide](/html/hu/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
+- [How to Use Sandbox for HTML to PDF Java – Step‑by‑Step Guide](/html/hu/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)

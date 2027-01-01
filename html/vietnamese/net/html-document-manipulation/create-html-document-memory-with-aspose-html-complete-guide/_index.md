@@ -190,6 +190,6 @@ Có câu hỏi hoặc một trường hợp sử dụng thú vị muốn chia s�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Stream Provider trong .NET với Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Memory Stream Provider trong .NET với Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Tải tài liệu HTML từ Stream với Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Tạo Stream Provider trong .NET với Aspose.HTML](/html/vi/net/advanced-features/create-stream-provider/)
+- [Memory Stream Provider trong .NET với Aspose.HTML](/html/vi/net/advanced-features/memory-stream-provider/)
+- [Tải tài liệu HTML từ Stream với Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/load-html-documents-from-stream/)

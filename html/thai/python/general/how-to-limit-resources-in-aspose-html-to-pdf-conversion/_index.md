@@ -228,6 +228,6 @@ else:
 
 ## สิ่งที่คุณควรเรียนต่อ
 
-- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าแบบอักษรสำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนโดยละเอียดพร้อมการตั้งค่าขนาดหน้า](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าแบบอักษรสำหรับ HTML‑to‑PDF Java](/html/th/java/configuring-environment/configure-fonts/)
+- [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนโดยละเอียดพร้อมการตั้งค่าขนาดหน้า](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

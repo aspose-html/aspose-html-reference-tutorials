@@ -221,6 +221,6 @@ Futtasd ezt a `mvn compile exec:java -Dexec.mainClass=com.example.asposehtml.Htm
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML to PNG Java – HTML PNG‑vé konvertálása az Aspose.HTML‑szal](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [HTML to Image Java – HTML TIFF‑vé konvertálása az Aspose.HTML‑szal](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML to PNG Java – HTML PNG‑vé konvertálása az Aspose.HTML‑szal](/html/hu/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [HTML to Image Java – HTML TIFF‑vé konvertálása az Aspose.HTML‑szal](/html/hu/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

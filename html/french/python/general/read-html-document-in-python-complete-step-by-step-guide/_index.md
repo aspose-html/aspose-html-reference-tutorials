@@ -261,6 +261,6 @@ Vous savez maintenant **comment lire un document HTML en Python** en utilisant u
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser d’autres fonctionnalités d’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Charger des documents HTML depuis un fichier avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Comment modifier l’arbre d’un document HTML avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Enregistrer un document HTML dans un fichier avec Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Charger des documents HTML depuis un fichier avec Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Comment modifier l’arbre d’un document HTML avec Aspose.HTML pour Java](/html/fr/java/editing-html-documents/edit-html-document-tree/)
+- [Enregistrer un document HTML dans un fichier avec Aspose.HTML pour Java](/html/fr/java/saving-html-documents/save-html-to-file/)

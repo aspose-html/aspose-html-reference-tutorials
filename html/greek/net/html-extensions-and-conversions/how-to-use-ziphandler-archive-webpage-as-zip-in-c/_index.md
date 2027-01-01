@@ -235,6 +235,6 @@ using Stream entryStream = zip.CreateEntry(entryName, password: "Secret123");
 
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
-- [Πώς να Συμπιέσετε HTML σε C# – Αποθήκευση HTML σε Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός Χρήσης Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Πώς να Αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Πώς να Συμπιέσετε HTML σε C# – Αποθήκευση HTML σε Zip](/html/el/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός Χρήσης Προσαρμοσμένου Διαχειριστή Πόρων](/html/el/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Πώς να Αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/el/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

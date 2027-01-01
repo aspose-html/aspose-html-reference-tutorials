@@ -230,6 +230,6 @@ public class SandboxExample {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF في Java](/html/english/java/configuring-environment/configure-fonts/)
-- [إنشاء PDF من HTML – تعيين ورقة أنماط المستخدم في Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF في Java](/html/ar/java/configuring-environment/configure-fonts/)
+- [إنشاء PDF من HTML – تعيين ورقة أنماط المستخدم في Aspose.HTML for Java](/html/ar/java/configuring-environment/set-user-style-sheet/)
+- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)

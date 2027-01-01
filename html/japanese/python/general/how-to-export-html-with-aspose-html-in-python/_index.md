@@ -250,6 +250,6 @@ Aspose.HTML for Python を使用して **html をエクスポート** するた�
 
 ## 関連チュートリアル
 
-- [Java で HTML を PDF に変換する方法 – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose.HTML で HTML を PDF に変換する – 完全操作ガイド](/html/english/)
+- [Java で HTML を PDF に変換する方法 – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.HTML で HTML を PDF に変換する – 完全操作ガイド](/html/ja/)

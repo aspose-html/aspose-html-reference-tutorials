@@ -256,6 +256,6 @@ Boldog kódolást!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF létrehozása HTML-ből Java-ban – Teljes lépésről‑lépésre útmutató](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [PDF létrehozása HTML-ből C#-ban – Teljes lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [Hogyan használjuk az Aspose.HTML-t betűtípusok konfigurálásához HTML‑to‑PDF Java esetén](/html/english/java/configuring-environment/configure-fonts/)
+- [PDF létrehozása HTML-ből Java-ban – Teljes lépésről‑lépésre útmutató](/html/hu/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [PDF létrehozása HTML-ből C#-ban – Teljes lépésről‑lépésre útmutató](/html/hu/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [Hogyan használjuk az Aspose.HTML-t betűtípusok konfigurálásához HTML‑to‑PDF Java esetén](/html/hu/java/configuring-environment/configure-fonts/)

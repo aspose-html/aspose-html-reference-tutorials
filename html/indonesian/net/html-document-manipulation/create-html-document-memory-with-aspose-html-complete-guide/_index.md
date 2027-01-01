@@ -191,6 +191,6 @@ Ada pertanyaan atau kasus penggunaan menarik yang ingin Anda bagikan? Tinggalkan
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Stream Provider di .NET dengan Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Memory Stream Provider di .NET dengan Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Muat Dokumen HTML dari Stream dengan Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Buat Stream Provider di .NET dengan Aspose.HTML](/html/id/net/advanced-features/create-stream-provider/)
+- [Memory Stream Provider di .NET dengan Aspose.HTML](/html/id/net/advanced-features/memory-stream-provider/)
+- [Muat Dokumen HTML dari Stream dengan Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/load-html-documents-from-stream/)

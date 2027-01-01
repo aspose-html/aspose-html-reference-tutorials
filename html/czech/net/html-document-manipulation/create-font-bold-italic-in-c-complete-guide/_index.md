@@ -174,5 +174,5 @@ Neváhejte upravit příklad, vložit jej do většího pipeline pro generován�
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Jak programově kombinovat fonty v C# – Průvodce krok za krokem](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
-- [Vytvořit PDF z HTML – Nastavit uživatelský stylový list v Aspose.HTML pro Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Vytvořit PDF z HTML – Nastavit uživatelský stylový list v Aspose.HTML pro Java](/html/cs/java/configuring-environment/set-user-style-sheet/)
 - [Jak vložit font při konverzi EPUB do PDF v Javě](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

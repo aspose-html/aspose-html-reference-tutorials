@@ -210,6 +210,6 @@ Sorularınız veya paylaşmak istediğiniz ilginç bir kullanım senaryonuz mu v
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.HTML kullanarak Java'da dahili CSS ile HTML belgesi oluşturma](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [Aspose.HTML for Java'da HTML Belge Ağacını Düzenleme](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java'da HTML Belgesini Kaydetme](/html/english/java/saving-html-documents/save-html-document/)
+- [Aspose.HTML kullanarak Java'da dahili CSS ile HTML belgesi oluşturma](/html/tr/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Aspose.HTML for Java'da HTML Belge Ağacını Düzenleme](/html/tr/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java'da HTML Belgesini Kaydetme](/html/tr/java/saving-html-documents/save-html-document/)

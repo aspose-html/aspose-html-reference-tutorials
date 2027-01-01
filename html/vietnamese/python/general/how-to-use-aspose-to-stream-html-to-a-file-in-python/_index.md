@@ -187,6 +187,6 @@ Tiếp theo, khám phá các chủ đề liên quan như **stream html output** 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách bật truyền luồng trong Aspose HTML cho Python – Hướng dẫn đầy đủ](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
-- [Cách sử dụng SaveOptions trong Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
-- [Cách tải giấy phép trong Aspose.HTML Python – Hướng dẫn chi tiết từng bước](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Cách bật truyền luồng trong Aspose HTML cho Python – Hướng dẫn đầy đủ](/html/vi/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
+- [Cách sử dụng SaveOptions trong Aspose.HTML (Python)](/html/vi/python/general/how-to-use-saveoptions-in-aspose-html-python/)
+- [Cách tải giấy phép trong Aspose.HTML Python – Hướng dẫn chi tiết từng bước](/html/vi/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)

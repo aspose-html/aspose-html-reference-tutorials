@@ -251,6 +251,6 @@ További kérdéseid vannak a **Aspose.HTML licensing**‑ról, vagy segítségr
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Metered licenc alkalmazása .NET‑ben az Aspose.HTML‑vel](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Időkorlát beállítása az Aspose.HTML Java Runtime Service‑ben](/html/english/java/configuring-environment/configure-runtime-service/)
-- [HTML fájl létrehozása Java‑ban és hálózati szolgáltatás beállítása (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Metered licenc alkalmazása .NET‑ben az Aspose.HTML‑vel](/html/hu/net/licensing-and-initialization/apply-metered-license/)
+- [Időkorlát beállítása az Aspose.HTML Java Runtime Service‑ben](/html/hu/java/configuring-environment/configure-runtime-service/)
+- [HTML fájl létrehozása Java‑ban és hálózati szolgáltatás beállítása (Aspose.HTML)](/html/hu/java/configuring-environment/setup-network-service/)

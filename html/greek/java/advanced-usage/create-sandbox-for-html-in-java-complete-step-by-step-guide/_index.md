@@ -260,6 +260,6 @@ Document loaded with CSP enforcement.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία PDF από HTML χρησιμοποιώντας Aspose.HTML για Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Δημιουργία Κενών Εγγράφων HTML στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Δημιουργία Εγγράφων HTML από String στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Δημιουργία PDF από HTML χρησιμοποιώντας Aspose.HTML για Java – Sandbox](/html/el/java/configuring-environment/implement-sandboxing/)
+- [Δημιουργία Κενών Εγγράφων HTML στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Δημιουργία Εγγράφων HTML από String στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/create-html-documents-from-string/)

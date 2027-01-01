@@ -205,6 +205,6 @@ Dưới đây là một đoạn mã dự án WinForms tự chứa mà bạn có 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách bật Antialiasing trong C# – Mượt các cạnh](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [Cách bật Antialiasing khi chuyển DOCX sang PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Cách render HTML thành PNG – Hướng dẫn C# đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Cách bật Antialiasing trong C# – Mượt các cạnh](/html/vi/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [Cách bật Antialiasing khi chuyển DOCX sang PNG/JPG](/html/vi/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Cách render HTML thành PNG – Hướng dẫn C# đầy đủ](/html/vi/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

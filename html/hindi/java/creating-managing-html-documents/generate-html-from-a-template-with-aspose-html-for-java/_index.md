@@ -253,6 +253,6 @@ HTML generation complete. Check populated.html.
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Aspose.HTML for Java का उपयोग करके नया HTML दस्तावेज़ जनरेट करें](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
-- [Aspose.HTML for Java – Java में HTML को PDF में कैसे बदलें](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java – Java में HTML को JPEG में कैसे बदलें](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Aspose.HTML for Java का उपयोग करके नया HTML दस्तावेज़ जनरेट करें](/html/hi/java/creating-managing-html-documents/generate-new-html-documents/)
+- [Aspose.HTML for Java – Java में HTML को PDF में कैसे बदलें](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java – Java में HTML को JPEG में कैसे बदलें](/html/hi/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

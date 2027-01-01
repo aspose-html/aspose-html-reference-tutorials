@@ -266,6 +266,6 @@ V tomto tutoriálu jsme probrali **jak načíst html** pomocí **Aspose.HTML for
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [How to Parse HTML Java – Load, Query & Count Elements](/html/cs/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/cs/java/editing-html-documents/edit-html-document-tree/)
+- [Handle Document Load Events in Aspose.HTML for Java](/html/cs/java/creating-managing-html-documents/handle-document-load-events/)

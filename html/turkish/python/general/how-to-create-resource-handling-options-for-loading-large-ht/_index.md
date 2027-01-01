@@ -257,6 +257,6 @@ Farklı `max_handling_depth` değerleriyle denemeler yapın, CSS ayrıştırmay�
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olur.
 
-- [C#'ta HTML Kaydetme – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [C#'ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Kılavuzu](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Aspose.HTML ile HTML Belgesi Oluşturma – Adım Adım Kılavuz](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [C#'ta HTML Kaydetme – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [C#'ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Kılavuzu](/html/tr/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Aspose.HTML ile HTML Belgesi Oluşturma – Adım Adım Kılavuz](/html/tr/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)

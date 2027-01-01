@@ -255,6 +255,6 @@ Jika Anda mengganti `data.xml` dengan file JSON yang berisi kunci yang sama, has
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Dokumen HTML Baru menggunakan Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
-- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cara Mengonversi HTML ke JPEG Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Buat Dokumen HTML Baru menggunakan Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/generate-new-html-documents/)
+- [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cara Mengonversi HTML ke JPEG Menggunakan Aspose.HTML untuk Java](/html/id/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

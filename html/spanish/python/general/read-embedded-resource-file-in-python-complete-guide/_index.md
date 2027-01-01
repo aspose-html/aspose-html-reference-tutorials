@@ -293,6 +293,6 @@ Hemos cubierto todo lo que necesitas para **leer un archivo de recurso incrustad
 
 ## Tutoriales relacionados
 
-- [Aplicar licencia medida en .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Crear HTML a partir de una cadena en C# – Guía del manejador de recursos personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Cargar documentos HTML desde archivo en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aplicar licencia medida en .NET con Aspose.HTML](/html/es/net/licensing-and-initialization/apply-metered-license/)
+- [Crear HTML a partir de una cadena en C# – Guía del manejador de recursos personalizado](/html/es/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Cargar documentos HTML desde archivo en Aspose.HTML para Java](/html/es/java/creating-managing-html-documents/load-html-documents-from-file/)

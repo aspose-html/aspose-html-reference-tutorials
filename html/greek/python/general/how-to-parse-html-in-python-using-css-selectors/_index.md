@@ -210,6 +210,6 @@ if __name__ == "__main__":
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [How to Parse HTML in Python – Complete Guide](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [How to Load HTML in Python – Step‑by‑Step Guide](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [How to configure HTML resource handling in Python and load an HTML document](/html/el/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [How to Parse HTML in Python – Complete Guide](/html/el/python/general/how-to-parse-html-in-python-complete-guide/)
+- [How to Load HTML in Python – Step‑by‑Step Guide](/html/el/python/general/how-to-load-html-in-python-step-by-step-guide/)

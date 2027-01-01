@@ -267,6 +267,6 @@ Das Ausführen des Skripts erzeugt eine **save SVG as PDF**‑Operation, die Sie
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [SVG in .NET mit Aspose.HTML in PDF konvertieren](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [svg to pdf java – PDF aus SVG mit Aspose.HTML für Java erzeugen](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [SVG in .NET mit Aspose.HTML in PDF konvertieren](/html/de/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [svg to pdf java – PDF aus SVG mit Aspose.HTML für Java erzeugen](/html/de/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
 - [Convierte SVG a PDF en .NET con Aspose.HTML](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

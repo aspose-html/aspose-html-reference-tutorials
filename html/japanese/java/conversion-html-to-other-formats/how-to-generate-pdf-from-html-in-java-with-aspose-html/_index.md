@@ -271,6 +271,6 @@ Converter.convert(htmlPath, pdfPath, options);
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自のプロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose HTML で HTML を PDF に変換する方法 – 非同期 Java ガイド](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-- [Aspose の使用方法 – Java で HTML を PDF にバッチ変換](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose HTML で HTML を PDF に変換する方法 – 非同期 Java ガイド](/html/ja/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [Aspose の使用方法 – Java で HTML を PDF にバッチ変換](/html/ja/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

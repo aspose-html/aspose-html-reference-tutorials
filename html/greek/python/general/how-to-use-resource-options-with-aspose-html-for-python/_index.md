@@ -236,6 +236,6 @@ Document title: Sample Big Page
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποθηκεύσετε HTML σε C# – Πλήρης οδηγός με χρήση προσαρμοσμένου διαχειριστή πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Πώς να προσθέσετε διαχειριστή με Aspose.HTML για Java](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Διαχείριση δεδομένων και ροών σε Aspose.HTML για Java](/html/english/java/data-handling-stream-management/)
+- [Πώς να αποθηκεύσετε HTML σε C# – Πλήρης οδηγός με χρήση προσαρμοσμένου διαχειριστή πόρων](/html/el/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Πώς να προσθέσετε διαχειριστή με Aspose.HTML για Java](/html/el/java/message-handling-networking/custom-message-handler/)
+- [Διαχείριση δεδομένων και ροών σε Aspose.HTML για Java](/html/el/java/data-handling-stream-management/)

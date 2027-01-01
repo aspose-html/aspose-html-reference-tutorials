@@ -216,6 +216,6 @@ Jste připraveni na další výzvu? Zkuste převést vykreslený HTML do PDF, ne
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvořit PDF z HTML pomocí Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Převod HTML do PDF – Web Request Execution v Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [Vytvořit PDF z HTML pomocí Aspose.HTML for Java – Sandbox](/html/cs/java/configuring-environment/implement-sandboxing/)
+- [Převod HTML do PDF – Web Request Execution v Aspose.HTML for Java](/html/cs/java/message-handling-networking/web-request-execution/)
 - [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/swedish/java/html5-canvas-rendering/)

@@ -233,6 +233,6 @@ Aspose.HTML이나 .NET에서의 HTML 조작에 대해 더 궁금한 점이 있�
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [DOM Mutation Observer를 사용한 Aspose.HTML for Java에서 요소를 Body에 추가하기](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Aspose.HTML for Java에서 HTML 문서에 CSS – 인라인 CSS 추가 방법](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Aspose.HTML for Java를 사용한 HTML 편집 방법](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [DOM Mutation Observer를 사용한 Aspose.HTML for Java에서 요소를 Body에 추가하기](/html/ko/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Aspose.HTML for Java에서 HTML 문서에 CSS – 인라인 CSS 추가 방법](/html/ko/java/editing-html-documents/add-inline-css-html-documents/)
+- [Aspose.HTML for Java를 사용한 HTML 편집 방법](/html/ko/java/editing-html-documents/advanced-html-document-tree-editing/)

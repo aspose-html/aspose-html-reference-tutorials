@@ -268,6 +268,6 @@ Następnie rozważ:
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia w własnych projektach.
 
-- [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
-- [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Merge HTML with Json in .NET with Aspose.HTML](/html/pl/net/html-document-manipulation/merge-html-with-json/)
+- [Merge HTML with XML in .NET with Aspose.HTML](/html/pl/net/html-document-manipulation/merge-html-with-xml/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/pl/java/editing-html-documents/edit-html-document-tree/)

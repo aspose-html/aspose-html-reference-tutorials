@@ -294,6 +294,6 @@ Miłego kodowania i ciesz się perfekcyjnymi zrzutami ekranu!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Convert HTML to PNG – Complete Python Guide](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [Convert HTML to PNG in Python – Complete Streaming Save Guide](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [Convert SVG to PNG in Python using Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [Convert HTML to PNG – Complete Python Guide](/html/pl/python/general/convert-html-to-png-complete-python-guide/)
+- [Convert HTML to PNG in Python – Complete Streaming Save Guide](/html/pl/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [Convert SVG to PNG in Python using Aspose.HTML](/html/pl/python/general/convert-svg-to-png-in-python-using-aspose-html/)

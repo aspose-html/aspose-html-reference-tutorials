@@ -266,6 +266,6 @@ Masz własny pomysł, którym chcesz się podzielić? zostaw komentarz poniżej 
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Javy](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Zapisywanie dokumentu HTML do pliku w Aspose.HTML dla Javy](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Zaawansowane ładowanie plików dla dokumentów HTML w Aspose.HTML dla Javy](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Javy](/html/pl/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Zapisywanie dokumentu HTML do pliku w Aspose.HTML dla Javy](/html/pl/java/saving-html-documents/save-html-to-file/)
+- [Zaawansowane ładowanie plików dla dokumentów HTML w Aspose.HTML dla Javy](/html/pl/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

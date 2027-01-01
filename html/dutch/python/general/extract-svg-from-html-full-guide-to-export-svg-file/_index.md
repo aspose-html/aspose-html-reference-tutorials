@@ -158,6 +158,6 @@ Hieronder staat het volledige script, klaar om in een ExtendScript Toolkit‑ven
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [SVG‑document opslaan in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [Hoe SVG te converteren naar XPS met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [SVG‑document opslaan in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/save-svg-document/)
+- [Hoe SVG te converteren naar XPS met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [SVG naar PDF maken met Aspose.HTML voor Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

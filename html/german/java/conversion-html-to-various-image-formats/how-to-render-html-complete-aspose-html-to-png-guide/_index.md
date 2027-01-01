@@ -144,6 +144,6 @@ Viel Spaß beim Programmieren, und mögen Ihre Screenshots immer pixelperfekt se
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML zu PNG mit Aspose.HTML Message Handlers in Java konvertieren](/html/english/java/configuring-environment/use-message-handlers/)
-- [HTML zu PNG mit Aspose.HTML für Java konvertieren](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Wie man HTML zu JPEG mit Aspose.HTML für Java konvertiert](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML zu PNG mit Aspose.HTML Message Handlers in Java konvertieren](/html/de/java/configuring-environment/use-message-handlers/)
+- [HTML zu PNG mit Aspose.HTML für Java konvertieren](/html/de/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Wie man HTML zu JPEG mit Aspose.HTML für Java konvertiert](/html/de/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

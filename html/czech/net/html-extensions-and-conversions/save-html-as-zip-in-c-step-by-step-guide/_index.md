@@ -305,6 +305,6 @@ Experimentujte s různými zdroji zdrojů a nastaveními komprese, abyste řeše
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Uložení HTML jako ZIP – kompletní C# tutoriál](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Jak uložit HTML v C# – kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Vytvoření HTML ze řetězce v C# – průvodce vlastním manipulátorem zdrojů](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Uložení HTML jako ZIP – kompletní C# tutoriál](/html/cs/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Jak uložit HTML v C# – kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/cs/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Vytvoření HTML ze řetězce v C# – průvodce vlastním manipulátorem zdrojů](/html/cs/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

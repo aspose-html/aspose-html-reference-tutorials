@@ -251,6 +251,6 @@ namespace InMemoryHtmlDemo
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny, działający kod wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Memory Stream Provider in .NET with Aspose.HTML](/html/pl/net/advanced-features/memory-stream-provider/)
+- [Create Stream Provider in .NET with Aspose.HTML](/html/pl/net/advanced-features/create-stream-provider/)
+- [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/pl/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

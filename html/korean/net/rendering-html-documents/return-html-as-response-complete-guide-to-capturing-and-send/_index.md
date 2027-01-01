@@ -235,6 +235,6 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 ## Related Tutorials
 
-- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose로 HTML을 PNG로 렌더링 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Aspose.HTML for Java에서 데이터 처리 및 스트림 관리](/html/english/java/data-handling-stream-management/)
+- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose로 HTML을 PNG로 렌더링 – 완전 가이드](/html/ko/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Aspose.HTML for Java에서 데이터 처리 및 스트림 관리](/html/ko/java/data-handling-stream-management/)

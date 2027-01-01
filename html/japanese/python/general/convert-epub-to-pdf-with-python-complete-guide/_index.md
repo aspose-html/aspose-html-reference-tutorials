@@ -261,6 +261,6 @@ python convert_epub_to_pdf.py
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Java で EPUB を PDF に変換する – Aspose.HTML を使用](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [.NET で Aspose.HTML を使って EPUB を PDF に変換](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Java 用 Aspose.HTML で EPUB を PNG に変換する方法](/html/english/java/converting-epub-to-pdf/convert-epub-to-png/)
+- [Java で EPUB を PDF に変換する – Aspose.HTML を使用](/html/ja/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [.NET で Aspose.HTML を使って EPUB を PDF に変換](/html/ja/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Java 用 Aspose.HTML で EPUB を PNG に変換する方法](/html/ja/java/converting-epub-to-pdf/convert-epub-to-png/)

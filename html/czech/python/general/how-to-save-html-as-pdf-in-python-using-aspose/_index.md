@@ -256,6 +256,6 @@ Nyní víte, jak **uložit HTML jako PDF** pomocí Aspose.HTML pro Python, jak *
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod HTML na PDF s Aspose.HTML – Kompletní krok za krokem průvodce](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Převod HTML na PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
-- [Převod HTML na PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Převod HTML na PDF s Aspose.HTML – Kompletní krok za krokem průvodce](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Převod HTML na PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/cs/)
+- [Převod HTML na PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf/)

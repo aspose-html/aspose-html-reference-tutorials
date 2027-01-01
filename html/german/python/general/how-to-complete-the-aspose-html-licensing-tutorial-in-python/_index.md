@@ -194,6 +194,6 @@ Durch das Befolgen dieser Schritte entfernen Sie Evaluationsbeschränkungen und 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Metered‑Lizenz in .NET mit Aspose.HTML anwenden](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [HTML‑Templates in .NET mit Aspose.HTML verwenden](/html/english/net/advanced-features/using-html-templates/)
-- [HTML über einen Remote‑Server in .NET mit Aspose.HTML laden](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Metered‑Lizenz in .NET mit Aspose.HTML anwenden](/html/de/net/licensing-and-initialization/apply-metered-license/)
+- [HTML‑Templates in .NET mit Aspose.HTML verwenden](/html/de/net/advanced-features/using-html-templates/)
+- [HTML über einen Remote‑Server in .NET mit Aspose.HTML laden](/html/de/net/html-document-manipulation/load-html-using-remote-server/)

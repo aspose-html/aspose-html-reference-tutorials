@@ -180,6 +180,6 @@ Nyugodtan kísérletezz a beállításokkal, és jó PDF generálást!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása PDF-re Aspose.HTML – Teljes manipulációs útmutató](/html/english/)
-- [HTML konvertálása PDF-re Java‑ban – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML konvertálása PDF-re .NET‑ben Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML konvertálása PDF-re Aspose.HTML – Teljes manipulációs útmutató](/html/hu/)
+- [HTML konvertálása PDF-re Java‑ban – Aspose.HTML for Java használata](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML konvertálása PDF-re .NET‑ben Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)

@@ -221,6 +221,6 @@ Lycka till med kodandet! Om du stöter på problem eller har ett häftigt använ
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ladda HTML‑dokument från fil i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Hur man frågar HTML i Java – Komplett handledning](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Hur man redigerar HTML med Aspose.HTML för Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Ladda HTML‑dokument från fil i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Hur man frågar HTML i Java – Komplett handledning](/html/sv/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Hur man redigerar HTML med Aspose.HTML för Java](/html/sv/java/editing-html-documents/advanced-html-document-tree-editing/)

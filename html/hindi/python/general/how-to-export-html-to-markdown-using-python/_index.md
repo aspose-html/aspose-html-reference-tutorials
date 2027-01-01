@@ -246,6 +246,6 @@ test_conversion()
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
-- [Java के लिए Aspose.HTML में HTML को Markdown में परिवर्तित करें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET में Aspose.HTML के साथ HTML को Markdown में परिवर्तित करें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [HTML को Markdown में परिवर्तित करें – पूर्ण C# गाइड](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
+- [Java के लिए Aspose.HTML में HTML को Markdown में परिवर्तित करें](/html/hi/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET में Aspose.HTML के साथ HTML को Markdown में परिवर्तित करें](/html/hi/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [HTML को Markdown में परिवर्तित करें – पूर्ण C# गाइड](/html/hi/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)

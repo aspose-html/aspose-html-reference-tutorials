@@ -178,6 +178,6 @@ Kod parçacıklarını kendi iş akışınıza uyarlamaktan ve bulgularınızı 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [C# ile HTML Kaydetme – Özel Resource Handler Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [C# ile HTML Sıkıştırma – Özel Resource Handler Öğreticisi](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
-- [Java için Aspose.HTML ile özel şema işleyici oluşturma](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
+- [C# ile HTML Kaydetme – Özel Resource Handler Kullanarak Tam Kılavuz](/html/tr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [C# ile HTML Sıkıştırma – Özel Resource Handler Öğreticisi](/html/tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
+- [Java için Aspose.HTML ile özel şema işleyici oluşturma](/html/tr/java/custom-schema-message-handling/custom-schema-message-handler/)

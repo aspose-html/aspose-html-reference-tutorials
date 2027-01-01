@@ -162,6 +162,6 @@ A konverzió futtatása ezzel a konfigurációval egy olyan Markdown fájlt ered
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása Markdownra Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [HTML konvertálása Markdownra .NET-ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML konvertálása Markdownra Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML konvertálása Markdownra .NET-ben az Aspose.HTML segítségével](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)

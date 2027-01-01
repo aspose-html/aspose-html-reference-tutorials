@@ -329,5 +329,5 @@ Happy coding, and enjoy the reliability of Aspose.HTML for all your document‑c
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/)
+- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/net/html-extensions-and-conversions/convert-epub-to-pdf/)

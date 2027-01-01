@@ -260,6 +260,6 @@ Känn dig fri att experimentera, bryta saker, och sedan återvända till den hä
 
 ## Relaterade handledningar
 
-- [Hur man konverterar HTML till JPEG med Aspose.HTML för Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Hur man konverterar HTML till PDF i Java – med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hur man konverterar HTML till PDF i Java – Ställ in sidmarginaler med Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Hur man konverterar HTML till JPEG med Aspose.HTML för Java](/html/sv/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Hur man konverterar HTML till PDF i Java – med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hur man konverterar HTML till PDF i Java – Ställ in sidmarginaler med Aspose.HTML](/html/sv/java/advanced-usage/css-extensions-adding-title-page-number/)

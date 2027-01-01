@@ -217,6 +217,6 @@ Her şeyi bir araya getirdiğimizde, işte eksiksiz, çalıştırmaya hazır Jav
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.HTML for Java'da Boş HTML Belgeleri Oluşturma](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Aspose.HTML for Java'da Dizeden HTML Belgeleri Oluşturma](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Aspose.HTML for Java'da HTML Belgesini Kaydetme](/html/english/java/saving-html-documents/save-html-document/)
+- [Aspose.HTML for Java'da Boş HTML Belgeleri Oluşturma](/html/tr/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Aspose.HTML for Java'da Dizeden HTML Belgeleri Oluşturma](/html/tr/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Aspose.HTML for Java'da HTML Belgesini Kaydetme](/html/tr/java/saving-html-documents/save-html-document/)

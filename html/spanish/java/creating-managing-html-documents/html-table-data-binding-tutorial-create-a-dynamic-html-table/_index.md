@@ -269,6 +269,6 @@ A continuación, considera explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Combinar HTML con Json en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
-- [Combinar HTML con XML en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
-- [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Combinar HTML con Json en .NET con Aspose.HTML](/html/es/net/html-document-manipulation/merge-html-with-json/)
+- [Combinar HTML con XML en .NET con Aspose.HTML](/html/es/net/html-document-manipulation/merge-html-with-xml/)
+- [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/edit-html-document-tree/)

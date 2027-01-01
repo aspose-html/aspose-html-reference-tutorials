@@ -230,6 +230,6 @@ Background color changed to 'lightblue' and saved to YOUR_DIRECTORY/js_modified.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานได้สมบูรณ์พร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [รับสไตล์ที่คำนวณแล้วใน Java – ดึงสีพื้นหลังจาก HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-- [วิธีโหลด HTML, ตั้งค่า DPI ของอุปกรณ์ & อ่านสีพื้นหลัง](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [สร้าง HTML จาก JavaScript ใน Java – คู่มือขั้นตอนเต็ม](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
+- [รับสไตล์ที่คำนวณแล้วใน Java – ดึงสีพื้นหลังจาก HTML](/html/th/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [วิธีโหลด HTML, ตั้งค่า DPI ของอุปกรณ์ & อ่านสีพื้นหลัง](/html/th/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [สร้าง HTML จาก JavaScript ใน Java – คู่มือขั้นตอนเต็ม](/html/th/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)

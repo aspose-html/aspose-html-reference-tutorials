@@ -154,6 +154,6 @@ Number of processed resources: 4
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Φόρτωση Εγγράφων HTML από URL στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Φόρτωση Εγγράφων HTML από Stream με Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Φόρτωση Εγγράφων HTML από URL στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Φόρτωση Εγγράφων HTML από Stream με Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-stream/)

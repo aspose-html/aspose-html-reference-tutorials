@@ -260,6 +260,6 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Render HTML thành PNG trong .NET với Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [Cách render HTML thành PNG – Hướng dẫn C# đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Chuyển HTML sang PNG trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Render HTML thành PNG trong .NET với Aspose.HTML](/html/vi/net/rendering-html-documents/render-html-as-png/)
+- [Cách render HTML thành PNG – Hướng dẫn C# đầy đủ](/html/vi/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Chuyển HTML sang PNG trong .NET với Aspose.HTML](/html/vi/net/html-extensions-and-conversions/convert-html-to-png/)

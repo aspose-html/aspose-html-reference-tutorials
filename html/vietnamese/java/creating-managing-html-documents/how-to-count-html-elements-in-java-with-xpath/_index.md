@@ -198,6 +198,6 @@ Hãy tự do thử nghiệm với các biểu thức XPath và cấu trúc tài 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách phân tích HTML Java – Tải, Truy vấn & Đếm phần tử](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Cách truy vấn HTML trong Java – Chọn phần tử, lọc theo thuộc tính và lấy văn bản](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [Tải tài liệu HTML Java – Hướng dẫn đầy đủ với XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Cách phân tích HTML Java – Tải, Truy vấn & Đếm phần tử](/html/vi/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Cách truy vấn HTML trong Java – Chọn phần tử, lọc theo thuộc tính và lấy văn bản](/html/vi/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [Tải tài liệu HTML Java – Hướng dẫn đầy đủ với XPath & CSS](/html/vi/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)

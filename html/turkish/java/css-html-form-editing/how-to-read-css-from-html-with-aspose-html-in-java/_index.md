@@ -263,6 +263,6 @@ Buradan, diğer CSS niteliklerini çıkarmak, birden fazla öğeyi işlemek veya
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [How to Get CSS in Java – Retrieve Computed Style with Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
-- [how to read css in Java – Complete Guide with Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
-- [Get Computed Style Java – Extract Background Color from HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [How to Get CSS in Java – Retrieve Computed Style with Aspose.HTML](/html/tr/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
+- [how to read css in Java – Complete Guide with Aspose.HTML](/html/tr/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
+- [Get Computed Style Java – Extract Background Color from HTML](/html/tr/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)

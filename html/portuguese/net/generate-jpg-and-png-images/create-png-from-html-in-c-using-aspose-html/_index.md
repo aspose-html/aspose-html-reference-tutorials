@@ -277,6 +277,6 @@ Sinta‑se à vontade para experimentar DPI, cores de fundo e renderização mul
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui código completo e exemplos passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Renderizar HTML como PNG em .NET com Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-- [Como Renderizar HTML como PNG – Guia Completo em C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Criar PNG a partir de HTML – Guia Completo de Renderização em C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Renderizar HTML como PNG em .NET com Aspose.HTML](/html/pt/net/rendering-html-documents/render-html-as-png/)
+- [Como Renderizar HTML como PNG – Guia Completo em C#](/html/pt/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Criar PNG a partir de HTML – Guia Completo de Renderização em C#](/html/pt/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

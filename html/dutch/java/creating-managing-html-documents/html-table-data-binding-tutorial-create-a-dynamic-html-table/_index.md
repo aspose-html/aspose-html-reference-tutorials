@@ -268,6 +268,6 @@ Voel je vrij om het patroon aan te passen aan andere datastructuren, te experime
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML samenvoegen met Json in .NET met Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
-- [HTML samenvoegen met XML in .NET met Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
-- [Hoe HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [HTML samenvoegen met Json in .NET met Aspose.HTML](/html/nl/net/html-document-manipulation/merge-html-with-json/)
+- [HTML samenvoegen met XML in .NET met Aspose.HTML](/html/nl/net/html-document-manipulation/merge-html-with-xml/)
+- [Hoe HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/nl/java/editing-html-documents/edit-html-document-tree/)

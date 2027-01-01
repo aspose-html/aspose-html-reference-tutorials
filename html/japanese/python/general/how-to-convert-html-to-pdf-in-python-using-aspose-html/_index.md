@@ -211,6 +211,6 @@ for html_file in html_files:
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.HTML で HTML を PDF に変換 – 完全操作ガイド](/html/english/)
-- [Java で HTML を PDF に変換 – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [.NET で Aspose.HTML を使って HTML を PDF に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML で HTML を PDF に変換 – 完全操作ガイド](/html/ja/)
+- [Java で HTML を PDF に変換 – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [.NET で Aspose.HTML を使って HTML を PDF に変換](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf/)

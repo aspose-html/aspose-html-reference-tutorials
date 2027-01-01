@@ -262,6 +262,6 @@ Apa selanjutnya? Coba tukar CSS inline dengan a
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat HTML dari String di C# – Panduan Penangan Sumber Daya Kustom](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Buat Dokumen HTML dengan Teks Bergaya dan Ekspor ke PDF – Panduan Lengkap](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Buat PDF dari HTML – Panduan Langkah‑per‑Langkah C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Buat HTML dari String di C# – Panduan Penangan Sumber Daya Kustom](/html/id/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Buat Dokumen HTML dengan Teks Bergaya dan Ekspor ke PDF – Panduan Lengkap](/html/id/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Buat PDF dari HTML – Panduan Langkah‑per‑Langkah C#](/html/id/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

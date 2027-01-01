@@ -238,6 +238,6 @@ Aspose HTML licensing tutorial completed successfully.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานได้ครบถ้วนพร้อมคำอธิบายเป็นขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [ใช้ Metered License ใน .NET กับ Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [ใช้ Metered License ใน .NET กับ Aspose.HTML](/html/th/net/licensing-and-initialization/apply-metered-license/)
 - [ใช้ Aspose.HTML เพื่อกำหนด Metered License ใน .NET](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [ใช้ Metered License ใน .NET กับ Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)

@@ -233,6 +233,6 @@ public class HtmlToMarkdownDemo {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧之上进一步深入。每个资源都提供完整可运行的代码示例，并配有逐步解释，助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown to HTML Java - Convert with Aspose.HTML](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Convert HTML to Markdown in Aspose.HTML for Java](/html/zh/java/saving-html-documents/convert-html-to-markdown/)

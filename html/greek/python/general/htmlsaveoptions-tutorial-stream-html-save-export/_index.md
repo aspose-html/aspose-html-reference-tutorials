@@ -239,6 +239,6 @@ python stream_save_example.py
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση HTML ως ZIP – Πλήρες C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Πώς να συμπιέσετε HTML σε ZIP με C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Πώς να αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Προσαρμοσμένο Διαχειριστή Πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Αποθήκευση HTML ως ZIP – Πλήρες C# Tutorial](/html/el/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Πώς να συμπιέσετε HTML σε ZIP με C# – Save HTML to Zip](/html/el/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Πώς να αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Προσαρμοσμένο Διαχειριστή Πόρων](/html/el/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

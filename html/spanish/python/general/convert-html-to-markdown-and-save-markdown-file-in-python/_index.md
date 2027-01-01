@@ -202,6 +202,6 @@ Siéntete libre de experimentar con la palabra clave secundaria **html to markdo
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir HTML a Markdown – Guía paso a paso en Python](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
-- [Convertir HTML a Markdown con Python – Guía completa](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-- [Convertir HTML a Markdown en Python – guardar HTML como Markdown con Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
+- [Convertir HTML a Markdown – Guía paso a paso en Python](/html/es/python/general/convert-html-to-markdown-step-by-step-python-guide/)
+- [Convertir HTML a Markdown con Python – Guía completa](/html/es/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- [Convertir HTML a Markdown en Python – guardar HTML como Markdown con Aspose.HTML](/html/es/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)

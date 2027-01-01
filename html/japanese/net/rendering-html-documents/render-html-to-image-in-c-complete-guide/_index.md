@@ -209,6 +209,6 @@ C# で **HTML を画像にレンダリング** しながら **テキストの鮮
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML を PNG としてレンダリングする – 完全 C# ガイド](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Aspose.HTML を使って .NET で HTML を PNG にレンダリング](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML を PNG としてレンダリングする – 完全 C# ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Aspose.HTML を使って .NET で HTML を PNG にレンダリング](/html/ja/net/rendering-html-documents/render-html-as-png/)

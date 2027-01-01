@@ -258,6 +258,6 @@ Raporlarınızı, faturalarınızı veya e‑kitaplarınızı otomatikleştirmey
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML'de Ortamı Yapılandırma](/html/english/java/configuring-environment/)
-- [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Fontları Yapılandırma](/html/english/java/configuring-environment/configure-fonts/)
-- [HTML'den PDF Oluştur – Aspose.HTML for Java'da Kullanıcı Stil Sayfası Ayarlama](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML'de Ortamı Yapılandırma](/html/tr/java/configuring-environment/)
+- [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Fontları Yapılandırma](/html/tr/java/configuring-environment/configure-fonts/)
+- [HTML'den PDF Oluştur – Aspose.HTML for Java'da Kullanıcı Stil Sayfası Ayarlama](/html/tr/java/configuring-environment/set-user-style-sheet/)

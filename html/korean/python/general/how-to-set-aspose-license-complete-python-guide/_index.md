@@ -190,6 +190,6 @@ A: 각 제품은 자체 환경 변수(`ASPOSE_PDF_LICENSE_PATH`, `ASPOSE_WORDS_L
 
 ## Related Tutorials
 
-- [Aspose.HTML를 사용한 .NET에서 메터링 라이선스 적용](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Java Runtime Service에서 Aspose.HTML 타임아웃 설정 방법](/html/english/java/configuring-environment/configure-runtime-service/)
+- [Aspose.HTML를 사용한 .NET에서 메터링 라이선스 적용](/html/ko/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Java Runtime Service에서 Aspose.HTML 타임아웃 설정 방법](/html/ko/java/configuring-environment/configure-runtime-service/)

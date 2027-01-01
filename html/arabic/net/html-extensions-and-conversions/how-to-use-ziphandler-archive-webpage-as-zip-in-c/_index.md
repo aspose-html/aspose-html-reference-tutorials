@@ -232,6 +232,6 @@ using Stream entryStream = zip.CreateEntry(entryName, password: "Secret123");
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [كيفية ضغط HTML في C# – حفظ HTML إلى Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [كيفية تحويل HTML إلى PNG – دليل C# كامل](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [كيفية ضغط HTML في C# – حفظ HTML إلى Zip](/html/ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/ar/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [كيفية تحويل HTML إلى PNG – دليل C# كامل](/html/ar/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

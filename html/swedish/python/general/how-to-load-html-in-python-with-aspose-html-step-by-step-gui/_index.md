@@ -260,6 +260,6 @@ Med dessa byggstenar kan du automatisera HTML‑bearbetningspipeline, generera d
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man laddar HTML i Java – Steg‑för‑steg guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [Hur man aktiverar JavaScript i Aspose HTML – Ladda HTML & Hämta text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Skapa html-dokument java med intern CSS med Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Hur man laddar HTML i Java – Steg‑för‑steg guide](/html/sv/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Hur man aktiverar JavaScript i Aspose HTML – Ladda HTML & Hämta text](/html/sv/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Skapa html-dokument java med intern CSS med Aspose.HTML](/html/sv/java/editing-html-documents/implement-internal-css-html-documents/)

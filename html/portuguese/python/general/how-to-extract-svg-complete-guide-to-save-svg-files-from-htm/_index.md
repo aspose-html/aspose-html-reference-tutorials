@@ -265,6 +265,6 @@ Cobremos **como extrair SVG** de HTML, **salvar arquivos SVG**, e até **convert
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Salvar Documento SVG no Aspose.HTML para Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg para png java – Converter SVG para Imagem com Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [svg para pdf java – Gerar PDF a partir de SVG com Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
+- [Salvar Documento SVG no Aspose.HTML para Java](/html/pt/java/saving-html-documents/save-svg-document/)
+- [svg para png java – Converter SVG para Imagem com Aspose.HTML para Java](/html/pt/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [svg para pdf java – Gerar PDF a partir de SVG com Aspose.HTML para Java](/html/pt/java/conversion-html-to-other-formats/convert-svg-to-pdf/)

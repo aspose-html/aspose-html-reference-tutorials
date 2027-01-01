@@ -245,6 +245,6 @@ YOUR_DIRECTORY/d.html → 1120 chars
 
 ## Σχετικά Μαθήματα
 
-- [Fixed thread pool java – Παράλληλος Καθαρισμός HTML με ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [Πώς να Ερωτήσετε HTML στη Java – Πλήρες Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Πώς να Χρησιμοποιήσετε το Aspose.HTML για Java - Κατορθώνοντας τη Σχεδίαση Canvas HTML5](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Fixed thread pool java – Παράλληλος Καθαρισμός HTML με ExecutorService](/html/el/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Πώς να Ερωτήσετε HTML στη Java – Πλήρες Tutorial](/html/el/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Πώς να Χρησιμοποιήσετε το Aspose.HTML για Java - Κατορθώνοντας τη Σχεδίαση Canvas HTML5](/html/el/java/html5-canvas-rendering/html5-canvas/)

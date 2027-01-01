@@ -335,6 +335,6 @@ zipStream.Position = 0; // Ready for further processing, e.g., sending over HTTP
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Χρήση Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Δημιουργία HTML από Συμβολοσειρά σε C# – Οδηγός Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Ανάγνωση Αρχείου ZIP Java – Tutorial Διαχειριστή Μηνυμάτων Aspose.HTML](/html/english/java/handling-zip-files/zip-archive-message-handler/)
+- [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Χρήση Προσαρμοσμένου Διαχειριστή Πόρων](/html/el/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Δημιουργία HTML από Συμβολοσειρά σε C# – Οδηγός Προσαρμοσμένου Διαχειριστή Πόρων](/html/el/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Ανάγνωση Αρχείου ZIP Java – Tutorial Διαχειριστή Μηνυμάτων Aspose.HTML](/html/el/java/handling-zip-files/zip-archive-message-handler/)

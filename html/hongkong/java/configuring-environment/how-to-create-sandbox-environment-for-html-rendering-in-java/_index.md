@@ -187,6 +187,6 @@ Rendered image size: 1024×768
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何使用 Sandbox – 設定 User Agent 與取得視口大小](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-- [如何建立 Aspose sandbox java – 完整指南](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
-- [如何使用 Sandbox 於 HTML 轉 PDF Java – 步驟指南](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
+- [如何使用 Sandbox – 設定 User Agent 與取得視口大小](/html/zh-hant/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
+- [如何建立 Aspose sandbox java – 完整指南](/html/zh-hant/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
+- [如何使用 Sandbox 於 HTML 轉 PDF Java – 步驟指南](/html/zh-hant/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)

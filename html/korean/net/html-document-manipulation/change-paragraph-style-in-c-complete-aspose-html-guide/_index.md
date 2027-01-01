@@ -261,6 +261,6 @@ paragraph.ClassName = "highlight";
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [URL을 사용해 .NET에서 HTML 로드 (Aspose.HTML)](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [원격 서버를 사용해 .NET에서 HTML 로드 (Aspose.HTML)](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-- [.NET에서 Aspose.HTML으로 HTML 문서를 비동기 로드](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
+- [URL을 사용해 .NET에서 HTML 로드 (Aspose.HTML)](/html/ko/net/html-document-manipulation/load-html-using-url/)
+- [원격 서버를 사용해 .NET에서 HTML 로드 (Aspose.HTML)](/html/ko/net/html-document-manipulation/load-html-using-remote-server/)
+- [.NET에서 Aspose.HTML으로 HTML 문서를 비동기 로드](/html/ko/net/html-document-manipulation/load-html-doc-asynchronously/)

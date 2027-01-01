@@ -255,6 +255,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [HTML から PDF を Java で作成する – 完全ステップバイステップ ガイド](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [HTML から PDF を C# で作成する – 完全ステップバイステップ ガイド](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [Aspose.HTML を使用して Java の HTML‑to‑PDF 用フォントを設定する方法](/html/english/java/configuring-environment/configure-fonts/)
+- [HTML から PDF を Java で作成する – 完全ステップバイステップ ガイド](/html/ja/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [HTML から PDF を C# で作成する – 完全ステップバイステップ ガイド](/html/ja/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [Aspose.HTML を使用して Java の HTML‑to‑PDF 用フォントを設定する方法](/html/ja/java/configuring-environment/configure-fonts/)

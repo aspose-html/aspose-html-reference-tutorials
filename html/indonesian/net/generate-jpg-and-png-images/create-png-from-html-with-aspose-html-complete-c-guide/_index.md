@@ -268,6 +268,6 @@ Setelah Anda menguasai cara **membuat PNG dari HTML**, Anda mungkin ingin menjel
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Cara Merender HTML sebagai PNG – Panduan Lengkap C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Membuat PNG dari HTML – Panduan Rendering C# Lengkap](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/id/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Cara Merender HTML sebagai PNG – Panduan Lengkap C#](/html/id/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Membuat PNG dari HTML – Panduan Rendering C# Lengkap](/html/id/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

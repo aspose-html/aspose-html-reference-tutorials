@@ -264,6 +264,6 @@ A: 分页是另一个关注点。只渲染需要显示的集合切片，用户�
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索替代实现方案，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
-- [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Merge HTML with Json in .NET with Aspose.HTML](/html/zh/net/html-document-manipulation/merge-html-with-json/)
+- [Merge HTML with XML in .NET with Aspose.HTML](/html/zh/net/html-document-manipulation/merge-html-with-xml/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/zh/java/editing-html-documents/edit-html-document-tree/)

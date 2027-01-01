@@ -246,6 +246,6 @@ Sonraki adımda, **GitLab CI içinde Markdown linting otomasyonu**, **uzantılar
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve birbirleriyle yakından ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.HTML for Java ile HTML'yi Markdown'a Dönüştür](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML for .NET ile HTML'yi Markdown'a Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Aspose.HTML ile Markdown'tan HTML'ye Java - Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java ile HTML'yi Markdown'a Dönüştür](/html/tr/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML for .NET ile HTML'yi Markdown'a Dönüştür](/html/tr/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Aspose.HTML ile Markdown'tan HTML'ye Java - Dönüştür](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-html/)

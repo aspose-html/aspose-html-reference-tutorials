@@ -307,6 +307,6 @@ Tem dúvidas sobre tratamento de erros ou estilização?
 
 ## Tutoriais Relacionados
 
-- [Criar documentos HTML assincronamente no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Criar documentos HTML a partir de String no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Criar arquivo HTML Java e configurar serviço de rede (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Criar documentos HTML assincronamente no Aspose.HTML para Java](/html/pt/java/creating-managing-html-documents/create-html-documents-async/)
+- [Criar documentos HTML a partir de String no Aspose.HTML para Java](/html/pt/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Criar arquivo HTML Java e configurar serviço de rede (Aspose.HTML)](/html/pt/java/configuring-environment/setup-network-service/)

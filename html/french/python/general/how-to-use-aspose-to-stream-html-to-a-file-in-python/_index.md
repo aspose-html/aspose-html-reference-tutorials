@@ -188,6 +188,6 @@ Ensuite, explorez des sujets connexes tels que **stream html output** vers le st
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment activer la diffusion dans Aspose HTML pour Python – Guide complet](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
-- [Comment utiliser SaveOptions dans Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
-- [Comment charger une licence dans Aspose.HTML Python – Guide complet étape par étape](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Comment activer la diffusion dans Aspose HTML pour Python – Guide complet](/html/fr/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
+- [Comment utiliser SaveOptions dans Aspose.HTML (Python)](/html/fr/python/general/how-to-use-saveoptions-in-aspose-html-python/)
+- [Comment charger une licence dans Aspose.HTML Python – Guide complet étape par étape](/html/fr/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)

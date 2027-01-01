@@ -259,6 +259,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να λάβετε ιδιότητα CSS σε Java – Ανάγνωση χρώματος φόντου στοιχείου](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
-- [πώς να χρησιμοποιήσετε getcomputedstyle σε Java – Εξαγωγή χρώματος φόντου και άλλων CSS](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
-- [Πώς να διαβάσετε CSS σε Java – Εξαγωγή υπολογισμένων στυλ βήμα‑βήμα](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
+- [Πώς να λάβετε ιδιότητα CSS σε Java – Ανάγνωση χρώματος φόντου στοιχείου](/html/el/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
+- [πώς να χρησιμοποιήσετε getcomputedstyle σε Java – Εξαγωγή χρώματος φόντου και άλλων CSS](/html/el/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
+- [Πώς να διαβάσετε CSS σε Java – Εξαγωγή υπολογισμένων στυλ βήμα‑βήμα](/html/el/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)

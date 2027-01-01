@@ -217,6 +217,6 @@ Worker-2: 2567
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Σταθερό thread pool java – Παράλληλος Καθαρισμός HTML με ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [Πώς να Επεξεργαστείτε HTML Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Σταθερό thread pool java – Παράλληλος Καθαρισμός HTML με ExecutorService](/html/el/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Πώς να Επεξεργαστείτε HTML Χρησιμοποιώντας Aspose.HTML για Java](/html/el/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf/)

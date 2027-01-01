@@ -256,6 +256,6 @@ Dưới đây là lớp Java cuối cùng, tự chứa, tích hợp các cài đ
 
 Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, có hướng dẫn từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/english/java/configuring-environment/)
-- [Cách Chuyển đổi HTML sang PDF Java - Đặt Lề Trang với Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Cách Chuyển đổi EPUB sang PDF với Java – Sử dụng Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/vi/java/configuring-environment/)
+- [Cách Chuyển đổi HTML sang PDF Java - Đặt Lề Trang với Aspose.HTML](/html/vi/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Cách Chuyển đổi EPUB sang PDF với Java – Sử dụng Aspose.HTML](/html/vi/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)

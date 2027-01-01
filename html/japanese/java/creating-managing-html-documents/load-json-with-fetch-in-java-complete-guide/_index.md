@@ -274,6 +274,6 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを網羅しています。各リソースには、ステップバイステップの解説と完全動作サンプルが含まれているので、API機能の習得や代替実装アプローチの探求に役立ちます。
 
-- [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [How to Run JavaScript in Java – Complete Guide](/html/ja/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [How to Query HTML in Java – Complete Tutorial](/html/ja/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Load HTML Documents from URL in Aspose.HTML for Java](/html/ja/java/creating-managing-html-documents/load-html-documents-from-url/)

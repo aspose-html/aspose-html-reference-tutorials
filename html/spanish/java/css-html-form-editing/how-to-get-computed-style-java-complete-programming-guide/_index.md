@@ -287,6 +287,6 @@ Siéntete libre de experimentar, y si encuentras algún obstáculo, la documenta
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cómo editar CSS - Edición avanzada de CSS externo con Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Crear documento HTML en Java con CSS interno usando Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cómo editar CSS - Edición avanzada de CSS externo con Aspose.HTML para Java](/html/es/java/editing-html-documents/advanced-external-css-editing/)
+- [Crear documento HTML en Java con CSS interno usando Aspose.HTML](/html/es/java/editing-html-documents/implement-internal-css-html-documents/)

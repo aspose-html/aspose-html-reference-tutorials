@@ -221,6 +221,6 @@ HTML 規範要求 ID 必須唯一，但實務上有時會違規。使用 `soup.f
 
 以下教學與本篇內容密切相關，能在此基礎上延伸技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並探索在專案中實作的不同方式。
 
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/zh-hant/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to Query HTML in Java – Complete Tutorial](/html/zh-hant/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Edit HTML Using Aspose.HTML for Java](/html/zh-hant/java/editing-html-documents/advanced-html-document-tree-editing/)

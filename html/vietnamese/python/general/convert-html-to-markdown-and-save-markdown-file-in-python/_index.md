@@ -203,6 +203,6 @@ Chúc lập trình vui vẻ!
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi HTML sang Markdown – Hướng dẫn Python từng bước](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
-- [Chuyển đổi HTML sang Markdown với Python – Hướng dẫn đầy đủ](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-- [Chuyển đổi HTML sang Markdown trong Python – lưu HTML dưới dạng Markdown với Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
+- [Chuyển đổi HTML sang Markdown – Hướng dẫn Python từng bước](/html/vi/python/general/convert-html-to-markdown-step-by-step-python-guide/)
+- [Chuyển đổi HTML sang Markdown với Python – Hướng dẫn đầy đủ](/html/vi/python/general/convert-html-to-markdown-with-python-complete-guide/)
+- [Chuyển đổi HTML sang Markdown trong Python – lưu HTML dưới dạng Markdown với Aspose.HTML](/html/vi/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)

@@ -221,6 +221,6 @@ verify_pdf("monthly_report.pdf")
 
 ## ماذا تتعلم بعد ذلك؟
 
-- [تحويل HTML إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [تحويل HTML إلى PDF مع Aspose.HTML – دليل التلاعب الكامل](/html/english/)
+- [تحويل HTML إلى PDF في .NET باستخدام Aspose.HTML](/html/ar/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML for Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [تحويل HTML إلى PDF مع Aspose.HTML – دليل التلاعب الكامل](/html/ar/)

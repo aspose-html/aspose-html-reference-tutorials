@@ -221,6 +221,6 @@ Hai altre domande su scenari **convert html image java**? Lascia un commento, e 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [HTML to Image Java – Converti HTML in TIFF con Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [svg to png java – Converti SVG in immagine con Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Converti EPUB in immagine usando Aspose.HTML per Java – Imposta dimensione pagina personalizzata](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [HTML to Image Java – Converti HTML in TIFF con Aspose.HTML](/html/it/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [svg to png java – Converti SVG in immagine con Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Converti EPUB in immagine usando Aspose.HTML per Java – Imposta dimensione pagina personalizzata](/html/it/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)

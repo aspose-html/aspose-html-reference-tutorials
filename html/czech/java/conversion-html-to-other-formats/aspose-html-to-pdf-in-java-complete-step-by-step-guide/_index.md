@@ -258,6 +258,6 @@ Jste připraveni automatizovat své zprávy, faktury nebo e‑knihy? Přidejte k
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Převod HTML do PDF v Javě – Konfigurace prostředí v Aspose.HTML](/html/english/java/configuring-environment/)
-- [Jak použít Aspose.HTML k nastavení fontů pro HTML‑to‑PDF v Javě](/html/english/java/configuring-environment/configure-fonts/)
-- [Vytvořit PDF z HTML – Nastavit uživatský stylový list v Aspose.HTML pro Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Převod HTML do PDF v Javě – Konfigurace prostředí v Aspose.HTML](/html/cs/java/configuring-environment/)
+- [Jak použít Aspose.HTML k nastavení fontů pro HTML‑to‑PDF v Javě](/html/cs/java/configuring-environment/configure-fonts/)
+- [Vytvořit PDF z HTML – Nastavit uživatský stylový list v Aspose.HTML pro Java](/html/cs/java/configuring-environment/set-user-style-sheet/)

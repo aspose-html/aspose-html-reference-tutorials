@@ -179,6 +179,6 @@ Herhangi bir tuhaflıkla karşılaşırsanız — örneğin satır içi CSS ya d
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java için Aspose.HTML ile HTML'yi Markdown'a Dönüştürme](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Aspose.HTML ile .NET'te HTML'yi Markdown'a Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Java - Markdown'tan HTML'e Aspose.HTML ile Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Java için Aspose.HTML ile HTML'yi Markdown'a Dönüştürme](/html/tr/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML ile .NET'te HTML'yi Markdown'a Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Java - Markdown'tan HTML'e Aspose.HTML ile Dönüştürme](/html/tr/java/conversion-html-to-other-formats/convert-markdown-to-html/)

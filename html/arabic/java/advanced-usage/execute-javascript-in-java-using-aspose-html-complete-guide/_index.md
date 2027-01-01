@@ -252,6 +252,6 @@ Result after JS: Hello from JavaScript!
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استعلام HTML في Java – دليل كامل](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [كيفية تحرير شجرة مستند HTML في Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [كيفية تحرير HTML باستخدام Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [كيفية استعلام HTML في Java – دليل كامل](/html/ar/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [كيفية تحرير شجرة مستند HTML في Aspose.HTML for Java](/html/ar/java/editing-html-documents/edit-html-document-tree/)
+- [كيفية تحرير HTML باستخدام Aspose.HTML for Java](/html/ar/java/editing-html-documents/advanced-html-document-tree-editing/)

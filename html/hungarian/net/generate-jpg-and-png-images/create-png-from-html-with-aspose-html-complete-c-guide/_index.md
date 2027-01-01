@@ -268,6 +268,6 @@ Miután már elsajátítottad, hogyan **hozz létre PNG-t HTML‑ből**, érdeme
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan renderelj HTML-t PNG-re Aspose‑szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Hogyan renderelj HTML-t PNG‑ként – Teljes C# útmutató](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [PNG létrehozása HTML‑ből – Teljes C# renderelési útmutató](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Hogyan renderelj HTML-t PNG-re Aspose‑szal – Teljes útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Hogyan renderelj HTML-t PNG‑ként – Teljes C# útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [PNG létrehozása HTML‑ből – Teljes C# renderelési útmutató](/html/hu/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

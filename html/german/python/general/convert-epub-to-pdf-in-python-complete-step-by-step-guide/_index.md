@@ -261,6 +261,6 @@ Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – happy 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Benutzerdefinierte PDF‑Seitengröße – PDF‑Speicheroptionen für EPUB‑zu‑PDF festlegen](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [Schriften einbetten beim Konvertieren von EPUB zu PDF in Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [EPUB in PDF und Bilder konvertieren mit Aspose.HTML für Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Benutzerdefinierte PDF‑Seitengröße – PDF‑Speicheroptionen für EPUB‑zu‑PDF festlegen](/html/de/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [Schriften einbetten beim Konvertieren von EPUB zu PDF in Java](/html/de/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [EPUB in PDF und Bilder konvertieren mit Aspose.HTML für Java](/html/de/java/conversion-epub-to-image-and-pdf/)

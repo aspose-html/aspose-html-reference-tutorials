@@ -236,6 +236,6 @@ A: Selenium은 실제 브라우저를 구동하므로 무겁고 샌드박싱이 
 
 ## 다음에 배울 내용은?
 
-- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose로 HTML을 PNG로 렌더링 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [CSS 편집 방법 - Aspose.HTML for Java를 이용한 고급 외부 CSS 편집](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose로 HTML을 PNG로 렌더링 – 완전 가이드](/html/ko/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [CSS 편집 방법 - Aspose.HTML for Java를 이용한 고급 외부 CSS 편집](/html/ko/java/editing-html-documents/advanced-external-css-editing/)

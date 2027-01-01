@@ -263,6 +263,6 @@ Deneyin, adlandırma mantığını varlık hattınıza göre ayarlayın ve tasar
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.HTML for Java'da SVG Belgesini Kaydet](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – Aspose.HTML for Java ile SVG'yi Görsele Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [.NET'te Aspose.HTML ile SVG'yi PDF'e Dönüştür](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML for Java'da SVG Belgesini Kaydet](/html/tr/java/saving-html-documents/save-svg-document/)
+- [svg to png java – Aspose.HTML for Java ile SVG'yi Görsele Dönüştür](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [.NET'te Aspose.HTML ile SVG'yi PDF'e Dönüştür](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

@@ -254,6 +254,6 @@ YOUR_DIRECTORY/d.html → 1120 chars
 
 ## Связанные руководства
 
-- [Fixed thread pool java – Параллельная очистка HTML с ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [How to Query HTML in Java – Полный учебник](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [How to Use Aspose.HTML for Java — Мастерство рендеринга HTML5 Canvas](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Fixed thread pool java – Параллельная очистка HTML с ExecutorService](/html/ru/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [How to Query HTML in Java – Полный учебник](/html/ru/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Use Aspose.HTML for Java — Мастерство рендеринга HTML5 Canvas](/html/ru/java/html5-canvas-rendering/html5-canvas/)

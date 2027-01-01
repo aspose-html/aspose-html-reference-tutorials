@@ -253,6 +253,6 @@ A: 不會。內嵌樣式會被移除，因為 Markdown 本身沒有原生樣式�
 
 ## 接下來該學什麼？
 
-- [使用 Aspose.HTML 在 .NET 中將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [使用 Aspose.HTML for Java 將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [使用 Aspose.HTML 在 .NET 中將 HTML 轉換為 Markdown](/html/zh-hant/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [使用 Aspose.HTML for Java 將 HTML 轉換為 Markdown](/html/zh-hant/java/saving-html-documents/convert-html-to-markdown/)
+- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF（Java）](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -282,6 +282,6 @@ Ahora dispones de un patrón completo y listo para producción para **convertir 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Controlador de recursos personalizado en Aspose HTML – Guía de guardado en stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Opciones de guardado de Aspose HTML: Guardar HTML en stream en C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
-- [Cómo guardar HTML en C# con controlador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
+- [Controlador de recursos personalizado en Aspose HTML – Guía de guardado en stream](/html/es/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Opciones de guardado de Aspose HTML: Guardar HTML en stream en C#](/html/es/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
+- [Cómo guardar HTML en C# con controlador de recursos personalizado](/html/es/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)

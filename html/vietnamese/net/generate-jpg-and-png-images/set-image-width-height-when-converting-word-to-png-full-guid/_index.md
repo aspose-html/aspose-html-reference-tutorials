@@ -248,6 +248,6 @@ namespace WordToPngDemo
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Cách Bật Khử Răng Cưa Khi Chuyển Đổi DOCX sang PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [chuyển đổi docx sang png – tạo tệp zip c# hướng dẫn](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [Cách Sử Dụng Aspose Để Render HTML sang PNG – Hướng Dẫn Từng Bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cách Bật Khử Răng Cưa Khi Chuyển Đổi DOCX sang PNG/JPG](/html/vi/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [chuyển đổi docx sang png – tạo tệp zip c# hướng dẫn](/html/vi/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Cách Sử Dụng Aspose Để Render HTML sang PNG – Hướng Dẫn Từng Bước](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

@@ -241,6 +241,6 @@ Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz poniżej lub sprawdź d
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak edytować drzewo dokumentu HTML w Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Obsługa zdarzeń ładowania dokumentu w Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Zapis dokumentu SVG w Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
+- [Jak edytować drzewo dokumentu HTML w Aspose.HTML for Java](/html/pl/java/editing-html-documents/edit-html-document-tree/)
+- [Obsługa zdarzeń ładowania dokumentu w Aspose.HTML for Java](/html/pl/java/creating-managing-html-documents/handle-document-load-events/)
+- [Zapis dokumentu SVG w Aspose.HTML for Java](/html/pl/java/saving-html-documents/save-svg-document/)

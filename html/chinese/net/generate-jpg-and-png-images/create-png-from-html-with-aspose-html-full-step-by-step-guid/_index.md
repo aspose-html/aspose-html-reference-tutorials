@@ -289,6 +289,6 @@ Happy coding, and may
 
 以下教程与本指南紧密相关，进一步扩展所示技术。每篇资源均提供完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose 将 HTML 渲染为 PNG – 分步指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [从 HTML 创建 PNG – 完整 C# 渲染指南](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [如何使用 Aspose 将 HTML 渲染为 PNG – 分步指南](/html/zh/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/zh/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [从 HTML 创建 PNG – 完整 C# 渲染指南](/html/zh/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

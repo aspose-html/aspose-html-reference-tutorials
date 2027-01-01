@@ -191,6 +191,6 @@ if __name__ == '__main__':
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to Create HTML and Add CSS Style Element – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [How to Create HTML and Add CSS Style Element – Step‑by‑Step Guide](/html/ru/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/ru/java/editing-html-documents/add-inline-css-html-documents/)
+- [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/ru/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)

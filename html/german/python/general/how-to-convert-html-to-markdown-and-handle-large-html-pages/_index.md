@@ -244,6 +244,6 @@ Experimentieren Sie gern mit verschiedenen Tiefeneinstellungen oder Ausgabeforma
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [HTML zu Markdown in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [HTML zu Markdown in Aspose.HTML für Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown zu HTML Java – Konvertieren mit Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML zu Markdown in .NET mit Aspose.HTML](/html/de/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [HTML zu Markdown in Aspose.HTML für Java](/html/de/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown zu HTML Java – Konvertieren mit Aspose.HTML](/html/de/java/conversion-html-to-other-formats/convert-markdown-to-html/)

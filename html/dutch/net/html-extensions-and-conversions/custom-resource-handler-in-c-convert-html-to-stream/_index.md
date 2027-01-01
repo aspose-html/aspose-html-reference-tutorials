@@ -246,6 +246,6 @@ Het `output.html`‑bestand zal de originele markup bevatten; de externe CSS en 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML opslaan in C# – Complete gids met een Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML maken vanuit string in C# – Gids voor Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [HTML naar PDF converteren met Aspose.HTML – Volledige manipulatiegids](/html/english/)
+- [HTML opslaan in C# – Complete gids met een Custom Resource Handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML maken vanuit string in C# – Gids voor Custom Resource Handler](/html/nl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [HTML naar PDF converteren met Aspose.HTML – Volledige manipulatiegids](/html/nl/)

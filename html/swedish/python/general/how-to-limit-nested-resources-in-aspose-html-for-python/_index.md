@@ -227,6 +227,6 @@ Känn dig fri att experimentera med olika djupvärden och dela dina resultat i k
 
 De följande handledningarna täcker nära besläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Anpassad resurs‑hanterare i Aspose HTML – Spara till ström‑guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Hur du sandboxar JavaScript – Komplett Aspose.HTML‑guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [Rendera HTML till PDF med Aspose.HTML – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Anpassad resurs‑hanterare i Aspose HTML – Spara till ström‑guide](/html/sv/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Hur du sandboxar JavaScript – Komplett Aspose.HTML‑guide](/html/sv/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [Rendera HTML till PDF med Aspose.HTML – Steg‑för‑steg‑guide](/html/sv/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

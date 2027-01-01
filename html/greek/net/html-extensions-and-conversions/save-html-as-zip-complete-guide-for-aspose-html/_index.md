@@ -211,6 +211,6 @@ class Program
 
 ## Σχετικά Μαθήματα
 
-- [Πώς να Συμπιέσετε HTML σε C# – Αποθήκευση HTML σε Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Αποθήκευση HTML ως ZIP – Πλήρης C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Αποθήκευση HTML σε ZIP σε C# – Πλήρες Παράδειγμα In‑Memory](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Πώς να Συμπιέσετε HTML σε C# – Αποθήκευση HTML σε Zip](/html/el/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Αποθήκευση HTML ως ZIP – Πλήρης C# Tutorial](/html/el/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Αποθήκευση HTML σε ZIP σε C# – Πλήρες Παράδειγμα In‑Memory](/html/el/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

@@ -266,6 +266,6 @@ Nyní, když ovládáte **create PNG from HTML**, můžete chtít prozkoumat:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak renderovat HTML do PNG s Aspose – Kompletní průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Jak renderovat HTML jako PNG – Kompletní C# průvodce](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Vytvořit PNG z HTML – Kompletní C# průvodce renderováním](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Jak renderovat HTML do PNG s Aspose – Kompletní průvodce](/html/cs/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Jak renderovat HTML jako PNG – Kompletní C# průvodce](/html/cs/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Vytvořit PNG z HTML – Kompletní C# průvodce renderováním](/html/cs/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

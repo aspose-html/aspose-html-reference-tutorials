@@ -230,6 +230,6 @@ class Program
 
 ## 相关教程
 
-- [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [在 C# 中从字符串创建 HTML – 自定义资源处理程序指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [如何将 HTML 渲染为 PNG – 完整 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [在 C# 中从字符串创建 HTML – 自定义资源处理程序指南](/html/zh/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [如何将 HTML 渲染为 PNG – 完整 C# 指南](/html/zh/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

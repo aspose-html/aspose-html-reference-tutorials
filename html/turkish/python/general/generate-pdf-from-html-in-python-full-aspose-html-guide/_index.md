@@ -290,6 +290,6 @@ Denemekten çekinmeyin, ve herhangi bir sorunla karşılaşırsanız aşağıya 
 
 ## İlgili Öğreticiler
 
-- [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Tam Manipülasyon Rehberi](/html/english/)
-- [Java ile HTML'yi PDF'ye Dönüştürme – Aspose.HTML for Java Kullanımı](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [.NET'te Aspose.HTML ile HTML'yi PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Tam Manipülasyon Rehberi](/html/tr/)
+- [Java ile HTML'yi PDF'ye Dönüştürme – Aspose.HTML for Java Kullanımı](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [.NET'te Aspose.HTML ile HTML'yi PDF'ye Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)

@@ -264,6 +264,6 @@ C: Kesinlikle. Sandbox tamamen bellek içinde çalışır; GUI gerekmez.
 
 ## İlgili Öğreticiler
 
-- [HTML'den PNG'ye Java - Aspose.HTML ile HTML'yi PNG'ye Dönüştür](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Aspose.HTML for Java ile HTML'yi PNG'ye Dönüştür](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Aspose.HTML Mesaj İşleyicileri ile Java'da HTML'yi PNG'ye Dönüştür](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML'den PNG'ye Java - Aspose.HTML ile HTML'yi PNG'ye Dönüştür](/html/tr/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Aspose.HTML for Java ile HTML'yi PNG'ye Dönüştür](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Aspose.HTML Mesaj İşleyicileri ile Java'da HTML'yi PNG'ye Dönüştür](/html/tr/java/configuring-environment/use-message-handlers/)

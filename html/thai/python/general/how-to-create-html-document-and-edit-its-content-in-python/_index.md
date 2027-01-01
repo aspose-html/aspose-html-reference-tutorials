@@ -224,6 +224,6 @@ output_path = "/home/user/updated.html"  # Linux/macOS
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [สร้างเอกสาร HTML ด้วย Aspose.HTML – คู่มือขั้นตอนโดยละเอียด](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [บันทึกเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-document/)
+- [สร้างเอกสาร HTML ด้วย Aspose.HTML – คู่มือขั้นตอนโดยละเอียด](/html/th/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/editing-html-documents/edit-html-document-tree/)
+- [บันทึกเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/th/java/saving-html-documents/save-html-document/)

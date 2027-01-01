@@ -186,6 +186,6 @@ Streaming complete: YOUR_DIRECTORY/input.html → YOUR_DIRECTORY/output.html
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose HTML for Python でストリーミングを有効にする方法 – 完全ガイド](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
-- [Aspose.HTML (Python) で SaveOptions を使用する方法](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
-- [Aspose.HTML Python でライセンスをロードする方法 – 完全ステップバイステップガイド](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Aspose HTML for Python でストリーミングを有効にする方法 – 完全ガイド](/html/ja/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
+- [Aspose.HTML (Python) で SaveOptions を使用する方法](/html/ja/python/general/how-to-use-saveoptions-in-aspose-html-python/)
+- [Aspose.HTML Python でライセンスをロードする方法 – 完全ステップバイステップガイド](/html/ja/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)

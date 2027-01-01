@@ -191,6 +191,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat HTML dan Menambahkan Elemen Gaya CSS – Panduan Langkah‑per‑Langkah](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
-- [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML dalam Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cara Menambahkan Child dalam Java DOM – Panduan Lengkap Aspose.HTML](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
+- [Cara Membuat HTML dan Menambahkan Elemen Gaya CSS – Panduan Langkah‑per‑Langkah](/html/id/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
+- [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML dalam Aspose.HTML untuk Java](/html/id/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cara Menambahkan Child dalam Java DOM – Panduan Lengkap Aspose.HTML](/html/id/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)

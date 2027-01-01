@@ -270,6 +270,6 @@ namespace HtmlToPdfDemo
 
 以下教程涵盖了与本指南紧密相关的主题，帮助你在实际项目中进一步掌握 API 功能并探索替代实现方案。
 
-- [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Generate Encrypted PDF by PdfDevice in .NET with Aspose.HTML](/html/english/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
-- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Convert HTML to PDF in .NET with Aspose.HTML](/html/zh/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Generate Encrypted PDF by PdfDevice in .NET with Aspose.HTML](/html/zh/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
+- [Convert EPUB to PDF in .NET with Aspose.HTML](/html/zh/net/html-extensions-and-conversions/convert-epub-to-pdf/)

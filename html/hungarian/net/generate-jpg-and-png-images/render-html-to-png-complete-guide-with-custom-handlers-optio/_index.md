@@ -277,6 +277,6 @@ Próbáld ki, finomhangold a beállításokat, és hagyd, hogy a renderelt képe
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan renderelj HTML‑t PNG‑be – Teljes C# útmutató](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Hogyan használjuk az Aspose‑t HTML PNG‑be rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [PNG létrehozása HTML‑ből – Teljes C# renderelési útmutató](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [Hogyan renderelj HTML‑t PNG‑be – Teljes C# útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hogyan használjuk az Aspose‑t HTML PNG‑be rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [PNG létrehozása HTML‑ből – Teljes C# renderelési útmutató](/html/hu/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

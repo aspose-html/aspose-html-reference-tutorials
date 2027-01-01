@@ -260,5 +260,5 @@ Nyugodtan hagyj megjegyzést, ha valami furcsaságra bukkansz, vagy oszd meg, ho
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML szerkesztése Aspose.HTML for Java használatával](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [CSS hozzáadása – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
+- [HTML szerkesztése Aspose.HTML for Java használatával](/html/hu/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [CSS hozzáadása – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/add-inline-css-html-documents/)

@@ -278,6 +278,6 @@ Az alábbiakban a teljes, kész‑futású szkriptet találod, amely mindent egy
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy elsajátíthasd a további API‑funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan konvertálj HTML‑t MHTML‑dé Aspose.HTML for Java‑val](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Hogyan konvertálj EPUB‑t PDF‑be Java‑val – Aspose.HTML használatával](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [Hogyan konvertálj EPUB‑t képekké Aspose.HTML for Java‑val](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Hogyan konvertálj HTML‑t MHTML‑dé Aspose.HTML for Java‑val](/html/hu/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Hogyan konvertálj EPUB‑t PDF‑be Java‑val – Aspose.HTML használatával](/html/hu/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [Hogyan konvertálj EPUB‑t képekké Aspose.HTML for Java‑val](/html/hu/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

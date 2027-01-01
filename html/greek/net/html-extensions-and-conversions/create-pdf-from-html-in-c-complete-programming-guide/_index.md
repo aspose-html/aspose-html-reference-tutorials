@@ -231,6 +231,6 @@ PdfGenerator.AddPdfPages(pdf, htmlContent, PageSize.A4,
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
-- [Δημιουργία PDF από HTML – Οδηγός Βήμα‑βήμα C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Δημιουργία Εγγράφου HTML με Στυλιζαρισμένο Κείμενο και Εξαγωγή σε PDF – Πλήρης Οδηγός](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Δημιουργία PDF από HTML – Οδηγός Βήμα‑βήμα C#](/html/el/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/el/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Δημιουργία Εγγράφου HTML με Στυλιζαρισμένο Κείμενο και Εξαγωγή σε PDF – Πλήρης Οδηγός](/html/el/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

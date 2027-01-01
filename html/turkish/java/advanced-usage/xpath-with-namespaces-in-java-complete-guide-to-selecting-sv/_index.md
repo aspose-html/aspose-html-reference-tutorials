@@ -240,6 +240,6 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da daha
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.HTML for Java'da HTML Belge Ağacını Düzenleme](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for Java'da Belge Yükleme Olaylarını İşleme](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Aspose.HTML for Java'da SVG Belgesini Kaydetme](/html/english/java/saving-html-documents/save-svg-document/)
+- [Aspose.HTML for Java'da HTML Belge Ağacını Düzenleme](/html/tr/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for Java'da Belge Yükleme Olaylarını İşleme](/html/tr/java/creating-managing-html-documents/handle-document-load-events/)
+- [Aspose.HTML for Java'da SVG Belgesini Kaydetme](/html/tr/java/saving-html-documents/save-svg-document/)

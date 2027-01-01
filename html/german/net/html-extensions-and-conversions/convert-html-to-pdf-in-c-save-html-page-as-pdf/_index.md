@@ -265,6 +265,6 @@ Haben Sie Fragen oder ein kniffliges Szenario? Hinterlassen Sie einen Kommentar,
 
 ## Verwandte Tutorials
 
-- [HTML in PDF konvertieren in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [EPUB in PDF konvertieren in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [HTML in PDF konvertieren mit Aspose.HTML – Vollständiger Manipulationsleitfaden](/html/english/)
+- [HTML in PDF konvertieren in .NET mit Aspose.HTML](/html/de/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [EPUB in PDF konvertieren in .NET mit Aspose.HTML](/html/de/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [HTML in PDF konvertieren mit Aspose.HTML – Vollständiger Manipulationsleitfaden](/html/de/)

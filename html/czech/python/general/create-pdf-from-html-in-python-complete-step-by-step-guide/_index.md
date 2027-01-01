@@ -218,6 +218,6 @@ Máte otázky nebo chcete sdílet, jak jste tento příklad rozšířili? Zanech
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod HTML do PDF pomocí Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
-- [Vytvoření PDF z HTML – C# krok‑za‑krokem průvodce](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Převod HTML do PDF pomocí Aspose.HTML – Kompletní průvodce manipulací](/html/cs/)
+- [Vytvoření PDF z HTML – C# krok‑za‑krokem průvodce](/html/cs/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)

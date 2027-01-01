@@ -279,6 +279,6 @@ File size: 842312 bytes
 
 ## Related Tutorials
 
-- [HTML to PNG Java - Aspose.HTML으로 HTML을 PNG로 변환](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Java에서 Aspose.HTML 메시지 핸들러로 HTML을 PNG로 변환](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML to PNG Java - Aspose.HTML으로 HTML을 PNG로 변환](/html/ko/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/ko/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Java에서 Aspose.HTML 메시지 핸들러로 HTML을 PNG로 변환](/html/ko/java/configuring-environment/use-message-handlers/)

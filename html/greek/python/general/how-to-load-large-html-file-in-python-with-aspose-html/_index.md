@@ -260,6 +260,6 @@ python load_large_html_file.py
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Φόρτωση εγγράφων HTML από αρχείο στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Διαχείριση συμβάντων φόρτωσης εγγράφου στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Πώς να ορίσετε χρόνο λήξης – Διαχείριση χρόνου δικτύου στο Aspose.HTML για Java](/html/english/java/message-handling-networking/network-timeout/)
+- [Φόρτωση εγγράφων HTML από αρχείο στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Διαχείριση συμβάντων φόρτωσης εγγράφου στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/handle-document-load-events/)
+- [Πώς να ορίσετε χρόνο λήξης – Διαχείριση χρόνου δικτύου στο Aspose.HTML για Java](/html/el/java/message-handling-networking/network-timeout/)

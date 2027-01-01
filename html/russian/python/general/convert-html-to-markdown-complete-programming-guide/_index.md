@@ -267,6 +267,6 @@ A: Установите `resource_opts.embed_images = False`. Конвертер
 
 ## Похожие руководства
 
-- [Преобразование HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Преобразование HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown в HTML Java — преобразование с помощью Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Преобразование HTML в Markdown в Aspose.HTML для Java](/html/ru/java/saving-html-documents/convert-html-to-markdown/)
+- [Преобразование HTML в Markdown в .NET с Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown в HTML Java — преобразование с помощью Aspose.HTML](/html/ru/java/conversion-html-to-other-formats/convert-markdown-to-html/)

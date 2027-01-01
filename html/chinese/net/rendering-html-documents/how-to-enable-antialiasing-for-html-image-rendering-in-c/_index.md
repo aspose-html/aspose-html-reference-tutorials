@@ -168,6 +168,6 @@ Horizontal DPI: 300, Vertical DPI: 300
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方案。每个资源均包含完整的可运行代码示例和逐步解释。
 
-- [如何使用 C# 将 HTML 渲染为图像 – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
-- [HTML 转图像教程 – 在 C# 中将 HTML 渲染为 PNG](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [如何使用 Aspose 将 HTML 渲染为 PNG – 分步指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何使用 C# 将 HTML 渲染为图像 – 完整指南](/html/zh/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
+- [HTML 转图像教程 – 在 C# 中将 HTML 渲染为 PNG](/html/zh/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [如何使用 Aspose 将 HTML 渲染为 PNG – 分步指南](/html/zh/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

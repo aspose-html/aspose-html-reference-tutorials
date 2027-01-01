@@ -303,6 +303,6 @@ public class JsExecution {
 
 ## 相關教學
 
-- [在 Aspose.HTML for Java 中非同步建立 HTML 文件](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [在 Aspose.HTML for Java 中從字串建立 HTML 文件](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [建立 HTML 檔案 Java 並設定網路服務 (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [在 Aspose.HTML for Java 中非同步建立 HTML 文件](/html/zh-hant/java/creating-managing-html-documents/create-html-documents-async/)
+- [在 Aspose.HTML for Java 中從字串建立 HTML 文件](/html/zh-hant/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [建立 HTML 檔案 Java 並設定網路服務 (Aspose.HTML)](/html/zh-hant/java/configuring-environment/setup-network-service/)

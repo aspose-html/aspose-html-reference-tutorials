@@ -231,6 +231,6 @@ with open("YOUR_DIRECTORY/partial.md", "r", encoding="utf-8") as f:
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose の使用方法 – HTML を Markdown に変換しリンクを抽出する](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
-- [リンクをエクスポートする方法: Aspose.Words で HTML を Markdown に変換](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
-- [Aspose で HTML を Markdown に変換 – 完全 Python ガイド](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
+- [Aspose の使用方法 – HTML を Markdown に変換しリンクを抽出する](/html/ja/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
+- [リンクをエクスポートする方法: Aspose.Words で HTML を Markdown に変換](/html/ja/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
+- [Aspose で HTML を Markdown に変換 – 完全 Python ガイド](/html/ja/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)

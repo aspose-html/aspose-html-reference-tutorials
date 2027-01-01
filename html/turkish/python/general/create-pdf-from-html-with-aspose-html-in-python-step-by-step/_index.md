@@ -254,6 +254,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da HTML'den PDF Oluşturma – Tam Adım Adım Rehber](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-- [C#'da HTML'den PDF Oluşturma – Tam Adım Adım Rehber](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Yazı Tiplerini Yapılandırma](/html/english/java/configuring-environment/configure-fonts/)
+- [Java'da HTML'den PDF Oluşturma – Tam Adım Adım Rehber](/html/tr/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
+- [C#'da HTML'den PDF Oluşturma – Tam Adım Adım Rehber](/html/tr/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Yazı Tiplerini Yapılandırma](/html/tr/java/configuring-environment/configure-fonts/)

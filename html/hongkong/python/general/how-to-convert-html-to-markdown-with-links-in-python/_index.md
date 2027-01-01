@@ -231,6 +231,6 @@ with open("YOUR_DIRECTORY/partial.md", "r", encoding="utf-8") as f:
 
 以下教學涵蓋與本指南密切相關的主題，並以此為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何使用 Aspose – 將 HTML 轉換為 Markdown 並擷取連結](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
-- [如何匯出連結：使用 Aspose.Words 將 HTML 轉換為 Markdown](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
-- [使用 Aspose 將 HTML 轉換為 Markdown – 完整 Python 指南](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
+- [如何使用 Aspose – 將 HTML 轉換為 Markdown 並擷取連結](/html/zh-hant/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
+- [如何匯出連結：使用 Aspose.Words 將 HTML 轉換為 Markdown](/html/zh-hant/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
+- [使用 Aspose 將 HTML 轉換為 Markdown – 完整 Python 指南](/html/zh-hant/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)

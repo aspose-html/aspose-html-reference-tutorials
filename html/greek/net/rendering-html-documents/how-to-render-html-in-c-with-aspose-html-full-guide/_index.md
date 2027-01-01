@@ -288,6 +288,6 @@ namespace HtmlRenderDemo
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Αποθηκεύσετε HTML με Aspose.Html – Πλήρης Οδηγός C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG σε C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑Βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Πώς να Αποθηκεύσετε HTML με Aspose.Html – Πλήρης Οδηγός C#](/html/el/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG σε C#](/html/el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑Βήμα](/html/el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

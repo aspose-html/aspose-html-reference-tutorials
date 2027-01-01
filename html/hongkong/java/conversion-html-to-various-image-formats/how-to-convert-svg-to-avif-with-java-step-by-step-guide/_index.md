@@ -213,6 +213,6 @@ public class BatchSvgToAvif {
 
 以下教學與本指南所示技術緊密相關，能幫助你進一步掌握 API 功能，並在自己的專案中探索其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
 
-- [svg to png java – 使用 Aspose.HTML for Java 將 SVG 轉換為圖像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [如何使用 Aspose.HTML for Java 將 SVG 轉換為 XPS](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [svg to png java – 使用 Aspose.HTML for Java 將 SVG 轉換為圖像](/html/zh-hant/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [如何使用 Aspose.HTML for Java 將 SVG 轉換為 XPS](/html/zh-hant/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG](/html/zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

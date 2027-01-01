@@ -196,6 +196,6 @@ file YOUR_DIRECTORY/huge-page.png
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как использовать Aspose для рендеринга HTML в PNG – пошаговое руководство](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML в PNG Java — конвертация HTML в PNG с помощью Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Как рендерить HTML в PNG с Aspose – полное руководство](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Как использовать Aspose для рендеринга HTML в PNG – пошаговое руководство](/html/ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML в PNG Java — конвертация HTML в PNG с помощью Aspose.HTML](/html/ru/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Как рендерить HTML в PNG с Aspose – полное руководство](/html/ru/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

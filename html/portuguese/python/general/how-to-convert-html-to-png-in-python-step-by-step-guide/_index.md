@@ -290,6 +290,6 @@ Feliz codificação, e aproveite as capturas de tela pixel‑perfeitas!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Converter HTML para PNG – Guia Python Completo](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [Converter HTML para PNG em Python – Guia Completo de Salvamento em Streaming](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [Converter SVG para PNG em Python usando Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [Converter HTML para PNG – Guia Python Completo](/html/pt/python/general/convert-html-to-png-complete-python-guide/)
+- [Converter HTML para PNG em Python – Guia Completo de Salvamento em Streaming](/html/pt/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [Converter SVG para PNG em Python usando Aspose.HTML](/html/pt/python/general/convert-svg-to-png-in-python-using-aspose-html/)

@@ -255,6 +255,6 @@ Chúc lập trình vui vẻ, và mong các luồng của bạn luôn hoạt đ�
 
 ## Hướng Dẫn Liên Quan
 
-- [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/vi/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [How to Query HTML in Java – Complete Tutorial](/html/vi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/vi/java/html5-canvas-rendering/html5-canvas/)

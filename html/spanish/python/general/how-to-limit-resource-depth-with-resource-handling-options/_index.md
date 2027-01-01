@@ -181,6 +181,6 @@ Has aprendido cómo **limitar la profundidad de recursos** y **aplicar el manejo
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer max_handling_depth en Aspose.HTML Python – Guía completa](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-- [Crear opciones de manejo de recursos y cargar un documento HTML en Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
-- [Cómo guardar HTML con profundidad controlada – Guía paso a paso en Python](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
+- [Cómo establecer max_handling_depth en Aspose.HTML Python – Guía completa](/html/es/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Crear opciones de manejo de recursos y cargar un documento HTML en Python](/html/es/python/general/create-resource-handling-options-and-load-an-html-document-i/)
+- [Cómo guardar HTML con profundidad controlada – Guía paso a paso en Python](/html/es/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)

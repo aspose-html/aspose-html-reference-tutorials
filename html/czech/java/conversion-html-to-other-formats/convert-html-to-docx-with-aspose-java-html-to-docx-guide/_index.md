@@ -198,6 +198,6 @@ Máte obtížný HTML úryvek, který nepřežil zpětný převod? Zanechte kome
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Jak převést HTML na MHTML s Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Jak převést HTML na JPEG pomocí Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML for Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak převést HTML na MHTML s Aspose.HTML for Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Jak převést HTML na JPEG pomocí Aspose.HTML for Java](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

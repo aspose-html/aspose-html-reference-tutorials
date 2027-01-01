@@ -235,6 +235,6 @@ Masz pytania lub natrafiłeś na dziwny przypadek? zostaw komentarz poniżej i r
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertuj HTML do PNG przy użyciu Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-- [Konwertuj HTML do PNG z użyciem Aspose.HTML Message Handlers w Javie](/html/english/java/configuring-environment/use-message-handlers/)
-- [svg to png java – Konwertuj SVG do obrazu przy użyciu Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Konwertuj HTML do PNG przy użyciu Aspose.HTML for Java](/html/pl/java/conversion-html-to-various-image-formats/convert-html-to-png/)
+- [Konwertuj HTML do PNG z użyciem Aspose.HTML Message Handlers w Javie](/html/pl/java/configuring-environment/use-message-handlers/)
+- [svg to png java – Konwertuj SVG do obrazu przy użyciu Aspose.HTML for Java](/html/pl/java/conversion-html-to-other-formats/convert-svg-to-image/)

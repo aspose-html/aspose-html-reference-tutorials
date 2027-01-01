@@ -239,6 +239,6 @@ A continuación, podrías explorar **convert html to png** con post‑procesamie
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [HTML a PNG Java - Convertir HTML a PNG con Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Convertir HTML a PNG con manejadores de mensajes Aspose.HTML en Java](/html/english/java/configuring-environment/use-message-handlers/)
-- [svg a png java – Convertir SVG a imagen con Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [HTML a PNG Java - Convertir HTML a PNG con Aspose.HTML](/html/es/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Convertir HTML a PNG con manejadores de mensajes Aspose.HTML en Java](/html/es/java/configuring-environment/use-message-handlers/)
+- [svg a png java – Convertir SVG a imagen con Aspose.HTML for Java](/html/es/java/conversion-html-to-other-formats/convert-svg-to-image/)

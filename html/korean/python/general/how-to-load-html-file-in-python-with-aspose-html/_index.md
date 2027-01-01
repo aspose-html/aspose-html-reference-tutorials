@@ -190,6 +190,6 @@ HTML loaded, element appended, and PDF saved as output.pdf
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.HTML으로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
-- [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML으로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/ko/)
+- [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드](/html/ko/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)

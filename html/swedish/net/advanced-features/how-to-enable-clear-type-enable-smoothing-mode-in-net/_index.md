@@ -205,6 +205,6 @@ Nedan är ett fristående WinForms‑projekt‑snutt som du kan klistra in i en 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man aktiverar Antialiasing i C# – Släta kanter](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [Hur man aktiverar Antialiasing vid konvertering av DOCX till PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Hur man renderar HTML som PNG – Komplett C#‑guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hur man aktiverar Antialiasing i C# – Släta kanter](/html/sv/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [Hur man aktiverar Antialiasing vid konvertering av DOCX till PNG/JPG](/html/sv/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Hur man renderar HTML som PNG – Komplett C#‑guide](/html/sv/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

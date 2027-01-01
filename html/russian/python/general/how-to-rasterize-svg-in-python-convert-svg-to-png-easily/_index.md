@@ -222,6 +222,6 @@ Running `python svg_to_png
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как растеризовать SVG в Python – Полное руководство](/html/english/python/general/how-to-rasterize-svg-in-python-complete-guide/)
-- [Конвертировать SVG в PNG в Python – Руководство по экспорту в высоком разрешении](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
-- [Создать SVG‑документ в Python – Руководство по конвертации SVG в PNG](/html/english/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)
+- [Как растеризовать SVG в Python – Полное руководство](/html/ru/python/general/how-to-rasterize-svg-in-python-complete-guide/)
+- [Конвертировать SVG в PNG в Python – Руководство по экспорту в высоком разрешении](/html/ru/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
+- [Создать SVG‑документ в Python – Руководство по конвертации SVG в PNG](/html/ru/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)

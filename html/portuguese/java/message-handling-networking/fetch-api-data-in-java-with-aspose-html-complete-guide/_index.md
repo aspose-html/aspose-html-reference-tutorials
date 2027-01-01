@@ -264,6 +264,6 @@ Cada um desses se baseia nas mesmas ideias centrais: **executar async javascript
 
 ## Tutoriais relacionados
 
-- [Como executar JavaScript em Java – Guia completo](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Adicionar elemento ao body com Aspose.HTML para Java usando um DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Como definir timeout – Gerenciar timeout de rede no Aspose.HTML para Java](/html/english/java/message-handling-networking/network-timeout/)
+- [Como executar JavaScript em Java – Guia completo](/html/pt/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Adicionar elemento ao body com Aspose.HTML para Java usando um DOM Mutation Observer](/html/pt/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Como definir timeout – Gerenciar timeout de rede no Aspose.HTML para Java](/html/pt/java/message-handling-networking/network-timeout/)

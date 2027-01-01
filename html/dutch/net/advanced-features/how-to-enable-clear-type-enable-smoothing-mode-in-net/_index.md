@@ -207,6 +207,6 @@ Hieronder vind je een zelfstandige WinForms‑project‑snippet die je in een ni
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Antialiasing Inschakelen in C# – Gladde Randen](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
-- [Hoe Antialiasing Inschakelen bij het Converteren van DOCX naar PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Hoe HTML Renderen als PNG – Complete C# Gids](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hoe Antialiasing Inschakelen in C# – Gladde Randen](/html/nl/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
+- [Hoe Antialiasing Inschakelen bij het Converteren van DOCX naar PNG/JPG](/html/nl/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Hoe HTML Renderen als PNG – Complete C# Gids](/html/nl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

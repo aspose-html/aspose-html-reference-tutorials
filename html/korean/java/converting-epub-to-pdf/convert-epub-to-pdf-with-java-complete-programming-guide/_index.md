@@ -309,6 +309,6 @@ Maven Shade 플러그인을 사용하면 대상 머신에 Maven이 없어도 단
 
 ## 관련 튜토리얼
 
-- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-- [How to Embed Fonts When Converting EPUB to PDF in Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/ko/java/conversion-epub-to-image-and-pdf/)
+- [How to Embed Fonts When Converting EPUB to PDF in Java](/html/ko/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf/)

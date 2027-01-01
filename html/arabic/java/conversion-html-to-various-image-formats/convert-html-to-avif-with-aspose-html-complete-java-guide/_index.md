@@ -209,6 +209,6 @@ for (File html : htmlFiles) {
 
 ## ما الذي ينبغي أن تتعلمه بعد ذلك؟
 
-- [تحويل HTML إلى WebP – دليل Java كامل مع Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [كيفية تحويل HTML إلى JPEG باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML إلى صورة Java – تحويل HTML إلى TIFF باستخدام Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [تحويل HTML إلى WebP – دليل Java كامل مع Aspose.HTML](/html/ar/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
+- [كيفية تحويل HTML إلى JPEG باستخدام Aspose.HTML for Java](/html/ar/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML إلى صورة Java – تحويل HTML إلى TIFF باستخدام Aspose.HTML](/html/ar/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)

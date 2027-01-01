@@ -241,6 +241,6 @@ elements = [document.get_element_by_id(i) for i in ids if document.get_element_b
 
 ## 相關教學
 
-- [使用 DOM Mutation Observer 在 Java 的 Aspose.HTML 中將元素附加到 Body](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [如何在 Java 中使用 Aspose.HTML 將 HTML 轉換為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何在 Java 中使用 Aspose.HTML 將 HTML 轉換為 JPEG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [使用 DOM Mutation Observer 在 Java 的 Aspose.HTML 中將元素附加到 Body](/html/zh-hant/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [如何在 Java 中使用 Aspose.HTML 將 HTML 轉換為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何在 Java 中使用 Aspose.HTML 將 HTML 轉換為 JPEG](/html/zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

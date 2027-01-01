@@ -219,6 +219,6 @@ Klaar om dit in een grotere crawler te gebruiken? Voeg een thread‑pool toe, vo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML‑documenten laden vanaf URL in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Document‑laad‑gebeurtenissen afhandelen in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Sandbox voor HTML in Java maken – Stapsgewijze gids](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [HTML‑documenten laden vanaf URL in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Document‑laad‑gebeurtenissen afhandelen in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/handle-document-load-events/)
+- [Sandbox voor HTML in Java maken – Stapsgewijze gids](/html/nl/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

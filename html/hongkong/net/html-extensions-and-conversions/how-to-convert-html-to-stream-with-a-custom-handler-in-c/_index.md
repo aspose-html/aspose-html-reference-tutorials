@@ -280,6 +280,6 @@ Response.ContentType = "text/html";
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [Aspose HTML 中的自訂資源處理程式 – 儲存至串流指南](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Aspose HTML 儲存選項：在 C# 中將 HTML 儲存為串流](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
-- [如何在 C# 中使用自訂資源處理程式儲存 HTML](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
+- [Aspose HTML 中的自訂資源處理程式 – 儲存至串流指南](/html/zh-hant/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Aspose HTML 儲存選項：在 C# 中將 HTML 儲存為串流](/html/zh-hant/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
+- [如何在 C# 中使用自訂資源處理程式儲存 HTML](/html/zh-hant/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)

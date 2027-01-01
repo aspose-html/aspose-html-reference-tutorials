@@ -295,6 +295,6 @@ Van kérdésed vagy elakadtál? Írj egy megjegyzést alább, és közösen mego
 
 ## Kapcsolódó oktatóanyagok
 
-- [HTML PDF‑re konvertálása .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF‑be – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [HTML PDF‑re konvertálása az Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
+- [HTML PDF‑re konvertálása .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF‑be – Teljes útmutató](/html/hu/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [HTML PDF‑re konvertálása az Aspose.HTML‑el – Teljes manipulációs útmutató](/html/hu/)

@@ -261,6 +261,6 @@ We’ve walked through the entire lifecycle of **create div with class java**: f
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Üres HTML dokumentumok létrehozása Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Hogyan adjunk hozzá CSS – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Elem hozzáfűzése a body-hoz Aspose.HTML for Java-val DOM Mutation Observer használatával](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Üres HTML dokumentumok létrehozása Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Hogyan adjunk hozzá CSS – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/add-inline-css-html-documents/)
+- [Elem hozzáfűzése a body-hoz Aspose.HTML for Java-val DOM Mutation Observer használatával](/html/hu/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

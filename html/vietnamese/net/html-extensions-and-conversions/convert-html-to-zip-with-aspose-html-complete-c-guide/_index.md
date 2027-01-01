@@ -335,6 +335,6 @@ Aspose.HTML sẽ cố gắng tải tài nguyên từ xa bằng cài đặt mạn
 
 Các tutorial sau đây liên quan chặt chẽ đến các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Tạo HTML từ chuỗi trong C# – Hướng dẫn Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Đọc tệp ZIP Java – Hướng dẫn Aspose.HTML Message Handler](/html/english/java/handling-zip-files/zip-archive-message-handler/)
+- [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Custom Resource Handler](/html/vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Tạo HTML từ chuỗi trong C# – Hướng dẫn Custom Resource Handler](/html/vi/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Đọc tệp ZIP Java – Hướng dẫn Aspose.HTML Message Handler](/html/vi/java/handling-zip-files/zip-archive-message-handler/)

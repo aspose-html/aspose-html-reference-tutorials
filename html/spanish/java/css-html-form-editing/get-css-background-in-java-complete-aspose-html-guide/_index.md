@@ -266,6 +266,6 @@ Ahora sabes **cómo obtener el fondo CSS** y **recuperar el tamaño de fuente** 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo agregar CSS – CSS inline a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cómo editar CSS - Edición avanzada de CSS externo con Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Crear documento HTML en Java con CSS interno usando Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Cómo agregar CSS – CSS inline a documentos HTML en Aspose.HTML para Java](/html/es/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cómo editar CSS - Edición avanzada de CSS externo con Aspose.HTML para Java](/html/es/java/editing-html-documents/advanced-external-css-editing/)
+- [Crear documento HTML en Java con CSS interno usando Aspose.HTML](/html/es/java/editing-html-documents/implement-internal-css-html-documents/)

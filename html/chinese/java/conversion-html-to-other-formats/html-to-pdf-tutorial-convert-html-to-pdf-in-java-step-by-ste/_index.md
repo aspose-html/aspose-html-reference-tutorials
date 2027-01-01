@@ -252,6 +252,6 @@ license.setLicense("Aspose.Total.Java.lic");
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [将 HTML 转换为 PDF（Java） – 在 Aspose.HTML 中配置环境](/html/english/java/configuring-environment/)
-- [如何在 Java 中将 HTML 转换为 PDF - 使用 Aspose.HTML 设置页面边距](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [如何使用 Java 将 EPUB 转换为 PDF – 使用 Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [将 HTML 转换为 PDF（Java） – 在 Aspose.HTML 中配置环境](/html/zh/java/configuring-environment/)
+- [如何在 Java 中将 HTML 转换为 PDF - 使用 Aspose.HTML 设置页面边距](/html/zh/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [如何使用 Java 将 EPUB 转换为 PDF – 使用 Aspose.HTML](/html/zh/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)

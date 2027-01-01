@@ -246,6 +246,6 @@ Heb je vragen over het verwerken van grotere templates of integratie met Jinja2?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML‑document opslaan naar bestand in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [SVG‑documenten maken en beheren in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [HTML‑documenten maken vanuit string in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [HTML‑document opslaan naar bestand in Aspose.HTML voor Java](/html/nl/java/saving-html-documents/save-html-to-file/)
+- [SVG‑documenten maken en beheren in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [HTML‑documenten maken vanuit string in Aspose.HTML voor Java](/html/nl/java/creating-managing-html-documents/create-html-documents-from-string/)

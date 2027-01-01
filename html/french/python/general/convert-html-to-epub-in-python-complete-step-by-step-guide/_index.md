@@ -288,6 +288,6 @@ Voici le script complet, prêt à l'exécution, qui combine tout. Enregistrez-le
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment convertir HTML en MHTML avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Comment convertir EPUB en PDF avec Java – En utilisant Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [Comment convertir EPUB en images avec Aspose.HTML pour Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Comment convertir HTML en MHTML avec Aspose.HTML pour Java](/html/fr/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Comment convertir EPUB en PDF avec Java – En utilisant Aspose.HTML](/html/fr/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [Comment convertir EPUB en images avec Aspose.HTML pour Java](/html/fr/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

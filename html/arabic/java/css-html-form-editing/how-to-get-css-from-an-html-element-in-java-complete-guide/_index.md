@@ -198,6 +198,6 @@ public class CssInspector {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [اختيار عنصر حسب الفئة في جافا – دليل كامل خطوة بخطوة](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML لجافا](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [كيفية تحرير CSS - تحرير CSS خارجي متقدم باستخدام Aspose.HTML لجافا](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [اختيار عنصر حسب الفئة في جافا – دليل كامل خطوة بخطوة](/html/ar/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML لجافا](/html/ar/java/editing-html-documents/add-inline-css-html-documents/)
+- [كيفية تحرير CSS - تحرير CSS خارجي متقدم باستخدام Aspose.HTML لجافا](/html/ar/java/editing-html-documents/advanced-external-css-editing/)

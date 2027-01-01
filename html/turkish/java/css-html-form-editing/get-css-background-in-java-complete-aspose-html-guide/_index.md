@@ -242,6 +242,6 @@ Herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin, iyi ko
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [CSS Nasıl Eklenir – Aspose.HTML for Java'da HTML Belgelerine Satır İçi CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [CSS Nasıl Düzenlenir - Aspose.HTML for Java ile Gelişmiş Harici CSS Düzenleme](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Aspose.HTML Kullanarak Java'da Dahili CSS ile HTML Belgesi Oluşturma](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [CSS Nasıl Eklenir – Aspose.HTML for Java'da HTML Belgelerine Satır İçi CSS](/html/tr/java/editing-html-documents/add-inline-css-html-documents/)
+- [CSS Nasıl Düzenlenir - Aspose.HTML for Java ile Gelişmiş Harici CSS Düzenleme](/html/tr/java/editing-html-documents/advanced-external-css-editing/)
+- [Aspose.HTML Kullanarak Java'da Dahili CSS ile HTML Belgesi Oluşturma](/html/tr/java/editing-html-documents/implement-internal-css-html-documents/)

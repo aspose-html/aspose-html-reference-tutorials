@@ -213,6 +213,6 @@ Silakan bereksperimen dengan opsi‑opsi tersebut, dan biarkan logika konversi m
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Konversi HTML ke PDF Java – Mengonfigurasi Lingkungan di Aspose.HTML](/html/english/java/configuring-environment/)
-- [Konversi HTML ke PDF di Java – Panduan Lengkap dengan Penyematan Font](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [Cara Mengonversi HTML ke PDF Java - Mengatur Margin Halaman dengan Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Konversi HTML ke PDF Java – Mengonfigurasi Lingkungan di Aspose.HTML](/html/id/java/configuring-environment/)
+- [Konversi HTML ke PDF di Java – Panduan Lengkap dengan Penyematan Font](/html/id/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [Cara Mengonversi HTML ke PDF Java - Mengatur Margin Halaman dengan Aspose.HTML](/html/id/java/advanced-usage/css-extensions-adding-title-page-number/)

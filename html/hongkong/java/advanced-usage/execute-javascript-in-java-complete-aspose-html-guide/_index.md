@@ -200,6 +200,6 @@ Got questions or want to share a cool use‑case? Drop a comment below, and happ
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [如何在 Java 中執行 JavaScript – 完整指南](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [如何在 Aspose.HTML for Java 中加入內嵌 CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [如何在 Aspose.HTML for Java 中加入自訂訊息處理器](/html/english/java/message-handling-networking/custom-message-handler/)
+- [如何在 Java 中執行 JavaScript – 完整指南](/html/zh-hant/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [如何在 Aspose.HTML for Java 中加入內嵌 CSS](/html/zh-hant/java/editing-html-documents/add-inline-css-html-documents/)
+- [如何在 Aspose.HTML for Java 中加入自訂訊息處理器](/html/zh-hant/java/message-handling-networking/custom-message-handler/)

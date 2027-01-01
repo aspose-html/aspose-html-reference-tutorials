@@ -255,6 +255,6 @@ Ezután érdemes megvizsgálni az **aspose html pdf conversion** haladó funkci�
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Oldalmargók beállítása Aspose.HTML‑lel](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [HTML konvertálása PDF‑re Java‑ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [HTML konvertálása PDF‑re Java – Környezet beállítása Aspose.HTML‑ben](/html/english/java/configuring-environment/)
+- [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Oldalmargók beállítása Aspose.HTML‑lel](/html/hu/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [HTML konvertálása PDF‑re Java‑ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [HTML konvertálása PDF‑re Java – Környezet beállítása Aspose.HTML‑ben](/html/hu/java/configuring-environment/)

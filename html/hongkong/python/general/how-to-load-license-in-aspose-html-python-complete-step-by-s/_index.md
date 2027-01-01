@@ -227,6 +227,6 @@ License validation error: System.IO.FileNotFoundException: Could not find file '
 
 ## 相關教學
 
-- [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [在 .NET 中使用 Aspose.HTML 以 URL 載入 HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [如何使用 Aspose 將 HTML 渲染為 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/zh-hant/net/licensing-and-initialization/apply-metered-license/)
+- [在 .NET 中使用 Aspose.HTML 以 URL 載入 HTML](/html/zh-hant/net/html-document-manipulation/load-html-using-url/)
+- [如何使用 Aspose 將 HTML 渲染為 PNG – 完整指南](/html/zh-hant/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

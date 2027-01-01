@@ -278,6 +278,6 @@ public class CssSelectorDemo {
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का पता लगा सकें।
 
-- [Aspose.HTML for Java में फ़ाइल से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Java में HTML को क्वेरी कैसे करें – पूर्ण ट्यूटोरियल](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Aspose.HTML for Java में HTML दस्तावेज़ों के लिए उन्नत फ़ाइल लोडिंग](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Aspose.HTML for Java में फ़ाइल से HTML दस्तावेज़ लोड करें](/html/hi/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Java में HTML को क्वेरी कैसे करें – पूर्ण ट्यूटोरियल](/html/hi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Aspose.HTML for Java में HTML दस्तावेज़ों के लिए उन्नत फ़ाइल लोडिंग](/html/hi/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

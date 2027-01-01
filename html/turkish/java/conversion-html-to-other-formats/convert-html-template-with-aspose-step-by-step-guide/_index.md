@@ -269,6 +269,6 @@ Artık **convert HTML template** işlemini **aspose html converter** kullanarak,
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Java’da HTML’yi PDF’ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java ile HTML’yi MHTML’ye Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-- [Aspose.HTML for Java Kullanarak HTML’yi JPEG’ye Dönüştürme](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Java’da HTML’yi PDF’ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java ile HTML’yi MHTML’ye Dönüştürme](/html/tr/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [Aspose.HTML for Java Kullanarak HTML’yi JPEG’ye Dönüştürme](/html/tr/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

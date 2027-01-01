@@ -247,6 +247,6 @@ Teraz wiesz, jak **zastosować licencję Aspose HTML** w Pythonie, zweryfikować
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [jak załadować licencję w Aspose.HTML Python – Kompletny przewodnik krok po kroku](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [Jak ustawić licencję Aspose – Kompletny przewodnik Python](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [Konfiguracja licencjonowania Aspose HTML w Pythonie – Kompletny przewodnik](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [jak załadować licencję w Aspose.HTML Python – Kompletny przewodnik krok po kroku](/html/pl/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Jak ustawić licencję Aspose – Kompletny przewodnik Python](/html/pl/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [Konfiguracja licencjonowania Aspose HTML w Pythonie – Kompletny przewodnik](/html/pl/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

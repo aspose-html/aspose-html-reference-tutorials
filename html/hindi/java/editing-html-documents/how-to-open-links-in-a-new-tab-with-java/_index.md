@@ -217,6 +217,6 @@ public class LinkUpdater {
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करती हैं।
 
-- [Java में CSS का उपयोग कैसे करें – HTML लोड करें, लिंक गिनें और XPath मूल्यांकन करें](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
-- [Java में HTML पार्स कैसे करें – HTML लेखों से टेक्स्ट निकालें](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Java के साथ नया HTML एलिमेंट बनाएं – पूर्ण Aspose.HTML गाइड](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Java में CSS का उपयोग कैसे करें – HTML लोड करें, लिंक गिनें और XPath मूल्यांकन करें](/html/hi/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
+- [Java में HTML पार्स कैसे करें – HTML लेखों से टेक्स्ट निकालें](/html/hi/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Java के साथ नया HTML एलिमेंट बनाएं – पूर्ण Aspose.HTML गाइड](/html/hi/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

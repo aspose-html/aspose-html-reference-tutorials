@@ -234,6 +234,6 @@ Nyugodtan hagyj megjegyzést, ha elakadsz vagy találsz egy okos trükköt. Bold
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan mentsünk HTML‑t C#‑ban – Teljes útmutató egy egyéni erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML létrehozása karakterláncból C#‑ban – Egyéni erőforráskezelő útmutató](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Hogyan rendereljünk HTML‑t PNG‑ként – Teljes C# útmutató](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hogyan mentsünk HTML‑t C#‑ban – Teljes útmutató egy egyéni erőforráskezelő használatával](/html/hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML létrehozása karakterláncból C#‑ban – Egyéni erőforráskezelő útmutató](/html/hu/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Hogyan rendereljünk HTML‑t PNG‑ként – Teljes C# útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

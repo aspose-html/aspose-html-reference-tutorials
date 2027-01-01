@@ -245,6 +245,6 @@ Hemos recorrido todo lo que necesitas para **obtener el ID del elemento HTML en 
 
 ## Tutoriales relacionados
 
-- [Agregar elemento al cuerpo con Aspose.HTML para Java usando un observador de mutación del DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Cómo convertir HTML a JPEG usando Aspose.HTML para Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Agregar elemento al cuerpo con Aspose.HTML para Java usando un observador de mutación del DOM](/html/es/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cómo convertir HTML a JPEG usando Aspose.HTML para Java](/html/es/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

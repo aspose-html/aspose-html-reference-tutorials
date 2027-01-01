@@ -259,6 +259,6 @@ Ebben az útmutatóban megtanulta, hogyan **load large HTML file** Pythonban az 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [HTML dokumentumok betöltése fájlból az Aspose.HTML Java verzióban](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Dokumentum betöltési események kezelése az Aspose.HTML Java verzióban](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Időkorlát beállítása – Hálózati időkorlát kezelése az Aspose.HTML Java verzióban](/html/english/java/message-handling-networking/network-timeout/)
+- [HTML dokumentumok betöltése fájlból az Aspose.HTML Java verzióban](/html/hu/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Dokumentum betöltési események kezelése az Aspose.HTML Java verzióban](/html/hu/java/creating-managing-html-documents/handle-document-load-events/)
+- [Időkorlát beállítása – Hálózati időkorlát kezelése az Aspose.HTML Java verzióban](/html/hu/java/message-handling-networking/network-timeout/)

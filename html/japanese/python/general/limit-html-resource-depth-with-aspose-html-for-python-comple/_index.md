@@ -240,5 +240,5 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.HTML for Java のメッセージ処理とネットワーキング](/html/english/java/message-handling-networking/)
-- [Aspose.HTML for Java のデータ処理とストリーム管理](/html/english/java/data-handling-stream-management/)
+- [Aspose.HTML for Java のメッセージ処理とネットワーキング](/html/ja/java/message-handling-networking/)
+- [Aspose.HTML for Java のデータ処理とストリーム管理](/html/ja/java/data-handling-stream-management/)

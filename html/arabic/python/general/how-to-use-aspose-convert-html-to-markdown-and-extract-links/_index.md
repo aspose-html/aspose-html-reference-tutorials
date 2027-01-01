@@ -259,6 +259,6 @@ Contact us at support@example.com.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للغة Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [كيفية تحويل HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/ar/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للغة Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [كيفية تحويل HTML إلى PNG باستخدام Aspose – دليل كامل](/html/ar/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

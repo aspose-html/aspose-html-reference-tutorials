@@ -260,6 +260,6 @@ Herhangi bir sorunla karşılaştıysanız veya ekleme fikirleriniz varsa, aşa�
 
 ## İlgili Öğreticiler
 
-- [Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Aspose.HTML ile .NET'te SVG Dokümanını PNG Olarak Render Etme](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [Aspose.HTML ile .NET'te SVG'yi PDF'e Dönüştürme](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştürme](/html/tr/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Aspose.HTML ile .NET'te SVG Dokümanını PNG Olarak Render Etme](/html/tr/net/rendering-html-documents/render-svg-doc-as-png/)
+- [Aspose.HTML ile .NET'te SVG'yi PDF'e Dönüştürme](/html/tr/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

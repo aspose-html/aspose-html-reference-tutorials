@@ -330,6 +330,6 @@ Aspose.HTML 会尝试使用默认网络设置下载远程资源。如果你的�
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [从字符串创建 HTML（C#） – 自定义资源处理程序指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [读取 ZIP 文件（Java） – Aspose.HTML 消息处理程序教程](/html/english/java/handling-zip-files/zip-archive-message-handler/)
+- [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [从字符串创建 HTML（C#） – 自定义资源处理程序指南](/html/zh/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [读取 ZIP 文件（Java） – Aspose.HTML 消息处理程序教程](/html/zh/java/handling-zip-files/zip-archive-message-handler/)

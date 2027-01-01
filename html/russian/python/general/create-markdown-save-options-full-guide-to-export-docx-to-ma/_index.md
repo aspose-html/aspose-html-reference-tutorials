@@ -224,6 +224,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Указание параметров сохранения Aspose HTML для конвертации EPUB в XPS](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
+- [Указание параметров сохранения Aspose HTML для конвертации EPUB в XPS](/html/ru/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Преобразование HTML в Markdown в Aspose.HTML для Java](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Преобразование HTML в Markdown в Aspose.HTML для .NET](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)

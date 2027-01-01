@@ -220,6 +220,6 @@ public class ConvertHtmlToWebP {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แหล่งข้อมูลแต่ละรายการมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [HTML to Image Java – แปลง HTML เป็น TIFF ด้วย Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [svg to png java – แปลง SVG เป็น Image ด้วย Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Convert EPUB to Image Using Aspose.HTML for Java – ตั้งค่าขนาดหน้าที่กำหนดเอง](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
+- [HTML to Image Java – แปลง HTML เป็น TIFF ด้วย Aspose.HTML](/html/th/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [svg to png java – แปลง SVG เป็น Image ด้วย Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convert EPUB to Image Using Aspose.HTML for Java – ตั้งค่าขนาดหน้าที่กำหนดเอง](/html/th/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)

@@ -306,6 +306,6 @@ public class HtmlJsDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.HTML for Javaで空のHTMLドキュメントを作成](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Aspose.HTML for Javaで文字列からHTMLドキュメントを作成](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Aspose.HTML for JavaでHTMLドキュメントを保存](/html/english/java/saving-html-documents/save-html-document/)
+- [Aspose.HTML for Javaで空のHTMLドキュメントを作成](/html/ja/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Aspose.HTML for Javaで文字列からHTMLドキュメントを作成](/html/ja/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Aspose.HTML for JavaでHTMLドキュメントを保存](/html/ja/java/saving-html-documents/save-html-document/)

@@ -216,6 +216,6 @@ Heb je vragen of wil je delen hoe je dit voorbeeld hebt uitgebreid? Laat een rea
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML naar PDF converteren met Aspose.HTML – Volledige manipulatiegids](/html/english/)
-- [PDF maken van HTML – C# Stapsgewijze gids](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML naar PDF converteren met Aspose.HTML – Volledige manipulatiegids](/html/nl/)
+- [PDF maken van HTML – C# Stapsgewijze gids](/html/nl/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/nl/java/conversion-html-to-other-formats/convert-html-to-pdf/)

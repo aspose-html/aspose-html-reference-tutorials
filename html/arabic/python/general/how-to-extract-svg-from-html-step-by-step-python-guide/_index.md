@@ -261,6 +261,6 @@ for start in range(0, len(svg_nodes), batch_size):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ مستند SVG في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg إلى png java – تحويل SVG إلى صورة باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [تحويل SVG إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [حفظ مستند SVG في Aspose.HTML للـ Java](/html/ar/java/saving-html-documents/save-svg-document/)
+- [svg إلى png java – تحويل SVG إلى صورة باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [تحويل SVG إلى PDF في .NET باستخدام Aspose.HTML](/html/ar/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

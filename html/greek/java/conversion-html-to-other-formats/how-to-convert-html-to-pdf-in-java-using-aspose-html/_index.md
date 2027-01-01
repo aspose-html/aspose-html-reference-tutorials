@@ -214,6 +214,6 @@ Converter.convert(sourceUrl, pdfOptions, destinationPath);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Convert HTML to PDF Java – Διαμόρφωση Περιβάλλοντος στο Aspose.HTML](/html/english/java/configuring-environment/)
-- [Convert HTML to PDF in Java – Πλήρης Οδηγός με Ενσωμάτωση Γραμματοσειρών](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [How to Convert HTML to PDF Java - Ορισμός Περιθωρίων Σελίδας με Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Convert HTML to PDF Java – Διαμόρφωση Περιβάλλοντος στο Aspose.HTML](/html/el/java/configuring-environment/)
+- [Convert HTML to PDF in Java – Πλήρης Οδηγός με Ενσωμάτωση Γραμματοσειρών](/html/el/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [How to Convert HTML to PDF Java - Ορισμός Περιθωρίων Σελίδας με Aspose.HTML](/html/el/java/advanced-usage/css-extensions-adding-title-page-number/)

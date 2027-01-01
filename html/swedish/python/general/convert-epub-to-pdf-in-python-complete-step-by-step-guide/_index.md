@@ -259,6 +259,6 @@ Om du stöter på problem, lämna en kommentar nedan—lycklig kodning!
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Anpassad PDF‑sidstorlek – Specificera PDF‑sparaalternativ för EPUB till PDF](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [Hur man bäddar in teckensnitt vid konvertering av EPUB till PDF i Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [Konvertera EPUB till PDF och bilder med Aspose.HTML för Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Anpassad PDF‑sidstorlek – Specificera PDF‑sparaalternativ för EPUB till PDF](/html/sv/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [Hur man bäddar in teckensnitt vid konvertering av EPUB till PDF i Java](/html/sv/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Konvertera EPUB till PDF och bilder med Aspose.HTML för Java](/html/sv/java/conversion-epub-to-image-and-pdf/)

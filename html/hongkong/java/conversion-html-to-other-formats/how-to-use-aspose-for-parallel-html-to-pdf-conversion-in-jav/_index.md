@@ -240,6 +240,6 @@ java -cp ".:path/to/aspose-html.jar" ParallelConversion
 
 ## 相關教學
 
-- [如何使用 Aspose.HTML 為 HTML‑to‑PDF Java 設定字型](/html/english/java/configuring-environment/configure-fonts/)
-- [如何設定逾時 – 在 Aspose.HTML for Java 中管理網路逾時](/html/english/java/message-handling-networking/network-timeout/)
-- [如何使用 Aspose.HTML for Java 將 HTML 轉為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML 為 HTML‑to‑PDF Java 設定字型](/html/zh-hant/java/configuring-environment/configure-fonts/)
+- [如何設定逾時 – 在 Aspose.HTML for Java 中管理網路逾時](/html/zh-hant/java/message-handling-networking/network-timeout/)
+- [如何使用 Aspose.HTML for Java 將 HTML 轉為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)

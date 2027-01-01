@@ -164,6 +164,6 @@ Als je deze gids nuttig vond, deel hem gerust, geef de repo een ster, of laat ee
 
 ## Wat moet je hierna leren?
 
-- [HTML maken vanuit string in C# – Gids voor aangepaste resource‑handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [HTML opslaan in C# – Complete gids met een aangepaste resource‑handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Stream‑provider maken in .NET met Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
+- [HTML maken vanuit string in C# – Gids voor aangepaste resource‑handler](/html/nl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [HTML opslaan in C# – Complete gids met een aangepaste resource‑handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Stream‑provider maken in .NET met Aspose.HTML](/html/nl/net/advanced-features/create-stream-provider/)

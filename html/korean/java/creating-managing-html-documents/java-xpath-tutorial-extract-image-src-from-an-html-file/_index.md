@@ -197,6 +197,6 @@ Happy coding!
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함합니다. 이를 통해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있습니다.
 
-- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [How to Use XPath in Java – Read HTML and Extract Text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [Load HTML Document Java – Complete Guide with XPath & CSS](/html/ko/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Iterate NodeList Java – Read HTML & Get Image src](/html/ko/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [How to Use XPath in Java – Read HTML and Extract Text](/html/ko/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

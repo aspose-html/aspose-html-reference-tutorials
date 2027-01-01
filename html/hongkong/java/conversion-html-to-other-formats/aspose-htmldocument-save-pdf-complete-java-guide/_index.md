@@ -237,6 +237,6 @@ document.save("C:/output/custom.pdf", pdfOptions);
 
 ## 往後步驟與相關主題
 
-- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [在 Aspose.HTML for Java 中儲存 HTML 文件](/html/english/java/saving-html-documents/save-html-document/)
-- [如何使用 Aspose.HTML 為 HTML‑to‑PDF（Java）設定字型](/html/english/java/configuring-environment/configure-fonts/)
+- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF（Java）](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [在 Aspose.HTML for Java 中儲存 HTML 文件](/html/zh-hant/java/saving-html-documents/save-html-document/)
+- [如何使用 Aspose.HTML 為 HTML‑to‑PDF（Java）設定字型](/html/zh-hant/java/configuring-environment/configure-fonts/)

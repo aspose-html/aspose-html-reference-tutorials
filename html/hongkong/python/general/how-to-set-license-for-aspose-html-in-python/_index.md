@@ -211,6 +211,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [如何使用 Aspose 將 HTML 轉為 PNG – 步驟說明指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [如何使用 Aspose.Html 儲存 HTML – 完整 C# 教學](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/zh-hant/net/licensing-and-initialization/apply-metered-license/)
+- [如何使用 Aspose 將 HTML 轉為 PNG – 步驟說明指南](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何使用 Aspose.Html 儲存 HTML – 完整 C# 教學](/html/zh-hant/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)

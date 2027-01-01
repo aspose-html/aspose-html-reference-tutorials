@@ -186,6 +186,6 @@ class RenderHtmlToPng
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करती हैं।
 
-- [Aspose का उपयोग करके HTML को PNG में रेंडर करने की स्टेप‑बाय‑स्टेप गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose के साथ HTML को PNG में रेंडर करने की पूरी गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [.NET में Aspose.HTML के साथ HTML को PNG में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
+- [Aspose का उपयोग करके HTML को PNG में रेंडर करने की स्टेप‑बाय‑स्टेप गाइड](/html/hi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose के साथ HTML को PNG में रेंडर करने की पूरी गाइड](/html/hi/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [.NET में Aspose.HTML के साथ HTML को PNG में बदलें](/html/hi/net/html-extensions-and-conversions/convert-html-to-png/)

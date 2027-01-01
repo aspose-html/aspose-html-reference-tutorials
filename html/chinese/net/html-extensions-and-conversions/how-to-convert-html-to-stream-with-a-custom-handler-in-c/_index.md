@@ -272,6 +272,6 @@ Response.ContentType = "text/html";
 
 以下教程涵盖与本指南技术密切相关的主题，每篇资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [Aspose HTML 中的自定义资源处理程序 – 保存到流指南](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Aspose HTML 保存选项：在 C# 中将 HTML 保存到流](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
-- [如何在 C# 中使用自定义资源处理程序保存 HTML](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
+- [Aspose HTML 中的自定义资源处理程序 – 保存到流指南](/html/zh/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Aspose HTML 保存选项：在 C# 中将 HTML 保存到流](/html/zh/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
+- [如何在 C# 中使用自定义资源处理程序保存 HTML](/html/zh/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)

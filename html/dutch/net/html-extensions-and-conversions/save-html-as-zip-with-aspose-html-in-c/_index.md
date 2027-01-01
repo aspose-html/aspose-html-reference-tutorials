@@ -266,6 +266,6 @@ Voel je vrij om te experimenteren met grotere HTML‑payloads, verschillende res
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Aangepaste resource‑handler in C# – HTML naar ZIP tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [Hoe HTML zippen in C# – HTML opslaan naar Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML opslaan als ZIP – Complete C# tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Aangepaste resource‑handler in C# – HTML naar ZIP tutorial](/html/nl/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [Hoe HTML zippen in C# – HTML opslaan naar Zip](/html/nl/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML opslaan als ZIP – Complete C# tutorial](/html/nl/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)

@@ -309,6 +309,6 @@ python convert_html_to_markdown.py
 
 ### 다음에 배울 내용
 
-- [Aspose.HTML을 사용한 .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Markdown to HTML Java - Aspose.HTML으로 변환](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
+- [Aspose.HTML을 사용한 .NET에서 HTML을 Markdown으로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Markdown to HTML Java - Aspose.HTML으로 변환](/html/ko/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/ko/java/saving-html-documents/convert-html-to-markdown/)

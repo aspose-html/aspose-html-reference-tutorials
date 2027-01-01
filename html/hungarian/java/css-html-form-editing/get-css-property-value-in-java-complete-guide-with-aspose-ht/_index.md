@@ -279,6 +279,6 @@ Próbáld ki, módosítsd a CSS-t, és nézd meg, hogyan változnak a számok. H
 
 ## Mit tanulj meg legközelebb?
 
-- [Hogyan adjunk hozzá CSS – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Hogyan szerkesszünk CSS – Haladó külső CSS szerkesztés az Aspose.HTML for Java-val](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [HTML dokumentum létrehozása Java-val belső CSS-sel az Aspose.HTML használatával](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Hogyan adjunk hozzá CSS – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/add-inline-css-html-documents/)
+- [Hogyan szerkesszünk CSS – Haladó külső CSS szerkesztés az Aspose.HTML for Java-val](/html/hu/java/editing-html-documents/advanced-external-css-editing/)
+- [HTML dokumentum létrehozása Java-val belső CSS-sel az Aspose.HTML használatával](/html/hu/java/editing-html-documents/implement-internal-css-html-documents/)

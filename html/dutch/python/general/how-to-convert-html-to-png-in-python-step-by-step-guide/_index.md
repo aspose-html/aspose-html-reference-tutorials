@@ -292,6 +292,6 @@ Veel plezier met coderen, en geniet van de pixel‑perfecte screenshots!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML naar PNG converteren – Complete Python‑gids](/html/english/python/general/convert-html-to-png-complete-python-guide/)
-- [HTML naar PNG converteren in Python – Complete Streaming Save‑gids](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
-- [SVG naar PNG converteren in Python met Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [HTML naar PNG converteren – Complete Python‑gids](/html/nl/python/general/convert-html-to-png-complete-python-guide/)
+- [HTML naar PNG converteren in Python – Complete Streaming Save‑gids](/html/nl/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
+- [SVG naar PNG converteren in Python met Aspose.HTML](/html/nl/python/general/convert-svg-to-png-in-python-using-aspose-html/)

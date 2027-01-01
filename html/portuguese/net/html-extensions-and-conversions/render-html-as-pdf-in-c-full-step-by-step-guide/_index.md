@@ -281,6 +281,6 @@ Tem dúvidas ou encontrou algum problema? Deixe um comentário abaixo e vamos so
 
 ## Tutoriais Relacionados
 
-- [Converter HTML para PDF em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Criar Documento HTML com Texto Estilizado e Exportar para PDF – Guia Completo](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Converter HTML para PDF com Aspose.HTML – Guia Completo de Manipulação](/html/english/)
+- [Converter HTML para PDF em .NET com Aspose.HTML](/html/pt/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Criar Documento HTML com Texto Estilizado e Exportar para PDF – Guia Completo](/html/pt/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Converter HTML para PDF com Aspose.HTML – Guia Completo de Manipulação](/html/pt/)

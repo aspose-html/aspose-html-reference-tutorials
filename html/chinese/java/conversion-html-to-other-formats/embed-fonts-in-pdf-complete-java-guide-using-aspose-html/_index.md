@@ -214,6 +214,6 @@ byte[] pdfBytes = outputStream.toByteArray();
 
 ## 相关教程
 
-- [如何使用 Aspose.HTML 为 HTML‑to‑PDF Java 配置字体](/html/english/java/configuring-environment/configure-fonts/)
-- [如何使用 Aspose.HTML 将 HTML 转换为 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何在将 EPUB 转换为 PDF（Java）时嵌入字体](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [如何使用 Aspose.HTML 为 HTML‑to‑PDF Java 配置字体](/html/zh/java/configuring-environment/configure-fonts/)
+- [如何使用 Aspose.HTML 将 HTML 转换为 PDF（Java）](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何在将 EPUB 转换为 PDF（Java）时嵌入字体](/html/zh/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

@@ -222,6 +222,6 @@ Kapsam dışı bir senaryonuz mu var? Yorum bırakın, birlikte çözelim. İyi 
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML for Java Kullanarak HTML'yi PDF'ye Dönüştürme – Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Tam Manipülasyon Rehberi](/html/english/)
+- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML for Java Kullanarak HTML'yi PDF'ye Dönüştürme – Java](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Tam Manipülasyon Rehberi](/html/tr/)

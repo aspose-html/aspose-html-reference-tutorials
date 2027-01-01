@@ -190,6 +190,6 @@ Happy coding, and may your PDFs stay watermark‑free!
 
 ## Related Tutorials
 
-- [Zastosuj licencję metrową w .NET z Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Jak ustawić limit czasu w Aspose.HTML dla usługi Java Runtime](/html/english/java/configuring-environment/configure-runtime-service/)
+- [Zastosuj licencję metrową w .NET z Aspose.HTML](/html/pl/net/licensing-and-initialization/apply-metered-license/)
+- [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/pl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Jak ustawić limit czasu w Aspose.HTML dla usługi Java Runtime](/html/pl/java/configuring-environment/configure-runtime-service/)

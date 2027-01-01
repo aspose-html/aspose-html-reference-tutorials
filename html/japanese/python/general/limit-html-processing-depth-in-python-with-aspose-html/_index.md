@@ -183,6 +183,6 @@ Happy coding, and keep your HTML pipelines lean!
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.HTML を使用した .NET のメモリストリームプロバイダー](/html/english/net/advanced-features/memory-stream-provider/)
-- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose.HTML で HTML を PDF に変換する – 完全ステップバイステップガイド](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Aspose.HTML を使用した .NET のメモリストリームプロバイダー](/html/ja/net/advanced-features/memory-stream-provider/)
+- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.HTML で HTML を PDF に変換する – 完全ステップバイステップガイド](/html/ja/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)

@@ -235,6 +235,6 @@ Voel je vrij om te experimenteren met de opties, ze te combineren met nabewerkin
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Aspose te gebruiken – HTML naar Markdown converteren en links extraheren](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
-- [Hoe links exporteren: HTML naar Markdown converteren met Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
-- [HTML naar Markdown converteren met Aspose – Complete Python‑gids](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
+- [Hoe Aspose te gebruiken – HTML naar Markdown converteren en links extraheren](/html/nl/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
+- [Hoe links exporteren: HTML naar Markdown converteren met Aspose.Words](/html/nl/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
+- [HTML naar Markdown converteren met Aspose – Complete Python‑gids](/html/nl/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)

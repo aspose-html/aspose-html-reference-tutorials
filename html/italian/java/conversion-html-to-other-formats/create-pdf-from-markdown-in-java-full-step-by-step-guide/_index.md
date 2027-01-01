@@ -229,6 +229,6 @@ I test automatizzati sono un ottimo modo per garantire che la tua routine **conv
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Markdown a HTML Java - Converti con Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Come Convertire HTML in PDF Java – Usando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Come Usare Aspose.HTML per Configurare i Font per HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [Markdown a HTML Java - Converti con Aspose.HTML](/html/it/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Come Convertire HTML in PDF Java – Usando Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Come Usare Aspose.HTML per Configurare i Font per HTML‑to‑PDF Java](/html/it/java/configuring-environment/configure-fonts/)

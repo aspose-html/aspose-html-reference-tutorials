@@ -213,6 +213,6 @@ Hãy thoải mái thử nghiệm: thay `MyResourceHandler` bằng một bộ né
 
 ## Các tutorial liên quan
 
-- [Cách nén HTML trong C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [Lưu HTML dưới dạng ZIP – Tutorial C# đầy đủ](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Lưu HTML thành ZIP trong C# – Ví dụ In‑Memory đầy đủ](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [Cách nén HTML trong C# – Save HTML to Zip](/html/vi/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Lưu HTML dưới dạng ZIP – Tutorial C# đầy đủ](/html/vi/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Lưu HTML thành ZIP trong C# – Ví dụ In‑Memory đầy đủ](/html/vi/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

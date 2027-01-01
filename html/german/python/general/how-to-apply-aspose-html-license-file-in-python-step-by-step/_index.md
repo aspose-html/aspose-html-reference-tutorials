@@ -220,6 +220,6 @@ Ab hier können Sie weiterführende Aspose.HTML‑Funktionen wie DOM‑Manipulat
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Metered‑Lizenz in .NET mit Aspose.HTML anwenden](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [Metered‑Lizenz in .NET mit Aspose.HTML anwenden](/html/de/net/licensing-and-initialization/apply-metered-license/)
 - [Metered‑Lizenz in .NET mit Aspose.HTML anwenden (Koreanisch)](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Metered‑Lizenz i .NET med Aspose.HTML (Schwedisch)](/html/swedish/net/licensing-and-initialization/apply-metered-license/)

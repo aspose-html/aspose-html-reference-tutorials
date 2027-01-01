@@ -198,6 +198,6 @@ public class XPathQuery {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [تحميل مستند HTML Java – دليل كامل مع XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-- [تكرار NodeList Java – قراءة HTML والحصول على src الصورة](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [كيفية استخدام XPath في Java – قراءة HTML واستخراج النص](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [تحميل مستند HTML Java – دليل كامل مع XPath & CSS](/html/ar/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [تكرار NodeList Java – قراءة HTML والحصول على src الصورة](/html/ar/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [كيفية استخدام XPath في Java – قراءة HTML واستخراج النص](/html/ar/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)

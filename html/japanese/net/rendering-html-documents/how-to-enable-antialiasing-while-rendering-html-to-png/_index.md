@@ -229,6 +229,6 @@ ConvertHtmlToPng("sample.html", "output.png");
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose を使用した HTML の PNG へのレンダリング – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [HTML を PNG にレンダリングする方法 – 完全ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-- [HTML を PNG に変換する際の DPI 設定方法 – 完全ガイド](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
+- [Aspose を使用した HTML の PNG へのレンダリング – 完全ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [HTML を PNG にレンダリングする方法 – 完全ステップバイステップガイド](/html/ja/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [HTML を PNG に変換する際の DPI 設定方法 – 完全ガイド](/html/ja/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)

@@ -259,6 +259,6 @@ A: हाँ। लाइब्रेरी शुद्ध Python है और
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [कस्टम PDF पेज साइज - EPUB से PDF के लिए PDF सेव ऑप्शन्स निर्दिष्ट करना](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [Java में EPUB को PDF में बदलते समय फ़ॉन्ट्स एम्बेड करने का तरीका](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [Aspose.HTML for Java के साथ EPUB को PDF और इमेजेज़ में बदलें](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [कस्टम PDF पेज साइज - EPUB से PDF के लिए PDF सेव ऑप्शन्स निर्दिष्ट करना](/html/hi/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [Java में EPUB को PDF में बदलते समय फ़ॉन्ट्स एम्बेड करने का तरीका](/html/hi/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Aspose.HTML for Java के साथ EPUB को PDF और इमेजेज़ में बदलें](/html/hi/java/conversion-epub-to-image-and-pdf/)

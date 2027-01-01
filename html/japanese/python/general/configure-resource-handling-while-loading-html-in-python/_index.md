@@ -173,6 +173,6 @@ print("HTML processing complete. Output saved to output.html")
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.HTML for Python でリソースオプションを使用する方法](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
-- [リソース制限付き HTML ドキュメントの保存方法 – 完全 Python ガイド](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
-- [Aspose.HTML Python で max_handling_depth を設定する方法 – 完全ガイド](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Aspose.HTML for Python でリソースオプションを使用する方法](/html/ja/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
+- [リソース制限付き HTML ドキュメントの保存方法 – 完全 Python ガイド](/html/ja/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
+- [Aspose.HTML Python で max_handling_depth を設定する方法 – 完全ガイド](/html/ja/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)

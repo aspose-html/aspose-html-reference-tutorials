@@ -207,6 +207,6 @@ public class JsExecutionExample {
 
 ## 接下來該學什麼？
 
-- [如何在 Java 中執行 JavaScript – 完整指南](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [從檔案載入 HTML 文件（Aspose.HTML for Java）](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [編輯 HTML 文件樹（Aspose.HTML for Java）](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [如何在 Java 中執行 JavaScript – 完整指南](/html/zh-hant/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [從檔案載入 HTML 文件（Aspose.HTML for Java）](/html/zh-hant/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [編輯 HTML 文件樹（Aspose.HTML for Java）](/html/zh-hant/java/editing-html-documents/edit-html-document-tree/)

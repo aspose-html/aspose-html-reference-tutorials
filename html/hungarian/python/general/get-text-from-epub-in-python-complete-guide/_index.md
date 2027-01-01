@@ -253,6 +253,6 @@ Boldog kódolást, és nyugodtan hagyj kommentet, ha elakadsz!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API‑k további funkcióit, és alternatív megvalósítási megközelítéseket próbálj ki a saját projektjeidben.
 
-- [Hogyan konvertáljunk EPUB‑ot PDF‑be Java‑val – Aspose.HTML használatával](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [EPUB konvertálása képekké Aspose HTML for Java segítségével](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [EPUB konvertálása PDF‑be és képekké Aspose.HTML for Java‑val](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Hogyan konvertáljunk EPUB‑ot PDF‑be Java‑val – Aspose.HTML használatával](/html/hu/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [EPUB konvertálása képekké Aspose HTML for Java segítségével](/html/hu/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [EPUB konvertálása PDF‑be és képekké Aspose.HTML for Java‑val](/html/hu/java/conversion-epub-to-image-and-pdf/)

@@ -263,6 +263,6 @@ Buona programmazione, e che i tuoi PDF siano sempre esattamente come li desideri
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti HTML in PDF con Aspose.HTML – Guida Completa di Manipolazione](/html/english/)
-- [Converti HTML in PDF in .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Crea PDF da HTML – Guida Passo‑Passo C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Converti HTML in PDF con Aspose.HTML – Guida Completa di Manipolazione](/html/it/)
+- [Converti HTML in PDF in .NET con Aspose.HTML](/html/it/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Crea PDF da HTML – Guida Passo‑Passo C#](/html/it/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)

@@ -266,6 +266,6 @@ Dans ce tutoriel nous avons vu **comment charger du HTML** avec **Aspose.HTML fo
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment analyser du HTML Java – Charger, interroger & compter les éléments](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Comment modifier l’arbre d’un document HTML avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Gérer les événements de chargement de document avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Comment analyser du HTML Java – Charger, interroger & compter les éléments](/html/fr/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Comment modifier l’arbre d’un document HTML avec Aspose.HTML pour Java](/html/fr/java/editing-html-documents/edit-html-document-tree/)
+- [Gérer les événements de chargement de document avec Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/handle-document-load-events/)

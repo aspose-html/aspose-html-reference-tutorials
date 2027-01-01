@@ -236,6 +236,6 @@ Happy coding, and may your PDFs always render exactly as you imagined!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [HTML konvertálása PDF‑re Aspose.HTML‑del – Teljes manipulációs útmutató](/html/english/)
-- [HTML konvertálása PDF‑re Java‑ban – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML konvertálása PDF‑re .NET‑ben Aspose.HTML‑del](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML konvertálása PDF‑re Aspose.HTML‑del – Teljes manipulációs útmutató](/html/hu/)
+- [HTML konvertálása PDF‑re Java‑ban – Aspose.HTML for Java használata](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML konvertálása PDF‑re .NET‑ben Aspose.HTML‑del](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)

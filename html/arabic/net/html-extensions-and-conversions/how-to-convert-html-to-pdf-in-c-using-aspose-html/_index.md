@@ -237,6 +237,6 @@ Conversion complete: C:\Projects\YourApp\YOUR_DIRECTORY\sample.pdf
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [تحويل HTML إلى PDF مع Aspose.HTML – دليل التلاعب الكامل](/html/english/)
-- [convert html to pdf – دروس شاملة حول Aspose.HTML](/html/english/java/)
+- [تحويل HTML إلى PDF في .NET باستخدام Aspose.HTML](/html/ar/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [تحويل HTML إلى PDF مع Aspose.HTML – دليل التلاعب الكامل](/html/ar/)
+- [convert html to pdf – دروس شاملة حول Aspose.HTML](/html/ar/java/)

@@ -224,6 +224,6 @@ print(f"Processed HTML saved to {output_path}")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Προσαρμοσμένος Διαχειριστής Πόρων στο Aspose HTML – Οδηγός Αποθήκευσης σε Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Πώς να Συμπιέσετε HTML σε C# – Φόρτωση HTML & Χρήση Προσαρμοσμένου Διαχειριστή](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
-- [Φόρτωση HTML Χρησιμοποιώντας URL σε .NET με Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
+- [Προσαρμοσμένος Διαχειριστής Πόρων στο Aspose HTML – Οδηγός Αποθήκευσης σε Stream](/html/el/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Πώς να Συμπιέσετε HTML σε C# – Φόρτωση HTML & Χρήση Προσαρμοσμένου Διαχειριστή](/html/el/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
+- [Φόρτωση HTML Χρησιμοποιώντας URL σε .NET με Aspose.HTML](/html/el/net/html-document-manipulation/load-html-using-url/)

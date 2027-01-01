@@ -263,6 +263,6 @@ Converter.convert_async(input_html_path, output_docx_path).wait()
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步使用 API 功能或探索其他实现方式，每篇均提供完整可运行的代码示例和逐步解释。
 
-- [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Convert HTML to PNG in .NET with Aspose.HTML](/html/zh/net/html-extensions-and-conversions/convert-html-to-png/)
+- [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/zh/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

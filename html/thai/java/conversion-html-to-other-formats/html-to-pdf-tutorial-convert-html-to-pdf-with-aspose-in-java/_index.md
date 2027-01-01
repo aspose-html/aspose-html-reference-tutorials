@@ -207,6 +207,6 @@ my-pdf-project/
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนพร้อมตั้งค่าขนาดหน้า](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่า Fonts สำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนพร้อมตั้งค่าขนาดหน้า](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [วิธีใช้ Aspose.HTML เพื่อกำหนดค่า Fonts สำหรับ HTML‑to‑PDF Java](/html/th/java/configuring-environment/configure-fonts/)

@@ -177,6 +177,6 @@ public class SandboxDemo {
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Рендеринг с высоким DPI в Java – захват скриншотов веб‑страниц с пользовательским агентом](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
-- [Как загрузить HTML, установить DPI устройства и прочитать цвет фона](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Создание HTML‑файла в Java и настройка сетевого сервиса (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Рендеринг с высоким DPI в Java – захват скриншотов веб‑страниц с пользовательским агентом](/html/ru/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
+- [Как загрузить HTML, установить DPI устройства и прочитать цвет фона](/html/ru/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Создание HTML‑файла в Java и настройка сетевого сервиса (Aspose.HTML)](/html/ru/java/configuring-environment/setup-network-service/)

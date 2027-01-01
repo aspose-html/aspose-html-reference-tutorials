@@ -290,6 +290,6 @@ Van még kérdésed? Írj kommentet, kísérletezz a `max_handling_depth` érté
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépés‑ről‑lépésre magyarázatot tartalmaz, hogy további API‑funkciókat saját projektjeidben is felfedezhess és alternatív megvalósítási megközelítéseket próbálhass ki.
 
-- [HTML konvertálása Markdown-re Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [Markdown konvertálása HTML-re Java‑ban – Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [HTML konvertálása Markdown-re .NET‑ben Aspose.HTML‑al](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [HTML konvertálása Markdown-re Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/convert-html-to-markdown/)
+- [Markdown konvertálása HTML-re Java‑ban – Aspose.HTML](/html/hu/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [HTML konvertálása Markdown-re .NET‑ben Aspose.HTML‑al](/html/hu/net/html-extensions-and-conversions/convert-html-to-markdown/)

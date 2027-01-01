@@ -225,6 +225,6 @@ if __name__ == "__main__":
 
 ## Связанные руководства
 
-- [Как сохранить HTML в C# — Полное руководство с пользовательским обработчиком ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Как отрендерить HTML в PNG — Полное руководство для C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Как упаковать HTML в ZIP в C# — Сохранить HTML в ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Как сохранить HTML в C# — Полное руководство с пользовательским обработчиком ресурсов](/html/ru/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Как отрендерить HTML в PNG — Полное руководство для C#](/html/ru/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Как упаковать HTML в ZIP в C# — Сохранить HTML в ZIP](/html/ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

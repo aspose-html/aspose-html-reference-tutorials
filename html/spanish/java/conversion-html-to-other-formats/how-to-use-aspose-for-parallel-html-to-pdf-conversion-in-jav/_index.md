@@ -244,6 +244,6 @@ Hemos cubierto **cómo usar Aspose** para **convertir html a pdf** en una aplica
 
 ## Tutoriales relacionados
 
-- [Cómo usar Aspose.HTML para configurar fuentes para HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [Cómo establecer tiempo de espera – Gestionar el tiempo de espera de red en Aspose.HTML para Java](/html/english/java/message-handling-networking/network-timeout/)
-- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Cómo usar Aspose.HTML para configurar fuentes para HTML‑to‑PDF Java](/html/es/java/configuring-environment/configure-fonts/)
+- [Cómo establecer tiempo de espera – Gestionar el tiempo de espera de red en Aspose.HTML para Java](/html/es/java/message-handling-networking/network-timeout/)
+- [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-html-to-pdf/)

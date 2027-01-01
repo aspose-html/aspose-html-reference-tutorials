@@ -240,6 +240,6 @@ Masz pomysł, którym chciałbyś się podzielić? Może potrzebujesz generować
 
 ## Powiązane samouczki
 
-- [Zapisz dokument HTML do pliku w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Zapisz dokument HTML w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Zapisz dokument HTML do pliku w Aspose.HTML dla Java](/html/pl/java/saving-html-documents/save-html-to-file/)
+- [Zapisz dokument HTML w Aspose.HTML dla Java](/html/pl/java/saving-html-documents/save-html-document/)
+- [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Java](/html/pl/java/editing-html-documents/edit-html-document-tree/)

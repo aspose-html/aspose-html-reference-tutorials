@@ -203,6 +203,6 @@ java -cp "out:libs/*" JsEngineDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εκτελέσετε JavaScript σε Java – Πλήρης Οδηγός](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Πώς να Προσθέσετε CSS – Inline CSS σε HTML Έγγραφα στο Aspose.HTML για Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Πώς να Προσθέσετε Handler με Aspose.HTML για Java](/html/english/java/message-handling-networking/custom-message-handler/)
+- [Πώς να Εκτελέσετε JavaScript σε Java – Πλήρης Οδηγός](/html/el/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Πώς να Προσθέσετε CSS – Inline CSS σε HTML Έγγραφα στο Aspose.HTML για Java](/html/el/java/editing-html-documents/add-inline-css-html-documents/)
+- [Πώς να Προσθέσετε Handler με Aspose.HTML για Java](/html/el/java/message-handling-networking/custom-message-handler/)

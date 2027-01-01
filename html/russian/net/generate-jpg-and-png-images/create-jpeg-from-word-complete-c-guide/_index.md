@@ -268,6 +268,6 @@ var document = new Document("protected.docx", loadOptions);
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [convert docx to png – создание zip‑архива c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-- [Как включить сглаживание при конвертации DOCX в PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
-- [Конвертация HTML в JPEG в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
+- [convert docx to png – создание zip‑архива c# tutorial](/html/ru/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Как включить сглаживание при конвертации DOCX в PNG/JPG](/html/ru/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
+- [Конвертация HTML в JPEG в .NET с Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-jpeg/)

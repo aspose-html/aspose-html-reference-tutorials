@@ -300,6 +300,6 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [जावा में XPath कैसे उपयोग करें – HTML पढ़ें और टेक्स्ट निकालें](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-- [जावा में HTML कैसे पार्स करें – HTML लेखों से टेक्स्ट निकालें](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [जावा के साथ HTML से टेक्स्ट निकालें – पूर्ण चरण‑दर‑चरण गाइड](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
+- [जावा में XPath कैसे उपयोग करें – HTML पढ़ें और टेक्स्ट निकालें](/html/hi/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
+- [जावा में HTML कैसे पार्स करें – HTML लेखों से टेक्स्ट निकालें](/html/hi/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [जावा के साथ HTML से टेक्स्ट निकालें – पूर्ण चरण‑दर‑चरण गाइड](/html/hi/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)

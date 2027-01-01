@@ -255,6 +255,6 @@ Result after JS: Hello from JavaScript!
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να κάνετε Query HTML σε Java – Πλήρης Οδηγός](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Πώς να επεξεργαστείτε το δέντρο εγγράφου HTML στο Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Πώς να επεξεργαστείτε HTML χρησιμοποιώντας το Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [Πώς να κάνετε Query HTML σε Java – Πλήρης Οδηγός](/html/el/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Πώς να επεξεργαστείτε το δέντρο εγγράφου HTML στο Aspose.HTML for Java](/html/el/java/editing-html-documents/edit-html-document-tree/)
+- [Πώς να επεξεργαστείτε HTML χρησιμοποιώντας το Aspose.HTML for Java](/html/el/java/editing-html-documents/advanced-html-document-tree-editing/)

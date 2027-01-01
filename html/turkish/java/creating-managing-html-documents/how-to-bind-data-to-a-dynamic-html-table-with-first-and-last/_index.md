@@ -311,6 +311,6 @@ Artık **verileri bağlamayı** bir **dinamik HTML tabloya**, her kayıt için s
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [CSS Nasıl Eklenir – Aspose.HTML for Java'da HTML Belgelerine Satır İçi CSS Ekleme](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Aspose.HTML for Java'da HTML Belge Ağacını Düzenleme](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose HTML'de JavaScript Nasıl Etkinleştirilir – HTML Yükle & Metin Al](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [CSS Nasıl Eklenir – Aspose.HTML for Java'da HTML Belgelerine Satır İçi CSS Ekleme](/html/tr/java/editing-html-documents/add-inline-css-html-documents/)
+- [Aspose.HTML for Java'da HTML Belge Ağacını Düzenleme](/html/tr/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose HTML'de JavaScript Nasıl Etkinleştirilir – HTML Yükle & Metin Al](/html/tr/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

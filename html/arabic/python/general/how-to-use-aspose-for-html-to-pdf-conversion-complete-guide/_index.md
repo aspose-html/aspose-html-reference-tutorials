@@ -271,6 +271,6 @@ options.pdf_security.user_password = "user456"
 
 ## دروس ذات صلة
 
-- [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML لـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-- [تحويل HTML إلى PDF – تنفيذ طلب ويب في Aspose.HTML لـ Java](/html/english/java/message-handling-networking/web-request-execution/)
+- [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML لـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF Java](/html/ar/java/configuring-environment/configure-fonts/)
+- [تحويل HTML إلى PDF – تنفيذ طلب ويب في Aspose.HTML لـ Java](/html/ar/java/message-handling-networking/web-request-execution/)

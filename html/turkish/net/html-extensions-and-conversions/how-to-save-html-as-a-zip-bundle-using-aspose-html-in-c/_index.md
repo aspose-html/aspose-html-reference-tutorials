@@ -223,6 +223,6 @@ Artık Aspose.HTML kullanarak **how to save html**, **convert html to zip** ve *
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C#'ta HTML'yi ZIP'e sıkma – HTML'yi ZIP'e kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML'yi ZIP olarak kaydet – Tam C# Öğreticisi](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [C#'ta HTML'yi ZIP'e kaydet – Tam Bellek İçi Örnek](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [C#'ta HTML'yi ZIP'e sıkma – HTML'yi ZIP'e kaydet](/html/tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML'yi ZIP olarak kaydet – Tam C# Öğreticisi](/html/tr/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [C#'ta HTML'yi ZIP'e kaydet – Tam Bellek İçi Örnek](/html/tr/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

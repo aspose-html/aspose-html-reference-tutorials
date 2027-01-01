@@ -190,5 +190,5 @@ Diese Erweiterungen bauen auf den hier gezeigten Konzepten auf und ermöglichen 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man HTML zu PNG mit Aspose rendert – Komplett‑Leitfaden](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Wie man HTML zu PNG rendert – Komplett‑Schritt‑für‑Schritt‑Leitfaden](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [Wie man HTML zu PNG mit Aspose rendert – Komplett‑Leitfaden](/html/de/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Wie man HTML zu PNG rendert – Komplett‑Schritt‑für‑Schritt‑Leitfaden](/html/de/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)

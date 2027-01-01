@@ -235,6 +235,6 @@ Dále prozkoumejte související témata, jako je **parsování dynamického obs
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/cs/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [Iterate NodeList Java – Read HTML & Get Image src](/html/cs/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-file/)

@@ -237,6 +237,6 @@ Image size: (800, 600) (pixels), mode: RGB
 
 以下教學與本指南緊密相關，能幫助你進一步掌握 API 功能並探索其他實作方式：
 
-- [在 Python 中將 SVG 轉換為 PNG – 高解析度匯出指南](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
-- [在 Python 中將 SVG 轉換為 PNG – 完整步驟指南](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
-- [在 Python 中使用 Aspose.HTML 將 SVG 轉換為 PNG](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
+- [在 Python 中將 SVG 轉換為 PNG – 高解析度匯出指南](/html/zh-hant/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
+- [在 Python 中將 SVG 轉換為 PNG – 完整步驟指南](/html/zh-hant/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
+- [在 Python 中使用 Aspose.HTML 將 SVG 轉換為 PNG](/html/zh-hant/python/general/convert-svg-to-png-in-python-using-aspose-html/)

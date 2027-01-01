@@ -257,6 +257,6 @@ Depth limit applied: 3
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java 用 Aspose.HTML のメッセージハンドリングとネットワーキング](/html/english/java/message-handling-networking/)
-- [Java 用 Aspose.HTML でハンドラを追加する方法](/html/english/java/message-handling-networking/custom-message-handler/)
-- [Java 用 Aspose.HTML のデータハンドリングとストリーム管理](/html/english/java/data-handling-stream-management/)
+- [Java 用 Aspose.HTML のメッセージハンドリングとネットワーキング](/html/ja/java/message-handling-networking/)
+- [Java 用 Aspose.HTML でハンドラを追加する方法](/html/ja/java/message-handling-networking/custom-message-handler/)
+- [Java 用 Aspose.HTML のデータハンドリングとストリーム管理](/html/ja/java/data-handling-stream-management/)

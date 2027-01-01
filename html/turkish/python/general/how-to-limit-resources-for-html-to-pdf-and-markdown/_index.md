@@ -172,6 +172,6 @@ Sonra, **özel CSS enjeksiyonu**, **PDF'lere filigran ekleme** veya **birden faz
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Yazı Tiplerini Yapılandırma](/html/english/java/configuring-environment/configure-fonts/)
-- [Aspose.HTML for Java ile HTML'yi MHTML'ye Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
+- [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/tr/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Yazı Tiplerini Yapılandırma](/html/tr/java/configuring-environment/configure-fonts/)
+- [Aspose.HTML for Java ile HTML'yi MHTML'ye Dönüştürme](/html/tr/java/conversion-html-to-other-formats/convert-html-to-mhtml/)

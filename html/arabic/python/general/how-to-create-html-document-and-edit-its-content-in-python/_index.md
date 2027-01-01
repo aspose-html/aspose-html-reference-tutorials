@@ -224,6 +224,6 @@ output_path = "/home/user/updated.html"  # Linux/macOS
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند HTML باستخدام Aspose.HTML – دليل خطوة بخطوة](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-- [كيفية تعديل شجرة مستند HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [حفظ مستند HTML في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/save-html-document/)
+- [إنشاء مستند HTML باستخدام Aspose.HTML – دليل خطوة بخطوة](/html/ar/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
+- [كيفية تعديل شجرة مستند HTML في Aspose.HTML للـ Java](/html/ar/java/editing-html-documents/edit-html-document-tree/)
+- [حفظ مستند HTML في Aspose.HTML للـ Java](/html/ar/java/saving-html-documents/save-html-document/)

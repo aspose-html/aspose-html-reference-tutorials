@@ -298,6 +298,6 @@ A partir daqui, você pode explorar outras propriedades de `HtmlSaveOptions` com
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como salvar HTML com Aspose.Html – Guia completo em C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Como usar Aspose para renderizar HTML em PNG em C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Como usar Aspose para renderizar HTML em PNG – Guia passo a passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Como salvar HTML com Aspose.Html – Guia completo em C#](/html/pt/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Como usar Aspose para renderizar HTML em PNG em C#](/html/pt/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Como usar Aspose para renderizar HTML em PNG – Guia passo a passo](/html/pt/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

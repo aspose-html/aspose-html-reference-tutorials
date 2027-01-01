@@ -295,6 +295,6 @@ Lycka till med kodningen, och må dina PDF‑filer alltid renderas perfekt!
 
 ## Relaterade handledningar
 
-- [Hur man konverterar HTML till PDF Java – med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Hur man konverterar HTML till JPEG med Aspose.HTML för Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Konvertera HTML till PDF med Aspose.HTML – Full guide för manipulation](/html/english/)
+- [Hur man konverterar HTML till PDF Java – med Aspose.HTML för Java](/html/sv/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hur man konverterar HTML till JPEG med Aspose.HTML för Java](/html/sv/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Konvertera HTML till PDF med Aspose.HTML – Full guide för manipulation](/html/sv/)

@@ -228,6 +228,6 @@ for html_file in glob.glob(os.path.join(html_folder, "*.html")):
 
 Следующие учебники охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Конвертация HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/english/)
-- [Как конвертировать HTML в PDF Java – Использование Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Конвертация HTML в PDF в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Конвертация HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/ru/)
+- [Как конвертировать HTML в PDF Java – Использование Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Конвертация HTML в PDF в .NET с Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-pdf/)

@@ -199,6 +199,6 @@ Mettendo tutto insieme, ecco un singolo file che puoi copiare‑incollare ed ese
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Carica documenti HTML da file in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Caricamento avanzato di file per documenti HTML in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-- [Salva documento HTML su file in Aspose.HTML per Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Carica documenti HTML da file in Aspose.HTML per Java](/html/it/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Caricamento avanzato di file per documenti HTML in Aspose.HTML per Java](/html/it/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Salva documento HTML su file in Aspose.HTML per Java](/html/it/java/saving-html-documents/save-html-to-file/)

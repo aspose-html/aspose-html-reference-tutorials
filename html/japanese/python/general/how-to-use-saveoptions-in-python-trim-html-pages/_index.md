@@ -203,6 +203,6 @@ PythonでHTMLページをトリムする全工程を網羅しました：**HTML�
 
 ## Related Tutorials
 
-- [C#でHTMLを保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTMLをPNGとしてレンダリングする方法 – 完全C#ガイド](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [C#でHTMLをZIPにする方法 – HTMLをZIPに保存](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [C#でHTMLを保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTMLをPNGとしてレンダリングする方法 – 完全C#ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [C#でHTMLをZIPにする方法 – HTMLをZIPに保存](/html/ja/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

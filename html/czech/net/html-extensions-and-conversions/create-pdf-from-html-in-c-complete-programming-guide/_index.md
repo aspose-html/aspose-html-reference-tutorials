@@ -235,6 +235,6 @@ Po spuštění ukázky otevřete `output.pdf` v libovolném PDF prohlížeči. M
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvoření PDF z HTML – C# krok za krokem průvodce](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-- [Převod HTML na PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Vytvoření HTML dokumentu se stylovaným textem a export do PDF – Kompletní průvodce](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Vytvoření PDF z HTML – C# krok za krokem průvodce](/html/cs/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
+- [Převod HTML na PDF v .NET s Aspose.HTML](/html/cs/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Vytvoření HTML dokumentu se stylovaným textem a export do PDF – Kompletní průvodce](/html/cs/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

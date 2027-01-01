@@ -272,6 +272,6 @@ if __name__ == "__main__":
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [วิธีแก้ไข HTML ด้วย Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-- [วิธี Query HTML ใน Java – คู่มือฉบับสมบูรณ์](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [วิธีแก้ไข HTML ด้วย Aspose.HTML สำหรับ Java](/html/th/java/editing-html-documents/advanced-html-document-tree-editing/)
+- [วิธี Query HTML ใน Java – คู่มือฉบับสมบูรณ์](/html/th/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/th/java/conversion-html-to-other-formats/convert-html-to-pdf/)

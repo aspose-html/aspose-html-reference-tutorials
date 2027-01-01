@@ -224,6 +224,6 @@ Mỗi phần mở rộng này dựa trên cùng các khái niệm cốt lõi mà
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Cách Chỉnh Sửa CSS - Chỉnh Sửa CSS Ngoại Tiên Tiến với Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-- [Cách Truy Vấn HTML trong Java – Hướng Dẫn Toàn Diện](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/vi/java/editing-html-documents/add-inline-css-html-documents/)
+- [Cách Chỉnh Sửa CSS - Chỉnh Sửa CSS Ngoại Tiên Tiến với Aspose.HTML cho Java](/html/vi/java/editing-html-documents/advanced-external-css-editing/)
+- [Cách Truy Vấn HTML trong Java – Hướng Dẫn Toàn Diện](/html/vi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)

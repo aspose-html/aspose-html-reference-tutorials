@@ -259,6 +259,6 @@ Jika Anda menemui kendala, tinggalkan komentar di bawah—selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ukuran Halaman PDF Kustom - Menentukan PDF Save Options untuk EPUB ke PDF](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [Cara Menyematkan Font Saat Mengonversi EPUB ke PDF dalam Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [Mengonversi EPUB ke PDF dan Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Ukuran Halaman PDF Kustom - Menentukan PDF Save Options untuk EPUB ke PDF](/html/id/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [Cara Menyematkan Font Saat Mengonversi EPUB ke PDF dalam Java](/html/id/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Mengonversi EPUB ke PDF dan Gambar dengan Aspose.HTML untuk Java](/html/id/java/conversion-epub-to-image-and-pdf/)

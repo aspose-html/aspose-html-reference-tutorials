@@ -286,6 +286,6 @@ namespace HtmlRenderDemo
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan mentsük a HTML-t az Aspose.Html segítségével – Teljes C# útmutató](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Hogyan használjuk az Aspose-t HTML PNG-re rendereléshez C#-ban](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
-- [Hogyan használjuk az Aspose-t HTML PNG-re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hogyan mentsük a HTML-t az Aspose.Html segítségével – Teljes C# útmutató](/html/hu/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Hogyan használjuk az Aspose-t HTML PNG-re rendereléshez C#-ban](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
+- [Hogyan használjuk az Aspose-t HTML PNG-re rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

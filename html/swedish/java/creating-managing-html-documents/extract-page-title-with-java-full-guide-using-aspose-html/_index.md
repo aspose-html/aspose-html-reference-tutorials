@@ -235,6 +235,6 @@ Redo att integrera detta i en större crawler? Lägg till en trådpott, mata in 
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ladda HTML‑dokument från URL i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Hantera dokumentladdningshändelser i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Skapa sandbox för HTML i Java – Steg‑för‑steg‑guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Ladda HTML‑dokument från URL i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Hantera dokumentladdningshändelser i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/handle-document-load-events/)
+- [Skapa sandbox för HTML i Java – Steg‑för‑steg‑guide](/html/sv/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

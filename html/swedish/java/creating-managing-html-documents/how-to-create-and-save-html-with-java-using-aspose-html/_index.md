@@ -206,6 +206,6 @@ Nästa steg är att utforska relaterade ämnen som **how to generate HTML Java**
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa HTML från kod med Aspose.HTML för Java och spara](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Hur man sparar HTML‑dokument i Aspose.HTML för Java](/html/english/java/saving-html-documents/save-html-document/)
-- [Skapa nytt HTML‑element med Java – Full Aspose.HTML‑guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Skapa HTML från kod med Aspose.HTML för Java och spara](/html/sv/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Hur man sparar HTML‑dokument i Aspose.HTML för Java](/html/sv/java/saving-html-documents/save-html-document/)
+- [Skapa nytt HTML‑element med Java – Full Aspose.HTML‑guide](/html/sv/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

@@ -195,6 +195,6 @@ code YOUR_DIRECTORY/page.md   # VS Code preview
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [使用 Aspose HTML Converter (Java) 从 Markdown 创建 PDF](/html/english/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)
+- [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/zh/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/zh/java/saving-html-documents/convert-html-to-markdown/)
+- [使用 Aspose HTML Converter (Java) 从 Markdown 创建 PDF](/html/zh/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)

@@ -199,6 +199,6 @@ Vous savez maintenant comment **load html from file in Python** en utilisant la 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Charger des documents HTML depuis une URL avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Charger des documents HTML depuis un flux avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Enregistrer un document HTML dans un fichier avec Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Charger des documents HTML depuis une URL avec Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Charger des documents HTML depuis un flux avec Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Enregistrer un document HTML dans un fichier avec Aspose.HTML pour Java](/html/fr/java/saving-html-documents/save-html-to-file/)

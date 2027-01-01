@@ -243,6 +243,6 @@ Máte nápad, který byste chtěli sdílet? Možná potřebujete generovat tabul
 
 ## Související tutoriály
 
-- [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Save HTML Document to File in Aspose.HTML for Java](/html/cs/java/saving-html-documents/save-html-to-file/)
+- [Save HTML Document in Aspose.HTML for Java](/html/cs/java/saving-html-documents/save-html-document/)
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/cs/java/editing-html-documents/edit-html-document-tree/)

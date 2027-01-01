@@ -202,6 +202,6 @@ Aşağıda, bir konsol uygulamasına kopyalayıp yapıştırabileceğiniz, bağ�
 
 Bu kılavuzda gösterilen teknikleri temel alan, yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, adım adım açıklamalar içeren tam çalışan kod örnekleri sunar; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.HTML ile .NET'te Memory Stream Sağlayıcı](/html/english/net/advanced-features/memory-stream-provider/)
-- [Aspose.HTML ile .NET'te Stream Sağlayıcı Oluşturma](/html/english/net/advanced-features/create-stream-provider/)
-- [Stil Verilmiş Metinle HTML Belgesi Oluşturma ve PDF'ye Dönüştürme – Tam Kılavuz](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Aspose.HTML ile .NET'te Memory Stream Sağlayıcı](/html/tr/net/advanced-features/memory-stream-provider/)
+- [Aspose.HTML ile .NET'te Stream Sağlayıcı Oluşturma](/html/tr/net/advanced-features/create-stream-provider/)
+- [Stil Verilmiş Metinle HTML Belgesi Oluşturma ve PDF'ye Dönüştürme – Tam Kılavuz](/html/tr/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

@@ -207,6 +207,6 @@ Aspose.HTML は豊富な DOM API を提供しますが、文字列連結や他�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.HTML for Java を使用してコードから HTML を作成し保存する](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Aspose.HTML for Java で HTML ドキュメントを保存する方法](/html/english/java/saving-html-documents/save-html-document/)
-- [Java で新しい HTML 要素を作成 – 完全な Aspose.HTML ガイド](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Aspose.HTML for Java を使用してコードから HTML を作成し保存する](/html/ja/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Aspose.HTML for Java で HTML ドキュメントを保存する方法](/html/ja/java/saving-html-documents/save-html-document/)
+- [Java で新しい HTML 要素を作成 – 完全な Aspose.HTML ガイド](/html/ja/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

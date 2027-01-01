@@ -278,6 +278,6 @@ Se incontri difficoltà, lascia un commento qui sotto – sarò felice di aiutar
 
 ## Tutorial correlati
 
-- [Convertire HTML in PDF con Aspose.HTML – Guida completa di manipolazione](/html/english/)
-- [Come convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Convertire HTML in PDF in .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Convertire HTML in PDF con Aspose.HTML – Guida completa di manipolazione](/html/it/)
+- [Come convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Convertire HTML in PDF in .NET con Aspose.HTML](/html/it/net/html-extensions-and-conversions/convert-html-to-pdf/)

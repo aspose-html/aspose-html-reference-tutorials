@@ -184,6 +184,6 @@ public class PdfConversionExample {
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何使用 Aspose.HTML 為 HTML‑to‑PDF Java 配置字體](/html/english/java/configuring-environment/configure-fonts/)
-- [如何將 HTML 轉換為 PDF Java – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [使用 Aspose.HTML for Java 調整 PDF 頁面尺寸](/html/english/java/advanced-usage/adjust-pdf-page-size/)
+- [如何使用 Aspose.HTML 為 HTML‑to‑PDF Java 配置字體](/html/zh-hant/java/configuring-environment/configure-fonts/)
+- [如何將 HTML 轉換為 PDF Java – 使用 Aspose.HTML for Java](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [使用 Aspose.HTML for Java 調整 PDF 頁面尺寸](/html/zh-hant/java/advanced-usage/adjust-pdf-page-size/)

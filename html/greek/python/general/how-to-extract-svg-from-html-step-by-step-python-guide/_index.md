@@ -263,6 +263,6 @@ for start in range(0, len(svg_nodes), batch_size):
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση SVG Document στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-svg-document/)
-- [svg to png java – Μετατροπή SVG σε Image με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Αποθήκευση SVG Document στο Aspose.HTML για Java](/html/el/java/saving-html-documents/save-svg-document/)
+- [svg to png java – Μετατροπή SVG σε Image με Aspose.HTML για Java](/html/el/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML](/html/el/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

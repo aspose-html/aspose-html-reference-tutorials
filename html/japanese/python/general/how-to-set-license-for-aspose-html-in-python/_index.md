@@ -216,6 +216,6 @@ if __name__ == "__main__":
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.HTML を使用した .NET での従量課金ライセンスの適用](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose.Html で HTML を保存する方法 – 完全な C# ガイド](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Aspose.HTML を使用した .NET での従量課金ライセンスの適用](/html/ja/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.Html で HTML を保存する方法 – 完全な C# ガイド](/html/ja/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)

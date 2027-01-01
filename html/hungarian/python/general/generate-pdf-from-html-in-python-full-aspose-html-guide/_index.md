@@ -290,6 +290,6 @@ Nyugodtan kísérletezz, és ha bármilyen akadályba ütközöl, írj egy megje
 
 ## Kapcsolódó oktatóanyagok
 
-- [HTML konvertálása PDF‑be Aspose.HTML‑vel – Teljes manipulációs útmutató](/html/english/)
-- [HTML PDF‑be konvertálása Java‑ban – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [HTML PDF‑be konvertálása .NET‑ben Aspose.HTML‑vel](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML konvertálása PDF‑be Aspose.HTML‑vel – Teljes manipulációs útmutató](/html/hu/)
+- [HTML PDF‑be konvertálása Java‑ban – Aspose.HTML for Java használata](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [HTML PDF‑be konvertálása .NET‑ben Aspose.HTML‑vel](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)

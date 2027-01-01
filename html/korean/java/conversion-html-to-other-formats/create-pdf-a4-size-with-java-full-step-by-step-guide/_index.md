@@ -279,6 +279,6 @@ A: `conversionOptions.getFontSettings().setEmbedFonts(true);`를 사용하세요
 
 ## 관련 튜토리얼
 
-- [Java에서 HTML을 PDF로 변환 – 페이지 크기 설정 포함 단계별 가이드](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [Aspose.HTML for Java로 PDF 페이지 크기 조정](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-- [HTML에서 PDF 생성 – Aspose.HTML for Java에서 사용자 스타일시트 설정](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Java에서 HTML을 PDF로 변환 – 페이지 크기 설정 포함 단계별 가이드](/html/ko/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Aspose.HTML for Java로 PDF 페이지 크기 조정](/html/ko/java/advanced-usage/adjust-pdf-page-size/)
+- [HTML에서 PDF 생성 – Aspose.HTML for Java에서 사용자 스타일시트 설정](/html/ko/java/configuring-environment/set-user-style-sheet/)

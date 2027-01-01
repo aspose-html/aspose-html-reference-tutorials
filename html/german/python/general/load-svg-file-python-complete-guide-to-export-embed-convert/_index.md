@@ -236,6 +236,6 @@ Haben Sie eine eigene Variante, die Sie teilen möchten, oder sind Sie auf ein P
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [SVG in Bild konvertieren in .NET mit Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [SVG in PDF konvertieren in .NET mit Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [SVG in XPS konvertieren in .NET mit Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
+- [SVG in Bild konvertieren in .NET mit Aspose.HTML](/html/de/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [SVG in PDF konvertieren in .NET mit Aspose.HTML](/html/de/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [SVG in XPS konvertieren in .NET mit Aspose.HTML](/html/de/net/canvas-and-image-manipulation/convert-svg-to-xps/)

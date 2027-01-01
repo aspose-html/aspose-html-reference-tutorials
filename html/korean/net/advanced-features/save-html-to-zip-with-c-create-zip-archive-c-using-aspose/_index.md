@@ -325,6 +325,6 @@ From here, you can:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [HTML을 ZIP으로 저장 – 완전 C# 튜토리얼](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [C#에서 HTML을 ZIP으로 저장 – 완전 인‑메모리 예제](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-- [C#에서 HTML 저장 방법 – 커스텀 리소스 핸들러 사용 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML을 ZIP으로 저장 – 완전 C# 튜토리얼](/html/ko/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [C#에서 HTML을 ZIP으로 저장 – 완전 인‑메모리 예제](/html/ko/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [C#에서 HTML 저장 방법 – 커스텀 리소스 핸들러 사용 완전 가이드](/html/ko/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)

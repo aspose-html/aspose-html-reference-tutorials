@@ -268,6 +268,6 @@ Denemekten çekinmeyin, `ZipResourceHandler`'ı adlandırma kurallarınıza gör
 
 ## İlgili Öğreticiler
 
-- [C#'ta HTML'yi Zipleme – HTML'yi Zip Olarak Kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-- [HTML'yi ZIP Olarak Kaydet – Tam C# Öğreticisi](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [C#'ta HTML'yi ZIP'e Kaydet – Tam Bellek İçi Örnek](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
+- [C#'ta HTML'yi Zipleme – HTML'yi Zip Olarak Kaydet](/html/tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [HTML'yi ZIP Olarak Kaydet – Tam C# Öğreticisi](/html/tr/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [C#'ta HTML'yi ZIP'e Kaydet – Tam Bellek İçi Örnek](/html/tr/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)

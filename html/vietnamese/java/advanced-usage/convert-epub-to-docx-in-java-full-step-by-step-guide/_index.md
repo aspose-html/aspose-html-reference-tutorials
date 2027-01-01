@@ -213,6 +213,6 @@ Nếu bạn mở file Word và nhấn `Ctrl+End`, con trỏ sẽ đưa bạn t�
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Aspose HTML Java – Convert EPUB to XPS Tutorial](/html/english/java/converting-epub-to-xps/)
-- [Convert EPUB to Images Using Aspose HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/vi/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Aspose HTML Java – Convert EPUB to XPS Tutorial](/html/vi/java/converting-epub-to-xps/)
+- [Convert EPUB to Images Using Aspose HTML for Java](/html/vi/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

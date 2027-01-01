@@ -232,6 +232,6 @@ Give it a try, tweak the viewport or user‑agent to match your target audience,
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hogyan használjuk az Aspose.HTML-et a betűtípusok konfigurálásához HTML‑to‑PDF Java-ban](/html/english/java/configuring-environment/configure-fonts/)
-- [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML for Java‑ban](/html/english/java/configuring-environment/set-user-style-sheet/)
-- [HTML konvertálása PDF‑be Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Hogyan használjuk az Aspose.HTML-et a betűtípusok konfigurálásához HTML‑to‑PDF Java-ban](/html/hu/java/configuring-environment/configure-fonts/)
+- [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML for Java‑ban](/html/hu/java/configuring-environment/set-user-style-sheet/)
+- [HTML konvertálása PDF‑be Java‑ban – Az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf/)

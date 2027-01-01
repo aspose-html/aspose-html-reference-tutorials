@@ -217,6 +217,6 @@ public class LinkUpdater {
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как использовать CSS в Java – загрузка HTML, подсчёт ссылок и оценка XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
-- [Как разбирать HTML в Java – извлечение текста из HTML‑статей](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Создание нового HTML‑элемента с Java – полное руководство Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Как использовать CSS в Java – загрузка HTML, подсчёт ссылок и оценка XPath](/html/ru/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
+- [Как разбирать HTML в Java – извлечение текста из HTML‑статей](/html/ru/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Создание нового HTML‑элемента с Java – полное руководство Aspose.HTML](/html/ru/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

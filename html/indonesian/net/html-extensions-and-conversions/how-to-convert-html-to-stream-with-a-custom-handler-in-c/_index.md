@@ -274,6 +274,6 @@ Anda kini memiliki pola lengkap yang siap produksi untuk **mengonversi HTML menj
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Handler Sumber Daya Kustom di Aspose HTML – Panduan Simpan ke Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Opsi Simpan Aspose HTML: Simpan HTML ke Stream di C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
-- [Cara Menyimpan HTML di C# dengan Handler Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
+- [Handler Sumber Daya Kustom di Aspose HTML – Panduan Simpan ke Stream](/html/id/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Opsi Simpan Aspose HTML: Simpan HTML ke Stream di C#](/html/id/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
+- [Cara Menyimpan HTML di C# dengan Handler Sumber Daya Kustom](/html/id/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)

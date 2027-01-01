@@ -199,6 +199,6 @@ Vanaf hier kun je geavanceerde onderwerpen verkennen, zoals aangepaste paginagro
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe EPUB naar PDF te converteren met Java – Met Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [EPUB naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [EPUB naar PDF en afbeeldingen converteren met Aspose.HTML voor Java](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Hoe EPUB naar PDF te converteren met Java – Met Aspose.HTML](/html/nl/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [EPUB naar PDF converteren in .NET met Aspose.HTML](/html/nl/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [EPUB naar PDF en afbeeldingen converteren met Aspose.HTML voor Java](/html/nl/java/conversion-epub-to-image-and-pdf/)

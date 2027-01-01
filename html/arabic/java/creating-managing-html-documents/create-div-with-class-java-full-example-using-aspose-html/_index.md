@@ -259,6 +259,6 @@ private static Element buildCard(HTMLDocument doc, String title, String body) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستندات HTML فارغة في Aspose.HTML لـ Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML لـ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [إلحاق عنصر إلى Body باستخدام Aspose.HTML لـ Java مع مراقب تحولات DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [إنشاء مستندات HTML فارغة في Aspose.HTML لـ Java](/html/ar/java/creating-managing-html-documents/create-empty-html-documents/)
+- [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML لـ Java](/html/ar/java/editing-html-documents/add-inline-css-html-documents/)
+- [إلحاق عنصر إلى Body باستخدام Aspose.HTML لـ Java مع مراقب تحولات DOM](/html/ar/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

@@ -235,6 +235,6 @@ Jste připraveni použít to ve větším crawleru? Přidejte thread pool, nasaj
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Načíst HTML dokumenty z URL v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-- [Zpracovat události načítání dokumentu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Vytvořit sandbox pro HTML v Javě – krok za krokem](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Načíst HTML dokumenty z URL v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/load-html-documents-from-url/)
+- [Zpracovat události načítání dokumentu v Aspose.HTML pro Java](/html/cs/java/creating-managing-html-documents/handle-document-load-events/)
+- [Vytvořit sandbox pro HTML v Javě – krok za krokem](/html/cs/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

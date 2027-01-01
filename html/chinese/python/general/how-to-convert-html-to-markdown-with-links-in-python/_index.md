@@ -233,6 +233,6 @@ with open("YOUR_DIRECTORY/partial.md", "r", encoding="utf-8") as f:
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 Aspose – 将 HTML 转换为 Markdown 并提取链接](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
-- [如何导出链接：使用 Aspose.Words 将 HTML 转换为 Markdown](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
-- [使用 Aspose 将 HTML 转换为 Markdown – 完整 Python 指南](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
+- [如何使用 Aspose – 将 HTML 转换为 Markdown 并提取链接](/html/zh/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
+- [如何导出链接：使用 Aspose.Words 将 HTML 转换为 Markdown](/html/zh/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
+- [使用 Aspose 将 HTML 转换为 Markdown – 完整 Python 指南](/html/zh/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)

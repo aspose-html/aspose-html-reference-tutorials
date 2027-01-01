@@ -215,6 +215,6 @@ mvn clean compile exec:java -Dexec.mainClass=EpubToDocx
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как конвертировать EPUB в PDF с помощью Java – используя Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-- [Aspose HTML Java – Руководство по конвертации EPUB в XPS](/html/english/java/converting-epub-to-xps/)
-- [Конвертация EPUB в изображения с помощью Aspose HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Как конвертировать EPUB в PDF с помощью Java – используя Aspose.HTML](/html/ru/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
+- [Aspose HTML Java – Руководство по конвертации EPUB в XPS](/html/ru/java/converting-epub-to-xps/)
+- [Конвертация EPUB в изображения с помощью Aspose HTML for Java](/html/ru/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)

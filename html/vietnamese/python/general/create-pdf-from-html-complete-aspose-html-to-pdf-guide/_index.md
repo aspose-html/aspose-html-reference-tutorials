@@ -262,6 +262,6 @@ Có câu hỏi về các trường hợp đặc biệt, giấy phép, hoặc hi�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Tạo PDF từ HTML bằng Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Tạo PDF từ HTML – Đặt bảng kiểu người dùng trong Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML for Java](/html/vi/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Tạo PDF từ HTML bằng Aspose.HTML for Java – Sandbox](/html/vi/java/configuring-environment/implement-sandboxing/)
+- [Tạo PDF từ HTML – Đặt bảng kiểu người dùng trong Aspose.HTML for Java](/html/vi/java/configuring-environment/set-user-style-sheet/)

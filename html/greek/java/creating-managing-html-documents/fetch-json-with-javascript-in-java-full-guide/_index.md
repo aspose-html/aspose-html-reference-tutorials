@@ -213,6 +213,6 @@ public class JsAsyncExample {
 
 Οι παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία HTML Εγγράφων Ασύγχρονα στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Διαχείριση Συμβάντων Φόρτωσης Εγγράφου στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [Δημιουργία sandbox για HTML σε Java – Οδηγός Βήμα‑βήμα](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [Δημιουργία HTML Εγγράφων Ασύγχρονα στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/create-html-documents-async/)
+- [Διαχείριση Συμβάντων Φόρτωσης Εγγράφου στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/handle-document-load-events/)
+- [Δημιουργία sandbox για HTML σε Java – Οδηγός Βήμα‑βήμα](/html/el/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

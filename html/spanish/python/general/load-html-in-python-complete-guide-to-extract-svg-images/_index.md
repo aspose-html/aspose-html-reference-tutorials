@@ -234,6 +234,6 @@ Si descomentas el bloque de descarga, el SVG externo
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [svg to png java – Convertir SVG a imagen con Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Convertir SVG a imagen en .NET con Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Cómo convertir SVG a XPS con Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [svg to png java – Convertir SVG a imagen con Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Convertir SVG a imagen en .NET con Aspose.HTML](/html/es/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Cómo convertir SVG a XPS con Aspose.HTML para Java](/html/es/java/conversion-html-to-other-formats/convert-svg-to-xps/)

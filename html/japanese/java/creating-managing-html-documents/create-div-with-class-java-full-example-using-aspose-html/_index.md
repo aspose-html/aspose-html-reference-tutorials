@@ -259,6 +259,6 @@ DOM のより深い操作に興味がある場合は、Aspose.HTML のドキュ�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.HTML for Java で空の HTML ドキュメントを作成](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Aspose.HTML for Java で HTML ドキュメントにインライン CSS を追加する方法](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Aspose.HTML for Java の DOM Mutation Observer を使用して要素を Body に追加する](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Aspose.HTML for Java で空の HTML ドキュメントを作成](/html/ja/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Aspose.HTML for Java で HTML ドキュメントにインライン CSS を追加する方法](/html/ja/java/editing-html-documents/add-inline-css-html-documents/)
+- [Aspose.HTML for Java の DOM Mutation Observer を使用して要素を Body に追加する](/html/ja/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

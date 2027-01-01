@@ -208,6 +208,6 @@ Następnie, zapoznaj się z powiązanymi tematami, takimi jak **osadzanie własn
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Jak używać Aspose – wsadowa konwersja HTML do PDF w Javie](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-- [Konwertowanie HTML do PDF przy użyciu Aspose.HTML – pełny przewodnik manipulacji](/html/english/)
+- [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/pl/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Jak używać Aspose – wsadowa konwersja HTML do PDF w Javie](/html/pl/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Konwertowanie HTML do PDF przy użyciu Aspose.HTML – pełny przewodnik manipulacji](/html/pl/)

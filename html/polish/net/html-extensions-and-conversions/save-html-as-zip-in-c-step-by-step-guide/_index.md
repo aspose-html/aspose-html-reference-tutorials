@@ -308,6 +308,6 @@ Eksperymentuj z różnymi źródłami zasobów i ustawieniami kompresji, aby dop
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Zapisz HTML jako ZIP – Kompletny samouczek C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem niestandardowego obsługującego zasoby](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Utwórz HTML z ciągu znaków w C# – Przewodnik po niestandardowym obsługującym zasoby](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Zapisz HTML jako ZIP – Kompletny samouczek C#](/html/pl/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
+- [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem niestandardowego obsługującego zasoby](/html/pl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Utwórz HTML z ciągu znaków w C# – Przewodnik po niestandardowym obsługującym zasoby](/html/pl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)

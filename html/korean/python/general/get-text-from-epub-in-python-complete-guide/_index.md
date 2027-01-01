@@ -251,6 +251,6 @@ A: 아닙니다. `zipfile` + 수동 HTML 파싱, 혹은 고수준 API를 제공�
 
 다음 튜토리얼들은 이번 가이드에서 배운 기술을 확장하여 관련 주제를 다룹니다. 각각 완전한 코드 예제와 단계별 설명을 제공하니 API 기능을 마스터하고 다양한 구현 방식을 탐구하는 데 도움이 됩니다.
 
-- [Java로 Aspose.HTML을 사용해 EPUB을 PDF로 변환하는 방법](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [Java용 Aspose HTML로 EPUB을 이미지로 변환하기](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [Java용 Aspose.HTML으로 EPUB을 PDF와 이미지로 변환하기](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Java로 Aspose.HTML을 사용해 EPUB을 PDF로 변환하는 방법](/html/ko/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [Java용 Aspose HTML로 EPUB을 이미지로 변환하기](/html/ko/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [Java용 Aspose.HTML으로 EPUB을 PDF와 이미지로 변환하기](/html/ko/java/conversion-epub-to-image-and-pdf/)

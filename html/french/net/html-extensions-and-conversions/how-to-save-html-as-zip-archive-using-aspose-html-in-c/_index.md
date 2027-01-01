@@ -316,6 +316,6 @@ Bon codage, et profitez de la commodité d’un seul ZIP qui transporte toute vo
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Gestionnaire de ressources personnalisé en C# – Tutoriel de conversion HTML en ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [Comment enregistrer du HTML en C# – Gestionnaires de ressources personnalisés & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-- [Comment zipper du HTML en C# – Enregistrer du HTML en ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
+- [Gestionnaire de ressources personnalisé en C# – Tutoriel de conversion HTML en ZIP](/html/fr/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [Comment enregistrer du HTML en C# – Gestionnaires de ressources personnalisés & ZIP](/html/fr/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
+- [Comment zipper du HTML en C# – Enregistrer du HTML en ZIP](/html/fr/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)

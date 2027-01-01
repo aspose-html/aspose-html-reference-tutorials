@@ -189,6 +189,6 @@ Happy coding, and may your PDFs always render perfectly!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.HTML を使用した HTML から PDF への変換 – 完全操作ガイド](/html/english/)
-- [Aspose.HTML の環境設定 – HTML を PDF に変換 Java](/html/english/java/configuring-environment/)
-- [HTML を PDF に変換する方法 Java – Aspose.HTML for Java の使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML を使用した HTML から PDF への変換 – 完全操作ガイド](/html/ja/)
+- [Aspose.HTML の環境設定 – HTML を PDF に変換 Java](/html/ja/java/configuring-environment/)
+- [HTML を PDF に変換する方法 Java – Aspose.HTML for Java の使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)

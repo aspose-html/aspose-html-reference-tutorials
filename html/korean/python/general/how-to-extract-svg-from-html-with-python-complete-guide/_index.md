@@ -259,6 +259,6 @@ print("\n✅ Extraction complete. Check the", OUTPUT_DIR, "folder for your SVGs.
 
 ## What Should You Learn Next?
 
-- [Aspose.HTML for Java에서 SVG 문서 저장하기](/html/english/java/saving-html-documents/save-svg-document/)
-- [Aspose.HTML for Java로 SVG를 XPS로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Aspose.HTML for Java에서 SVG 문서 저장하기](/html/ko/java/saving-html-documents/save-svg-document/)
+- [Aspose.HTML for Java로 SVG를 XPS로 변환하는 방법](/html/ko/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML를 사용한 .NET에서 SVG 문서를 PNG 형식으로 렌더링](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)

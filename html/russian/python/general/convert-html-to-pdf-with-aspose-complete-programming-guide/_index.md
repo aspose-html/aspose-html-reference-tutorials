@@ -295,6 +295,6 @@ du -sh YOUR_DIRECTORY/images
 
 ## Связанные руководства
 
-- [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Как конвертировать HTML в JPEG с помощью Aspose.HTML для Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Конвертация HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/english/)
+- [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Как конвертировать HTML в JPEG с помощью Aspose.HTML для Java](/html/ru/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Конвертация HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/ru/)

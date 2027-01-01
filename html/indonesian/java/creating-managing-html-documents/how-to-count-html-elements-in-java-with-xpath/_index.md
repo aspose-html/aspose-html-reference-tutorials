@@ -202,6 +202,6 @@ Silakan bereksperimen dengan ekspresi XPath dan struktur dokumen yang berbeda—
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mem-parse HTML Java – Memuat, Query & Menghitung Elemen](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-- [Cara query HTML di Java – Memilih elemen, filter berdasarkan atribut, dan mendapatkan teks](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
-- [Muat Dokumen HTML Java – Panduan Lengkap dengan XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
+- [Cara Mem-parse HTML Java – Memuat, Query & Menghitung Elemen](/html/id/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
+- [Cara query HTML di Java – Memilih elemen, filter berdasarkan atribut, dan mendapatkan teks](/html/id/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
+- [Muat Dokumen HTML Java – Panduan Lengkap dengan XPath & CSS](/html/id/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)

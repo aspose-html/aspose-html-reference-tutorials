@@ -258,6 +258,6 @@ Punya pertanyaan atau skenario CSP yang rumit? Tinggalkan komentar di bawah, dan
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat PDF dari HTML menggunakan Aspose.HTML untuk Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Buat Dokumen HTML Kosong di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Buat Dokumen HTML dari String di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Buat PDF dari HTML menggunakan Aspose.HTML untuk Java – Sandbox](/html/id/java/configuring-environment/implement-sandboxing/)
+- [Buat Dokumen HTML Kosong di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Buat Dokumen HTML dari String di Aspose.HTML untuk Java](/html/id/java/creating-managing-html-documents/create-html-documents-from-string/)

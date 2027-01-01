@@ -254,6 +254,6 @@ A: 只要更換 `.lic` 檔案並重新呼叫 `set_license` 即可，程式碼不
 
 ## 接下來該學什麼？
 
-- [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/zh-hant/net/licensing-and-initialization/apply-metered-license/)
+- [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose.HTML for .NET 完整教學與範例](/html/indonesian/net/)

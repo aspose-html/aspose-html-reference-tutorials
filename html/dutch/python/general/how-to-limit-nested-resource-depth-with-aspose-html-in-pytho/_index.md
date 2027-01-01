@@ -199,6 +199,6 @@ Klaar om meer te ontdekken? Probeer de dieptelimiet te combineren met `max_resou
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Aangepaste resource‑handler in Aspose HTML – Opslaan naar stream‑gids](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Hoe HTML opslaan in C# – Complete gids met een aangepaste resource‑handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Berichtenafhandeling en netwerken in Aspose.HTML voor Java](/html/english/java/message-handling-networking/)
+- [Aangepaste resource‑handler in Aspose HTML – Opslaan naar stream‑gids](/html/nl/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Hoe HTML opslaan in C# – Complete gids met een aangepaste resource‑handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Berichtenafhandeling en netwerken in Aspose.HTML voor Java](/html/nl/java/message-handling-networking/)

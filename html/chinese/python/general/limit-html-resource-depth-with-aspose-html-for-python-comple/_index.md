@@ -239,5 +239,5 @@ document.save("YOUR_DIRECTORY/trimmed_output.html")
 
 以下教程与本指南的技术紧密相关，帮助你进一步掌握 API 的其他功能并探索替代实现方式：
 
-- [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-- [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
+- [Message Handling and Networking in Aspose.HTML for Java](/html/zh/java/message-handling-networking/)
+- [Data Handling and Stream Management in Aspose.HTML for Java](/html/zh/java/data-handling-stream-management/)

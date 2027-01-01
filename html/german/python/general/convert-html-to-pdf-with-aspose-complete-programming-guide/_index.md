@@ -297,6 +297,6 @@ Viel Spaß beim Coden, und möge Ihr PDF stets perfekt gerendert werden!
 
 ## Verwandte Tutorials
 
-- [Wie man HTML zu PDF in Java konvertiert – Nutzung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Wie man HTML zu JPEG konvertiert mit Aspose.HTML für Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML mit Aspose.HTML in PDF konvertieren – Vollständiger Manipulationsleitfaden](/html/english/)
+- [Wie man HTML zu PDF in Java konvertiert – Nutzung von Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Wie man HTML zu JPEG konvertiert mit Aspose.HTML für Java](/html/de/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML mit Aspose.HTML in PDF konvertieren – Vollständiger Manipulationsleitfaden](/html/de/)

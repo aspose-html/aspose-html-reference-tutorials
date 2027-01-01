@@ -210,6 +210,6 @@ public class JsExecutionExample {
 
 ## What Should You Learn Next?
 
-- [जावा में जावास्क्रिप्ट चलाने का पूर्ण गाइड](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Aspose.HTML for Java में फ़ाइल से HTML डॉक्यूमेंट लोड करना](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for Java में HTML डॉक्यूमेंट ट्री को एडिट करना](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [जावा में जावास्क्रिप्ट चलाने का पूर्ण गाइड](/html/hi/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Aspose.HTML for Java में फ़ाइल से HTML डॉक्यूमेंट लोड करना](/html/hi/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for Java में HTML डॉक्यूमेंट ट्री को एडिट करना](/html/hi/java/editing-html-documents/edit-html-document-tree/)

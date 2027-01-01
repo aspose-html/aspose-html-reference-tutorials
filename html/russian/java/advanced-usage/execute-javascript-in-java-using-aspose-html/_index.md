@@ -193,6 +193,6 @@ public class JsExecutionExample {
 
 ## Что изучать дальше?
 
-- [Как выполнить JavaScript в Java – Полное руководство](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Загрузка HTML‑документов из файла в Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Как редактировать дерево HTML‑документа в Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Как выполнить JavaScript в Java – Полное руководство](/html/ru/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Загрузка HTML‑документов из файла в Aspose.HTML for Java](/html/ru/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Как редактировать дерево HTML‑документа в Aspose.HTML for Java](/html/ru/java/editing-html-documents/edit-html-document-tree/)

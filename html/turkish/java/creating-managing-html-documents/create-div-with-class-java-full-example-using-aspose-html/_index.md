@@ -281,6 +281,6 @@ Tam **create div with class java** yaşam döngüsünü adım adım inceledik: *
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java için Aspose.HTML'de Boş HTML Belgeleri Oluşturma](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Java için Aspose.HTML'de CSS Ekleme – HTML Belgelerine Satır İçi CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Aspose.HTML for Java ile DOM Mutasyon Gözlemcisi Kullanarak Elemanı Gövdeye Ekleme](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Java için Aspose.HTML'de Boş HTML Belgeleri Oluşturma](/html/tr/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Java için Aspose.HTML'de CSS Ekleme – HTML Belgelerine Satır İçi CSS](/html/tr/java/editing-html-documents/add-inline-css-html-documents/)
+- [Aspose.HTML for Java ile DOM Mutasyon Gözlemcisi Kullanarak Elemanı Gövdeye Ekleme](/html/tr/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

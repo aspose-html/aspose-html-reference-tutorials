@@ -259,6 +259,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment obtenir une propriété CSS en Java – Lire la couleur d'arrière-plan d'un élément](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
-- [Comment utiliser getcomputedstyle en Java – Extraire la couleur d'arrière-plan et d'autres CSS](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
-- [Comment lire le CSS en Java – Extraire les styles calculés étape par étape](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
+- [Comment obtenir une propriété CSS en Java – Lire la couleur d'arrière-plan d'un élément](/html/fr/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
+- [Comment utiliser getcomputedstyle en Java – Extraire la couleur d'arrière-plan et d'autres CSS](/html/fr/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
+- [Comment lire le CSS en Java – Extraire les styles calculés étape par étape](/html/fr/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)

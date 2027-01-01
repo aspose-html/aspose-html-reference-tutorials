@@ -238,6 +238,6 @@ elements = [document.get_element_by_id(i) for i in ids if document.get_element_b
 
 ## دروس ذات صلة
 
-- [إضافة عنصر إلى الجسم باستخدام Aspose.HTML للـ Java مع مراقب تعديل DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [كيفية تحويل HTML إلى JPEG باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [إضافة عنصر إلى الجسم باستخدام Aspose.HTML للـ Java مع مراقب تعديل DOM](/html/ar/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [كيفية تحويل HTML إلى JPEG باستخدام Aspose.HTML للـ Java](/html/ar/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

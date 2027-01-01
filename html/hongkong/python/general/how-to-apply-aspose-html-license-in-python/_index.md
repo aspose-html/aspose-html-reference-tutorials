@@ -248,6 +248,6 @@ Aspose HTML license applied – ready for use.
 
 以下教學涵蓋與本指南緊密相關的主題，並以示範的技巧為基礎。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何在 Aspose.HTML Python 中載入授權 – 完整步驟指南](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-- [如何設定 Aspose 授權 – 完整 Python 指南](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
-- [在 Python 中設定 Aspose HTML 授權 – 完整指南](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
+- [如何在 Aspose.HTML Python 中載入授權 – 完整步驟指南](/html/zh-hant/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [如何設定 Aspose 授權 – 完整 Python 指南](/html/zh-hant/python/general/how-to-set-aspose-license-complete-python-guide/)
+- [在 Python 中設定 Aspose HTML 授權 – 完整指南](/html/zh-hant/python/general/configure-aspose-html-licensing-in-python-complete-guide/)

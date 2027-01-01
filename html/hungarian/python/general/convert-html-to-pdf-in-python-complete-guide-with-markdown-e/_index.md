@@ -229,6 +229,6 @@ Boldog kódolást!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML konvertálása PDF-re Aspose.HTML‑vel – Teljes manipulációs útmutató](/html/english/)
-- [HTML konvertálása PDF-re .NET‑ben Aspose.HTML‑vel](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [HTML konvertálása Markdown-be Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
+- [HTML konvertálása PDF-re Aspose.HTML‑vel – Teljes manipulációs útmutató](/html/hu/)
+- [HTML konvertálása PDF-re .NET‑ben Aspose.HTML‑vel](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [HTML konvertálása Markdown-be Aspose.HTML for Java‑ban](/html/hu/java/saving-html-documents/convert-html-to-markdown/)

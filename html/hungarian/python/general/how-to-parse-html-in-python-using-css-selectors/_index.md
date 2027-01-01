@@ -210,6 +210,6 @@ Boldog elemzést, és nyugodtan kísérletezz különböző szelektorokkal, hogy
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konfiguráljuk a HTML erőforráskezelést Pythonban és töltsünk be egy HTML dokumentumot](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [HTML elemzés Pythonban – Teljes útmutató](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [HTML betöltése Pythonban – Lépésről‑lépésre útmutató](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [Hogyan konfiguráljuk a HTML erőforráskezelést Pythonban és töltsünk be egy HTML dokumentumot](/html/hu/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [HTML elemzés Pythonban – Teljes útmutató](/html/hu/python/general/how-to-parse-html-in-python-complete-guide/)
+- [HTML betöltése Pythonban – Lépésről‑lépésre útmutató](/html/hu/python/general/how-to-load-html-in-python-step-by-step-guide/)

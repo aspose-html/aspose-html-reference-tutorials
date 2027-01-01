@@ -265,6 +265,6 @@ Con estos bloques de construcción puedes automatizar canalizaciones de procesam
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo cargar HTML en Java – Guía paso a paso](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [Cómo habilitar JavaScript en Aspose HTML – Cargar HTML y obtener texto](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Crear documento html java con CSS interno usando Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Cómo cargar HTML en Java – Guía paso a paso](/html/es/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Cómo habilitar JavaScript en Aspose HTML – Cargar HTML y obtener texto](/html/es/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Crear documento html java con CSS interno usando Aspose.HTML](/html/es/java/editing-html-documents/implement-internal-css-html-documents/)

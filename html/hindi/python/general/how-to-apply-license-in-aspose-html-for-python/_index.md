@@ -224,6 +224,6 @@ if __name__ == "__main__":
 
 निम्न ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का पता लगा सकें।
 
-- [Aspose.HTML के साथ .NET में मीटरड लाइसेंस लागू करें](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [Aspose का उपयोग करके HTML को PNG में रेंडर करने का तरीका – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose HTML के साथ HTML को PDF में बदलना – असिंक्रोनस जावा गाइड](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
+- [Aspose.HTML के साथ .NET में मीटरड लाइसेंस लागू करें](/html/hi/net/licensing-and-initialization/apply-metered-license/)
+- [Aspose का उपयोग करके HTML को PNG में रेंडर करने का तरीका – चरण‑दर‑चरण गाइड](/html/hi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose HTML के साथ HTML को PDF में बदलना – असिंक्रोनस जावा गाइड](/html/hi/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)

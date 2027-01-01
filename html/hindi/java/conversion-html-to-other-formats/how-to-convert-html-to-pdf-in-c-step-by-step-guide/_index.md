@@ -260,6 +260,6 @@ class Program
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [C# में HTML से PDF बनाना – पूर्ण चरण‑दर‑चरण गाइड](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [Aspose.HTML के साथ HTML को PDF में बदलना – पूर्ण चरण‑दर‑चरण गाइड](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [Aspose.HTML के साथ HTML को PDF में बदलना – पूर्ण मैनिपुलेशन गाइड](/html/english/)
+- [C# में HTML से PDF बनाना – पूर्ण चरण‑दर‑चरण गाइड](/html/hi/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [Aspose.HTML के साथ HTML को PDF में बदलना – पूर्ण चरण‑दर‑चरण गाइड](/html/hi/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [Aspose.HTML के साथ HTML को PDF में बदलना – पूर्ण मैनिपुलेशन गाइड](/html/hi/)

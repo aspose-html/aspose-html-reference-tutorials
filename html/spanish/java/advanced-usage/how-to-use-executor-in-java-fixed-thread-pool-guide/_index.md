@@ -254,6 +254,6 @@ Siéntete libre de ajustar la ruta del directorio, agregar más archivos o integ
 
 ## Tutoriales relacionados
 
-- [Fixed thread pool java – Limpieza paralela de HTML con ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [Cómo consultar HTML en Java – Tutorial completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Cómo usar Aspose.HTML para Java - Dominando la renderización de Canvas HTML5](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Fixed thread pool java – Limpieza paralela de HTML con ExecutorService](/html/es/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Cómo consultar HTML en Java – Tutorial completo](/html/es/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Cómo usar Aspose.HTML para Java - Dominando la renderización de Canvas HTML5](/html/es/java/html5-canvas-rendering/html5-canvas/)

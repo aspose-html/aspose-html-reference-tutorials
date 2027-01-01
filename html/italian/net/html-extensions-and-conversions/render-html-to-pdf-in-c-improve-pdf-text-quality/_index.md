@@ -240,6 +240,6 @@ R: Per HTML multi‑pagina, la libreria pagina automaticamente. Tuttavia, potres
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
-- [Crea Documento HTML con Testo Formattato ed Esporta in PDF – Guida Completa](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Converti HTML in PDF con Aspose.HTML – Guida Completa alla Manipolazione](/html/english/)
-- [Come Convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Crea Documento HTML con Testo Formattato ed Esporta in PDF – Guida Completa](/html/it/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Converti HTML in PDF con Aspose.HTML – Guida Completa alla Manipolazione](/html/it/)
+- [Come Convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/it/java/conversion-html-to-other-formats/convert-html-to-pdf/)

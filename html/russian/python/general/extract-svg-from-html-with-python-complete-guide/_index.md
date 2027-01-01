@@ -223,6 +223,6 @@ All SVG files have been extracted successfully.
 
 ## Похожие руководства
 
-- [Конвертировать SVG в изображение в .NET с Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
-- [Конвертировать SVG в PDF в .NET с Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Создание и управление SVG‑документами в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Конвертировать SVG в изображение в .NET с Aspose.HTML](/html/ru/net/canvas-and-image-manipulation/convert-svg-to-image/)
+- [Конвертировать SVG в PDF в .NET с Aspose.HTML](/html/ru/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Создание и управление SVG‑документами в Aspose.HTML для Java](/html/ru/java/creating-managing-html-documents/create-manage-svg-documents/)

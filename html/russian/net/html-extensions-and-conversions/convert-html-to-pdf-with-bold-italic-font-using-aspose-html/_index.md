@@ -229,6 +229,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Преобразование HTML в PDF на Java – Полное руководство с внедрением шрифтов](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [Преобразование HTML в PDF на Java – Установка размера страницы PDF, разрешения и сохранение HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [Как использовать Aspose – Пакетное преобразование HTML в PDF на Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Преобразование HTML в PDF на Java – Полное руководство с внедрением шрифтов](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [Преобразование HTML в PDF на Java – Установка размера страницы PDF, разрешения и сохранение HTML](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [Как использовать Aspose – Пакетное преобразование HTML в PDF на Java](/html/ru/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

@@ -256,6 +256,6 @@ python example.py
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースは完全なコード例とステップバイステップの解説を含み、API の追加機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.HTML for JavaでファイルからHTMLドキュメントをロードする](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose.HTML for JavaでHTMLドキュメントをファイルに保存する](/html/english/java/saving-html-documents/save-html-to-file/)
+- [Aspose.HTML for JavaでファイルからHTMLドキュメントをロードする](/html/ja/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する](/html/ja/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose.HTML for JavaでHTMLドキュメントをファイルに保存する](/html/ja/java/saving-html-documents/save-html-to-file/)

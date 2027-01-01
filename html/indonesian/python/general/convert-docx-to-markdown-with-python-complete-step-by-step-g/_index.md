@@ -234,6 +234,6 @@ Selamat coding, semoga markdown Anda selalu ter‑render dengan bersih!
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [Konversi HTML ke Markdown di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [konversi docx ke png – buat arsip zip c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
+- [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/id/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Konversi HTML ke Markdown di Aspose.HTML untuk Java](/html/id/java/saving-html-documents/convert-html-to-markdown/)
+- [konversi docx ke png – buat arsip zip c# tutorial](/html/id/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)

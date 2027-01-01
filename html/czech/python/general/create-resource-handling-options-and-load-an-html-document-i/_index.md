@@ -218,6 +218,6 @@ Neváhejte experimentovat s různými hodnotami hloubky, vlastními download han
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak renderovat HTML – Kompletní průvodce s vlastním handlerem zdrojů](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-- [Načíst HTML pomocí URL v .NET s Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-- [Načíst HTML pomocí vzdáleného serveru v .NET s Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
+- [Jak renderovat HTML – Kompletní průvodce s vlastním handlerem zdrojů](/html/cs/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [Načíst HTML pomocí URL v .NET s Aspose.HTML](/html/cs/net/html-document-manipulation/load-html-using-url/)
+- [Načíst HTML pomocí vzdáleného serveru v .NET s Aspose.HTML](/html/cs/net/html-document-manipulation/load-html-using-remote-server/)

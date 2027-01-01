@@ -371,6 +371,6 @@ Sinta‑se à vontade para experimentar diferentes formatos de JSON, adicionar c
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar documento HTML com Java – Buscar JSON e gerar conteúdo](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [Manipulação de Dados e Gerenciamento de Streams no Aspose.HTML para Java](/html/english/java/data-handling-stream-management/)
-- [Como carregar HTML em Java – Guia passo a passo](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Criar documento HTML com Java – Buscar JSON e gerar conteúdo](/html/pt/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [Manipulação de Dados e Gerenciamento de Streams no Aspose.HTML para Java](/html/pt/java/data-handling-stream-management/)
+- [Como carregar HTML em Java – Guia passo a passo](/html/pt/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)

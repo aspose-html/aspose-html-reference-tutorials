@@ -226,6 +226,6 @@ Tem dúvidas sobre casos de borda, ou quer ver como exportar toda a folha de est
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Consultar HTML em Java – Tutorial Completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Selecionar elemento por classe em Java – Guia Completo](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [Como Editar a Árvore de Documentos HTML no Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Como Consultar HTML em Java – Tutorial Completo](/html/pt/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Selecionar elemento por classe em Java – Guia Completo](/html/pt/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [Como Editar a Árvore de Documentos HTML no Aspose.HTML for Java](/html/pt/java/editing-html-documents/edit-html-document-tree/)

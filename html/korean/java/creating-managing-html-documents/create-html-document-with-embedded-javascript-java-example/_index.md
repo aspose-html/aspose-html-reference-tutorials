@@ -308,6 +308,6 @@ public class HtmlJsDemo {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 작동 코드를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [Aspose.HTML for Java에서 빈 HTML 문서 만들기](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Aspose.HTML for Java에서 문자열로 HTML 문서 만들기](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Aspose.HTML for Java에서 HTML 문서 저장하기](/html/english/java/saving-html-documents/save-html-document/)
+- [Aspose.HTML for Java에서 빈 HTML 문서 만들기](/html/ko/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Aspose.HTML for Java에서 문자열로 HTML 문서 만들기](/html/ko/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Aspose.HTML for Java에서 HTML 문서 저장하기](/html/ko/java/saving-html-documents/save-html-document/)

@@ -258,6 +258,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan kapjunk CSS tulajdonságot Java-ban – Elem háttérszínének olvasása](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
-- [hogyan használjuk a getcomputedstyle-t Java-ban – Háttérszín és egyéb CSS kinyerése](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
-- [Hogyan olvassuk be a CSS-t Java-ban – Számított stílusok lépésről‑lépésre történő kinyerése](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
+- [Hogyan kapjunk CSS tulajdonságot Java-ban – Elem háttérszínének olvasása](/html/hu/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
+- [hogyan használjuk a getcomputedstyle-t Java-ban – Háttérszín és egyéb CSS kinyerése](/html/hu/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
+- [Hogyan olvassuk be a CSS-t Java-ban – Számított stílusok lépésről‑lépésre történő kinyerése](/html/hu/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)

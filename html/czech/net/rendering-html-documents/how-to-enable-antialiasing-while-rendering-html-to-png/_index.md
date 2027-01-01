@@ -227,6 +227,6 @@ Neváhejte experimentovat s dalšími možnostmi renderování, jako je barva po
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak renderovat HTML do PNG s Aspose – Kompletní průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Jak renderovat HTML do PNG – Kompletní krok‑za‑krokem průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-- [Jak nastavit DPI při převodu HTML do PNG – Kompletní průvodce](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
+- [Jak renderovat HTML do PNG s Aspose – Kompletní průvodce](/html/cs/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Jak renderovat HTML do PNG – Kompletní krok‑za‑krokem průvodce](/html/cs/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [Jak nastavit DPI při převodu HTML do PNG – Kompletní průvodce](/html/cs/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)

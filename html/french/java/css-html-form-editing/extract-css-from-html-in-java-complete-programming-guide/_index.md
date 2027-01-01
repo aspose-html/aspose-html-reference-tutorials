@@ -203,6 +203,6 @@ Des questions ou un extrait HTML difficile à décoder ? Laissez un commentair
 
 ## Tutoriels associés
 
-- [Comment interroger le HTML en Java – Tutoriel complet](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Comment modifier le CSS - Édition avancée du CSS externe avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
+- [Comment interroger le HTML en Java – Tutoriel complet](/html/fr/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/fr/java/editing-html-documents/add-inline-css-html-documents/)
+- [Comment modifier le CSS - Édition avancée du CSS externe avec Aspose.HTML pour Java](/html/fr/java/editing-html-documents/advanced-external-css-editing/)

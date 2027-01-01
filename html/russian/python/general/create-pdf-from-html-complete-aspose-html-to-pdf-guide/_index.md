@@ -263,6 +263,6 @@ python full_example.py
 
 Следующие уроки охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как конвертировать HTML в PDF на Java – используя Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Создание PDF из HTML с помощью Aspose.HTML for Java – Песочница](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Создание PDF из HTML – Установка пользовательской таблицы стилей в Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [Как конвертировать HTML в PDF на Java – используя Aspose.HTML for Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Создание PDF из HTML с помощью Aspose.HTML for Java – Песочница](/html/ru/java/configuring-environment/implement-sandboxing/)
+- [Создание PDF из HTML – Установка пользовательской таблицы стилей в Aspose.HTML for Java](/html/ru/java/configuring-environment/set-user-style-sheet/)

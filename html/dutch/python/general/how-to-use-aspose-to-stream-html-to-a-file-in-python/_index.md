@@ -187,6 +187,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **stream html output
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe streaming in te schakelen in Aspose HTML voor Python – Complete gids](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
-- [Hoe SaveOptions te gebruiken in Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
-- [Hoe licentie te laden in Aspose.HTML Python – Complete stap‑voor‑stap gids](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
+- [Hoe streaming in te schakelen in Aspose HTML voor Python – Complete gids](/html/nl/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
+- [Hoe SaveOptions te gebruiken in Aspose.HTML (Python)](/html/nl/python/general/how-to-use-saveoptions-in-aspose-html-python/)
+- [Hoe licentie te laden in Aspose.HTML Python – Complete stap‑voor‑stap gids](/html/nl/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)

@@ -281,6 +281,6 @@ Nyní máte osvědčený postup k **převodu HTML do PDF** v Javě pomocí **pev
 
 ## Co byste se měli naučit dál?
 
-- [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Převod HTML do PDF v Javě – Konfigurace prostředí v Aspose.HTML](/html/english/java/configuring-environment/)
-- [Převod HTML do PDF v Javě – Krok za krokem průvodce s nastavením velikosti stránky](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Převod HTML do PDF v Javě – Konfigurace prostředí v Aspose.HTML](/html/cs/java/configuring-environment/)
+- [Převod HTML do PDF v Javě – Krok za krokem průvodce s nastavením velikosti stránky](/html/cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

@@ -261,6 +261,6 @@ public class WebpExportExample {
 
 ## Похожие руководства
 
-- [Как конвертировать HTML в JPEG с помощью Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Как конвертировать HTML в PDF на Java — используя Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Как конвертировать HTML в PDF на Java — установить поля страницы с Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Как конвертировать HTML в JPEG с помощью Aspose.HTML for Java](/html/ru/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Как конвертировать HTML в PDF на Java — используя Aspose.HTML for Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Как конвертировать HTML в PDF на Java — установить поля страницы с Aspose.HTML](/html/ru/java/advanced-usage/css-extensions-adding-title-page-number/)

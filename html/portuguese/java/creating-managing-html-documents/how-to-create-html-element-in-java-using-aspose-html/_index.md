@@ -171,6 +171,6 @@ Em seguida, explore tópicos relacionados como **modificar atributos**, **remove
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais, com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-- [append child to body in Java – Full Aspose.HTML Tutorial](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
-- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Create new html element with Java – Full Aspose.HTML Guide](/html/pt/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [append child to body in Java – Full Aspose.HTML Tutorial](/html/pt/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
+- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/pt/java/advanced-usage/dom-mutation-observer-observing-node-additions/)

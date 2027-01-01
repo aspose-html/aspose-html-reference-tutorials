@@ -304,6 +304,6 @@ Nyugodtan módosítsd az útvonalakat, próbálj ki különböző elemeket, vagy
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/) – Hogyan szerkesszük a HTML dokumentum fát az Aspose.HTML for Java-ban
-- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/) – Elem hozzáfűzése a body-hoz az Aspose.HTML for Java-val DOM mutációfigyelő használatával
-- [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/) – HTML dokumentumok betöltése fájlból az Aspose.HTML for Java-ban
+- [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/hu/java/editing-html-documents/edit-html-document-tree/) – Hogyan szerkesszük a HTML dokumentum fát az Aspose.HTML for Java-ban
+- [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/hu/java/advanced-usage/dom-mutation-observer-observing-node-additions/) – Elem hozzáfűzése a body-hoz az Aspose.HTML for Java-val DOM mutációfigyelő használatával
+- [Load HTML Documents from File in Aspose.HTML for Java](/html/hu/java/creating-managing-html-documents/load-html-documents-from-file/) – HTML dokumentumok betöltése fájlból az Aspose.HTML for Java-ban

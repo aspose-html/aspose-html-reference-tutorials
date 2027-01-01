@@ -263,6 +263,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Java에서 HTML 로드하기 – 단계별 가이드](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [Aspose HTML에서 JavaScript 활성화하기 – HTML 로드 및 텍스트 가져오기](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Aspose.HTML을 사용해 내부 CSS가 포함된 Java HTML 문서 만들기](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Java에서 HTML 로드하기 – 단계별 가이드](/html/ko/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Aspose HTML에서 JavaScript 활성화하기 – HTML 로드 및 텍스트 가져오기](/html/ko/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Aspose.HTML을 사용해 내부 CSS가 포함된 Java HTML 문서 만들기](/html/ko/java/editing-html-documents/implement-internal-css-html-documents/)

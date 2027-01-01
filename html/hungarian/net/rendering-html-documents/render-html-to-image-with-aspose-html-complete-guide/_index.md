@@ -287,6 +287,6 @@ A lehetőségek végtelenek, és az Aspose.HTML egy robusztus motor, amely a neh
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan renderelj HTML‑t PNG‑re az Aspose‑al – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Hogyan használjuk az Aspose‑ot HTML‑ről PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Hogyan renderelj HTML‑t PNG‑ként – Teljes C# útmutató](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hogyan renderelj HTML‑t PNG‑re az Aspose‑al – Teljes útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Hogyan használjuk az Aspose‑ot HTML‑ről PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Hogyan renderelj HTML‑t PNG‑ként – Teljes C# útmutató](/html/hu/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

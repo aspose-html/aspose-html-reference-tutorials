@@ -195,6 +195,6 @@ Har du frågor om edge cases, eller vill dela ett smart knep? Lämna en kommenta
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ladda HTML‑dokument från fil i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Ladda HTML‑dokument från ström med Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-- [Hantera dokumentladdnings‑händelser i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
+- [Ladda HTML‑dokument från fil i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Ladda HTML‑dokument från ström med Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Hantera dokumentladdnings‑händelser i Aspose.HTML för Java](/html/sv/java/creating-managing-html-documents/handle-document-load-events/)

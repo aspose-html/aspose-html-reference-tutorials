@@ -261,6 +261,6 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—iyi kodl
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Özel PDF Sayfa Boyutu - EPUB'tan PDF'e PDF Kaydetme Seçeneklerini Belirleme](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
-- [Java’da EPUB'tan PDF'e Dönüştürürken Yazı Tiplerini Nasıl Gömülür](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-- [Aspose.HTML for Java ile EPUB'u PDF ve Görsellere Dönüştürme](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [Özel PDF Sayfa Boyutu - EPUB'tan PDF'e PDF Kaydetme Seçeneklerini Belirleme](/html/tr/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
+- [Java’da EPUB'tan PDF'e Dönüştürürken Yazı Tiplerini Nasıl Gömülür](/html/tr/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Aspose.HTML for Java ile EPUB'u PDF ve Görsellere Dönüştürme](/html/tr/java/conversion-epub-to-image-and-pdf/)

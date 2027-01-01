@@ -183,6 +183,6 @@ N'hésitez pas à expérimenter avec différents emplacements de licence et à i
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Appliquer une licence à quota dans .NET avec Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [Appliquer une licence à quota dans .NET avec Aspose.HTML](/html/fr/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)

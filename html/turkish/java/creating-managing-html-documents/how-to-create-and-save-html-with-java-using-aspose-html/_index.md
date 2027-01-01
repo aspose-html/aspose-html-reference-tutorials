@@ -208,6 +208,6 @@ Sonra, **how to generate HTML Java** gibi CSS stillendirmeli konuları veya **cr
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Koddan HTML Oluşturma ve Kaydetme (Aspose.HTML for Java)](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Aspose.HTML for Java'da HTML Belgesini Kaydetme](/html/english/java/saving-html-documents/save-html-document/)
-- [Java ile yeni HTML öğesi oluşturma – Tam Aspose.HTML Rehberi](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Koddan HTML Oluşturma ve Kaydetme (Aspose.HTML for Java)](/html/tr/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Aspose.HTML for Java'da HTML Belgesini Kaydetme](/html/tr/java/saving-html-documents/save-html-document/)
+- [Java ile yeni HTML öğesi oluşturma – Tam Aspose.HTML Rehberi](/html/tr/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

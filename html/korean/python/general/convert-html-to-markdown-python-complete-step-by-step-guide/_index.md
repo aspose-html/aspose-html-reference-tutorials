@@ -237,6 +237,6 @@ print("✅ Conversion complete! Files saved in:", output_dir)
 
 ## 관련 튜토리얼
 
-- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-- [.NET에서 Aspose.HTML를 사용해 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-- [Java에서 Markdown을 HTML로 변환 - Aspose.HTML 사용](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/ko/java/saving-html-documents/convert-html-to-markdown/)
+- [.NET에서 Aspose.HTML를 사용해 HTML을 Markdown으로 변환](/html/ko/net/html-extensions-and-conversions/convert-html-to-markdown/)
+- [Java에서 Markdown을 HTML로 변환 - Aspose.HTML 사용](/html/ko/java/conversion-html-to-other-formats/convert-markdown-to-html/)

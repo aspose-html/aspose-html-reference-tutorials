@@ -236,6 +236,6 @@ Eksperimen dengan variasi ini untuk menyesuaikan solusi dengan beban kerja spesi
 
 Tutorial berikut mencakup topik terkait yang erat yang membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara mengkonfigurasi penanganan sumber daya HTML di Python dan memuat dokumen HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [Muat File HTML Python – Atur Kedalaman Maksimum & Parse File Besar](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
-- [Cara Membatasi Sumber Daya di Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
+- [Cara mengkonfigurasi penanganan sumber daya HTML di Python dan memuat dokumen HTML](/html/id/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [Muat File HTML Python – Atur Kedalaman Maksimum & Parse File Besar](/html/id/python/general/load-html-file-python-set-max-depth-parse-large-files/)
+- [Cara Membatasi Sumber Daya di Aspose.HTML Python](/html/id/python/general/how-to-limit-resources-in-aspose-html-python/)

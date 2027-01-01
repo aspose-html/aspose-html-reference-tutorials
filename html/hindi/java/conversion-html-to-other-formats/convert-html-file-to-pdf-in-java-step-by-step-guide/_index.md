@@ -211,6 +211,6 @@ public static void convertStringToPdf(String htmlContent, String pdfPath) throws
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [HTML को PDF Java में बदलें – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/english/java/configuring-environment/)
-- [HTML को PDF Java में कैसे बदलें - Aspose.HTML के साथ पेज मार्जिन सेट करें](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Java में HTML को PDF में बदलें – PDF पेज साइज, रिज़ॉल्यूशन सेट करें और HTML सहेजें](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [HTML को PDF Java में बदलें – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/hi/java/configuring-environment/)
+- [HTML को PDF Java में कैसे बदलें - Aspose.HTML के साथ पेज मार्जिन सेट करें](/html/hi/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Java में HTML को PDF में बदलें – PDF पेज साइज, रिज़ॉल्यूशन सेट करें और HTML सहेजें](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)

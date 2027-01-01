@@ -215,6 +215,6 @@ Sinta-se à vontade para experimentar diferentes seletores ou formatos de saída
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como usar CSS em Java – Carregar HTML, Contar Links e Avaliar XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
-- [Como analisar HTML em Java – Extrair texto de artigos HTML](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
-- [Criar novo elemento html com Java – Guia completo do Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
+- [Como usar CSS em Java – Carregar HTML, Contar Links e Avaliar XPath](/html/pt/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
+- [Como analisar HTML em Java – Extrair texto de artigos HTML](/html/pt/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
+- [Criar novo elemento html com Java – Guia completo do Aspose.HTML](/html/pt/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)

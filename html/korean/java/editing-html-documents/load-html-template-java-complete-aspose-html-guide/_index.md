@@ -302,6 +302,6 @@ Feel free to tweak the paths, try different elements, or even
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.HTML for Java에서 HTML 문서 트리 편집하기](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [DOM 변이 관찰자를 사용한 Aspose.HTML for Java에서 Body에 요소 추가](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Aspose.HTML for Java에서 HTML 문서 트리 편집하기](/html/ko/java/editing-html-documents/edit-html-document-tree/)
+- [DOM 변이 관찰자를 사용한 Aspose.HTML for Java에서 Body에 요소 추가](/html/ko/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드](/html/ko/java/creating-managing-html-documents/load-html-documents-from-file/)

@@ -195,6 +195,6 @@ Co dál? Zkuste vyměnit `PNGSaveOptions` za `JpegSaveOptions` pro generování 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další API funkce a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak použít Aspose k renderování HTML na PNG – krok za krokem průvodce](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML na PNG Java – Převod HTML na PNG pomocí Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [Jak renderovat HTML na PNG s Aspose – kompletní průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Jak použít Aspose k renderování HTML na PNG – krok za krokem průvodce](/html/cs/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML na PNG Java – Převod HTML na PNG pomocí Aspose.HTML](/html/cs/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [Jak renderovat HTML na PNG s Aspose – kompletní průvodce](/html/cs/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)

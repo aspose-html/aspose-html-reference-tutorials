@@ -254,6 +254,6 @@ YOUR_DIRECTORY/d.html → 1120 chars
 
 ## 관련 튜토리얼
 
-- [Fixed thread pool java – ExecutorService를 이용한 병렬 HTML 정리](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-- [Java에서 HTML 쿼리하기 – 완전 튜토리얼](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [Java용 Aspose.HTML 사용법 - HTML5 Canvas 렌더링 마스터](/html/english/java/html5-canvas-rendering/html5-canvas/)
+- [Fixed thread pool java – ExecutorService를 이용한 병렬 HTML 정리](/html/ko/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [Java에서 HTML 쿼리하기 – 완전 튜토리얼](/html/ko/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [Java용 Aspose.HTML 사용법 - HTML5 Canvas 렌더링 마스터](/html/ko/java/html5-canvas-rendering/html5-canvas/)

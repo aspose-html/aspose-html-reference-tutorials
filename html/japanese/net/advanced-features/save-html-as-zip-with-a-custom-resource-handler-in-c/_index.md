@@ -301,6 +301,6 @@ ZIP を展開して、前述の構造が正しく作成されていることを�
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [C# で HTML を保存する方法 – カスタム リソース ハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [C# のカスタム リソース ハンドラ – HTML を ZIP に変換するチュートリアル](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
-- [HTML をレンダリングする方法 – カスタム リソース ハンドラ付き完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
+- [C# で HTML を保存する方法 – カスタム リソース ハンドラを使用した完全ガイド](/html/ja/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [C# のカスタム リソース ハンドラ – HTML を ZIP に変換するチュートリアル](/html/ja/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
+- [HTML をレンダリングする方法 – カスタム リソース ハンドラ付き完全ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)

@@ -203,6 +203,6 @@ Hieronder staat een zelf‑containend programma dat je kunt copy‑pasten in een
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Memory Stream Provider in .NET met Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Stream Provider maken in .NET met Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [HTML‑document maken met opgemaakte tekst en exporteren naar PDF – Volledige gids](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Memory Stream Provider in .NET met Aspose.HTML](/html/nl/net/advanced-features/memory-stream-provider/)
+- [Stream Provider maken in .NET met Aspose.HTML](/html/nl/net/advanced-features/create-stream-provider/)
+- [HTML‑document maken met opgemaakte tekst en exporteren naar PDF – Volledige gids](/html/nl/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

@@ -191,6 +191,6 @@ Masz pytania lub ciekawy przypadek użycia, którym chciałbyś się podzielić?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz dostawcę strumienia w .NET z Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-- [Dostawca pamięciowy strumienia w .NET z Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Ładuj dokumenty HTML ze strumienia przy użyciu Aspose.HTML dla Javy](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
+- [Utwórz dostawcę strumienia w .NET z Aspose.HTML](/html/pl/net/advanced-features/create-stream-provider/)
+- [Dostawca pamięciowy strumienia w .NET z Aspose.HTML](/html/pl/net/advanced-features/memory-stream-provider/)
+- [Ładuj dokumenty HTML ze strumienia przy użyciu Aspose.HTML dla Javy](/html/pl/java/creating-managing-html-documents/load-html-documents-from-stream/)

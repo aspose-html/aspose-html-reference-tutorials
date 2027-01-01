@@ -251,6 +251,6 @@ java -cp ".:path/to/aspose-html.jar" CssExtraction
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [JavaでCSSを取得する方法 – Aspose.HTMLで計算スタイルを取得](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
-- [JavaでCSSを読み取る方法 – Aspose.HTML完全ガイド](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
-- [Javaで計算スタイルを取得 – HTMLから背景色を抽出](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [JavaでCSSを取得する方法 – Aspose.HTMLで計算スタイルを取得](/html/ja/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
+- [JavaでCSSを読み取る方法 – Aspose.HTML完全ガイド](/html/ja/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
+- [Javaで計算スタイルを取得 – HTMLから背景色を抽出](/html/ja/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)

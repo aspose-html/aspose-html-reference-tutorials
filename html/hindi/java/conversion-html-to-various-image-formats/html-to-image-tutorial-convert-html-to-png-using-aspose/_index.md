@@ -204,6 +204,6 @@ public class HtmlToImageTutorial {
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर करने में मदद करती हैं।
 
-- [HTML to PNG Java - Aspose.HTML के साथ HTML को PNG में बदलना](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [HTML to Image Java – Aspose.HTML के साथ HTML को TIFF में बदलना](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [Aspose का उपयोग करके HTML को PNG में रेंडर करने का तरीका – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML to PNG Java - Aspose.HTML के साथ HTML को PNG में बदलना](/html/hi/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [HTML to Image Java – Aspose.HTML के साथ HTML को TIFF में बदलना](/html/hi/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Aspose का उपयोग करके HTML को PNG में रेंडर करने का तरीका – चरण‑दर‑चरण गाइड](/html/hi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

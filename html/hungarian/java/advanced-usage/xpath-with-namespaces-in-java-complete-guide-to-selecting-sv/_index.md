@@ -240,6 +240,6 @@ Ha bármilyen problémába ütközöl, hagyj megjegyzést alább, vagy nézd meg
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan szerkessz HTML dokumentumfát az Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Dokumentum betöltési események kezelése az Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-- [SVG dokumentum mentése az Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-svg-document/)
+- [Hogyan szerkessz HTML dokumentumfát az Aspose.HTML for Java-ban](/html/hu/java/editing-html-documents/edit-html-document-tree/)
+- [Dokumentum betöltési események kezelése az Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/handle-document-load-events/)
+- [SVG dokumentum mentése az Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/save-svg-document/)

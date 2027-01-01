@@ -245,6 +245,6 @@ Kérdésed van nagyobb sablonok kezelésével vagy a Jinja2 integrálásával ka
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [HTML dokumentum mentése fájlba Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-html-to-file/)
-- [SVG dokumentumok létrehozása és kezelése Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [HTML dokumentumok létrehozása karakterláncból Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [HTML dokumentum mentése fájlba Aspose.HTML for Java-ban](/html/hu/java/saving-html-documents/save-html-to-file/)
+- [SVG dokumentumok létrehozása és kezelése Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [HTML dokumentumok létrehozása karakterláncból Aspose.HTML for Java-ban](/html/hu/java/creating-managing-html-documents/create-html-documents-from-string/)

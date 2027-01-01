@@ -198,6 +198,6 @@ public class HTMLDocument {
 
 以下教學涵蓋與本指南技術密切相關的主題，並以完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何在 Java 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Java 轉換 HTML 為 PDF – 在 Aspose.HTML 中設定環境](/html/english/java/configuring-environment/)
-- [Java 轉換 HTML 為 PDF – 逐步指南與頁面尺寸設定](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [如何在 Java 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Java 轉換 HTML 為 PDF – 在 Aspose.HTML 中設定環境](/html/zh-hant/java/configuring-environment/)
+- [Java 轉換 HTML 為 PDF – 逐步指南與頁面尺寸設定](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

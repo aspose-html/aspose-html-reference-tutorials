@@ -199,6 +199,6 @@ mvn compile exec:java -Dexec.mainClass="com.example.MdToPdfExample"
 
 以下教程涵盖与本指南紧密相关的主题，构建在本指南演示的技术之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方法。
 
-- [Markdown 转 HTML Java - 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-- [如何将 HTML 转换为 PDF Java – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [如何使用 Aspose.HTML 为 HTML‑to‑PDF Java 配置字体](/html/english/java/configuring-environment/configure-fonts/)
+- [Markdown 转 HTML Java - 使用 Aspose.HTML](/html/zh/java/conversion-html-to-other-formats/convert-markdown-to-html/)
+- [如何将 HTML 转换为 PDF Java – 使用 Aspose.HTML for Java](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [如何使用 Aspose.HTML 为 HTML‑to‑PDF Java 配置字体](/html/zh/java/configuring-environment/configure-fonts/)

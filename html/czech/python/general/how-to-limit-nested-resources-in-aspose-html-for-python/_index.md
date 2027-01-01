@@ -227,6 +227,6 @@ Neváhejte experimentovat s různými hodnotami limitu a sdílet své poznatky v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vlastní obsluha zdrojů v Aspose HTML – Průvodce ukládáním do streamu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-- [Jak sandboxovat JavaScript – Kompletní průvodce Aspose.HTML](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-- [Renderování HTML do PDF s Aspose.HTML – Krok za krokem](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
+- [Vlastní obsluha zdrojů v Aspose HTML – Průvodce ukládáním do streamu](/html/cs/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
+- [Jak sandboxovat JavaScript – Kompletní průvodce Aspose.HTML](/html/cs/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
+- [Renderování HTML do PDF s Aspose.HTML – Krok za krokem](/html/cs/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)

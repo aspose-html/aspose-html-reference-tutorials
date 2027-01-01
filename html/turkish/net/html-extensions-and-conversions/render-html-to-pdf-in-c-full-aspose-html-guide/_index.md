@@ -269,6 +269,6 @@ Programı çalıştırdığınızda aşağıdakine benzer bir çıktı verir:
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar ve tam çalışan kod örnekleri içerir.
 
-- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Aspose.HTML ile .NET'te PdfDevice ile Şifreli PDF Oluşturma](/html/english/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
-- [Aspose.HTML ile .NET'te EPUB'u PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Aspose.HTML ile .NET'te PdfDevice ile Şifreli PDF Oluşturma](/html/tr/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
+- [Aspose.HTML ile .NET'te EPUB'u PDF'ye Dönüştürme](/html/tr/net/html-extensions-and-conversions/convert-epub-to-pdf/)

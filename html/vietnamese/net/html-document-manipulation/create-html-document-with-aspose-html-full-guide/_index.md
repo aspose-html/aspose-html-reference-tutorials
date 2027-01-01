@@ -233,6 +233,6 @@ Chúc lập trình vui vẻ! 🚀
 
 ## Bạn nên học gì tiếp theo?
 
-- [Tạo tài liệu html java với CSS nội bộ bằng Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [Thêm phần tử vào Body với Aspose.HTML cho Java sử dụng DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Tạo tài liệu HTML với văn bản có kiểu và xuất ra PDF – Hướng dẫn đầy đủ](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Tạo tài liệu html java với CSS nội bộ bằng Aspose.HTML](/html/vi/java/editing-html-documents/implement-internal-css-html-documents/)
+- [Thêm phần tử vào Body với Aspose.HTML cho Java sử dụng DOM Mutation Observer](/html/vi/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Tạo tài liệu HTML với văn bản có kiểu và xuất ra PDF – Hướng dẫn đầy đủ](/html/vi/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

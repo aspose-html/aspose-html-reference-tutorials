@@ -256,6 +256,6 @@ Nếu bạn muốn đào sâu hơn, hãy xem tài liệu của Aspose về **con
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [svg to png java – Chuyển đổi SVG sang Image với Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Tạo và Quản lý Tài liệu SVG trong Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-- [Cách tạo gif từ html bằng Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-gif/)
+- [svg to png java – Chuyển đổi SVG sang Image với Aspose.HTML for Java](/html/vi/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Tạo và Quản lý Tài liệu SVG trong Aspose.HTML for Java](/html/vi/java/creating-managing-html-documents/create-manage-svg-documents/)
+- [Cách tạo gif từ html bằng Aspose.HTML for Java](/html/vi/java/converting-html-to-various-image-formats/convert-html-to-gif/)

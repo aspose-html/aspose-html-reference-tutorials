@@ -218,6 +218,6 @@ En assemblant le tout, voici la classe Java complète, prête à être exécuté
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer des documents HTML vides dans Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
-- [Créer des documents HTML à partir d'une chaîne dans Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Enregistrer un document HTML dans Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-document/)
+- [Créer des documents HTML vides dans Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/create-empty-html-documents/)
+- [Créer des documents HTML à partir d'une chaîne dans Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Enregistrer un document HTML dans Aspose.HTML pour Java](/html/fr/java/saving-html-documents/save-html-document/)

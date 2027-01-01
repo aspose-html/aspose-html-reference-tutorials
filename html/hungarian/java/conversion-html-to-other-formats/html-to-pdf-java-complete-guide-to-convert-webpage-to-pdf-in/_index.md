@@ -262,6 +262,6 @@ Próbáld ki, finomítsd a stílust, és hagyd, hogy a könyvtár kezelje a neh�
 
 ## Kapcsolódó útmutatók
 
-- [HTML PDF konvertálás Java – Környezet beállítása az Aspose.HTML-ben](/html/english/java/configuring-environment/)
-- [Hogyan konvertáljunk HTML-t PDF-re Java - Oldalmargók beállítása az Aspose.HTML segítségével](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [HTML PDF konvertálás Java-ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [HTML PDF konvertálás Java – Környezet beállítása az Aspose.HTML-ben](/html/hu/java/configuring-environment/)
+- [Hogyan konvertáljunk HTML-t PDF-re Java - Oldalmargók beállítása az Aspose.HTML segítségével](/html/hu/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [HTML PDF konvertálás Java-ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

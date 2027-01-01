@@ -234,6 +234,6 @@ Voel je vrij om een reactie achter te laten als je tegen een probleem aanloopt o
 
 ## Gerelateerde tutorials
 
-- [Hoe HTML opslaan in C# – Complete gids met een Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [HTML maken vanuit string in C# – Gids voor Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [Hoe HTML renderen als PNG – Complete C# gids](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Hoe HTML opslaan in C# – Complete gids met een Custom Resource Handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [HTML maken vanuit string in C# – Gids voor Custom Resource Handler](/html/nl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [Hoe HTML renderen als PNG – Complete C# gids](/html/nl/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

@@ -307,6 +307,6 @@ public class JsExecution {
 
 ## Σχετικά Σεμινάρια
 
-- [Δημιουργία Εγγράφων HTML Ασύγχρονα στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Δημιουργία Εγγράφων HTML από String στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Δημιουργία Αρχείου HTML Java & Ρύθμιση Υπηρεσίας Δικτύου (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Δημιουργία Εγγράφων HTML Ασύγχρονα στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/create-html-documents-async/)
+- [Δημιουργία Εγγράφων HTML από String στο Aspose.HTML για Java](/html/el/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Δημιουργία Αρχείου HTML Java & Ρύθμιση Υπηρεσίας Δικτύου (Aspose.HTML)](/html/el/java/configuring-environment/setup-network-service/)

@@ -249,6 +249,6 @@ if __name__ == "__main__":
 
 以下教程与本指南紧密相关，基于相同技术进一步扩展功能。每篇资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 特性并探索替代实现方式。
 
-- [如何使用 Aspose.HTML 将 EPUB 转换为 PDF – Java 版](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
-- [使用 Aspose HTML for Java 将 EPUB 转换为图片](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-- [使用 Aspose.HTML for Java 将 EPUB 转换为 PDF 与图片](/html/english/java/conversion-epub-to-image-and-pdf/)
+- [如何使用 Aspose.HTML 将 EPUB 转换为 PDF – Java 版](/html/zh/java/converting-epub-to-pdf/convert-epub-to-pdf/)
+- [使用 Aspose HTML for Java 将 EPUB 转换为图片](/html/zh/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
+- [使用 Aspose.HTML for Java 将 EPUB 转换为 PDF 与图片](/html/zh/java/conversion-epub-to-image-and-pdf/)

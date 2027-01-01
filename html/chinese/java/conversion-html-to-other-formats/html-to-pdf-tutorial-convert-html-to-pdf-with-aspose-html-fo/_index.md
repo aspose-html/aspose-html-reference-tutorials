@@ -198,6 +198,6 @@ Converter.convert(dynamicHtml, pdfPath, new PdfSaveOptions());
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程演示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [在 Aspose.HTML 中配置环境以将 HTML 转换为 PDF（Java）](/html/english/java/configuring-environment/)
-- [在 Java 中将 HTML 转换为 PDF – 带页面大小设置的逐步指南](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [在 Aspose.HTML 中配置环境以将 HTML 转换为 PDF（Java）](/html/zh/java/configuring-environment/)
+- [在 Java 中将 HTML 转换为 PDF – 带页面大小设置的逐步指南](/html/zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)

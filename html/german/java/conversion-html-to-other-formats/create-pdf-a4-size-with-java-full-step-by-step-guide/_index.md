@@ -281,6 +281,6 @@ Fühlen Sie sich frei zu experimentieren, und falls Sie auf ein Problem stoßen,
 
 ## Verwandte Tutorials
 
-- [HTML in PDF mit Java konvertieren – Schritt‑für‑Schritt‑Anleitung mit Seitengrößen‑Einstellungen](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [PDF‑Seitengröße mit Aspose.HTML für Java anpassen](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-- [PDF aus HTML erstellen – Benutzer‑Stylesheet in Aspose.HTML für Java festlegen](/html/english/java/configuring-environment/set-user-style-sheet/)
+- [HTML in PDF mit Java konvertieren – Schritt‑für‑Schritt‑Anleitung mit Seitengrößen‑Einstellungen](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [PDF‑Seitengröße mit Aspose.HTML für Java anpassen](/html/de/java/advanced-usage/adjust-pdf-page-size/)
+- [PDF aus HTML erstellen – Benutzer‑Stylesheet in Aspose.HTML für Java festlegen](/html/de/java/configuring-environment/set-user-style-sheet/)

@@ -213,6 +213,6 @@ foreach (var htmlFile in Directory.GetFiles(inputFolder, "*.html"))
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Как использовать Aspose для рендеринга HTML в PNG — пошаговое руководство](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Учебник HTML в изображение — рендеринг HTML в PNG на C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Создание PNG из HTML с Aspose.Html — пошаговое руководство](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
+- [Как использовать Aspose для рендеринга HTML в PNG — пошаговое руководство](/html/ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Учебник HTML в изображение — рендеринг HTML в PNG на C#](/html/ru/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Создание PNG из HTML с Aspose.Html — пошаговое руководство](/html/ru/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)

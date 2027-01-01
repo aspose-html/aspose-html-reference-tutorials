@@ -271,5 +271,5 @@ Conversion completed: PDF and Markdown files generated.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل HTML إلى PDF في بايثون – دليل كامل مع تصدير إلى Markdown](/html/english/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
-- [تحويل HTML إلى PDF في بايثون باستخدام محول Aspose HTML](/html/english/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)
+- [تحويل HTML إلى PDF في بايثون – دليل كامل مع تصدير إلى Markdown](/html/ar/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
+- [تحويل HTML إلى PDF في بايثون باستخدام محول Aspose HTML](/html/ar/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)

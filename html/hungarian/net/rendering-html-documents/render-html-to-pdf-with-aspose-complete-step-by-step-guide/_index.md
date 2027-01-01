@@ -226,6 +226,6 @@ Van kérdésed vagy egy bonyolult elrendezés, amit nem tudsz megoldani? Írj eg
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [HTML‑t PDF‑be konvertálás .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [SVG‑t PDF‑be konvertálás .NET‑ben az Aspose.HTML‑el](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-- [Hogyan használjuk az Aspose.HTML‑et betűtípusok konfigurálásához HTML‑to‑PDF Java esetén](/html/english/java/configuring-environment/configure-fonts/)
+- [HTML‑t PDF‑be konvertálás .NET‑ben az Aspose.HTML‑el](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [SVG‑t PDF‑be konvertálás .NET‑ben az Aspose.HTML‑el](/html/hu/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Hogyan használjuk az Aspose.HTML‑et betűtípusok konfigurálásához HTML‑to‑PDF Java esetén](/html/hu/java/configuring-environment/configure-fonts/)

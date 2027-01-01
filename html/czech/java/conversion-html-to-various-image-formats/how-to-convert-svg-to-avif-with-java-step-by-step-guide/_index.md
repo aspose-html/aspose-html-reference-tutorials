@@ -214,6 +214,6 @@ Ve zkratce je hlavní odpověď: *použijte `Converter.convert` z Aspose.HTML, n
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy implementace ve vašich projektech.
 
-- [svg to png java – Převod SVG na obrázek pomocí Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [Jak převést SVG na XPS pomocí Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-- [Jak převést HTML na JPEG pomocí Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [svg to png java – Převod SVG na obrázek pomocí Aspose.HTML for Java](/html/cs/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [Jak převést SVG na XPS pomocí Aspose.HTML for Java](/html/cs/java/conversion-html-to-other-formats/convert-svg-to-xps/)
+- [Jak převést HTML na JPEG pomocí Aspose.HTML for Java](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)

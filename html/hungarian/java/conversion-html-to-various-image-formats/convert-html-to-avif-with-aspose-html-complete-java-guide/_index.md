@@ -211,6 +211,6 @@ Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz! 🚀
 
 ## Mit érdemes még megtanulni?
 
-- [HTML konvertálása WebP‑re – Teljes Java útmutató Aspose.HTML‑vel](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-- [Hogyan konvertáljunk HTML‑t JPEG‑re az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [HTML képpé Java – HTML konvertálása TIFF‑re az Aspose.HTML‑vel](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [HTML konvertálása WebP‑re – Teljes Java útmutató Aspose.HTML‑vel](/html/hu/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
+- [Hogyan konvertáljunk HTML‑t JPEG‑re az Aspose.HTML for Java használatával](/html/hu/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [HTML képpé Java – HTML konvertálása TIFF‑re az Aspose.HTML‑vel](/html/hu/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)

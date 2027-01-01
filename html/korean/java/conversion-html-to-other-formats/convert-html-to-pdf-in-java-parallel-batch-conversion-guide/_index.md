@@ -208,6 +208,6 @@ All conversions completed successfully.
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [HTML을 PDF로 변환 Java – Aspose.HTML 환경 구성](/html/english/java/configuring-environment/)
-- [HTML을 PDF로 변환 Java - Aspose.HTML로 페이지 여백 설정](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [Fixed thread pool java – ExecutorService를 이용한 병렬 HTML 정리](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
+- [HTML을 PDF로 변환 Java – Aspose.HTML 환경 구성](/html/ko/java/configuring-environment/)
+- [HTML을 PDF로 변환 Java - Aspose.HTML로 페이지 여백 설정](/html/ko/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [Fixed thread pool java – ExecutorService를 이용한 병렬 HTML 정리](/html/ko/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)

@@ -162,6 +162,6 @@ if __name__ == "__main__":
 
 ## 다음에 배울 내용은?
 
-- [C#에서 문자열로 HTML 만들기 – 커스텀 리소스 핸들러 가이드](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [C#에서 HTML 저장하기 – 커스텀 리소스 핸들러 사용 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [.NET에서 Aspose.HTML으로 스트림 제공자 만들기](/html/english/net/advanced-features/create-stream-provider/)
+- [C#에서 문자열로 HTML 만들기 – 커스텀 리소스 핸들러 가이드](/html/ko/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [C#에서 HTML 저장하기 – 커스텀 리소스 핸들러 사용 완전 가이드](/html/ko/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [.NET에서 Aspose.HTML으로 스트림 제공자 만들기](/html/ko/net/advanced-features/create-stream-provider/)

@@ -294,6 +294,6 @@ Happy coding, and may your PDFs always look as polished as your web pages!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [HTML を PDF に変換する Java – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java で HTML から PDF を作成 – サンドボックス](/html/english/java/configuring-environment/implement-sandboxing/)
-- [Aspose.HTML を使った HTML から PDF への完全操作ガイド](/html/english/)
+- [HTML を PDF に変換する Java – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java で HTML から PDF を作成 – サンドボックス](/html/ja/java/configuring-environment/implement-sandboxing/)
+- [Aspose.HTML を使った HTML から PDF への完全操作ガイド](/html/ja/)

@@ -167,6 +167,6 @@ DPI を上げ、アンチエイリアシングを組み合わせることで、�
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [C# で HTML を画像にレンダリングする完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
-- [HTML to Image チュートリアル – C# で HTML を PNG にレンダリング](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-- [Aspose を使用して HTML を PNG にレンダリングする手順別ガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [C# で HTML を画像にレンダリングする完全ガイド](/html/ja/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
+- [HTML to Image チュートリアル – C# で HTML を PNG にレンダリング](/html/ja/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
+- [Aspose を使用して HTML を PNG にレンダリングする手順別ガイド](/html/ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)

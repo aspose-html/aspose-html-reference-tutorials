@@ -307,6 +307,6 @@ Des questions sur la gestion des erreurs ou le style ?
 
 ## Tutoriels associés
 
-- [Créer des documents HTML de manière asynchrone avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Créer des documents HTML à partir d’une chaîne avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Créer un fichier HTML Java & configurer le service réseau (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Créer des documents HTML de manière asynchrone avec Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/create-html-documents-async/)
+- [Créer des documents HTML à partir d’une chaîne avec Aspose.HTML pour Java](/html/fr/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Créer un fichier HTML Java & configurer le service réseau (Aspose.HTML)](/html/fr/java/configuring-environment/setup-network-service/)

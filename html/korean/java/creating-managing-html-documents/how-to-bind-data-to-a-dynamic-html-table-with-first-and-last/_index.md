@@ -308,6 +308,6 @@ if (items.length === 0) {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
-- [Aspose.HTML for Java에서 CSS 추가 – HTML 문서에 인라인 CSS 적용 방법](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-- [Aspose.HTML for Java에서 HTML 문서 트리 편집 방법](/html/english/java/editing-html-documents/edit-html-document-tree/)
-- [Aspose HTML에서 JavaScript 활성화 – HTML 로드 및 텍스트 가져오기](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Aspose.HTML for Java에서 CSS 추가 – HTML 문서에 인라인 CSS 적용 방법](/html/ko/java/editing-html-documents/add-inline-css-html-documents/)
+- [Aspose.HTML for Java에서 HTML 문서 트리 편집 방법](/html/ko/java/editing-html-documents/edit-html-document-tree/)
+- [Aspose HTML에서 JavaScript 활성화 – HTML 로드 및 텍스트 가져오기](/html/ko/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)

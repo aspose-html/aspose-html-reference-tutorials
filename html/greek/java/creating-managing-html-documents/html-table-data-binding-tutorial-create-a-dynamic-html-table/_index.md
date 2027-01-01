@@ -269,6 +269,6 @@ A: Η σελιδοποίηση είναι ξεχωριστό ζήτημα. Απ�
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Συγχώνευση HTML με Json σε .NET με Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
-- [Συγχώνευση HTML με XML σε .NET με Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
-- [Πώς να επεξεργαστείτε το δέντρο εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [Συγχώνευση HTML με Json σε .NET με Aspose.HTML](/html/el/net/html-document-manipulation/merge-html-with-json/)
+- [Συγχώνευση HTML με XML σε .NET με Aspose.HTML](/html/el/net/html-document-manipulation/merge-html-with-xml/)
+- [Πώς να επεξεργαστείτε το δέντρο εγγράφου HTML στο Aspose.HTML για Java](/html/el/java/editing-html-documents/edit-html-document-tree/)

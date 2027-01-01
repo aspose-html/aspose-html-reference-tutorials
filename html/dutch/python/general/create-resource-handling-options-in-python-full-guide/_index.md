@@ -234,6 +234,6 @@ Heb je vragen of een lastige pagina die je nog steeds tegenkomt? Laat een reacti
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [HTML maken vanuit string in C# – Gids voor aangepaste resource handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [HTML opslaan in C# – Complete gids met een aangepaste resource handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Sandbox maken voor HTML in Java – Stapsgewijze gids](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
+- [HTML maken vanuit string in C# – Gids voor aangepaste resource handler](/html/nl/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [HTML opslaan in C# – Complete gids met een aangepaste resource handler](/html/nl/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Sandbox maken voor HTML in Java – Stapsgewijze gids](/html/nl/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

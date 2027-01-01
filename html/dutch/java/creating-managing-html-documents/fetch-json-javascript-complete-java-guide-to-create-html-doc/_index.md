@@ -323,6 +323,6 @@ Got questions about error handling or styling?
 
 ## Related Tutorials
 
-- [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
-- [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-- [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
+- [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/nl/java/creating-managing-html-documents/create-html-documents-async/)
+- [Create HTML Documents from String in Aspose.HTML for Java](/html/nl/java/creating-managing-html-documents/create-html-documents-from-string/)
+- [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/nl/java/configuring-environment/setup-network-service/)

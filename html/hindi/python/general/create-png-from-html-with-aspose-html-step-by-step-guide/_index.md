@@ -288,6 +288,6 @@ if __name__ == "__main__":
 
 ## संबंधित ट्यूटोरियल
 
-- [Aspose का उपयोग करके HTML को PNG में रेंडर करने का तरीका – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Aspose.HTML for Java का उपयोग करके HTML को JPEG में कैसे कनवर्ट करें](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [Aspose.HTML for Java का उपयोग करके HTML को PDF में कैसे कनवर्ट करें](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose का उपयोग करके HTML को PNG में रेंडर करने का तरीका – चरण‑दर‑चरण गाइड](/html/hi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Aspose.HTML for Java का उपयोग करके HTML को JPEG में कैसे कनवर्ट करें](/html/hi/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [Aspose.HTML for Java का उपयोग करके HTML को PDF में कैसे कनवर्ट करें](/html/hi/java/conversion-html-to-other-formats/convert-html-to-pdf/)

@@ -207,6 +207,6 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南密切相關的主題，建立在所示技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索替代實作方式。
 
-- [如何在 Python 中設定 HTML 資源處理並載入 HTML 文件](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
-- [如何在 Python 中解析 HTML – 完整指南](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
-- [如何在 Python 中載入 HTML – 步驟說明指南](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
+- [如何在 Python 中設定 HTML 資源處理並載入 HTML 文件](/html/zh-hant/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
+- [如何在 Python 中解析 HTML – 完整指南](/html/zh-hant/python/general/how-to-parse-html-in-python-complete-guide/)
+- [如何在 Python 中載入 HTML – 步驟說明指南](/html/zh-hant/python/general/how-to-load-html-in-python-step-by-step-guide/)

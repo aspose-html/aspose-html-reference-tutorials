@@ -269,6 +269,6 @@ If you hit any snags, drop a comment below – I’ll be happy to help. Happy co
 
 ## Похожие руководства
 
-- [Преобразование HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/english/)
-- [Как преобразовать HTML в PDF на Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Преобразование HTML в PDF в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Преобразование HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/ru/)
+- [Как преобразовать HTML в PDF на Java – используя Aspose.HTML для Java](/html/ru/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Преобразование HTML в PDF в .NET с Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-pdf/)

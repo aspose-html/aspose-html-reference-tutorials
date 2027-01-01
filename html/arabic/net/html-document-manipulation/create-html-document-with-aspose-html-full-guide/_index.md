@@ -229,6 +229,6 @@ class Program
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
-- [إنشاء مستند html بلغة java مع CSS داخلي باستخدام Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-- [إضافة عنصر إلى الجسم باستخدام Aspose.HTML للـ Java مع مراقب تعديل DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [إنشاء مستند HTML بنص منسق وتصديره إلى PDF – دليل كامل](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [إنشاء مستند html بلغة java مع CSS داخلي باستخدام Aspose.HTML](/html/ar/java/editing-html-documents/implement-internal-css-html-documents/)
+- [إضافة عنصر إلى الجسم باستخدام Aspose.HTML للـ Java مع مراقب تعديل DOM](/html/ar/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [إنشاء مستند HTML بنص منسق وتصديره إلى PDF – دليل كامل](/html/ar/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)

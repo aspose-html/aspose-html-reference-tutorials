@@ -246,6 +246,6 @@ Em seguida, explore tópicos relacionados como **read html with python** para ex
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como salvar HTML com Aspose.Html – Guia completo em C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-- [Como salvar HTML em C# – Guia completo usando um manipulador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [Como renderizar HTML para PNG – Guia completo passo a passo](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
+- [Como salvar HTML com Aspose.Html – Guia completo em C#](/html/pt/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
+- [Como salvar HTML em C# – Guia completo usando um manipulador de recursos personalizado](/html/pt/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [Como renderizar HTML para PNG – Guia completo passo a passo](/html/pt/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)

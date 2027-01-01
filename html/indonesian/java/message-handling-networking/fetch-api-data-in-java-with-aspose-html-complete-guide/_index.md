@@ -264,6 +264,6 @@ Setiap hal ini dibangun di atas ide inti yang sama: **execute async javascript**
 
 ## Tutorial Terkait
 
-- [Cara Menjalankan JavaScript di Java – Panduan Lengkap](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-- [Tambahkan Elemen ke Body dengan Aspose.HTML untuk Java menggunakan DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-- [Cara Mengatur Timeout – Mengelola Network Timeout di Aspose.HTML untuk Java](/html/english/java/message-handling-networking/network-timeout/)
+- [Cara Menjalankan JavaScript di Java – Panduan Lengkap](/html/id/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
+- [Tambahkan Elemen ke Body dengan Aspose.HTML untuk Java menggunakan DOM Mutation Observer](/html/id/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
+- [Cara Mengatur Timeout – Mengelola Network Timeout di Aspose.HTML untuk Java](/html/id/java/message-handling-networking/network-timeout/)

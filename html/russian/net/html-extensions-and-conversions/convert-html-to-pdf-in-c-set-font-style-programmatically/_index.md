@@ -217,6 +217,6 @@ Conversion succeeded. PDF saved to: C:\Path\To\Your\App\output.pdf
 
 Теперь, когда вы можете **преобразовать HTML в PDF** с пользовательскими настройками шрифта, изучите эти связанные темы:
 
-- [Преобразовать HTML в PDF в .NET с помощью Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Создать HTML‑документ со стилизованным текстом и экспортировать в PDF – Полное руководство](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-- [Преобразовать SVG в PDF в .NET с помощью Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Преобразовать HTML в PDF в .NET с помощью Aspose.HTML](/html/ru/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Создать HTML‑документ со стилизованным текстом и экспортировать в PDF – Полное руководство](/html/ru/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Преобразовать SVG в PDF в .NET с помощью Aspose.HTML](/html/ru/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

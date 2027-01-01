@@ -255,6 +255,6 @@ Veel plezier met coderen, en voel je vrij om te experimenteren met verschillende
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe CSS op te halen in Java – Berekende stijl ophalen met Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
-- [hoe css te lezen in Java – Complete gids met Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
-- [Berekende stijl ophalen Java – Achtergrondkleur extraheren uit HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [Hoe CSS op te halen in Java – Berekende stijl ophalen met Aspose.HTML](/html/nl/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
+- [hoe css te lezen in Java – Complete gids met Aspose.HTML](/html/nl/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
+- [Berekende stijl ophalen Java – Achtergrondkleur extraheren uit HTML](/html/nl/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)

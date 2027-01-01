@@ -234,6 +234,6 @@ class Program
 
 ## Related Tutorials
 
-- [C# में HTML कैसे सहेजें – कस्टम रिसोर्स हैंडलर का उपयोग करके पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-- [C# में स्ट्रिंग से HTML बनाना – कस्टम रिसोर्स हैंडलर गाइड](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-- [HTML को PNG के रूप में रेंडर करना – पूर्ण C# गाइड](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [C# में HTML कैसे सहेजें – कस्टम रिसोर्स हैंडलर का उपयोग करके पूर्ण गाइड](/html/hi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
+- [C# में स्ट्रिंग से HTML बनाना – कस्टम रिसोर्स हैंडलर गाइड](/html/hi/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
+- [HTML को PNG के रूप में रेंडर करना – पूर्ण C# गाइड](/html/hi/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)

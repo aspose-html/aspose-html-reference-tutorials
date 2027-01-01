@@ -264,6 +264,6 @@ Właśnie omówiliśmy wszystko, co potrzebne, aby **konwertować HTML do PDF** 
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Konwertowanie HTML do PDF w .NET z Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-- [Konwertowanie EPUB do PDF w .NET z Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-- [Konwertowanie SVG do PDF w .NET z Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
+- [Konwertowanie HTML do PDF w .NET z Aspose.HTML](/html/pl/net/html-extensions-and-conversions/convert-html-to-pdf/)
+- [Konwertowanie EPUB do PDF w .NET z Aspose.HTML](/html/pl/net/html-extensions-and-conversions/convert-epub-to-pdf/)
+- [Konwertowanie SVG do PDF w .NET z Aspose.HTML](/html/pl/net/canvas-and-image-manipulation/convert-svg-to-pdf/)

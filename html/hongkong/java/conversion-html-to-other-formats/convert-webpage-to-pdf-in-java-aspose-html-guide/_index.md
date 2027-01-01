@@ -250,6 +250,6 @@ public class ConvertWithOptions {
 
 以下教學涵蓋與本指南密切相關的主題，建立在本篇示範的技術之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [如何在 Java 中將 HTML 轉換為 PDF - 使用 Aspose.HTML 設定頁面邊距](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-- [在 Java 中將 HTML 轉換為 PDF – 含頁面大小設定的逐步指南](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-- [在 Java 中將 HTML 轉換為 PDF – Aspose.HTML 環境設定](/html/english/java/configuring-environment/)
+- [如何在 Java 中將 HTML 轉換為 PDF - 使用 Aspose.HTML 設定頁面邊距](/html/zh-hant/java/advanced-usage/css-extensions-adding-title-page-number/)
+- [在 Java 中將 HTML 轉換為 PDF – 含頁面大小設定的逐步指南](/html/zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
+- [在 Java 中將 HTML 轉換為 PDF – Aspose.HTML 環境設定](/html/zh-hant/java/configuring-environment/)

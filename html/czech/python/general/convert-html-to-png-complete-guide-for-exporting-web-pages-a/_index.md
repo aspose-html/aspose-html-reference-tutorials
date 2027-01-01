@@ -199,6 +199,6 @@ Jste připraveni na další výzvu? Zkuste vyměnit `ImageFormat.PNG` za `ImageF
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [HTML do PNG Java - Převod HTML na PNG s Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-- [HTML do obrázku Java – Převod HTML na TIFF s Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-- [Převod HTML na PNG s Aspose.HTML Message Handlers v Javě](/html/english/java/configuring-environment/use-message-handlers/)
+- [HTML do PNG Java - Převod HTML na PNG s Aspose.HTML](/html/cs/java/converting-html-to-various-image-formats/convert-html-to-png/)
+- [HTML do obrázku Java – Převod HTML na TIFF s Aspose.HTML](/html/cs/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
+- [Převod HTML na PNG s Aspose.HTML Message Handlers v Javě](/html/cs/java/configuring-environment/use-message-handlers/)

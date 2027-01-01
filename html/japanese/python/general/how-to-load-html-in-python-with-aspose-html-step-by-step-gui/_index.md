@@ -302,6 +302,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [JavaでHTMLをロードする方法 – ステップバイステップガイド](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-- [Aspose HTMLでJavaScriptを有効にする方法 – HTMLのロードとテキスト取得](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-- [Aspose.HTMLを使用して内部CSS付きのHTMLドキュメントをJavaで作成する](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
+- [JavaでHTMLをロードする方法 – ステップバイステップガイド](/html/ja/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
+- [Aspose HTMLでJavaScriptを有効にする方法 – HTMLのロードとテキスト取得](/html/ja/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
+- [Aspose.HTMLを使用して内部CSS付きのHTMLドキュメントをJavaで作成する](/html/ja/java/editing-html-documents/implement-internal-css-html-documents/)

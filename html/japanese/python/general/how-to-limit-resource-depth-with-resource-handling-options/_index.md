@@ -179,6 +179,6 @@ Pythonで大規模なHTMLドキュメントを保存する際に、**リソー�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.HTML Pythonでmax_handling_depthを設定する方法 – 完全ガイド](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-- [Pythonでリソースハンドリングオプションを作成しHTMLドキュメントをロードする](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
-- [制御された深さでHTMLを保存する方法 – ステップバイステップ Python ガイド](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
+- [Aspose.HTML Pythonでmax_handling_depthを設定する方法 – 完全ガイド](/html/ja/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Pythonでリソースハンドリングオプションを作成しHTMLドキュメントをロードする](/html/ja/python/general/create-resource-handling-options-and-load-an-html-document-i/)
+- [制御された深さでHTMLを保存する方法 – ステップバイステップ Python ガイド](/html/ja/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)

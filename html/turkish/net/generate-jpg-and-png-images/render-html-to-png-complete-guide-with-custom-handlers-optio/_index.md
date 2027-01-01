@@ -263,6 +263,6 @@ Deneyin, ayarları değiştirin ve işlenen görüntülerin bir sonraki e‑post
 
 ## İlgili Öğreticiler
 
-- [HTML'yi PNG olarak İşlemek – Tam C# Kılavuzu](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-- [Aspose Kullanarak HTML'yi PNG'ye İşlemek – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [HTML'den PNG Oluştur – Tam C# İşleme Kılavuzu](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
+- [HTML'yi PNG olarak İşlemek – Tam C# Kılavuzu](/html/tr/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
+- [Aspose Kullanarak HTML'yi PNG'ye İşlemek – Adım Adım Kılavuz](/html/tr/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [HTML'den PNG Oluştur – Tam C# İşleme Kılavuzu](/html/tr/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)

@@ -240,6 +240,6 @@ Files.list(Paths.get("C:/temp/html"))
 
 以下教學與本指南緊密相關，能進一步深化您對 API 的掌握，並探索在實際專案中的其他實作方式。
 
-- [如何使用 Aspose 渲染 HTML 為 PNG – 步驟指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 BMP](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-bmp/)
+- [如何使用 Aspose 渲染 HTML 為 PNG – 步驟指南](/html/zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG](/html/zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
+- [如何使用 Aspose.HTML for Java 將 HTML 轉換為 BMP](/html/zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-bmp/)

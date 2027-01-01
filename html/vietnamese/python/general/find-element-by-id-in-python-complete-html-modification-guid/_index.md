@@ -270,6 +270,6 @@ Có ý tưởng nào muốn chia sẻ? Để lại bình luận bên dưới, v�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-- [Lưu tài liệu HTML vào tệp trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-to-file/)
-- [Tải tệp nâng cao cho tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
+- [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/load-html-documents-from-file/)
+- [Lưu tài liệu HTML vào tệp trong Aspose.HTML cho Java](/html/vi/java/saving-html-documents/save-html-to-file/)
+- [Tải tệp nâng cao cho tài liệu HTML trong Aspose.HTML cho Java](/html/vi/java/creating-managing-html-documents/advanced-file-loading-html-documents/)

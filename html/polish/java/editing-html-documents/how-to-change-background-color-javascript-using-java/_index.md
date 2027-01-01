@@ -233,6 +233,6 @@ Miłego kodowania!
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny działający kod z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Pobierz obliczony styl Java – wyodrębnij kolor tła z HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-- [Jak załadować HTML, ustawić DPI urządzenia i odczytać kolor tła](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
-- [Generuj HTML z JavaScript w Javie – kompletny przewodnik krok po kroku](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
+- [Pobierz obliczony styl Java – wyodrębnij kolor tła z HTML](/html/pl/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
+- [Jak załadować HTML, ustawić DPI urządzenia i odczytać kolor tła](/html/pl/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
+- [Generuj HTML z JavaScript w Javie – kompletny przewodnik krok po kroku](/html/pl/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)

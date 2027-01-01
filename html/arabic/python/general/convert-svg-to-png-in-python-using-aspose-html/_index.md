@@ -216,6 +216,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [svg إلى png java – تحويل SVG إلى صورة باستخدام Aspose.HTML لـ Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-- [عرض مستند SVG كـ PNG في .NET باستخدام Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-- [إنشاء PNG من SVG في Java – دليل خطوة بخطوة كامل](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
+- [svg إلى png java – تحويل SVG إلى صورة باستخدام Aspose.HTML لـ Java](/html/ar/java/conversion-html-to-other-formats/convert-svg-to-image/)
+- [عرض مستند SVG كـ PNG في .NET باستخدام Aspose.HTML](/html/ar/net/rendering-html-documents/render-svg-doc-as-png/)
+- [إنشاء PNG من SVG في Java – دليل خطوة بخطوة كامل](/html/ar/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)

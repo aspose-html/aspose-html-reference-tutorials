@@ -175,6 +175,6 @@ print("HTML processing complete. Output saved to output.html")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Πώς να χρησιμοποιήσετε τις επιλογές πόρων με Aspose.HTML for Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
-- [Πώς να αποθηκεύσετε έγγραφο HTML με περιορισμούς πόρων – Πλήρης οδηγός Python](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
-- [Πώς να ορίσετε max_handling_depth στο Aspose.HTML Python – Πλήρης οδηγός](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
+- [Πώς να χρησιμοποιήσετε τις επιλογές πόρων με Aspose.HTML for Python](/html/el/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
+- [Πώς να αποθηκεύσετε έγγραφο HTML με περιορισμούς πόρων – Πλήρης οδηγός Python](/html/el/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
+- [Πώς να ορίσετε max_handling_depth στο Aspose.HTML Python – Πλήρης οδηγός](/html/el/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)

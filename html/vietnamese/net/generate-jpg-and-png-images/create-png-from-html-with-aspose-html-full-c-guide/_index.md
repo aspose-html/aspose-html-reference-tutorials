@@ -230,6 +230,6 @@ Chạy chương trình (`dotnet run`) và bạn sẽ thấy PNG xuất hiện tr
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Cách sử dụng Aspose để Render HTML sang PNG – Hướng dẫn từng bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-- [Cách Render HTML sang PNG với Aspose – Hướng dẫn đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-- [Render HTML dưới dạng PNG trong .NET với Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
+- [Cách sử dụng Aspose để Render HTML sang PNG – Hướng dẫn từng bước](/html/vi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [Cách Render HTML sang PNG với Aspose – Hướng dẫn đầy đủ](/html/vi/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
+- [Render HTML dưới dạng PNG trong .NET với Aspose.HTML](/html/vi/net/rendering-html-documents/render-html-as-png/)

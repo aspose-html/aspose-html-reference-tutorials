@@ -215,6 +215,6 @@ Die gleiche **aspose convert html to pdf**‑Logik gilt; die Schriftarten bleibe
 
 ## Verwandte Tutorials
 
-- [Wie man Aspose.HTML verwendet, um Schriftarten für HTML‑zu‑PDF in Java zu konfigurieren](/html/english/java/configuring-environment/configure-fonts/)
-- [Wie man HTML nach PDF in Java konvertiert – mit Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Wie man Schriftarten beim Konvertieren von EPUB zu PDF in Java einbettet](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
+- [Wie man Aspose.HTML verwendet, um Schriftarten für HTML‑zu‑PDF in Java zu konfigurieren](/html/de/java/configuring-environment/configure-fonts/)
+- [Wie man HTML nach PDF in Java konvertiert – mit Aspose.HTML für Java](/html/de/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Wie man Schriftarten beim Konvertieren von EPUB zu PDF in Java einbettet](/html/de/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)

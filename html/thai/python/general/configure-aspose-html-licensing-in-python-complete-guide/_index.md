@@ -256,6 +256,6 @@ A: เพียงแทนที่ไฟล์ `.lic` แล้วเรีย
 
 ## สิ่งที่คุณควรเรียนต่อไป?
 
-- [ใช้ใบอนุญาต Metered ใน .NET กับ Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
-- [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนโดยละเอียด](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
+- [ใช้ใบอนุญาต Metered ใน .NET กับ Aspose.HTML](/html/th/net/licensing-and-initialization/apply-metered-license/)
+- [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนโดยละเอียด](/html/th/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [บทเรียนและตัวอย่างครบถ้วนของ Aspose.HTML สำหรับ .NET](/html/indonesian/net/)

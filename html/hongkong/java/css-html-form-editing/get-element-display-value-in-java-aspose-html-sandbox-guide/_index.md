@@ -223,6 +223,6 @@ public class CustomSandboxDemo {
 
 以下教學涵蓋與本指南技術密切相關的主題，並以完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [如何在 Java 中查詢 HTML – 完整教學](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-- [在 Java 中以類別選取元素 – 完整操作指南](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
-- [如何編輯 Aspose.HTML for Java 的 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
+- [如何在 Java 中查詢 HTML – 完整教學](/html/zh-hant/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
+- [在 Java 中以類別選取元素 – 完整操作指南](/html/zh-hant/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
+- [如何編輯 Aspose.HTML for Java 的 HTML 文件樹](/html/zh-hant/java/editing-html-documents/edit-html-document-tree/)

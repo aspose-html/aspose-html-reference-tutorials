@@ -275,6 +275,6 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [JavaでHTMLドキュメントを作成 – JSONを取得してコンテンツを生成](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
-- [JavaでHTMLをPDFに変換する方法 – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-- [Aspose.HTML for Java を使用してHTMLを文字列に変換](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
+- [JavaでHTMLドキュメントを作成 – JSONを取得してコンテンツを生成](/html/ja/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
+- [JavaでHTMLをPDFに変換する方法 – Aspose.HTML for Java を使用](/html/ja/java/conversion-html-to-other-formats/convert-html-to-pdf/)
+- [Aspose.HTML for Java を使用してHTMLを文字列に変換](/html/ja/java/editing-html-documents/manage-inner-outer-html-properties/)

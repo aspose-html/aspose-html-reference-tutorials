@@ -261,6 +261,6 @@ Nyugodtan módosítsd a kódot, próbálj ki különböző oldalméreteket, vagy
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [HTML‑ből PDF létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
-- [HTML‑t PDF‑re konvertálása Aspose.HTML‑del – Teljes lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-- [HTML‑t PDF‑re konvertálása Aspose.HTML‑del – Teljes manipulációs útmutató](/html/english/)
+- [HTML‑ből PDF létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató](/html/hu/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
+- [HTML‑t PDF‑re konvertálása Aspose.HTML‑del – Teljes lépésről‑lépésre útmutató](/html/hu/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
+- [HTML‑t PDF‑re konvertálása Aspose.HTML‑del – Teljes manipulációs útmutató](/html/hu/)

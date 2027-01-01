@@ -229,6 +229,6 @@ A partir daqui, você pode explorar personalizações adicionais — como incorp
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Converter HTML para PDF em Java – Guia completo com incorporação de fontes](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
-- [Converter HTML para PDF em Java – Definir tamanho da página PDF, resolução e salvar HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-- [Como usar Aspose – Conversão em lote de HTML para PDF em Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
+- [Converter HTML para PDF em Java – Guia completo com incorporação de fontes](/html/pt/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
+- [Converter HTML para PDF em Java – Definir tamanho da página PDF, resolução e salvar HTML](/html/pt/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
+- [Como usar Aspose – Conversão em lote de HTML para PDF em Java](/html/pt/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)

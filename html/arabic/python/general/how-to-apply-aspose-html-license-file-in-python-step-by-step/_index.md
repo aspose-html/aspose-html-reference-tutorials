@@ -216,6 +216,6 @@ def apply_license_from_bytes(lic_bytes: bytes) -> None:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تطبيق ترخيص مدفوع في .NET باستخدام Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
+- [تطبيق ترخيص مدفوع في .NET باستخدام Aspose.HTML](/html/ar/net/licensing-and-initialization/apply-metered-license/)
 - [تطبيق ترخيص مدفوع باستخدام Aspose.HTML في .NET](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [استخدام ترخيص مدفوع في .NET مع Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)

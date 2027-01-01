@@ -203,6 +203,6 @@ Unten finden Sie ein eigenständiges Programm, das Sie in eine Konsolen‑App ko
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Memory‑Stream‑Provider in .NET mit Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
-- [Stream‑Provider in .NET mit Aspose.HTML erstellen](/html/english/net/advanced-features/create-stream-provider/)
-- [HTML‑Dokument mit formatiertem Text erstellen und nach PDF exportieren – Vollständige Anleitung](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
+- [Memory‑Stream‑Provider in .NET mit Aspose.HTML](/html/de/net/advanced-features/memory-stream-provider/)
+- [Stream‑Provider in .NET mit Aspose.HTML erstellen](/html/de/net/advanced-features/create-stream-provider/)
+- [HTML‑Dokument mit formatiertem Text erstellen und nach PDF exportieren – Vollständige Anleitung](/html/de/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
